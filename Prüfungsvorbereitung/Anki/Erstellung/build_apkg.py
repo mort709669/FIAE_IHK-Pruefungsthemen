@@ -24,7 +24,8 @@ Jede Karte erhält automatisch das Tag "Typ::<Art>". Platzhalter in Feldern:
 Die Antwort wird beim Bauen gegliedert (siehe gliedern()): Absätze, nummerierte Zeilen ("1) …"),
 Vor- und Nachteile ("+ …", "− …", "✔ …", "✘ …"), Begriffe ("<b>Begriff:</b> …") und Signalwörter
 ("Nachteil: …"). Zeilen wie "Merke: …", "Achtung: …" oder "Beispiel: …" werden ein Kasten (siehe KASTEN). Darunter stehen automatisch die ausgeschriebenen Abkürzungen der Karte
-(aus abkuerzungen.json, zugeklappt), die Links nach "Mehr:" und der Hefteintrag aus dem Tag "Quelle::X.Y.Z".
+(aus abkuerzungen.json, zugeklappt), die Links nach "Mehr:" und der Hefteintrag aus dem Tag "Quelle::X.Y.Z"
+als Link ins GitHub-Repo (siehe REPO).
 
 Die Tags "Rechnen", "FehlerFinden" und "Prüfungsfalle" erscheinen als Etikett in der Kopfzeile
 (siehe .etikett in style.css).
@@ -51,13 +52,15 @@ import genanki
 
 from diagrams_v2 import render
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 
 HERE = Path(__file__).parent
 TEMPLATE = HERE / "template"
 CARDS = HERE / "cards_v2"
 OUTPUT = HERE.parent / "Import" / f"FIAE-AP1_anki-cards_v{VERSION}.apkg"
 ENTRIES = HERE.parent.parent / "Abschlussprüfung Teil 1"
+# Adresse des Repos, dorthin verlinkt "Heft" unten auf jeder Karte (bei einem Fork oder neuem Namen anpassen)
+REPO = "https://github.com/mort709669/FIAE_IHK-Pruefungsthemen/blob/main/"
 
 GLOSSAR = json.loads((HERE / "abkuerzungen.json").read_text(encoding="utf-8"))
 ABK, OHNE_ABK = GLOSSAR["abkuerzungen"], set(GLOSSAR["ohne"])
@@ -233,7 +236,7 @@ def vorderseite(card: dict) -> str:
     return front
 
 
-def antwort(card: dict, feld: str, titles: dict[str, str]) -> str:
+def antwort(card: dict, feld: str, titles: dict[str, tuple[str, str]]) -> str:
     """Antwort mit Gliederung, Abkürzungen, weiterführenden Links und Hefteintrag."""
     text, _, mehr = card.get(feld, "").partition("Mehr: ")
     text = "".join(f"[[svg:{n}!{f}]]" for n, f in re.findall(r"\[\[svg:([\w-]+)\?([^\]]+)\]\]", card.get("Front", ""))) + text
@@ -265,23 +268,23 @@ def links(value: str) -> str:
                   lambda m: f'<a href="{escape(m[1])}">{m[2]}</a>', value)
 
 
-def entry_titles() -> dict[str, str]:
-    """Liest die Titel der Hefteinträge aus den Dateinamen: "1.1.1" -> "Merkmale eines Projekts"."""
+def entry_titles() -> dict[str, tuple[str, str]]:
+    """Titel und GitHub-Link der Hefteinträge: "1.1.1" -> ("Merkmale eines Projekts", "https://…")."""
     titles = {}
     for path in ENTRIES.rglob("*.md"):
         m = re.match(r"(\d(?:\.\d+)+) (.+)", path.stem)
         if m:
-            titles[m[1]] = m[2]
+            titles[m[1]] = m[2], REPO + quote(path.relative_to(ENTRIES.parent.parent).as_posix())
     return titles
 
 
-def fuss(tags: list[str], mehr: str, titles: dict[str, str]) -> str:
+def fuss(tags: list[str], mehr: str, titles: dict[str, tuple[str, str]]) -> str:
     """Fuß der Antwort: weiterführende Links und Hefteinträge, abgesetzt vom Inhalt."""
     numbers = [t.split("::")[1] for t in tags if t.startswith("Quelle::")]
     missing = [n for n in numbers if n not in titles]
     if missing or not numbers:
         raise ValueError(f"Hefteintrag fehlt oder unbekannt: {missing or tags}")
-    heft = "<br>".join(f"{n} {escape(titles[n])}" for n in numbers)
+    heft = "<br>".join(f'<a href="{titles[n][1]}">{n} {escape(titles[n][0])}</a>' for n in numbers)
     return ('<div class="fuss">' + (f'<b>Mehr</b><div class="mehr">{mehr}</div><hr>' if mehr else "")
             + f"<b>Heft</b><div>{heft}</div></div>")
 

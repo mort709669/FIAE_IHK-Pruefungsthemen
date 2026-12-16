@@ -4,8 +4,8 @@ Alle Änderungen an den **Hefteinträgen** ([`Abschlussprüfung Teil 1`](Pr%C3%B
 
 | Aktueller Stand | Version | Datum |
 |---|:---:|:---:|
-| 📖 **Gesamt** (Hefteinträge und Karten) | **v1.1.0** | 16.12.2026 |
-| 🃏 **Anki-Karten** | **v1.1.0** | 16.12.2026 |
+| 📖 **Gesamt** (Hefteinträge und Karten) | **v1.2.0** | 16.12.2026 |
+| 🃏 **Anki-Karten** | **v1.2.0** | 16.12.2026 |
 
 <details>
 <summary><b>Was bedeuten die Versionsnummern?</b></summary>
@@ -24,6 +24,20 @@ Eine Version besteht aus drei Stellen: `vGROSS.MITTEL.KLEIN`. Wird eine Stelle e
 - Die **Anki-Version** steigt nur, wenn sich die Karten ändern. Sie steht im Namen der Importdatei. Ist sie neuer als deine, lohnt sich ein neuer Import.
 
 </details>
+
+<br>
+
+---
+
+<br>
+
+## v1.2.0
+
+_16.12.2026_
+
+### 🃏 Anki-Karten (v1.2.0)
+
+- **Hefteinträge verlinkt:** Die Zeile „Heft“ unten auf jeder Karte öffnet jetzt den passenden Eintrag auf GitHub. Die aktuelle Datei liegt in [`Anki/Import`](Pr%C3%BCfungsvorbereitung/Anki/Import).
 
 <br>
 

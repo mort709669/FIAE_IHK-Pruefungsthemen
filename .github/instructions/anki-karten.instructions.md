@@ -57,7 +57,7 @@ Hints and gap diagrams:
 
 - v2 stays below 1500 cards. Never ask the same question twice: search `cards_v2/` first. One card per note, so clozes use only `c1`; use `reverse` sparingly.
 - Every v2 answer ends with `Mehr: …` and one or two links: `[[wiki:Artikeltitel|Text]]` (German Wikipedia) or `[[link:https://…|Text]]` (law, BSI). Check that the page exists and is no disambiguation page.
-- The build adds the header (`FIAE – AP1` from the tag `AP1`, the version from `VERSION` via `%%VERSION%%` in `style.css`, topic, subtopic, `◆`, number), the list of abbreviations and the footer (`Mehr` links, `Heft X.Y.Z Titel`); don't write them yourself.
+- The build adds the header (`FIAE – AP1` from the tag `AP1`, the version from `VERSION` via `%%VERSION%%` in `style.css`, topic, subtopic, `◆`, number), the list of abbreviations and the footer (`Mehr` links, `Heft X.Y.Z Titel`, linked to the entry on GitHub via `REPO` in `build_apkg.py`); don't write them yourself.
 - The tags `Rechnen`, `FehlerFinden` and `Prüfungsfalle` appear as labels in the header (`.etikett` in `style.css`, via `{{Tags}}`). Set them only if they fit.
 - The list of abbreviations is always collapsed.
 - Abbreviations must be spelled out on the card. The build does this from `abkuerzungen.json` and stops if one is missing: add it there, or to `ohne` if it needs no explanation (`IT`, `GB`, SQL keywords). For another meaning on one card, use `"abk": {"IPS": "In-Plane Switching"}`; `""` hides an entry.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="695" height="556" viewBox="0 0 695 556" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Maßnahmen: vorbeugen, Kryptografie, Zugang absichern, Notfallvorsorge</title>
+  <defs>
+    <marker id="pfeil" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <rect x="94" y="16" width="508" height="92" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="108" y="34" font-size="12" font-weight="bold" fill="#9370db">Vorbeugen</text>
+  <rect x="110" y="42" width="127" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="173" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">6.4.1 Firewall</text>
+  <text x="173" y="82" font-size="12" text-anchor="middle" fill="#333333">Netzverkehr filtern</text>
+  <rect x="258" y="42" width="143" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="329" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">6.4.2 Virenschutz</text>
+  <text x="329" y="82" font-size="12" text-anchor="middle" fill="#333333">Malware erkennen</text>
+  <rect x="423" y="42" width="163" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="504" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">6.4.9 Härtung</text>
+  <text x="504" y="82" font-size="12" text-anchor="middle" fill="#333333">Angriffsfläche verkleinern</text>
+  <rect x="16" y="160" width="663" height="92" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="30" y="178" font-size="12" font-weight="bold" fill="#9370db">Kryptografie</text>
+  <rect x="32" y="186" width="193" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="129" y="209" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">6.4.3 Verschlüsselung</text>
+  <text x="129" y="226" font-size="12" text-anchor="middle" fill="#333333">asymmetrisches Schlüsselpaar</text>
+  <rect x="269" y="186" width="189" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="364" y="209" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">6.4.5 Signatur, Zertifikat</text>
+  <text x="364" y="226" font-size="12" text-anchor="middle" fill="#333333">Hash + privater Schlüssel</text>
+  <rect x="502" y="186" width="161" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="583" y="209" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">6.4.4 Hash</text>
+  <text x="583" y="226" font-size="12" text-anchor="middle" fill="#333333">Fingerabdruck der Daten</text>
+  <rect x="241" y="304" width="212" height="92" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="255" y="322" font-size="12" font-weight="bold" fill="#9370db">Zugang</text>
+  <rect x="257" y="330" width="180" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="348" y="353" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">6.4.6 Authentifizierung</text>
+  <text x="348" y="370" font-size="12" text-anchor="middle" fill="#333333">Passwort, MFA, SSO</text>
+  <rect x="160" y="448" width="376" height="92" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="174" y="466" font-size="12" font-weight="bold" fill="#9370db">Notfallvorsorge</text>
+  <rect x="176" y="474" width="114" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="233" y="497" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">6.4.7 Backup</text>
+  <text x="233" y="514" font-size="12" text-anchor="middle" fill="#333333">3-2-1-Regel</text>
+  <rect x="334" y="474" width="186" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="426" y="497" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">6.4.8 Wiederherstellung</text>
+  <text x="426" y="514" font-size="12" text-anchor="middle" fill="#333333">RPO, RTO</text>
+  <path d="M227 212 H266" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M500 212 H461" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M348 254 V301" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <text x="357" y="282" font-size="12" text-anchor="start" fill="#9370db">Passwörter nur als Hash speichern</text>
+  <path d="M292 500 H330" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+</svg>

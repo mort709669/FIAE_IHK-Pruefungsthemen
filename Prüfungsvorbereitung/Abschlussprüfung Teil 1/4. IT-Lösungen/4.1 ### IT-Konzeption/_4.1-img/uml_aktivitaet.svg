@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="590" viewBox="0 0 560 590" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Aktivitätsdiagramm: Ticket bearbeiten</title>
+  <circle cx="250" cy="20" r="10" fill="#9370db" stroke="#9370db"/>
+  <polyline points="250,30 250,60" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="254.8,50.1 250,60 245.2,50.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <rect x="155.0" y="60" width="190" height="38" rx="14" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="250" y="84" text-anchor="middle" fill="#333333" font-size="14">Ticket prüfen</text>
+  <polyline points="250,98 250,130" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="254.8,120.1 250,130 245.2,120.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polygon points="250,130 276,150 250,170 224,150" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="276,150 435,150 435,190" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="439.8,180.1 435,190 430.2,180.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <text x="285" y="142" text-anchor="start" fill="#9370db" font-size="14">[Angaben fehlen]</text>
+  <rect x="340.0" y="190" width="190" height="38" rx="14" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="435" y="214" text-anchor="middle" fill="#333333" font-size="14">Kunden rückfragen</text>
+  <polyline points="435,228 435,245 550,245 550,79 345,79" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="354.9,83.8 345,79 354.9,74.2" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="250,170 250,250" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="254.8,240.1 250,250 245.2,240.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <text x="242" y="215" text-anchor="end" fill="#9370db" font-size="14">[Angaben vollständig]</text>
+  <rect x="155.0" y="250" width="190" height="38" rx="14" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="250" y="274" text-anchor="middle" fill="#333333" font-size="14">Störung beheben</text>
+  <polyline points="250,288 250,320" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="254.8,310.1 250,320 245.2,310.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <rect x="90" y="320" width="320" height="6" fill="#9370db"/>
+  <polyline points="150,326 150,365" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="154.8,355.1 150,365 145.2,355.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <rect x="61.0" y="365" width="178" height="38" rx="14" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="150" y="389" text-anchor="middle" fill="#333333" font-size="14">Kunden informieren</text>
+  <polyline points="150,403 150,440" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="154.8,430.1 150,440 145.2,430.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="350,326 350,365" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="354.8,355.1 350,365 345.2,355.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <rect x="261.0" y="365" width="178" height="38" rx="14" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="350" y="389" text-anchor="middle" fill="#333333" font-size="14">Lösung dokumentieren</text>
+  <polyline points="350,403 350,440" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="354.8,430.1 350,440 345.2,430.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <rect x="90" y="440" width="320" height="6" fill="#9370db"/>
+  <polyline points="250,446 250,480" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="254.8,470.1 250,480 245.2,470.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <rect x="155.0" y="480" width="190" height="38" rx="14" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="250" y="504" text-anchor="middle" fill="#333333" font-size="14">Ticket schließen</text>
+  <polyline points="250,518 250,550" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="254.8,540.1 250,550 245.2,540.1" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <circle cx="250" cy="564" r="13" fill="none" stroke="#9370db" stroke-width="2"/>
+  <circle cx="250" cy="564" r="8" fill="#9370db"/>
+</svg>

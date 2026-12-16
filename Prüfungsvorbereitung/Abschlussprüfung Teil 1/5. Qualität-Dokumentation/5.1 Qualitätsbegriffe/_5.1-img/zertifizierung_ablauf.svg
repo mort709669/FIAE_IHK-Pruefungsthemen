@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="200" viewBox="0 0 690 200" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Ablauf einer Zertifizierung vom Voraudit bis zur Rezertifizierung</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M181 48L235 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M429.2 48L483.2 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M581.2 87L581.2 129" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M483.2 147L429.2 147" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M429.2 171L483.2 171" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="170" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="95" y="44" font-size="15" fill="#333333" font-weight="bold">1. Voraudit</text>
+<text x="95" y="62" font-size="14" fill="#333333">(optional)</text>
+<rect x="236" y="10" width="192.2" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="332.1" y="35" font-size="15" fill="#333333" font-weight="bold">2. Zertifizierungsaudit</text>
+<text x="332.1" y="53" font-size="14" fill="#333333">Dokumente und</text>
+<text x="332.1" y="71" font-size="14" fill="#333333">Normerfüllung</text>
+<rect x="484.2" y="10" width="193.9" height="76" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="581.2" y="44" font-size="15" fill="#333333" font-weight="bold">3. Zertifikat</text>
+<text x="581.2" y="62" font-size="14" fill="#333333">befristet</text>
+<rect x="484.2" y="130" width="193.9" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="581.2" y="155" font-size="15" fill="#333333" font-weight="bold">4. Überwachungsaudit</text>
+<text x="581.2" y="173" font-size="14" fill="#333333">jährlich</text>
+<rect x="236" y="130" width="192.2" height="58" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="332.1" y="155" font-size="15" fill="#333333" font-weight="bold">5. Rezertifizierung</text>
+<text x="332.1" y="173" font-size="14" fill="#333333">alle 3 Jahre</text>
+</svg>

@@ -1,0 +1,165 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::7 Abschluss::7.7 Auswertung",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Soll-Ist-Vergleich und Abschluss"
+ ],
+ "cards": [
+  {
+   "id": "v2-7-7-leistungsnachweis",
+   "nr": 844,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.1"
+   ],
+   "Question": "Was gehört in einen Leistungsnachweis (Tätigkeitsbericht)?",
+   "Back": "<ul><li><b>Datum</b>, Ort, Kunde, Auftrag</li><li><b>Tätigkeit</b> kurz beschrieben</li><li><b>Dauer</b> (Beginn und Ende) und <b>Material</b></li><li><b>Unterschrift</b> des Kunden</li></ul>Schreibe ihn <b>am selben Tag</b>. Er ist die Grundlage für die <b>Rechnung</b>. Mehr: [[wiki:Zeiterfassung|Leistungsnachweis]]"
+  },
+  {
+   "id": "v2-7-7-soll-ist-formel",
+   "nr": 845,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.1"
+   ],
+   "Question": "Wie berechnest du absolute und relative Abweichung?",
+   "Warning": "<b>Achtung:</b> Geteilt wird durch das <b>Soll</b>, nicht durch das Ist.",
+   "Back": "<div class=\"result\">Absolut = Ist − Soll</div><div class=\"result\">Relativ = (Ist − Soll) / Soll · 100</div>Bei Kosten und Zeit gilt: <b>positiv</b> = überschritten, <b>negativ</b> = besser als geplant.<br>Mehr: [[wiki:Soll-Ist-Vergleich]]"
+  },
+  {
+   "id": "v2-7-7-abweichung-prozent",
+   "nr": 846,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::7.7.1",
+    "Rechnen"
+   ],
+   "Question": "Geplant waren 40 Stunden, gebraucht wurden 52. Wie hoch ist die relative Abweichung in Prozent?",
+   "Answer": "30",
+   "Example": "52 − 40 = 12 h<br>12 / 40 · 100 = <b>30 %</b>",
+   "Back": "Der Aufwand wurde um 30 % <b>überschritten</b>. Mehr: [[wiki:Soll-Ist-Vergleich]]",
+   "Tipp": "(Ist − Plan) : Plan × 100"
+  },
+  {
+   "id": "v2-7-7-abweichung-kosten",
+   "nr": 847,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::7.7.1",
+    "Rechnen"
+   ],
+   "Question": "Budget 6.000 €, tatsächliche Kosten 5.400 €. Wie hoch ist die relative Abweichung in Prozent?",
+   "Note": "Vorzeichen mit eingeben",
+   "Answer": "-10",
+   "Example": "5.400 − 6.000 = −600 €<br>−600 / 6.000 · 100 = <b>−10 %</b>",
+   "Back": "Das Projekt blieb <b>unter</b> dem Budget. Mehr: [[wiki:Soll-Ist-Vergleich]]",
+   "Tipp": "(Ist − Plan) : Plan × 100<br>Achte auf das Vorzeichen."
+  },
+  {
+   "id": "v2-7-7-abweichungsanalyse",
+   "nr": 848,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.1"
+   ],
+   "Question": "Ein Projekt dauerte 30 % länger. Nenne vier mögliche Ursachen mit je einer Maßnahme.",
+   "Back": "<table><tr><th>Ursache</th><th>Maßnahme</th></tr><tr><td>schlecht geschätzt</td><td>Puffer, Erfahrungs&shy;werte</td></tr><tr><td>neue Wünsche</td><td>Change Request</td></tr><tr><td>Kunde liefert nicht</td><td>Mitwirkung im Vertrag</td></tr><tr><td>Personal fehlt</td><td>Kapazität früher planen</td></tr></table>Mehr: [[wiki:Abweichungsanalyse]]"
+  },
+  {
+   "id": "v2-7-7-nachkalkulation",
+   "nr": 849,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.2"
+   ],
+   "Question": "Was zeigt die Nachkalkulation, was die Vorkalkulation nicht zeigen kann?",
+   "Back": "Sie rechnet mit den <b>echten</b> Kosten und zeigt, ob der Auftrag <b>Gewinn</b> gebracht hat.[[svg:vor-nachkalkulation]]Hier sind die Selbstkosten <b>höher als der Festpreis</b>: Verlust. Mehr: [[wiki:Nachkalkulation]]"
+  },
+  {
+   "id": "v2-7-7-nachkalkulation-rechnen",
+   "nr": 850,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::7.7.2",
+    "Rechnen"
+   ],
+   "Question": "Festpreis 6.534 € netto. Ist: 52 h zu je 80 €, Material 2.000 €, Reise 250 €, Gemeinkosten 10 %. Wie hoch ist das Ergebnis in Euro?",
+   "Note": "Verlust mit Minuszeichen, ohne Tausenderpunkt",
+   "Answer": "-517",
+   "Example": "52 · 80 = 4.160<br>+ 2.000 + 250 = 6.410<br>+ 10 % = 7.051 Selbstkosten<br>6.534 − 7.051 = <b>−517 €</b>",
+   "Back": "Beim <b>Festpreis</b> trägt der Anbieter das Risiko. Mehr: [[wiki:Nachkalkulation]]",
+   "Tipp": "Einzelkosten addieren, Gemeinkosten aufschlagen. Ergebnis = Festpreis − Selbstkosten"
+  },
+  {
+   "id": "v2-7-7-nachkalkulation-folgen",
+   "nr": 851,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.2"
+   ],
+   "Question": "Ein Festpreisprojekt endet mit Verlust. Welche Schlüsse ziehst du für das nächste Angebot?",
+   "Back": "<ul><li>Aufwand mit <b>Erfahrungswerten</b> schätzen</li><li><b>Puffer</b> einplanen</li><li>Zusatzwünsche über <b>Change Request</b> berechnen</li><li>bei unklarem Umfang <b>nach Aufwand</b> abrechnen</li></ul>Mehr: [[wiki:Nachkalkulation]], [[wiki:Festpreis]]"
+  },
+  {
+   "id": "v2-7-7-projektabschluss",
+   "nr": 852,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.3"
+   ],
+   "Question": "Was muss beim Projektabschluss erledigt sein? Nenne sechs Punkte.",
+   "Back": "<ul><li><b>Abnahmeprotokoll</b> unterschrieben</li><li>Mängel <b>behoben</b></li><li><b>Dokumentation</b> übergeben und archiviert</li><li><b>Rechnung</b> gestellt</li><li><b>Nachkalkulation</b> und Abschlussbericht</li><li><b>Testsysteme und Zugänge</b> gelöscht, Team freigegeben</li></ul>Mehr: [[wiki:Projektabschluss]]"
+  },
+  {
+   "id": "v2-7-7-lessons-learned-ablauf",
+   "nr": 853,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.3"
+   ],
+   "Question": "Welche Fragen stellst du im Lessons-Learned-Treffen? Wie gehst du mit den Antworten um?",
+   "Back": "Was lief <b>gut</b>? Was lief <b>schlecht</b>? Was machen wir <b>anders</b>?<ol><li>sammeln, <b>ohne Schuldzuweisung</b></li><li><b>Maßnahmen</b> mit Person und Termin</li><li>im <b>Wiki</b> festhalten</li><li>im nächsten Projekt <b>anwenden</b></li></ol>Mehr: [[wiki:Lessons Learned]]"
+  },
+  {
+   "id": "v2-7-7-start-stop",
+   "nr": 854,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.3"
+   ],
+   "Question": "Wie funktioniert die Methode Start – Stop – Continue?",
+   "Back": "[[svg:start-stop]]Mehr: [[wiki:Scrum|Retrospektive]]"
+  },
+  {
+   "id": "v2-7-7-ishikawa",
+   "nr": 855,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.3"
+   ],
+   "Question": "Wozu dient ein Ishikawa-Diagramm?",
+   "Back": "Es ordnet die <b>Ursachen</b> eines Problems wie die Gräten eines <b>Fisches</b>. Der Kopf ist das <b>Problem</b>.<br>Typische Gräten: <b>Mensch, Maschine, Material, Methode</b>.<br>So suchst du nach allen Ursachen, nicht nur nach der ersten. Mehr: [[wiki:Ursache-Wirkungs-Diagramm]]"
+  },
+  {
+   "id": "v2-7-7-cross-up",
+   "nr": 856,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.3"
+   ],
+   "Question": "Was unterscheidet Cross-Selling und Upselling?",
+   "Back": "[[svg:cross-up]]Mehr: [[wiki:Cross-Selling]], [[wiki:Upselling]]"
+  },
+  {
+   "id": "v2-7-7-folgeauftrag",
+   "nr": 857,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.7.3"
+   ],
+   "Question": "Du hast bei einem Kunden ein Netzwerk eingerichtet. Wie kommst du zu einem Folgeauftrag?",
+   "Back": "<ol><li><b>Zufriedenheit</b> im Abschlussgespräch erfragen</li><li><b>Bedarf</b> erkennen: alte Geräte, offene Wünsche</li><li>passendes <b>Angebot</b> machen, zum Beispiel <b>Wartungsvertrag</b></li><li>im <b>CRM</b> auf Wiedervorlage legen</li></ol>Zufriedene Kunden zu halten ist meist <b>günstiger</b>, als neue zu gewinnen. Mehr: [[wiki:Kundenbindung]], [[wiki:Customer-Relationship-Management|CRM]]"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="316" viewBox="0 0 476 316" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>UML-Sequenzdiagramm einer Anmeldung im Webshop</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M70 94V306" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<g fill="none" stroke="#9370db" stroke-width="2.2" stroke-linecap="round"><circle cx="70" cy="19" r="7" fill="#ececff"/><path d="M70 26V40M59 31H81M70 40L61 52M70 40L79 52"/></g>
+<rect x="10" y="56" width="120" height="38" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="70" y="80" font-size="14" fill="#333333">Kunde</text>
+<path d="M245.2 94V306" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<rect x="185.2" y="56" width="120" height="38" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="245.2" y="80" font-size="14" fill="#333333">Webshop</text>
+<path d="M404.8 94V306" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<rect x="344.8" y="56" width="120" height="38" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="404.8" y="80" font-size="14" fill="#333333">Datenbank</text>
+<path d="M72 140L243.2 140" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M247.2 174L402.8 174" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M402.8 208L247.2 208" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#g)"/>
+<path d="M247.2 232L279.2 232L279.2 252L247.2 252" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M243.2 286L72 286" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#g)"/>
+<text x="157.6" y="132" font-size="13.5" fill="#9370db">login(name, passwort)</text>
+<text x="325" y="166" font-size="13.5" fill="#9370db">sucheKonto(name)</text>
+<text x="325" y="200" font-size="13.5" fill="#9370db">Kontodaten</text>
+<text x="289.2" y="247" font-size="13.5" fill="#9370db" text-anchor="start">pruefePasswort()</text>
+<text x="157.6" y="278" font-size="13.5" fill="#9370db">Startseite</text>
+</svg>

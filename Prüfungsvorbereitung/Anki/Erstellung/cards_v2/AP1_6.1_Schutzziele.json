@@ -1,0 +1,480 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::6 Sicherheit::6.1 Schutzziele ◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::2",
+  "Schutzziele und Datenschutz"
+ ],
+ "cards": [
+  {
+   "id": "v2-6-1-cia",
+   "nr": 570,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.1"
+   ],
+   "Question": "Nenne und erkläre die drei Grundwerte der Informationssicherheit.",
+   "Back": "[[svg:cia]]Englisch heißen sie <b>CIA</b>:<ul><li><b>C</b>onfidentiality: Vertraulichkeit</li><li><b>I</b>ntegrity: Integrität</li><li><b>A</b>vailability: Verfügbarkeit</li></ul>Mehr: [[wiki:Informationssicherheit]]"
+  },
+  {
+   "id": "v2-6-1-schutzziel-verletzt",
+   "nr": 571,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.1",
+    "Zuordnung"
+   ],
+   "Question": "Welches Schutzziel ist verletzt?",
+   "Front": "1) Ein DDoS-Angriff legt den Webshop lahm.<br>2) Ein Angreifer liest Kundendaten aus.<br>3) Jemand ändert Preise in offenen Bestellungen.<br>4) Eine Mail fälscht den Absender „support@…“.<br>5) Ein Kunde bestreitet seine Bestellung, es gibt keinen Nachweis.",
+   "Back": "1) <b>Verfügbarkeit</b><br>2) <b>Vertraulichkeit</b><br>3) <b>Integrität</b><br>4) <b>Authentizität</b><br>5) <b>Nichtabstreitbarkeit</b> / Verbindlichkeit<br>Mehr: [[wiki:Informationssicherheit]]"
+  },
+  {
+   "id": "v2-6-1-schutzziel-massnahme",
+   "nr": 572,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.1",
+    "Zuordnung"
+   ],
+   "Question": "Welches Schutzziel unterstützt die Maßnahme vor allem?",
+   "Front": "1) Verschlüsselung<br>2) Backup<br>3) Hashwert vergleichen<br>4) digitale Signatur",
+   "Back": "1) <b>Vertraulichkeit</b><br>2) <b>Verfügbarkeit</b><br>3) <b>Integrität</b><br>4) <b>Integrität, Authentizität</b> und Nichtabstreitbarkeit<br>Ein Backup schützt <b>nicht</b> die Vertraulichkeit: Auch die Kopie kann gestohlen werden.<br>Mehr: [[wiki:Verschlüsselung]], [[wiki:Datensicherung]]"
+  },
+  {
+   "id": "v2-6-1-erweiterte-schutzziele",
+   "nr": 573,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.1"
+   ],
+   "Question": "Was bedeuten Authentizität, Nichtabstreitbarkeit und Zurechenbarkeit?",
+   "Back": "<ul><li><b>Authentizität:</b> Person oder Absender ist <b>echt</b>.</li><li><b>Nichtabstreitbarkeit:</b> Man kann eine Handlung später <b>nicht leugnen</b>.</li><li><b>Zurechenbarkeit:</b> Es ist klar, <b>wer</b> etwas getan hat, deshalb persönliche Konten statt Sammelkonto.</li></ul>Mehr: [[wiki:Authentizität]], [[wiki:Informationssicherheit|Nichtabstreitbarkeit]]"
+  },
+  {
+   "id": "v2-6-1-verfuegbarkeit-rechnen",
+   "nr": 574,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.1.1",
+    "Rechnen"
+   ],
+   "Question": "Ein Dienst läuft 24/7 (8.760 Stunden im Jahr). Zugesagt sind 99,9 % Verfügbarkeit. Wie viele Stunden darf er im Jahr ausfallen?",
+   "Note": "Zahl mit Komma eingeben, zwei Nachkommastellen",
+   "Answer": "8,76",
+   "Example": "8.760 × (1 − 0,999) = <b>8,76 Stunden</b>",
+   "Back": "Jede weitere Neun teilt die erlaubte Ausfallzeit durch 10:[[svg:verfuegbarkeit]]Mehr: [[wiki:Verfügbarkeit]]",
+   "Tipp": "Erlaubter Ausfall = Gesamtzeit × (100 % − Verfügbarkeit)"
+  },
+  {
+   "id": "v2-6-1-verfuegbarkeit-ist",
+   "nr": 575,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.1.1",
+    "Rechnen"
+   ],
+   "Question": "Ein Server sollte im Monat 720 Stunden laufen und war ungeplant 18 Stunden ausgefallen. Wie viel Prozent Verfügbarkeit sind das?",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "97,5",
+   "Example": "(720 − 18) : 720 = 702 : 720 = 0,975 = <b>97,5 %</b>",
+   "Back": "<b>Geplante</b> Wartung außerhalb der vereinbarten Zeit zählt nicht als Ausfall. Mehr: [[wiki:Service-Level-Agreement]]",
+   "Tipp": "(Sollzeit − Ausfallzeit) : Sollzeit × 100"
+  },
+  {
+   "id": "v2-6-1-datenschutz-datensicherheit",
+   "nr": 576,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.1"
+   ],
+   "Question": "Was ist der Unterschied zwischen Datenschutz und Datensicherheit?",
+   "Back": "[[svg:datenschutz-sicherheit]]Ohne Datensicherheit gibt es <b>keinen</b> Datenschutz. Mehr: [[wiki:Datenschutz]], [[wiki:Informationssicherheit|Datensicherheit]]"
+  },
+  {
+   "id": "v2-6-1-infosec-itsec",
+   "nr": 577,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.1",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „Ein ausgedruckter Vertrag auf dem Schreibtisch ist kein Thema der Informationssicherheit.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div><b>Informationssicherheit</b> schützt <b>alle</b> Informationen, auch auf Papier oder im Kopf. Nur die <b>IT-Sicherheit</b> beschränkt sich auf IT-Systeme.<br>Mehr: [[wiki:Informationssicherheit]]"
+  },
+  {
+   "id": "v2-6-1-tom",
+   "nr": 578,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.2"
+   ],
+   "Question": "Was sind TOM, und wo sind sie vorgeschrieben?",
+   "Back": "<b>Technische und organisatorische Maßnahmen</b> zum Schutz personenbezogener Daten, vorgeschrieben in <b>Art. 32 DSGVO</b>.<br>Sie müssen zum <b>Risiko</b> passen: Je sensibler die Daten, desto strenger.<br>Mehr: [[link:https://dsgvo-gesetz.de/art-32-dsgvo/|Art. 32 DSGVO]], [[wiki:Technische und organisatorische Maßnahmen|TOM]]"
+  },
+  {
+   "id": "v2-6-1-tom-zuordnen",
+   "nr": 579,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.2",
+    "Zuordnung"
+   ],
+   "Question": "Technische oder organisatorische Maßnahme?",
+   "Front": "1) Firewall<br>2) Schulung zu Phishing<br>3) Festplattenverschlüsselung<br>4) Vier-Augen-Prinzip<br>5) Berechtigungskonzept",
+   "Back": "<b>Technisch</b> (installierbar): 1 und 3<br><b>Organisatorisch</b> (Regel, die Menschen befolgen): 2, 4 und 5<br>Eine Passwortrichtlinie ist organisatorisch. <b>Erzwingt</b> das System die Mindestlänge, ist das technisch.<br>Mehr: [[wiki:Vier-Augen-Prinzip]]"
+  },
+  {
+   "id": "v2-6-1-zutritt-zugang-zugriff",
+   "nr": 580,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.2",
+    "Prüfungsfalle"
+   ],
+   "Question": "Was unterscheidet Zutritt, Zugang und Zugriff?",
+   "Back": "[[svg:zutritt-zugang-zugriff]]Merkhilfe: erst durch die <b>Tür</b>, dann ins <b>System</b>, dann an die <b>Daten</b>. Mehr: [[wiki:Zutrittskontrolle]], [[wiki:Zugriffskontrolle]]"
+  },
+  {
+   "id": "v2-6-1-kontrollziele-zuordnen",
+   "nr": 581,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.2",
+    "Zuordnung"
+   ],
+   "Question": "Welche Kontrolle ist gemeint?",
+   "Front": "1) Pförtner prüft Ausweise<br>2) Protokoll zeigt, wer einen Datensatz geändert hat<br>3) VPN bei der Übertragung<br>4) Daten von zwei Kunden werden getrennt gespeichert<br>5) Backup",
+   "Back": "1) <b>Zutrittskontrolle</b><br>2) <b>Eingabekontrolle</b><br>3) <b>Weitergabekontrolle</b><br>4) <b>Trennungsgebot</b><br>5) <b>Verfügbarkeitskontrolle</b><br>Dazu kommen Zugangs-, Zugriffs- und Auftragskontrolle. Mehr: [[wiki:Technische und organisatorische Maßnahmen|TOM]]"
+  },
+  {
+   "id": "v2-6-1-tom-entwicklung",
+   "nr": 582,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.2"
+   ],
+   "Question": "Nenne vier TOM für ein Entwicklungsteam, das mit Kundendaten arbeitet.",
+   "Back": "<ul><li><b>pseudonymisierte</b> Daten in der Testdatenbank</li><li><b>Rollen und Rechte</b> im Git-Repository und in der Datenbank</li><li><b>Code-Review</b> vor dem Merge</li><li>automatische <b>Bildschirmsperre</b></li></ul>Mehr: [[wiki:Pseudonymisierung]], [[link:https://dsgvo-gesetz.de/art-32-dsgvo/|Art. 32 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-isb-dsb",
+   "nr": 583,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.3"
+   ],
+   "Question": "Was unterscheidet ISB und DSB?",
+   "Back": "[[svg:isb-dsb]]Beide <b>beraten</b>. Verantwortlich bleibt die <b>Unternehmensleitung</b>. Mehr: [[wiki:Datenschutzbeauftragter (Datenschutz-Grundverordnung)|Datenschutzbeauftragter]], [[wiki:Informationssicherheitsbeauftragter|ISB]]"
+  },
+  {
+   "id": "v2-6-1-dsb-pflicht",
+   "nr": 584,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.3"
+   ],
+   "Question": "Wann muss ein Unternehmen einen Datenschutzbeauftragten benennen?",
+   "Back": "<ul><li>mindestens <b>20 Personen</b> verarbeiten <b>ständig automatisiert</b> personenbezogene Daten</li><li>Kerntätigkeit ist umfangreiche <b>Überwachung</b> oder die Verarbeitung <b>besonderer Daten</b>, zum Beispiel Klinik</li><li>eine <b>Datenschutz-Folgenabschätzung</b> ist nötig</li></ul>Behörden müssen <b>immer</b> einen benennen. Mehr: [[link:https://www.gesetze-im-internet.de/bdsg_2018/__38.html|§ 38 BDSG]]"
+  },
+  {
+   "id": "v2-6-1-dsb-it-leiter",
+   "nr": 585,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.3",
+    "Prüfungsfalle"
+   ],
+   "Question": "Darf der IT-Leiter gleichzeitig Datenschutzbeauftragter sein?",
+   "Back": "<div class=\"result\">Nein, Interessenkonflikt</div>Er müsste sich <b>selbst kontrollieren</b>. Der DSB darf andere Aufgaben haben, aber nur ohne Interessenkonflikt. Er ist <b>weisungsfrei</b>.<br>Ein <b>externer</b> DSB ist möglich. Mehr: [[link:https://dsgvo-gesetz.de/art-38-dsgvo/|Art. 38 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-dsb-aufgaben",
+   "nr": 586,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.3"
+   ],
+   "Question": "Welche Aufgaben hat ein Datenschutzbeauftragter? Nenne vier.",
+   "Back": "<ul><li>Leitung und Beschäftigte <b>beraten</b></li><li>Einhaltung der DSGVO <b>überwachen</b></li><li>bei der <b>Datenschutz-Folgenabschätzung</b> beraten</li><li>Kontakt zur <b>Aufsichtsbehörde</b></li></ul>Er <b>entscheidet nicht</b>, er berät. Mehr: [[link:https://dsgvo-gesetz.de/art-39-dsgvo/|Art. 39 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-leitlinie-richtlinie-konzept",
+   "nr": 587,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.4"
+   ],
+   "Question": "Was unterscheidet Sicherheitsleitlinie, Richtlinie und Sicherheitskonzept?",
+   "Back": "[[svg:dokumente-sicherheit]]<ul><li><b>Leitlinie:</b> Ziele und Verantwortung, beschlossen von der <b>Leitung</b></li><li><b>Richtlinie:</b> Regeln zu einem Thema, zum Beispiel Passwörter</li><li><b>Konzept:</b> konkrete Maßnahmen im Detail</li></ul>Mehr: [[wiki:Sicherheitsrichtlinie]]"
+  },
+  {
+   "id": "v2-6-1-clean-desk",
+   "nr": 588,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.4"
+   ],
+   "Question": "Was verlangt eine Clean-Desk- und Clear-Screen-Richtlinie?",
+   "Back": "<ul><li>Unterlagen und Datenträger <b>wegschließen</b></li><li>Bildschirm beim Aufstehen <b>sperren</b> (<b>Win + L</b>)</li><li>Ausdrucke <b>sofort abholen</b></li><li>vertrauliches Papier in den <b>Aktenvernichter</b></li></ul>Das schützt vor neugierigen Blicken von Besuchern und Reinigungspersonal. Mehr: [[wiki:Security Awareness]]"
+  },
+  {
+   "id": "v2-6-1-nutzungsrichtlinie",
+   "nr": 589,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.4"
+   ],
+   "Question": "Was regelt eine E-Mail- und Internet-Nutzungsrichtlinie? Nenne vier Beispiele.",
+   "Back": "<ul><li>verdächtige Mails <b>nicht öffnen</b>, sondern melden</li><li>keine Firmendaten in <b>private Cloud</b> oder privates Postfach</li><li>Software nur aus <b>freigegebenen Quellen</b></li><li>ob <b>private Nutzung</b> erlaubt ist</li></ul>Englisch: Acceptable Use Policy (AUP). Mehr: [[wiki:Sicherheitsrichtlinie]]"
+  },
+  {
+   "id": "v2-6-1-richtlinie-wirksam",
+   "nr": 590,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.4"
+   ],
+   "Question": "Die Firma hat eine gute Sicherheitsrichtlinie, aber niemand hält sich daran. Was fehlt?",
+   "Back": "<ul><li><b>bekannt machen</b> und verständlich formulieren</li><li><b>schulen</b> (Security Awareness), zum Beispiel mit Phishing-Simulationen</li><li>Einhaltung <b>kontrollieren</b></li><li>regelmäßig <b>aktualisieren</b></li><li>Vorgesetzte leben sie <b>vor</b></li></ul>Mehr: [[wiki:Security Awareness]]"
+  },
+  {
+   "id": "v2-6-1-personenbezogen",
+   "nr": 591,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5",
+    "Zuordnung"
+   ],
+   "Question": "Sind das personenbezogene Daten?",
+   "Front": "1) E-Mail-Adresse vorname.name@firma.example<br>2) Umsatz der GmbH im Jahr 2025<br>3) Kundennummer 4711<br>4) IP-Adresse eines Besuchers<br>5) Standortdaten des Diensthandys",
+   "Back": "<b>Ja:</b> 1, 3, 4 und 5 – die Person ist direkt oder <b>indirekt</b> bestimmbar<br><b>Nein:</b> 2 – Daten einer Firma, nicht einer <b>natürlichen Person</b><br>Mehr: [[wiki:Personenbezogene Daten]], [[link:https://dsgvo-gesetz.de/art-4-dsgvo/|Art. 4 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-dsgvo-bdsg",
+   "nr": 592,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5"
+   ],
+   "Question": "Wie verhalten sich DSGVO und BDSG zueinander?",
+   "Back": "<ul><li><b>DSGVO:</b> EU-Verordnung, gilt seit 25. Mai 2018 <b>direkt</b> in allen EU-Staaten und hat <b>Vorrang</b>.</li><li><b>BDSG:</b> deutsches Gesetz, <b>ergänzt</b> sie, zum Beispiel beim DSB ab 20 Personen.</li></ul>Mehr: [[wiki:Datenschutz-Grundverordnung|DSGVO]], [[wiki:Bundesdatenschutzgesetz|BDSG]]"
+  },
+  {
+   "id": "v2-6-1-besondere-daten",
+   "nr": 593,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5"
+   ],
+   "Question": "Welche personenbezogenen Daten sind nach Art. 9 DSGVO besonders geschützt? Nenne fünf.",
+   "Back": "<ul><li><b>Gesundheit</b></li><li><b>Religion</b>, Weltanschauung</li><li><b>politische Meinung</b>, <b>Gewerkschaft</b></li><li><b>biometrische</b> und genetische Daten</li><li>ethnische <b>Herkunft</b>, Sexualleben</li></ul>Ihre Verarbeitung ist grundsätzlich <b>verboten</b>, außer es greift eine Ausnahme, zum Beispiel eine <b>ausdrückliche Einwilligung</b>.<br>Mehr: [[link:https://dsgvo-gesetz.de/art-9-dsgvo/|Art. 9 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-dsgvo-grundsaetze",
+   "nr": 594,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5"
+   ],
+   "Question": "Welche Grundsätze gelten für die Verarbeitung personenbezogener Daten (Art. 5 DSGVO)?",
+   "Back": "[[svg:dsgvo-grundsaetze]]Mehr: [[link:https://dsgvo-gesetz.de/art-5-dsgvo/|Art. 5 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-grundsatz-verletzt",
+   "nr": 595,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5",
+    "Zuordnung"
+   ],
+   "Question": "Gegen welchen DSGVO-Grundsatz wird verstoßen?",
+   "Front": "1) Der Newsletter fragt als Pflichtfeld das Geburtsdatum ab.<br>2) Die Lieferadresse wird ungefragt für Werbung genutzt.<br>3) Bewerbungen von 2015 liegen noch auf dem Server.",
+   "Back": "1) <b>Datenminimierung</b><br>2) <b>Zweckbindung</b><br>3) <b>Speicherbegrenzung</b><br>Mehr: [[link:https://dsgvo-gesetz.de/art-5-dsgvo/|Art. 5 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-rechtsgrundlagen",
+   "nr": 596,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5",
+    "Zuordnung"
+   ],
+   "Question": "Welche Rechtsgrundlage passt (Art. 6 DSGVO)?",
+   "Front": "1) Newsletter verschicken<br>2) Adresse für den Versand speichern<br>3) Rechnungen 8 Jahre aufbewahren<br>4) Server-Logs zur Abwehr von Angriffen",
+   "Back": "1) <b>Einwilligung</b><br>2) <b>Vertrag</b><br>3) <b>rechtliche Verpflichtung</b><br>4) <b>berechtigtes Interesse</b><br>Ohne Rechtsgrundlage ist die Verarbeitung <b>verboten</b>. Mehr: [[link:https://dsgvo-gesetz.de/art-6-dsgvo/|Art. 6 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-einwilligung",
+   "nr": 597,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5"
+   ],
+   "Question": "Wann ist eine Einwilligung gültig? Reicht ein vorausgewähltes Häkchen?",
+   "Back": "<div class=\"result\">Nein, es braucht eine aktive Handlung</div>Sie muss <b>freiwillig</b>, <b>informiert</b> und <b>eindeutig</b> sein. Das Unternehmen muss sie <b>nachweisen</b> können.<br>Sie ist <b>jederzeit widerrufbar</b>, und zwar so einfach wie die Erteilung.<br>Mehr: [[link:https://dsgvo-gesetz.de/art-7-dsgvo/|Art. 7 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-betroffenenrechte",
+   "nr": 598,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5",
+    "Zuordnung"
+   ],
+   "Question": "Welches Recht nutzt die betroffene Person?",
+   "Front": "1) „Welche Daten haben Sie über mich?“<br>2) „Meine Adresse ist falsch.“<br>3) „Löschen Sie mein Konto.“<br>4) „Geben Sie mir meine Daten als Datei für den neuen Anbieter.“<br>5) „Schicken Sie mir keine Werbung mehr.“",
+   "Back": "1) <b>Auskunft</b><br>2) <b>Berichtigung</b><br>3) <b>Löschung</b><br>4) <b>Datenübertragbarkeit</b><br>5) <b>Widerspruch</b><br>Die Antwort muss spätestens <b>in einem Monat</b> kommen. Mehr: [[link:https://dsgvo-gesetz.de/art-15-dsgvo/|Art. 15 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-datenpanne",
+   "nr": 599,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5"
+   ],
+   "Question": "Eine Mitarbeiterin schickt eine Kundenliste an den falschen Empfänger. Wie geht ihr vor?",
+   "Back": "[[svg:datenpanne]]Die Frist läuft ab dem Zeitpunkt, an dem der Vorfall <b>bekannt</b> wird. Mehr: [[link:https://dsgvo-gesetz.de/art-33-dsgvo/|Art. 33 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-bussgelder",
+   "nr": 600,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5"
+   ],
+   "Question": "Wie hoch können Geldbußen nach der DSGVO sein?",
+   "Back": "[[svg:bussgelder]]Es gilt jeweils der <b>höhere</b> Betrag, berechnet vom weltweiten Jahresumsatz. Mehr: [[link:https://dsgvo-gesetz.de/art-83-dsgvo/|Art. 83 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-bussgeld-rechnen",
+   "nr": 601,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.1.5",
+    "Rechnen"
+   ],
+   "Question": "Ein Konzern mit 2 Mrd. € Jahresumsatz hat Daten ohne Rechtsgrundlage verarbeitet (Stufe 2). Wie viele Millionen Euro beträgt die Obergrenze der Geldbuße?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "80",
+   "Example": "4 % von 2.000 Mio. € = <b>80 Mio. €</b> &gt; 20 Mio. €",
+   "Back": "Bei einem Betrieb mit 5 Mio. € Umsatz wären 4 % nur 200.000 €. Dann gilt die Grenze von <b>20 Mio. €</b>. Mehr: [[link:https://dsgvo-gesetz.de/art-83-dsgvo/|Art. 83 DSGVO]]",
+   "Tipp": "Stufe 2: 20 Mio. € oder 4 % vom Jahresumsatz. Es gilt der <b>höhere</b> Betrag."
+  },
+  {
+   "id": "v2-6-1-pseudonym-anonym",
+   "nr": 602,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5"
+   ],
+   "Question": "Was unterscheidet Pseudonymisierung und Anonymisierung?",
+   "Back": "[[svg:pseudonym-anonym]]Mehr: [[wiki:Anonymisierung und Pseudonymisierung]]"
+  },
+  {
+   "id": "v2-6-1-auftragsverarbeiter",
+   "nr": 603,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5"
+   ],
+   "Question": "Ein Webshop speichert Kundendaten bei einem Hosting-Anbieter. Wer ist Verantwortlicher, wer Auftragsverarbeiter? Was brauchen sie?",
+   "Back": "<ul><li><b>Verantwortlicher:</b> der Webshop, er entscheidet über <b>Zweck und Mittel</b></li><li><b>Auftragsverarbeiter:</b> der Hoster, er handelt auf <b>Weisung</b></li></ul>Nötig ist ein <b>Auftragsverarbeitungsvertrag</b> (AVV). Der Webshop bleibt verantwortlich.<br>Mehr: [[wiki:Auftragsverarbeitung]], [[link:https://dsgvo-gesetz.de/art-28-dsgvo/|Art. 28 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-videoueberwachung",
+   "nr": 604,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5"
+   ],
+   "Question": "Ein Händler will den Lagereingang filmen, weil eingebrochen wurde. Was muss er beachten?",
+   "Back": "<ul><li><b>Zweck</b> festlegen, milderes Mittel prüfen (besseres Schloss?)</li><li>nur den <b>nötigen Ausschnitt</b> filmen, nie Umkleiden oder Toiletten</li><li><b>Hinweisschild</b> vor dem Bereich</li><li>in der Regel nach <b>72 Stunden löschen</b></li><li>Beschäftigte nicht dauerhaft überwachen, <b>Betriebsrat</b> beteiligen</li></ul>Mehr: [[wiki:Videoüberwachung]]"
+  },
+  {
+   "id": "v2-6-1-privacy-by-design",
+   "nr": 605,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.2"
+   ],
+   "Question": "Was bedeuten Privacy by Design und Privacy by Default? Nenne je ein Beispiel.",
+   "Back": "<ul><li><b>by Design:</b> Datenschutz wird <b>von Anfang an</b> eingeplant, zum Beispiel Löschfristen im Datenmodell.</li><li><b>by Default:</b> Die <b>Voreinstellung</b> ist die datensparsamste, zum Beispiel ein Profil, das zuerst nicht öffentlich ist.</li></ul>Mehr: [[link:https://dsgvo-gesetz.de/art-25-dsgvo/|Art. 25 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-nis2",
+   "nr": 606,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.6"
+   ],
+   "Question": "Was ist NIS-2, und wer ist betroffen?",
+   "Back": "Eine <b>EU-Richtlinie</b> für mehr Cybersicherheit. In Deutschland gilt sie seit <b>6. Dezember 2025</b> über das neue <b>BSI-Gesetz</b>.<br>Betroffen sind Firmen aus wichtigen <b>Branchen</b> (Energie, Gesundheit, digitale Infrastruktur …) ab einer bestimmten <b>Größe</b>, meist ab 50 Beschäftigten.<br>Mehr: [[wiki:NIS-2-Richtlinie]], [[link:https://www.gesetze-im-internet.de/bsig_2025/|BSIG]]"
+  },
+  {
+   "id": "v2-6-1-nis2-fristen",
+   "nr": 607,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.6"
+   ],
+   "Question": "In welchen Fristen muss ein erheblicher Sicherheitsvorfall nach NIS-2 gemeldet werden?",
+   "Back": "[[svg:nis2-fristen]]Sind personenbezogene Daten betroffen, kommt die <b>DSGVO-Meldung</b> zusätzlich dazu. Mehr: [[wiki:NIS-2-Richtlinie]]"
+  },
+  {
+   "id": "v2-6-1-nis2-einstufen",
+   "nr": 608,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.6"
+   ],
+   "Question": "Ein Energieversorger (Anlage 1) hat 80 Beschäftigte, 15 Mio. € Umsatz und keine kritische Anlage. Wie ist er nach NIS-2 eingestuft?",
+   "Back": "<div class=\"result\">wichtige Einrichtung</div><ul><li>Branche passt</li><li>mindestens <b>50</b> Beschäftigte, aber unter <b>250</b></li></ul>Ab 250 Beschäftigten wäre er eine <b>besonders wichtige</b> Einrichtung.<br>Mehr: [[wiki:NIS-2-Richtlinie]]"
+  },
+  {
+   "id": "v2-6-1-nis2-lieferkette",
+   "nr": 609,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.6"
+   ],
+   "Question": "Eure kleine IT-Firma fällt nicht unter NIS-2. Warum fragen Kunden trotzdem nach Sicherheitsnachweisen?",
+   "Back": "Betroffene Kunden müssen ihre <b>Lieferkette</b> absichern. Sie verlangen deshalb zum Beispiel:<ul><li>Sicherheitskonzept oder Zertifikat nach <b>ISO 27001</b></li><li>vertragliche <b>Meldefristen</b> bei Vorfällen</li><li><b>MFA</b> und regelmäßige Updates</li></ul>Mehr: [[wiki:NIS-2-Richtlinie]], [[wiki:ISO/IEC 27001]]"
+  },
+  {
+   "id": "v2-6-1-zutritt-luecke",
+   "nr": 883,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.2",
+    "Lückenbild"
+   ],
+   "Question": "Zutritt, Zugang oder Zugriff: Was gehört wohin?",
+   "Front": "[[svg:zutritt-zugang-zugriff?Zutritt;Zugang;Zugriff]]",
+   "Back": "Merkhilfe: erst durch die Tür, dann ins System, dann an die Daten.<br>Mehr: [[wiki:Zutrittskontrolle]], [[wiki:Zugriffskontrolle]]"
+  },
+  {
+   "id": "v2-6-1-dokumente-luecke",
+   "nr": 884,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.4",
+    "Lückenbild"
+   ],
+   "Question": "Welche zwei Sicherheitsdokumente fehlen in der Pyramide?",
+   "Front": "[[svg:dokumente-sicherheit?Leitlinie;Richtlinien (Policies)]]",
+   "Back": "Nach unten wird es immer <b>konkreter</b>.<br>Mehr: [[wiki:Sicherheitsrichtlinie]]"
+  },
+  {
+   "id": "v2-6-1-datenpanne-luecke",
+   "nr": 885,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.5",
+    "Lückenbild"
+   ],
+   "Question": "Datenpanne mit Risiko: Was ist zu tun, und bis wann?",
+   "Front": "[[svg:datenpanne?Aufsichtsbehörde informieren;möglichst binnen 72 Stunden]]",
+   "Back": "Die Frist läuft, sobald die Panne <b>bekannt</b> ist.<br>Mehr: [[link:https://dsgvo-gesetz.de/art-33-dsgvo/|Art. 33 DSGVO]]"
+  }
+ ]
+}

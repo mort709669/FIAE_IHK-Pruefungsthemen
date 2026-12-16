@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="772" height="408" viewBox="0 0 772 408" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Reihenfolge der SQL-Klauseln beim Schreiben und beim Auswerten</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker></defs>
+<text x="147" y="26" font-size="16" fill="#9370db" font-weight="bold">So wird geschrieben</text>
+<text x="625" y="26" font-size="16" fill="#9370db" font-weight="bold">So wird ausgewertet</text>
+<path d="M285 115L309 115L459 63L487 63" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M285 167L309 167L459 115L487 115" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M285 219L309 219L459 167L487 167" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M285 271L309 271L459 219L487 219" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M285 63L309 63L459 271L487 271" fill="none" stroke="#9370db" stroke-width="3" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M285 323L309 323L459 323L487 323" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M285 375L309 375L459 375L487 375" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="12" y="42" width="270" height="42" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="26" y="69" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">SELECT</tspan><tspan dx="8" font-size="13">Spalten</tspan></text>
+<rect x="490" y="250" width="270" height="42" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="504" y="277" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">5. SELECT</tspan><tspan dx="8" font-size="13">Spalten</tspan></text>
+<rect x="12" y="94" width="270" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="26" y="121" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">FROM … JOIN</tspan><tspan dx="8" font-size="13">Tabellen verbinden</tspan></text>
+<rect x="490" y="42" width="270" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="504" y="69" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">1. FROM … JOIN</tspan><tspan dx="8" font-size="13">Tabellen verbinden</tspan></text>
+<rect x="12" y="146" width="270" height="42" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="26" y="173" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">WHERE</tspan><tspan dx="8" font-size="13">Zeilen filtern</tspan></text>
+<rect x="490" y="94" width="270" height="42" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="504" y="121" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">2. WHERE</tspan><tspan dx="8" font-size="13">Zeilen filtern</tspan></text>
+<rect x="12" y="198" width="270" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="26" y="225" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">GROUP BY</tspan><tspan dx="8" font-size="13">Gruppen bilden</tspan></text>
+<rect x="490" y="146" width="270" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="504" y="173" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">3. GROUP BY</tspan><tspan dx="8" font-size="13">Gruppen bilden</tspan></text>
+<rect x="12" y="250" width="270" height="42" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="26" y="277" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">HAVING</tspan><tspan dx="8" font-size="13">Gruppen filtern</tspan></text>
+<rect x="490" y="198" width="270" height="42" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="504" y="225" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">4. HAVING</tspan><tspan dx="8" font-size="13">Gruppen filtern</tspan></text>
+<rect x="12" y="302" width="270" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="26" y="329" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">ORDER BY</tspan><tspan dx="8" font-size="13">sortieren</tspan></text>
+<rect x="490" y="302" width="270" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="504" y="329" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">6. ORDER BY</tspan><tspan dx="8" font-size="13">sortieren</tspan></text>
+<rect x="12" y="354" width="270" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="26" y="381" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">LIMIT</tspan><tspan dx="8" font-size="13">begrenzen</tspan></text>
+<rect x="490" y="354" width="270" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="504" y="381" font-size="15" fill="#333333" text-anchor="start"><tspan font-weight="bold">7. LIMIT</tspan><tspan dx="8" font-size="13">begrenzen</tspan></text>
+</svg>

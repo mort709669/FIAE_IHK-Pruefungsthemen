@@ -1,0 +1,116 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::7 Abschluss::7.3 Leistung ◆",
+ "tags": [
+  "AP1",
+  "Relevanz::1",
+  "Leistungserbringung"
+ ],
+ "cards": [
+  {
+   "id": "v2-7-3-make-or-buy",
+   "nr": 777,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.1"
+   ],
+   "Question": "Make or Buy: Was spricht für das eigene Team, was für Outsourcing?",
+   "Back": "[[svg:make-or-buy]]Faustregel: Das <b>Kerngeschäft</b> bleibt im Haus. Mehr: [[wiki:Eigenfertigung oder Fremdbezug|Make or Buy]], [[wiki:Outsourcing]]"
+  },
+  {
+   "id": "v2-7-3-sourcing-begriffe",
+   "nr": 778,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.1"
+   ],
+   "Question": "Was bedeuten Outsourcing, Insourcing, Nearshore und Offshore?",
+   "Back": "<ul><li><b>Outsourcing:</b> Aufgaben <b>dauerhaft</b> nach außen geben</li><li><b>Insourcing:</b> Aufgaben ins Unternehmen <b>(zurück)holen</b></li><li><b>Nearshore:</b> Dienstleister im <b>Nachbarland</b></li><li><b>Offshore:</b> Dienstleister <b>weit weg</b>, zum Beispiel in Indien</li></ul>Mehr: [[wiki:Outsourcing]], [[wiki:Offshoring]]"
+  },
+  {
+   "id": "v2-7-3-leistungsort",
+   "nr": 779,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.1",
+    "Zuordnung"
+   ],
+   "Question": "Vor Ort oder per Fernwartung?",
+   "Front": "1) Netzteil im PC tauschen<br>2) E-Mail-Konto einrichten<br>3) Router ohne Internetverbindung<br>4) Update auf 30 PCs verteilen",
+   "Back": "<b>Vor Ort:</b> 1 (Hardware) und 3 (nicht erreichbar)<br><b>Fernwartung:</b> 2 und 4 – schneller, keine <b>Anfahrtskosten</b><br>Für Fernwartung brauchst du die <b>Zustimmung</b> der Person am PC. Mehr: [[wiki:Fernwartung]]"
+  },
+  {
+   "id": "v2-7-3-betriebsmodelle",
+   "nr": 780,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.1"
+   ],
+   "Question": "Wer stellt was bei On-Premises, Housing, Hosting und SaaS?",
+   "Back": "[[svg:betriebsmodelle]]<b>Housing:</b> Dein Server steht im fremden Rechenzentrum. <b>Hosting:</b> Auch der Server gehört dem Anbieter. Mehr: [[wiki:Serverhousing]], [[wiki:Webhosting]]"
+  },
+  {
+   "id": "v2-7-3-managed-service",
+   "nr": 781,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.1"
+   ],
+   "Question": "Was ist ein Managed Service? Nenne ein Beispiel.",
+   "Back": "Ein Dienstleister <b>betreibt und überwacht</b> Teile deiner IT dauerhaft, nach <b>SLA</b> und meist zum <b>Monatspreis</b>.<br>Beispiel: Er überwacht die Server, spielt <b>Updates</b> ein und prüft die <b>Backups</b>.<br>Mehr: [[wiki:Managed Services]]"
+  },
+  {
+   "id": "v2-7-3-projekt-betrieb",
+   "nr": 782,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.1"
+   ],
+   "Question": "Ein Ticketsystem wird eingeführt und danach betreut. Welche Verträge passen zu den beiden Teilen?",
+   "Back": "<table><tr><th></th><th>Einführung</th><th>Betreuung</th></tr><tr><td>Art</td><td>Projekt</td><td>Betrieb</td></tr><tr><td>Dauer</td><td>einmalig</td><td>dauerhaft</td></tr><tr><td>Vertrag</td><td><b>Werk&shy;vertrag</b></td><td><b>Service&shy;vertrag</b> mit SLA</td></tr></table>Mehr: [[wiki:Werkvertrag (Deutschland)|Werkvertrag]], [[wiki:Service-Level-Agreement]]"
+  },
+  {
+   "id": "v2-7-3-vorgaben",
+   "nr": 783,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.2"
+   ],
+   "Question": "Welche vier Arten von Vorgaben gibt es für eine Leistung? Nenne Beispiele für einen Server-Umzug.",
+   "Back": "[[svg:vorgaben-leistung]]Mehr: [[wiki:Magisches Dreieck (Projektmanagement)|Magisches Dreieck]]"
+  },
+  {
+   "id": "v2-7-3-vorgabe-zuordnen",
+   "nr": 784,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.2",
+    "Zuordnung"
+   ],
+   "Question": "Monetäre, zeitliche, örtliche oder technische Vorgabe?",
+   "Front": "1) Personenbezogene Daten bleiben in der EU.<br>2) Wartung nur sonntags von 2 bis 5 Uhr<br>3) höchstens 12.000 € netto<br>4) Datenübertragung nur mit TLS 1.3",
+   "Back": "1) <b>örtlich</b> (Datenstandort)<br>2) <b>zeitlich</b> (Wartungsfenster)<br>3) <b>monetär</b> (Budget)<br>4) <b>technisch</b> (Sicherheit)<br>Mehr: [[wiki:Wartungsfenster]], [[wiki:Transport Layer Security|TLS]]"
+  },
+  {
+   "id": "v2-7-3-preismodelle",
+   "nr": 785,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.2"
+   ],
+   "Question": "Welches Preismodell passt wann, und wer trägt das Risiko, wenn es teurer wird?",
+   "Back": "[[svg:preismodelle]]Mehr: [[wiki:Festpreis]], [[wiki:Cloud Computing]]"
+  },
+  {
+   "id": "v2-7-3-preismodell-wahl",
+   "nr": 786,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.3.2",
+    "Zuordnung"
+   ],
+   "Question": "Welches Preismodell empfiehlst du?",
+   "Front": "1) Netzwerk mit 24 Anschlüssen, Plan liegt vor<br>2) Fehlersuche in einem fremden, schlecht dokumentierten Programm<br>3) monatliche Betreuung von 15 PCs<br>4) Webshop, der nur vor Weihnachten viel Leistung braucht",
+   "Back": "1) <b>Festpreis</b>, Umfang ist klar<br>2) <b>nach Aufwand</b>, Umfang ist unklar<br>3) <b>Pauschale</b> pro Monat<br>4) <b>Pay-per-Use</b> in der Cloud<br>Mehr: [[wiki:Festpreis]], [[wiki:Cloud Computing]]"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="80" viewBox="0 0 776 80" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Fünf Phasen der Teamentwicklung nach Tuckman</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M132.3 39L168.3 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M290.3 39L326.3 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M449.9 39L485.9 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M607.9 39L643.9 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="121.3" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="70.6" y="35" font-size="15" fill="#333333" font-weight="bold">Forming</text>
+<text x="70.6" y="53" font-size="14" fill="#333333">Kennenlernen</text>
+<rect x="169.3" y="10" width="120" height="58" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="229.3" y="35" font-size="15" fill="#333333" font-weight="bold">Storming</text>
+<text x="229.3" y="53" font-size="14" fill="#333333">Konflikte</text>
+<rect x="327.3" y="10" width="121.6" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="388.1" y="35" font-size="15" fill="#333333" font-weight="bold">Norming</text>
+<text x="388.1" y="53" font-size="14" fill="#333333">Regeln finden</text>
+<rect x="486.9" y="10" width="120" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="546.9" y="35" font-size="15" fill="#333333" font-weight="bold">Performing</text>
+<text x="546.9" y="53" font-size="14" fill="#333333">Leistung</text>
+<rect x="644.9" y="10" width="120" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="704.9" y="35" font-size="15" fill="#333333" font-weight="bold">Adjourning</text>
+<text x="704.9" y="53" font-size="14" fill="#333333">Auflösung</text>
+</svg>

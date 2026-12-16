@@ -1,0 +1,244 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::7 Abschluss::7.4 Organisation",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Organisation und Rechtsformen"
+ ],
+ "cards": [
+  {
+   "id": "v2-7-4-aufbau-ablauf",
+   "nr": 787,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1"
+   ],
+   "Question": "Was unterscheidet Aufbauorganisation und Ablauforganisation?",
+   "Back": "<ul><li><b>Aufbau:</b> Wer ist <b>wofür zuständig</b> und wer weist wen an? → <b>Organigramm</b></li><li><b>Ablauf:</b> <b>Wie</b> und in welcher Reihenfolge wird gearbeitet? → Prozess, Flussdiagramm</li></ul>Mehr: [[wiki:Aufbauorganisation]], [[wiki:Ablauforganisation]]"
+  },
+  {
+   "id": "v2-7-4-orga-begriffe",
+   "nr": 788,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1",
+    "Zuordnung"
+   ],
+   "Question": "Stelle, Instanz, Abteilung oder Leitungsspanne?",
+   "Front": "1) Eine Teamleiterin führt direkt sieben Personen.<br>2) „Systemadministrator“ als kleinste Einheit im Organigramm<br>3) Eine Stelle, die Anweisungen geben darf<br>4) Alle Stellen im Support zusammen",
+   "Back": "1) <b>Leitungsspanne</b> = 7<br>2) <b>Stelle</b><br>3) <b>Instanz</b><br>4) <b>Abteilung</b><br>Mehr: [[wiki:Stelle (Organisation)|Stelle]], [[wiki:Leitungsspanne]]"
+  },
+  {
+   "id": "v2-7-4-einlinie-mehrlinie",
+   "nr": 789,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1"
+   ],
+   "Question": "Was unterscheidet Einliniensystem und Mehrliniensystem?",
+   "Back": "[[svg:einlinie-mehrlinie]]<ul><li><b>Einlinie:</b> klar, aber <b>lange Wege</b></li><li><b>Mehrlinie:</b> Rat direkt vom Fachmann, aber <b>widersprüchliche</b> Anweisungen möglich</li></ul>Mehr: [[wiki:Einliniensystem]], [[wiki:Mehrliniensystem]]"
+  },
+  {
+   "id": "v2-7-4-stablinie",
+   "nr": 790,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1"
+   ],
+   "Question": "Was ist eine Stabsstelle? Nenne ein Beispiel.",
+   "Back": "[[svg:stablinie]]Mehr: [[wiki:Stabsstelle]], [[wiki:Stabliniensystem]]"
+  },
+  {
+   "id": "v2-7-4-matrixorganisation",
+   "nr": 791,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1"
+   ],
+   "Question": "Wie funktioniert die Matrixorganisation? Nenne einen Vorteil und einen Nachteil.",
+   "Back": "[[svg:matrixorganisation]]✔ Fachleute lassen sich <b>flexibel</b> in Projekten einsetzen<br>✘ <b>Konflikte</b>, wenn beide Vorgesetzte etwas anderes wollen<br>Mehr: [[wiki:Matrixorganisation]]"
+  },
+  {
+   "id": "v2-7-4-orga-erkennen",
+   "nr": 792,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1",
+    "Zuordnung"
+   ],
+   "Question": "Welche Organisationsform ist das?",
+   "Front": "1) Ein Entwickler berichtet an die Abteilungsleitung und an die Projektleitung.<br>2) Anweisungen laufen immer über genau eine Vorgesetzte.<br>3) Die Datenschutzbeauftragte berät die Geschäftsführung.<br>4) Das Unternehmen ist in „Hardware“ und „Software“ geteilt, jeweils mit eigenem Vertrieb.",
+   "Back": "1) <b>Matrix</b>organisation<br>2) <b>Einlinien</b>system<br>3) <b>Stablinien</b>system<br>4) <b>Sparten</b>organisation (nach Produkten)<br>Mehr: [[wiki:Organigramm]], [[wiki:Divisionale Organisation|Spartenorganisation]]"
+  },
+  {
+   "id": "v2-7-4-projektorganisation",
+   "nr": 793,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1"
+   ],
+   "Question": "Was unterscheidet reine, Einfluss- und Matrix-Projektorganisation?",
+   "Back": "<ul><li><b>Rein:</b> Das Team gehört für die Projektdauer <b>ganz</b> der Projektleitung</li><li><b>Einfluss:</b> Die Projektleitung <b>koordiniert nur</b>, Weisungen gibt die Abteilung</li><li><b>Matrix:</b> <b>beide</b> teilen sich die Weisungen</li></ul>Mehr: [[wiki:Projektorganisation]]"
+  },
+  {
+   "id": "v2-7-4-prokura",
+   "nr": 794,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1"
+   ],
+   "Question": "Was unterscheidet Prokura und Handlungsvollmacht?",
+   "Back": "[[svg:prokura]]<b>Grundstücke verkaufen</b> dürfen beide nur mit besonderer Befugnis. Mehr: [[link:https://www.gesetze-im-internet.de/hgb/__49.html|§ 49 HGB]], [[link:https://www.gesetze-im-internet.de/hgb/__54.html|§ 54 HGB]]"
+  },
+  {
+   "id": "v2-7-4-vollmacht-arten",
+   "nr": 795,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1",
+    "Zuordnung"
+   ],
+   "Question": "Allgemeine Vollmacht, Artvollmacht oder Einzelvollmacht?",
+   "Front": "1) Eine Einkäuferin bestellt regelmäßig Hardware.<br>2) Ein Azubi holt einmal ein Paket ab.<br>3) Eine Filialleiterin führt alle üblichen Geschäfte.",
+   "Back": "1) <b>Artvollmacht</b> – eine Art von Geschäften<br>2) <b>Einzelvollmacht</b> – ein einziges Geschäft<br>3) <b>Allgemeine</b> Handlungsvollmacht<br>Mehr: [[wiki:Handlungsvollmacht]]"
+  },
+  {
+   "id": "v2-7-4-zusage-azubi",
+   "nr": 796,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.1",
+    "Prüfungsfalle"
+   ],
+   "Question": "Ein Kunde fragt dich als Azubi: „Können Sie mir 10 % Rabatt zusagen?“ Wie reagierst du?",
+   "Back": "<b>Nichts zusagen</b>, was du nicht entscheiden darfst.<br>Antworte freundlich: „Das kläre ich mit meiner Teamleitung und melde mich <b>bis morgen um 12 Uhr</b> bei Ihnen.“<br>Dann die <b>zuständige Person</b> fragen und den Termin <b>einhalten</b>. Mehr: [[wiki:Vollmacht]]"
+  },
+  {
+   "id": "v2-7-4-abstimmung-themen",
+   "nr": 797,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.2"
+   ],
+   "Question": "Was stimmst du vor Beginn eines Auftrags mit dem Kunden ab?",
+   "Back": "<ul><li><b>Umfang</b> und Abnahmekriterien</li><li><b>Termine</b> und Wartungsfenster</li><li><b>Zugang</b> zu Räumen und Systemen</li><li><b>Ansprechpartner</b> und wer entscheiden darf</li><li><b>Kosten</b></li></ul>Ergebnisse <b>schriftlich</b> bestätigen lassen. Mehr: [[wiki:Kick-off-Meeting|Kick-off]]"
+  },
+  {
+   "id": "v2-7-4-abstimmung-mittel",
+   "nr": 798,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.2",
+    "Zuordnung"
+   ],
+   "Question": "Kick-off, Statusbericht, Protokoll oder Abnahmetermin?",
+   "Front": "1) Alle lernen sich kennen und klären Ziele und Rollen.<br>2) „Termin grün, Kosten gelb, nächste Schritte: …“<br>3) Wer macht was bis wann nach der Besprechung?<br>4) Der Kunde bestätigt, dass die Leistung passt.",
+   "Back": "1) <b>Kick-off</b><br>2) <b>Statusbericht</b> mit Ampel<br>3) <b>Protokoll</b><br>4) <b>Abnahmetermin</b><br>Mehr: [[wiki:Kick-off-Meeting|Kick-off]], [[wiki:Protokoll (Niederschrift)|Protokoll]]"
+  },
+  {
+   "id": "v2-7-4-raci",
+   "nr": 799,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.2"
+   ],
+   "Question": "Wofür stehen die Buchstaben RACI?",
+   "Back": "[[svg:raci]]Pro Aufgabe gibt es genau <b>eine</b> Person mit <b>A</b>. Mehr: [[wiki:RACI]]"
+  },
+  {
+   "id": "v2-7-4-raci-fall",
+   "nr": 800,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.2",
+    "Zuordnung"
+   ],
+   "Question": "Ein Server wird umgezogen. Welche RACI-Rolle haben die Personen?",
+   "Front": "1) Die Administratorin führt den Umzug durch.<br>2) Die IT-Leiterin gibt ihn frei und trägt die Gesamtverantwortung.<br>3) Der Datenschutzbeauftragte wird vorher gefragt.<br>4) Alle Mitarbeitenden bekommen eine Mail zum Termin.",
+   "Back": "1) <b>R</b> – Responsible<br>2) <b>A</b> – Accountable<br>3) <b>C</b> – Consulted<br>4) <b>I</b> – Informed<br>Mehr: [[wiki:RACI]]"
+  },
+  {
+   "id": "v2-7-4-change-request",
+   "nr": 801,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.2"
+   ],
+   "Question": "In welchen Schritten läuft ein Change Request ab?",
+   "Back": "[[svg:change-request]]Mehr: [[wiki:Change Management (ITIL)|Änderungsmanagement]]"
+  },
+  {
+   "id": "v2-7-4-firma",
+   "nr": 802,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.3",
+    "Prüfungsfalle"
+   ],
+   "Question": "„Unsere Firma hat 50 Mitarbeitende.“ Was ist daran rechtlich ungenau?",
+   "Back": "Die <b>Firma</b> ist nur der <b>Name</b>, unter dem ein Kaufmann seine Geschäfte betreibt (§ 17 HGB). Gemeint ist das <b>Unternehmen</b> oder der <b>Betrieb</b>.<br>Zur Firma gehört ein <b>Zusatz zur Rechtsform</b>, zum Beispiel „e. K.“ oder „GmbH“.<br>Mehr: [[link:https://www.gesetze-im-internet.de/hgb/__17.html|§ 17 HGB]], [[wiki:Firma]]"
+  },
+  {
+   "id": "v2-7-4-firmenarten",
+   "nr": 803,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.3",
+    "Zuordnung"
+   ],
+   "Question": "Personen-, Sach-, Fantasie- oder gemischte Firma?",
+   "Front": "1) Keller e. K.<br>2) Netzwerktechnik Musterstadt GmbH<br>3) Nordlicht GmbH<br>4) Keller Netzwerktechnik OHG",
+   "Back": "1) <b>Personenfirma</b><br>2) <b>Sachfirma</b><br>3) <b>Fantasiefirma</b><br>4) <b>Gemischte Firma</b><br>Mehr: [[wiki:Firma]]"
+  },
+  {
+   "id": "v2-7-4-rechtsformen",
+   "nr": 804,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.3"
+   ],
+   "Question": "Bei welchen Rechtsformen haftest du mit deinem Privatvermögen?",
+   "Back": "[[svg:rechtsformen]]Die Beträge sind das <b>Mindestkapital</b>. Mehr: [[wiki:Rechtsform]], [[wiki:Haftung (Recht)|Haftung]]"
+  },
+  {
+   "id": "v2-7-4-kg",
+   "nr": 805,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.3"
+   ],
+   "Question": "Was unterscheidet Komplementär und Kommanditist in einer KG?",
+   "Back": "<ul><li><b>Komplementär:</b> haftet <b>voll</b>, auch privat, und <b>führt</b> die Geschäfte</li><li><b>Kommanditist:</b> haftet nur bis zu seiner <b>Haftsumme</b> und vertritt die KG nicht</li></ul>Eselsbrücke: <b>Kompl</b>ementär = <b>kompl</b>ett. Mehr: [[wiki:Kommanditgesellschaft]]"
+  },
+  {
+   "id": "v2-7-4-gmbh-ug",
+   "nr": 806,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.3"
+   ],
+   "Question": "Was unterscheidet GmbH und UG (haftungsbeschränkt)?",
+   "Back": "<table><tr><th></th><th>GmbH</th><th>UG</th></tr><tr><td>Kapital</td><td>25.000 €</td><td>ab 1 €</td></tr><tr><td>Zur Anmeldung</td><td>mindestens 12.500 €</td><td>voll eingezahlt</td></tr><tr><td>Rücklage</td><td>keine Pflicht</td><td>¼ des Gewinns</td></tr></table>Beide haften mit dem <b>Gesellschaftsvermögen</b>. Mehr: [[link:https://www.gesetze-im-internet.de/gmbhg/__5a.html|§ 5a GmbHG]], [[wiki:Gesellschaft mit beschränkter Haftung (Deutschland)|GmbH]]"
+  },
+  {
+   "id": "v2-7-4-rechtsform-waehlen",
+   "nr": 807,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.3"
+   ],
+   "Question": "Zwei Entwickler haben zusammen 6.000 € und wollen nicht privat haften. GbR, GmbH oder UG?",
+   "Back": "✘ <b>GbR:</b> beide haften <b>privat</b><br>✘ <b>GmbH:</b> Anmeldung erst ab <b>12.500 €</b><br>✔ <b>UG:</b> Haftung begrenzt, 6.000 € reichen<br>Banken verlangen trotzdem oft eine <b>persönliche Bürgschaft</b>. Mehr: [[wiki:Unternehmergesellschaft (haftungsbeschränkt)|Unternehmergesellschaft]]"
+  },
+  {
+   "id": "v2-7-4-handelsregister",
+   "nr": 808,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.4.3"
+   ],
+   "Question": "Was ist das Handelsregister, und wozu brauchst du es bei einem neuen Kunden?",
+   "Back": "Ein <b>öffentliches Verzeichnis</b> der Kaufleute und Gesellschaften. Dort siehst du:<ul><li><b>Rechtsform</b> und Sitz</li><li>wer <b>vertreten</b> darf, auch <b>Prokura</b></li><li><b>Stammkapital</b> und Insolvenz</li></ul>So prüfst du, ob die Person unterschreiben darf. Mehr: [[link:https://www.handelsregister.de/|Handelsregister]], [[wiki:Handelsregister (Deutschland)|Wikipedia]]"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Hypervisor Typ 1 läuft direkt auf der Hardware, Typ 2 auf einem Betriebssystem</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<text x="190" y="24" font-size="16" fill="#9370db" font-weight="bold">Typ 1 (bare-metal)</text>
+<rect x="20" y="270" width="340" height="46" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="190" y="298" font-size="16" fill="#333333" font-weight="bold">Hardware</text>
+<text x="570" y="24" font-size="16" fill="#9370db" font-weight="bold">Typ 2 (hosted)</text>
+<rect x="400" y="270" width="340" height="46" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="570" y="298" font-size="16" fill="#333333" font-weight="bold">Hardware</text>
+<rect x="20" y="158" width="340" height="104" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="190" y="206.5" font-size="16" fill="#333333" font-weight="bold">Hypervisor</text>
+<text x="190" y="224.5" font-size="13" fill="#333333">direkt auf der Hardware</text>
+<rect x="400" y="218" width="340" height="46" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="570" y="246" font-size="16" fill="#333333" font-weight="bold">Betriebssystem (Host)</text>
+<rect x="400" y="158" width="340" height="52" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="570" y="180" font-size="15" fill="#333333" font-weight="bold">Hypervisor</text>
+<text x="570" y="198" font-size="13" fill="#333333">als Programm auf dem Host</text>
+<rect x="20" y="44" width="165" height="106" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="102.5" y="85" font-size="16" fill="#333333" font-weight="bold">VM 1</text>
+<text x="102.5" y="103" font-size="13" fill="#333333">Anwendungen</text>
+<text x="102.5" y="120" font-size="13" fill="#333333">Gast-Betriebssystem</text>
+<rect x="195" y="44" width="165" height="106" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="277.5" y="85" font-size="16" fill="#333333" font-weight="bold">VM 2</text>
+<text x="277.5" y="103" font-size="13" fill="#333333">Anwendungen</text>
+<text x="277.5" y="120" font-size="13" fill="#333333">Gast-Betriebssystem</text>
+<rect x="400" y="44" width="165" height="106" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="482.5" y="85" font-size="16" fill="#333333" font-weight="bold">VM 1</text>
+<text x="482.5" y="103" font-size="13" fill="#333333">Anwendungen</text>
+<text x="482.5" y="120" font-size="13" fill="#333333">Gast-Betriebssystem</text>
+<rect x="575" y="44" width="165" height="106" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="657.5" y="85" font-size="16" fill="#333333" font-weight="bold">VM 2</text>
+<text x="657.5" y="103" font-size="13" fill="#333333">Anwendungen</text>
+<text x="657.5" y="120" font-size="13" fill="#333333">Gast-Betriebssystem</text>
+</svg>

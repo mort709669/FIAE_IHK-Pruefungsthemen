@@ -1,0 +1,137 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::5 Qualität::5.2 Prüfen",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Qualitätssicherung"
+ ],
+ "cards": [
+  {
+   "id": "v2-5-2-qs-funktionen",
+   "nr": 558,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.1"
+   ],
+   "Question": "Welche drei Hauptfunktionen hat die Qualitätssicherung?",
+   "Back": "[[svg:qs-funktionen]]Qualitätslenkung heißt seit 2015 auch <b>Qualitätssteuerung</b>. Mehr: [[wiki:Qualitätssicherung]], [[wiki:Qualitätslenkung]]"
+  },
+  {
+   "id": "v2-5-2-qs-zuordnen",
+   "nr": 559,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.1",
+    "Zuordnung"
+   ],
+   "Question": "Qualitätsplanung, Qualitätsprüfung oder Qualitätslenkung?",
+   "Front": "1) Der Arbeitsplatz wird anhand der Checkliste getestet.<br>2) Ziel: Einrichtung in höchstens 4 Stunden.<br>3) Der Druckertreiber fehlte oft, er kommt ins Standard-Image.",
+   "Back": "1) <b>Prüfung</b> (Ist feststellen)<br>2) <b>Planung</b> (Soll festlegen)<br>3) <b>Lenkung</b> (Ursache beseitigen)<br>Mehr: [[wiki:Qualitätssicherung]]"
+  },
+  {
+   "id": "v2-5-2-ziel-messbar",
+   "nr": 560,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.1",
+    "FehlerFinden"
+   ],
+   "Question": "„Wir wollen Arbeitsplätze besser einrichten.“ Formuliere daraus ein SMARTes Qualitätsziel.",
+   "Back": "„<b>Ab 1. Juli</b> dauert die Einrichtung eines Arbeitsplatzes <b>höchstens 4 Stunden</b>, und bei <b>unter 5 %</b> ist Nacharbeit nötig.“<br>Ohne Zahl und Termin kannst du später nicht <b>prüfen</b>, ob das Ziel erreicht ist.<br>Mehr: [[wiki:SMART (Projektmanagement)|SMART]]"
+  },
+  {
+   "id": "v2-5-2-ist-soll-vorgehen",
+   "nr": 561,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.1"
+   ],
+   "Question": "In welchen Schritten kommst du vom Ist-Zustand zum Ziel-Zustand?",
+   "Back": "<ol><li><b>Ist</b> erfassen: Kennzahlen, Beobachtungen, Rückmeldungen</li><li><b>Soll</b> messbar festlegen</li><li><b>Abweichung</b> ermitteln, Maßnahmen planen</li><li><b>Prüfplan:</b> Woran erkennen wir, dass es klappt?</li></ol>Mehr: [[wiki:Soll-Ist-Vergleich]]"
+  },
+  {
+   "id": "v2-5-2-reklamation-nutzen",
+   "nr": 562,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.1"
+   ],
+   "Question": "Im Support kommen jeden Monat dieselben Beschwerden über fehlende Programme. Was macht die Qualitätslenkung daraus?",
+   "Back": "Nicht nur jeden Fall <b>einzeln</b> beheben, sondern die <b>Ursache</b> im Ablauf:<br>Tickets <b>auswerten</b> → häufige Fehler in die <b>Checkliste</b> aufnehmen → Wirkung prüfen.<br>Mehr: [[wiki:Beschwerdemanagement]], [[wiki:Qualitätslenkung]]"
+  },
+  {
+   "id": "v2-5-2-pdca",
+   "nr": 563,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.2"
+   ],
+   "Question": "Wie funktioniert der PDCA-Zyklus?",
+   "Back": "[[svg:pdca]]Danach beginnt der Kreis <b>von vorn</b>. Andere Namen: Demingkreis, Deming-Rad. Mehr: [[wiki:Demingkreis]]"
+  },
+  {
+   "id": "v2-5-2-pdca-do",
+   "nr": 564,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.2",
+    "Prüfungsfalle",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „In der Phase Do wird die neue Lösung im ganzen Unternehmen eingeführt.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div><b>Do</b> ist nur ein <b>Test im Kleinen</b>, zum Beispiel an einem Arbeitsplatz. Die Einführung für alle kommt erst in <b>Act</b>.<br>Mehr: [[wiki:Demingkreis]]"
+  },
+  {
+   "id": "v2-5-2-pdca-zuordnen",
+   "nr": 565,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.2",
+    "Zuordnung"
+   ],
+   "Question": "Zu welcher PDCA-Phase gehört der Schritt?",
+   "Front": "1) Das neue Image wird an einem PC ausprobiert.<br>2) Das Image wird für alle PCs verbindlich.<br>3) Dauer gemessen: 3,5 Stunden, ein Treiber fehlt.<br>4) Analyse: Software wird bisher von Hand installiert.",
+   "Back": "1) <b>Do</b><br>2) <b>Act</b><br>3) <b>Check</b><br>4) <b>Plan</b><br>Mehr: [[wiki:Demingkreis]]"
+  },
+  {
+   "id": "v2-5-2-testfall",
+   "nr": 566,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.3"
+   ],
+   "Question": "Was gehört in die Beschreibung eines Testfalls?",
+   "Back": "<ul><li><b>Vorbedingung:</b> Was muss vorher stimmen?</li><li><b>Testobjekt</b> und Eingabedaten</li><li><b>Durchführung</b> Schritt für Schritt</li><li><b>erwartetes Ergebnis</b> (Soll)</li></ul>Nach dem Test kommen <b>tatsächliches Ergebnis</b> (Ist) und <b>Status</b> dazu. Mehr: [[wiki:Testfall]]"
+  },
+  {
+   "id": "v2-5-2-testprotokoll",
+   "nr": 567,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.3"
+   ],
+   "Question": "Welche Spalten hat ein Testprotokoll mindestens? Warum ist das Soll so wichtig?",
+   "Back": "[[svg:testprotokoll]]Ohne <b>Soll</b> kann niemand sagen, ob der Test <b>bestanden</b> ist. In den Kopf gehören Testobjekt, Tester, Datum und Grundlage.<br>Mehr: [[wiki:Softwaretest|Testprotokoll]]"
+  },
+  {
+   "id": "v2-5-2-positiv-negativtest",
+   "nr": 568,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.3"
+   ],
+   "Question": "Was unterscheidet Positivtest und Negativtest? Nenne je ein Beispiel am Arbeitsplatz.",
+   "Back": "<ul><li><b>Positivtest:</b> Erlaubtes <b>klappt</b> – Anmeldung mit richtigem Passwort</li><li><b>Negativtest:</b> Verbotenes wird <b>verhindert</b> – falsches Passwort wird abgelehnt, das Laufwerk der Personalabteilung bleibt gesperrt</li></ul>Bei Rechten und Sicherheit immer <b>beides</b> testen. Mehr: [[wiki:Softwaretest]]"
+  },
+  {
+   "id": "v2-5-2-test-nicht-bestanden",
+   "nr": 569,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.2.3"
+   ],
+   "Question": "Die Testseite wird nicht gedruckt, weil der Treiber fehlt. Wie gehst du im Testprotokoll damit um?",
+   "Back": "<ol><li>Status <b>„nicht bestanden“</b> eintragen, Ist-Ergebnis notieren</li><li>Fehler beheben (Ticket anlegen)</li><li><b>Retest</b> mit Datum dokumentieren</li><li>Ursache in die <b>Checkliste</b> übernehmen</li></ol>Das erste Ergebnis <b>nicht löschen</b>, sonst fehlt der Nachweis. Mehr: [[wiki:Softwaretest]]"
+  }
+ ]
+}

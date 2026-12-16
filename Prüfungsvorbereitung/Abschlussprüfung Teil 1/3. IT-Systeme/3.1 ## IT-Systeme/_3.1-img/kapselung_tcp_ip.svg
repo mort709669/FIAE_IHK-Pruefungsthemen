@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Kapselung im TCP/IP-Modell: vom Anwendungsdatum bis zu den Bits</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<text x="110" y="24" font-size="14" fill="#9370db" font-weight="bold">Schicht</text>
+<text x="470" y="24" font-size="14" fill="#9370db" font-weight="bold">Daten beim Senden</text>
+<text x="720" y="24" font-size="14" fill="#9370db" font-weight="bold">Einheit</text>
+<text x="200" y="66" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Anwendung</text>
+<text x="720" y="66" font-size="13" fill="#9370db" font-weight="bold">Daten</text>
+<rect x="484" y="40" width="140" height="40" rx="4" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="554" y="65" font-size="13" fill="#333333" font-weight="bold">Daten</text>
+<text x="200" y="120" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Transport</text>
+<text x="720" y="120" font-size="13" fill="#9370db" font-weight="bold">Segment</text>
+<rect x="484" y="94" width="140" height="40" rx="4" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="554" y="119" font-size="13" fill="#333333" font-weight="bold">Daten</text>
+<rect x="394" y="94" width="90" height="40" rx="4" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="439" y="119" font-size="13" fill="#333333">TCP-Header</text>
+<text x="200" y="174" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Internet</text>
+<text x="720" y="174" font-size="13" fill="#9370db" font-weight="bold">Paket</text>
+<rect x="484" y="148" width="140" height="40" rx="4" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="554" y="173" font-size="13" fill="#333333" font-weight="bold">Daten</text>
+<rect x="394" y="148" width="90" height="40" rx="4" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="439" y="173" font-size="13" fill="#333333">TCP</text>
+<rect x="314" y="148" width="80" height="40" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="354" y="173" font-size="13" fill="#333333">IP-Header</text>
+<text x="200" y="228" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Netzzugang</text>
+<text x="720" y="228" font-size="13" fill="#9370db" font-weight="bold">Frame</text>
+<rect x="624" y="202" width="66" height="40" rx="4" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="657" y="227" font-size="13" fill="#333333">Trailer</text>
+<rect x="484" y="202" width="140" height="40" rx="4" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="554" y="227" font-size="13" fill="#333333" font-weight="bold">Daten</text>
+<rect x="394" y="202" width="90" height="40" rx="4" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="439" y="227" font-size="13" fill="#333333">TCP</text>
+<rect x="314" y="202" width="80" height="40" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="354" y="227" font-size="13" fill="#333333">IP</text>
+<rect x="204" y="202" width="110" height="40" rx="4" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="259" y="227" font-size="13" fill="#333333">Frame-Header</text>
+<text x="200" y="282" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Übertragung</text>
+<text x="720" y="282" font-size="13" fill="#9370db" font-weight="bold">Bits</text>
+<rect x="234" y="256" width="456" height="40" rx="4" fill="#ececff" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="462" y="281" font-size="14" fill="#333333">1 0 1 1 0 0 1 0 …</text>
+<path d="M14 50V300" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M786 300V50" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<text x="20" y="328" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">Sender: Encapsulation ↓</text>
+<text x="780" y="328" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Empfänger: Decapsulation ↑</text>
+</svg>

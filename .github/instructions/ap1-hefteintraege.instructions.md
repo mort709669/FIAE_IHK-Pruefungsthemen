@@ -1,0 +1,144 @@
+---
+applyTo: "Prüfungsvorbereitung/Abschlussprüfung Teil 1/**/*.md"
+description: "Structure of AP1 notebook entries"
+---
+
+# AP1 Notebook Entries
+
+## Naming
+
+| Element | Pattern |
+| ------- | ------- |
+| Topic | `X. Titel/` + `X.0__Übersicht__.md` + `X.0__Zusammenfassung__.md` |
+| Subtopic | `X.Y [#…] Titel/` + `X.Y.0__Übersicht__.md` + `X.Y.0__Zusammenfassung__.md` |
+| Entry | `X.Y.Z Titel.md` |
+| Nested entry | `X.Y.Z Titel/X.Y.Z.N Titel.md` |
+| Complete overview | `__Komplettübersicht__.md` + `_0-img/` in the AP1 root folder |
+| Images | `_X.Y-img/` in the subtopic folder, also for nested entries (`../_X.Y-img/…`); `_X.0-img/` in the topic folder |
+
+Relevance marker: `#`–`###` in folder names, path lines, nav links and overviews; `◆`–`◆◆◆` only in `AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md` and in the diagrams of the complete overview.
+
+## Entry Template
+
+Start new entries from this example. If the structure changes, update it here.
+
+````markdown
+> Prüfungsvorbereitung\Abschlussprüfung Teil 1\2. Kundenberatung\2.3 # Kundenberatung\2.3.3 Nutzwertanalyse.md
+
+> ⬆️ [Zurück zu 2.3 # Kundenberatung](2.3.0__%C3%9Cbersicht__.md) | [Themenübersicht](../../AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md)
+
+---
+<br>
+
+# Titel
+
+- [Grundlagen](#grundlagen)
+- [Prüfungswissen](#prüfungswissen)
+- [Weitere Informationen](#weitere-informationen)
+
+<br>
+
+## Grundlagen
+
+Inhalt.<sup>[1](#quellenverzeichnis)</sup>
+
+<br>
+
+## Prüfungswissen
+
+- Kernaussagen, Querverweise
+
+<br>
+
+## Weitere Informationen
+
+- [Wikipedia: Verwandter Begriff](https://de.wikipedia.org/wiki/Verwandter_Begriff) (Beschreibung)
+- [X.Y.Z Verwandter Eintrag](X.Y.Z%20Verwandter%20Eintrag.md)
+
+<br>
+
+### Quellenverzeichnis
+
+1. [Wikipedia: Begriff](https://de.wikipedia.org/wiki/Begriff), abgerufen am TT.MM.JJJJ
+
+---
+<br>
+````
+
+- The path line starts at the repo root and uses backslashes. For deeper nesting, add one `../` to each nav link.
+- The table of contents links every `##`, but not `###` or `####`.
+- Use `###` for parts of a longer section and `####` only for a series of similar items (for example one example per parameter). Don't skip levels, except for `### Quellenverzeichnis`.
+- A series of similar `####` items may be separated with `---`.
+- Optional exercises go in `## Übungen mit Lösung` directly before `Prüfungswissen`: one `### Übung N: …` each, with the solution in `<details>` and your own tasks labeled as such.
+- The last two sections are `Prüfungswissen` and, if needed, `Weitere Informationen`. `### Quellenverzeichnis` comes after them.
+
+## Overview Files (no path line)
+
+Subtopic overview `X.Y.0__Übersicht__.md`:
+
+```markdown
+# 2.1 # Märkte (Übersicht)
+
+> ⬆️ [Zurück zu 2. Kundenberatung](../2.0__%C3%9Cbersicht__.md) | [Themenübersicht](../../AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md)
+
+<br>
+
+> 📝 Kurzüberblick: [2.1.0 Zusammenfassung](2.1.0__Zusammenfassung__.md)
+
+| Hefteinträge |
+| ------------ |
+| [2.1.1 Marktformen](2.1.1%20Marktformen.md) |
+
+<br>
+```
+
+Topic overview `X.0__Übersicht__.md`: same layout, with the nav link `[Zurück zur Themenübersicht](../AP1-…md)` and `## Unterthemen` as a link list to the `X.Y.0__Übersicht__.md` files.
+
+When you add a new entry, also add it to:
+1. the table in `X.Y.0__Übersicht__.md`
+2. `AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md`, section "Themengebiete auf einen Blick", as a list item under its bold subtopic. Keep this section short: one collapsed `<details>` per topic, short names, links only on entries and summaries. Update the number of entries in `<summary>`. Keep the `ap1-menu` markup: `.vscode/markdown-menu.css` styles it as a menu and adds the "Alles aufklappen" switch in the VS Code preview; without the CSS it must still work as a plain list.
+3. both summaries, see below.
+4. the complete overview `__Komplettübersicht__.md`: both diagrams in `_0-img/`, and the tables if a phase, subtopic or cross-chapter thread changes. Do the same when you rename or delete an entry.
+
+## Summary Files
+
+**Whenever you add, change, rename or delete an entry, update its summaries in the same task:** `X.Y.0__Zusammenfassung__.md` and `X.0__Zusammenfassung__.md`. Skip this only if the change doesn't affect the summarized content (for example typos or sources). Use an existing summary as the model.
+
+- **Subtopic summary:** path line, nav links, table of contents, `## Auf einen Blick` (intro, diagram, `> **Zusammenhang:** …`), then one `## X.Y.Z Titel` per entry: 1–3 sentences of definition, the most important table(s) under a bold heading, `**Das Wichtigste:**` with the points from `Prüfungswissen`, and `➡️ [Zum Hefteintrag](…)`.
+- **Topic summary:** same head and `## Auf einen Blick`, then one `## X.Y Titel` per subtopic: one bullet per entry, `> **Zusammenhang:** …` and a link to the subtopic summary.
+- Put `<br>` after every table that is followed by a bold heading.
+- Only summarize what the entries say. No source markers; the last line is `_Die Quellen stehen in den verlinkten Hefteinträgen._`
+- Diagram `zusammenhaenge.svg` in `_X.Y-img/` or `_X.0-img/`: always for topics, for subtopics only if there is a real flow or structure. Update it when entries or their relations change.
+
+## Sources
+
+- Cite only sources you fetched and checked against the text. Fix or remove claims you can't verify.
+- Preferred sources: gesetze-im-internet.de, BSI/Bundeskartellamt/Destatis, standards (RFC, Scrum Guide), Gabler, Wikipedia.
+- Put the marker `<sup>[n](#quellenverzeichnis)</sup>` at the end of a sentence, list item or table cell. For tables and diagrams, put it on the intro sentence; if there is none, add `_Quelle: <sup>[n](#quellenverzeichnis)</sup>_` below.
+- No markers in headings, code or diagrams. Number from 1 in order of first use; numbers in the text and the list must match 1:1.
+- List format: `1. [Herausgeber: Titel](URL), abgerufen am TT.MM.JJJJ`.
+- No source needed for mnemonics, fictional people or your own calculations (recheck calculations).
+- Label your own content below the table or diagram: `_Eigene Übersicht_`, `_Eigene Rechnung_`, `_Eigenes Beispiel_` or `_Eigene Darstellung_`. Mark invented values or outputs as invented.
+- `Quellenverzeichnis`: everything used directly as a source, and nothing else.
+- `Weitere Informationen`: links to further reading or closely related topics, also internal entries, that were **not** used as a source.
+- Never list the same page in both sections. If nothing is left for `Weitere Informationen`, delete the section and its table-of-contents line.
+- Don't use `[^1]` footnotes; the VS Code preview doesn't show them.
+
+## Links
+
+- Use relative paths, URL-encoded: space `%20`, `Ü` `%C3%9C`, `ä` `%C3%A4`, `ö` `%C3%B6`, `ü` `%C3%BC`, `ß` `%C3%9F`, `#` `%23`, `,` `%2C`, `&` `%26`.
+- Anchors: lowercase, spaces → `-`, no punctuation, umlauts stay. Example: `## Vor- und Nachteile` → `#vor--und-nachteile`.
+- After changes, check that all links and anchors resolve.
+
+## `<br>`
+
+Goal: tables stand out from the surrounding content at first glance. Put `<br>` on its own line with blank lines around it (except directly under `---`).
+
+- **Tables, before:** put `<br>` between a table and running text, a list of 2+ items, a code block, a diagram or another table.
+- **Tables, before, optional:** leave it out if only a heading or one short line (about 100 characters, for example `Eingabe: „…“` or `**Formen:**`) stands directly above. A blank line is enough.
+- **Tables, after:** the same rule applies to the content that follows. A source or caption line directly below the table belongs to it; put the `<br>` after that line.
+- **Same pattern:** treat tables in a series of similar sections the same way.
+- **Also use it:** before every `##`; after a diagram, code block or image when more content follows in the same section; after a paragraph or list of 4+ lines when a diagram or new thought follows.
+- **Don't use it:** inside lists or paragraphs, twice in a row, or between a short intro and its list.
+
+Don't reformat existing entries only because of this rule; apply it when you edit a section.

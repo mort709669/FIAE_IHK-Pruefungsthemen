@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="426" viewBox="0 0 812 426" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Funktionsorientierter Projektstrukturplan für den Neubau einer Lagerhalle</title>
+
+<path d="M400 64V84M94 108V84H706V108M298 84V108M502 84V108M24 160V350M24 206H42M24 278H42M24 350H42M228 160V350M228 206H246M228 278H246M228 350H246M432 160V278M432 206H450M432 278H450M636 160V206M636 206H654" fill="none" stroke="#9e9e9e" stroke-width="4" stroke-linejoin="round" stroke-linecap="square"/>
+<rect x="310" y="12" width="180" height="52" rx="12" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="400" y="43" font-size="15" fill="#333333" font-weight="bold">Neubau Lagerhalle</text>
+<rect x="12" y="108" width="164" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="94" y="130" font-size="15" fill="#333333" font-weight="bold">Grundstück</text>
+<text x="94" y="148" font-size="15" fill="#333333" font-weight="bold">erschließen</text>
+<rect x="42" y="180" width="146" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="115" y="202" font-size="14" fill="#333333">Stromanschluss</text>
+<text x="115" y="220" font-size="14" fill="#333333">verlegen</text>
+<rect x="42" y="252" width="146" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="115" y="274" font-size="14" fill="#333333">Wasseranschluss</text>
+<text x="115" y="292" font-size="14" fill="#333333">verlegen</text>
+<rect x="42" y="324" width="146" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="115" y="346" font-size="14" fill="#333333">Telefonanschluss</text>
+<text x="115" y="364" font-size="14" fill="#333333">herstellen</text>
+<rect x="216" y="108" width="164" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="298" y="130" font-size="15" fill="#333333" font-weight="bold">Gebäude</text>
+<text x="298" y="148" font-size="15" fill="#333333" font-weight="bold">errichten</text>
+<rect x="246" y="180" width="146" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="319" y="202" font-size="14" fill="#333333">Bodenplatte</text>
+<text x="319" y="220" font-size="14" fill="#333333">gießen</text>
+<rect x="246" y="252" width="146" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="319" y="274" font-size="14" fill="#333333">Mauern</text>
+<text x="319" y="292" font-size="14" fill="#333333">errichten</text>
+<rect x="246" y="324" width="146" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="319" y="346" font-size="14" fill="#333333">Dach</text>
+<text x="319" y="364" font-size="14" fill="#333333">installieren</text>
+<rect x="420" y="108" width="164" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="502" y="130" font-size="15" fill="#333333" font-weight="bold">Inneneinrichtung</text>
+<text x="502" y="148" font-size="15" fill="#333333" font-weight="bold">installieren</text>
+<rect x="450" y="180" width="146" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="523" y="202" font-size="14" fill="#333333">Hochregale</text>
+<text x="523" y="220" font-size="14" fill="#333333">installieren</text>
+<rect x="450" y="252" width="146" height="52" rx="12" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="523" y="274" font-size="14" fill="#333333">Technik</text>
+<text x="523" y="292" font-size="14" fill="#333333">installieren</text>
+<rect x="624" y="108" width="164" height="52" rx="12" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="706" y="130" font-size="15" fill="#333333" font-weight="bold">Projekt-</text>
+<text x="706" y="148" font-size="15" fill="#333333" font-weight="bold">management</text>
+<rect x="654" y="180" width="146" height="52" rx="12" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="727" y="211" font-size="14" fill="#333333">…</text>
+<rect x="12" y="396" width="18" height="18" rx="3" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+<text x="38" y="410" font-size="14" fill="#9370db" text-anchor="start">Tätigkeit</text>
+</svg>

@@ -1,0 +1,285 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::2 Beratung::2.3 Beratung ◆",
+ "tags": [
+  "AP1",
+  "Relevanz::1",
+  "Kundenberatung"
+ ],
+ "cards": [
+  {
+   "id": "v2-2-3-sender-empfaenger",
+   "nr": 106,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.1"
+   ],
+   "Question": "Beschreibe das Sender-Empfänger-Modell. Wann entstehen Missverständnisse?",
+   "Back": "[[svg:sender-empfaenger]]Missverständnis: Der Empfänger <b>deutet anders</b>, als der Sender es meint (zum Beispiel Fachsprache), oder der Kanal ist <b>gestört</b>.<br>Mehr: [[wiki:Sender-Empfänger-Modell]]"
+  },
+  {
+   "id": "v2-2-3-vier-ohren",
+   "nr": 107,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.1"
+   ],
+   "Question": "Welche vier Seiten hat eine Nachricht nach Schulz von Thun? Erkläre sie am Satz „Der Drucker druckt schon wieder nicht.“",
+   "Back": "[[svg:vier-ohren]]Mehr: [[wiki:Vier-Seiten-Modell]]"
+  },
+  {
+   "id": "v2-2-3-vier-ohren-kunde",
+   "nr": 108,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.1",
+    "Zuordnung"
+   ],
+   "Question": "Eine Kundin sagt: „Ihr Programm ist ja kompliziert.“ Du antwortest beleidigt. Welches Ohr hast du benutzt, und was wäre besser?",
+   "Back": "Das <b>Beziehungsohr</b> („Sie findet mich schlecht“).<br>Besser auf <b>Sachinhalt</b> und <b>Appell</b> hören: „An welcher Stelle hakt es? Ich zeige es Ihnen.“<br>Mehr: [[wiki:Vier-Seiten-Modell]]"
+  },
+  {
+   "id": "v2-2-3-watzlawick",
+   "nr": 109,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.1"
+   ],
+   "Question": "Wie lauten die fünf Axiome von Watzlawick?",
+   "Back": "<ol><li>Man kann <b>nicht nicht</b> kommunizieren.</li><li>Es gibt <b>Inhalt</b> und <b>Beziehung</b>.</li><li>Jeder sieht <b>Ursache und Reaktion</b> anders.</li><li>Kommunikation ist <b>digital</b> (Worte) und <b>analog</b> (Mimik, Ton).</li><li>Sie ist <b>symmetrisch</b> (gleichrangig) oder <b>komplementär</b>.</li></ol>Mehr: [[wiki:Metakommunikatives Axiom]]"
+  },
+  {
+   "id": "v2-2-3-aktiv-zuhoeren",
+   "nr": 110,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.1"
+   ],
+   "Question": "Was gehört zum aktiven Zuhören?",
+   "Back": "<ul><li>ausreden lassen, <b>Blickkontakt</b>, nicken</li><li><b>nachfragen</b></li><li>mit eigenen Worten <b>zusammenfassen</b>: „Wenn ich Sie richtig verstehe …“</li></ul>So merkst du Missverständnisse früh. Mehr: [[wiki:Aktives Zuhören]]"
+  },
+  {
+   "id": "v2-2-3-gespraech-ablauf",
+   "nr": 111,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.1"
+   ],
+   "Question": "In welchen Phasen läuft ein Beratungsgespräch ab? Welche ist die wichtigste?",
+   "Back": "[[svg:gespraech]]Am wichtigsten ist die <b>Bedarfsermittlung</b>: Ohne sie passt keine Lösung.<br>Mehr: [[wiki:Verkaufsgespräch]]"
+  },
+  {
+   "id": "v2-2-3-frageform",
+   "nr": 112,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.1",
+    "Zuordnung"
+   ],
+   "Question": "Welche Fragetechnik ist das im Kundengespräch?",
+   "Front": "1) „Wofür nutzen Sie die Notebooks?“<br>2) „Arbeiten Sie auch von zu Hause?“<br>3) „Möchten Sie mieten oder kaufen?“<br>4) „Habe ich richtig verstanden, dass …?“<br>5) „Sie wollen doch sicher das bessere Modell?“",
+   "Back": "1) <b>offen</b> – am Anfang, sammelt Infos<br>2) <b>geschlossen</b> – klärt Fakten<br>3) <b>Alternativfrage</b><br>4) <b>Kontrollfrage</b><br>5) <b>Suggestivfrage</b> – vermeiden!<br>Mehr: [[wiki:Fragetechnik]]"
+  },
+  {
+   "id": "v2-2-3-nutzenargument",
+   "nr": 113,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.1"
+   ],
+   "Question": "Mach aus dem Merkmal „Das Notebook hat eine SSD“ ein Nutzenargument.",
+   "Back": "Merkmal → Vorteil → <b>Nutzen für den Kunden</b>:<br>„Das Notebook hat eine SSD. Dadurch startet es in Sekunden, <b>und Sie arbeiten ohne Wartezeit</b>.“<br>Sprich im <b>Sie-Stil</b>. Mehr: [[wiki:Verkaufsgespräch|Verkaufsargumentation]]"
+  },
+  {
+   "id": "v2-2-3-einwand",
+   "nr": 114,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.1"
+   ],
+   "Question": "Ein Kunde sagt: „Das ist zu teuer.“ Nenne drei Methoden der Einwandbehandlung mit Beispiel.",
+   "Back": "<ul><li><b>Ja-aber:</b> „Ja, aber Sie erhalten 3 Jahre Vor-Ort-Service.“</li><li><b>Rückfrage:</b> „Womit vergleichen Sie den Preis?“</li><li><b>Bumerang:</b> „Gerade weil Sie sparen wollen, lohnt sich das langlebige Gerät.“</li></ul>Mehr: [[wiki:Verkaufsgespräch]]"
+  },
+  {
+   "id": "v2-2-3-quanti-quali-kriterien",
+   "nr": 115,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.2",
+    "Zuordnung"
+   ],
+   "Question": "Quantitatives oder qualitatives Kriterium beim Angebotsvergleich?",
+   "Front": "1) Skonto<br>2) Beratungsqualität<br>3) Lieferzeit in Tagen<br>4) Image des Anbieters",
+   "Back": "<b>Quantitativ</b> (messbar): 1 und 3<br><b>Qualitativ</b> (nicht direkt messbar): 2 und 4<br>Für qualitative Kriterien brauchst du eine [[wiki:Nutzwertanalyse]]. Mehr: [[wiki:Angebotsvergleich]]"
+  },
+  {
+   "id": "v2-2-3-angebotsvergleich",
+   "nr": 116,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.2",
+    "Rechnen"
+   ],
+   "Question": "Welches Angebot ist günstiger?",
+   "Front": "<b>A:</b> Listenpreis 500 €, 20 % Rabatt, 3 % Skonto, 15 € Fracht<br><b>B:</b> Listenpreis 420 €, frei Haus, kein Nachlass",
+   "Example": "Angebot A: 500 − 100 = 400 €<br>400 − 12 = 388 €<br>388 + 15 = <b>403 €</b><br>Angebot B: <b>420 €</b>",
+   "Back": "<div class=\"result\">Angebot A ist 17 € günstiger</div>Vergleiche immer den <b>Bezugspreis</b>, nicht den Listenpreis. Mehr: [[wiki:Angebotsvergleich]]",
+   "Tipp": "Rechne für beide den <b>Bezugspreis</b> aus: erst Rabatt, dann Skonto abziehen, zuletzt die Fracht dazu."
+  },
+  {
+   "id": "v2-2-3-skontozins",
+   "nr": 117,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::2.3.2",
+    "Rechnen"
+   ],
+   "Question": "2 % Skonto bei Zahlung in 14 Tagen, sonst 30 Tage netto. Wie hoch ist der Skontozinssatz pro Jahr (Näherung, 360 Tage)?",
+   "Note": "Nur die Zahl eingeben (Prozent)",
+   "Answer": "45",
+   "Example": "Skontosatz × 360 : (Zahlungsziel − Skontofrist)<br>2 × 360 : (30 − 14) = 720 : 16 = <b>45 %</b>",
+   "Back": "Skonto nutzen lohnt sich fast immer, oft sogar mit Bankkredit. Mehr: [[wiki:Skonto]]",
+   "Tipp": "Skontosatz × 360 : (Zahlungsziel − Skontofrist)"
+  },
+  {
+   "id": "v2-2-3-nutzwert-vorgehen",
+   "nr": 118,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.3"
+   ],
+   "Question": "Wie gehst du bei einer Nutzwertanalyse vor?",
+   "Back": "<ol><li><b>Kriterien</b> festlegen</li><li><b>gewichten</b> (Summe 100 %)</li><li><b>Punkte</b> je Angebot vergeben</li><li>Gewicht × Punkte = <b>Teilnutzwert</b></li><li>addieren → <b>höchster Nutzwert</b> gewinnt</li></ol>Mehr: [[wiki:Nutzwertanalyse]]"
+  },
+  {
+   "id": "v2-2-3-nutzwert-rechnen",
+   "nr": 119,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::2.3.3",
+    "Rechnen"
+   ],
+   "Question": "Berechne den Nutzwert: Preis 40 % (4 Punkte), Leistung 35 % (3 Punkte), Service 25 % (5 Punkte).",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "3,9",
+   "Example": "1,60 + 1,05 + 1,25 = <b>3,90</b>",
+   "Back": "[[svg:nutzwert]]Mehr: [[wiki:Nutzwertanalyse]]",
+   "Tipp": "Gewicht × Punkte für jedes Kriterium, dann alles addieren. 40 % = 0,40"
+  },
+  {
+   "id": "v2-2-3-nutzwert-kritik",
+   "nr": 120,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.3"
+   ],
+   "Question": "Nenne je zwei Vor- und Nachteile der Nutzwertanalyse.",
+   "Back": "+ verbindet messbare und weiche Kriterien<br>+ Entscheidung ist nachvollziehbar dokumentiert<br>− Gewichte und Punkte sind <b>subjektiv</b><br>− wirkt genauer, als sie ist<br>Mehr: [[wiki:Nutzwertanalyse]]"
+  },
+  {
+   "id": "v2-2-3-din5008-aufbau",
+   "nr": 121,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.4"
+   ],
+   "Question": "Wie ist ein Geschäftsbrief nach DIN 5008 aufgebaut?",
+   "Back": "[[svg:din5008]]Form A: niedriger Briefkopf. Form B: hoher Briefkopf mit mehr Platz fürs Logo. Mehr: [[wiki:DIN 5008]]"
+  },
+  {
+   "id": "v2-2-3-din5008-abstaende",
+   "nr": 122,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.4"
+   ],
+   "Question": "Wie viele Leerzeilen sind im Geschäftsbrief üblich: vor der Anrede, nach der Anrede, für die Unterschrift?",
+   "Back": "<ul><li>zwischen Betreff und Anrede: <b>2</b></li><li>nach der Anrede: <b>1</b></li><li>für die Unterschrift: <b>3</b></li></ul>Die DIN 5008 ist ein <b>Standard, kein Gesetz</b>. Mehr: [[wiki:DIN 5008]]"
+  },
+  {
+   "id": "v2-2-3-unterschrift-zusatz",
+   "nr": 123,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.4"
+   ],
+   "Question": "Was bedeuten i. A., i. V. und ppa. vor einer Unterschrift?",
+   "Back": "<ul><li><b>i. A.</b> – im Auftrag, einzelne Befugnis</li><li><b>i. V.</b> – in Vollmacht, Handlungsvollmacht</li><li><b>ppa.</b> – per procura, Prokura</li></ul>Mehr: [[wiki:Prokura]], [[wiki:Handlungsvollmacht]]",
+   "abk": {
+    "i. V.": ""
+   }
+  },
+  {
+   "id": "v2-2-3-brief-pflicht",
+   "nr": 124,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.4",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „Pflichtangaben wie Firma mit Rechtsform und Registernummer gelten nur für Briefe auf Papier.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>Sie gelten für Geschäftsbriefe <b>gleich welcher Form</b>, also auch für <b>E-Mails</b>. Deshalb steht in der Signatur oft das Registergericht.<br>Mehr: [[link:https://www.gesetze-im-internet.de/hgb/__37a.html|§ 37a HGB]]"
+  },
+  {
+   "id": "v2-2-3-verbal-para",
+   "nr": 125,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.5",
+    "Zuordnung"
+   ],
+   "Question": "Verbal, nonverbal oder paraverbal?",
+   "Front": "1) verschränkte Arme<br>2) lautes, schnelles Sprechen<br>3) Fachbegriffe",
+   "Back": "1) <b>nonverbal</b> (Körpersprache)<br>2) <b>paraverbal</b> (wie du sprichst)<br>3) <b>verbal</b> (was du sagst)<br>Am Telefon fehlt das Nonverbale, deshalb zählt die Stimme. Mehr: [[wiki:Nonverbale Kommunikation]], [[wiki:Paraverbale Kommunikation]]"
+  },
+  {
+   "id": "v2-2-3-ich-botschaft",
+   "nr": 126,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.5"
+   ],
+   "Question": "Wie baust du eine Ich-Botschaft auf? Formuliere „Du kommst immer zu spät!“ um.",
+   "Back": "[[svg:ich-botschaft]]Mehr: [[wiki:Ich-Botschaft]]"
+  },
+  {
+   "id": "v2-2-3-feedback-annehmen",
+   "nr": 127,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.5"
+   ],
+   "Question": "Wie nimmst du Feedback richtig an?",
+   "Back": "<ul><li><b>zuhören</b> und ausreden lassen</li><li><b>nicht rechtfertigen</b></li><li>nachfragen, wenn etwas unklar ist</li><li>für die Rückmeldung <b>danken</b></li></ul>Mehr: [[wiki:Feedback (Gruppendynamik)|Feedback]]"
+  },
+  {
+   "id": "v2-2-3-konflikt-loesungen",
+   "nr": 128,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.5"
+   ],
+   "Question": "Was unterscheidet Kompromiss und Konsens? Welche anderen Wege gibt es, mit Konflikten umzugehen?",
+   "Back": "<ul><li><b>Kompromiss:</b> beide geben etwas auf</li><li><b>Konsens:</b> gemeinsame neue Lösung, beide gewinnen</li></ul>Außerdem: <b>Flucht</b>, <b>Unterordnung</b>, <b>Delegation</b> an eine dritte Stelle.<br>Mehr: [[wiki:Konfliktlösung]]"
+  },
+  {
+   "id": "v2-2-3-harvard",
+   "nr": 129,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.5"
+   ],
+   "Question": "Welche vier Grundsätze hat das Harvard-Konzept?",
+   "Back": "<ul><li><b>Menschen und Probleme</b> trennen</li><li><b>Interessen</b> statt Positionen</li><li><b>mehrere Möglichkeiten</b> entwickeln</li><li><b>neutrale Kriterien</b> anwenden</li></ul>Ziel: eine Lösung mit Vorteilen für beide (Win-win). Mehr: [[wiki:Harvard-Konzept]]"
+  },
+  {
+   "id": "v2-2-3-killerphrase",
+   "nr": 130,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.3.5"
+   ],
+   "Question": "Im Meeting heißt es: „Das haben wir schon immer so gemacht.“ Was ist das, und wie reagierst du?",
+   "Back": "Eine <b>Killerphrase</b>: ein Scheinargument, das die Diskussion beendet.<br>Reaktion: ruhig bleiben → <b>offene Frage</b> → zurück zur Sache: „Was läuft daran gut? Und wo verlieren wir Zeit?“<br>Mehr: [[wiki:Killerphrase]]"
+  }
+ ]
+}

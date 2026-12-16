@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="186" viewBox="0 0 720 186" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Leasing: Angebot A kostet 36 mal 720 Euro, also 25.920 Euro; Angebot B kostet 3.000 Euro Sonderzahlung plus 36 mal 640 Euro, also 26.040 Euro</title>
+  <text x="90" y="69" font-size="14" font-weight="bold" text-anchor="end" fill="#9370db">Angebot A</text>
+  <rect x="100.0" y="40.0" width="477.8" height="46.0" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="339" y="59" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">36 × 720 € = 25.920 €</text>
+  <text x="339" y="77" font-size="12" text-anchor="middle" fill="#333333">Raten</text>
+  <text x="588" y="69" font-size="15" font-weight="bold" fill="#9370db">25.920 €</text>
+  <text x="90" y="133" font-size="14" font-weight="bold" text-anchor="end" fill="#9370db">Angebot B</text>
+  <rect x="100.0" y="104.0" width="55.3" height="46.0" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="128" y="132" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">3.000</text>
+  <rect x="155.3" y="104.0" width="424.7" height="46.0" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="368" y="123" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">36 × 640 € = 23.040 €</text>
+  <text x="368" y="141" font-size="12" text-anchor="middle" fill="#333333">Raten</text>
+  <text x="590" y="133" font-size="15" font-weight="bold" fill="#9370db">26.040 €</text>
+  <text x="590" y="28" font-size="13" fill="#9370db">Gesamtkosten</text>
+  <path d="M100.0 34.0 L100.0 156.0" fill="none" stroke="#9e9e9e" stroke-width="2"/>
+  <text x="100" y="172" font-size="13" fill="#9370db">Sonderzahlung</text>
+  <text x="704" y="172" font-size="13" font-weight="bold" text-anchor="end" fill="#9370db">B ist 120 € teurer</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="380" viewBox="0 0 405 380" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Schichten: Anwendungen laufen auf dem Betriebssystem, dieses auf einer virtuellen Maschine oder direkt auf der Hardware</title>
+  <defs>
+    <marker id="pfeil" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <rect x="16" y="16" width="312" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="172" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">3.2.1 Anwendungs- und Branchensoftware</text>
+  <text x="172" y="56" font-size="12" text-anchor="middle" fill="#333333">Office, ERP, CRM</text>
+  <rect x="27" y="108" width="290" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="172" y="131" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">3.2.2 Betriebssystem</text>
+  <text x="172" y="148" font-size="12" text-anchor="middle" fill="#333333">verwaltet Ressourcen, Schnittstelle zur Hardware</text>
+  <rect x="61" y="200" width="222" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="172" y="223" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">3.2.3 Virtuelle Maschine</text>
+  <text x="172" y="240" font-size="12" text-anchor="middle" fill="#333333">trennt Betriebssystem und Hardware</text>
+  <rect x="102" y="292" width="141" height="52" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="172" y="315" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">3.3 Hardware</text>
+  <text x="172" y="332" font-size="12" text-anchor="middle" fill="#333333">CPU, RAM, Speicher</text>
+  <path d="M172 70 V105" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <text x="181" y="92" font-size="12" text-anchor="start" fill="#9370db">läuft auf</text>
+  <path d="M172 162 V197" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <text x="181" y="184" font-size="12" text-anchor="start" fill="#9370db">läuft auf (oder direkt auf der Hardware)</text>
+  <path d="M172 254 V289" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <text x="181" y="276" font-size="12" text-anchor="start" fill="#9370db">läuft auf</text>
+  <text x="16" y="368" font-size="12" text-anchor="start" fill="#9370db">Blau mit gestricheltem Rand: gehört zu einem anderen Kapitel</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="184" viewBox="0 0 720 184" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Finanzierung aus Rückstellungen: 24.000 Euro werden heute zurückgestellt, sind zwei Jahre nutzbar und werden dann für Garantiefälle gebraucht</title>
+  <defs>
+    <marker id="pfeil" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 4.5 L0 9 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <text x="360" y="20" font-size="14" font-weight="bold" text-anchor="middle" fill="#9370db">4 % von 600.000 € Umsatz = 24.000 € Rückstellung</text>
+  <rect x="130.0" y="40.0" width="460.0" height="50.0" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="360" y="61" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">24.000 € nutzbar</text>
+  <text x="360" y="79" font-size="12" text-anchor="middle" fill="#333333">zum Beispiel für die Notebooks</text>
+  <path d="M40 112 H700" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <path d="M130.0 106.0 L130.0 118.0" fill="none" stroke="#9e9e9e" stroke-width="2"/>
+  <text x="130" y="136" font-size="13" font-weight="bold" text-anchor="middle" fill="#9370db">Heute</text>
+  <text x="130" y="154" font-size="13" text-anchor="middle" fill="#9370db">Rückstellung bilden</text>
+  <text x="130" y="171" font-size="12" text-anchor="middle" fill="#9370db">noch keine Auszahlung</text>
+  <path d="M360.0 106.0 L360.0 118.0" fill="none" stroke="#9e9e9e" stroke-width="2"/>
+  <text x="360" y="136" font-size="13" font-weight="bold" text-anchor="middle" fill="#9370db">in 1 Jahr</text>
+  <text x="360" y="154" font-size="13" text-anchor="middle" fill="#9370db"></text>
+  <text x="360" y="171" font-size="12" text-anchor="middle" fill="#9370db"></text>
+  <path d="M590.0 106.0 L590.0 118.0" fill="none" stroke="#9e9e9e" stroke-width="2"/>
+  <text x="590" y="136" font-size="13" font-weight="bold" text-anchor="middle" fill="#9370db">in 2 Jahren</text>
+  <text x="590" y="154" font-size="13" text-anchor="middle" fill="#9370db">Garantiefälle bezahlen</text>
+  <text x="590" y="171" font-size="12" text-anchor="middle" fill="#9370db">24.000 € müssen bereitliegen</text>
+</svg>

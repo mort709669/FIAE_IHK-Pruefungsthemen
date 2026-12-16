@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="2402" viewBox="0 0 1140 2402" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Alle Hefteinträge der AP1, geordnet nach den sechs Phasen eines Kundenauftrags und den Grundlagen Technik, IT-Sicherheit, Qualität und Organisation</title>
+  <defs>
+    <marker id="pfeil" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 4.5 L0 9 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <rect x="48" y="14" width="1078" height="254" rx="10" fill="none" stroke="#9370db" stroke-width="1.6"/>
+  <path d="M48 52 V24 a10 10 0 0 1 10 -10 H1116 a10 10 0 0 1 10 10 V52 Z" fill="#ececff" stroke="#9370db" stroke-width="1.6"/>
+  <text x="62" y="41" font-size="18" font-weight="bold" fill="#333333">1. Kunden verstehen</text>
+  <text x="251" y="41" font-size="14" fill="#333333">Was braucht der Kunde?</text>
+  <rect x="60" y="64" width="254" height="162" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="71" y="85" font-size="14" font-weight="bold" fill="#333333">2.1 Märkte</text>
+  <text x="304" y="85" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆</text>
+  <text x="71" y="106" font-size="12" fill="#333333">2.1.1 Marktformen</text>
+  <text x="71" y="124" font-size="12" fill="#333333">2.1.2 Käufer- und Verkäufermarkt</text>
+  <text x="71" y="142" font-size="12" fill="#333333">2.1.3 Wirtschaftliche Grundbegriffe</text>
+  <rect x="326" y="64" width="254" height="162" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="338" y="85" font-size="14" font-weight="bold" fill="#333333">2.2 Bedarfsanalyse</text>
+  <text x="338" y="106" font-size="12" fill="#333333">2.2.1 Zielgruppen</text>
+  <text x="338" y="124" font-size="12" fill="#333333">2.2.2 Kundenbefragung</text>
+  <text x="338" y="142" font-size="12" fill="#333333">2.2.3 Kundenbedarf und Angebot</text>
+  <rect x="593" y="64" width="254" height="162" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="604" y="85" font-size="14" font-weight="bold" fill="#333333">2.3 Kundenberatung</text>
+  <text x="838" y="85" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆</text>
+  <text x="604" y="106" font-size="12" fill="#333333">2.3.1 Kommunikationsmodelle</text>
+  <text x="604" y="124" font-size="12" fill="#333333">2.3.2 Angebotsvergleiche</text>
+  <text x="604" y="142" font-size="12" fill="#333333">2.3.3 Nutzwertanalyse</text>
+  <text x="604" y="160" font-size="12" fill="#333333">2.3.4 Geschäftsbrief (DIN 5008)</text>
+  <text x="604" y="178" font-size="12" fill="#333333">2.3.5 Feedback und Konflikte</text>
+  <rect x="860" y="64" width="254" height="76" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="870" y="85" font-size="14" font-weight="bold" fill="#333333">2.4 Präsentation</text>
+  <text x="1104" y="85" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆</text>
+  <text x="870" y="106" font-size="12" fill="#333333">2.4.1 Recherche und Quellen</text>
+  <text x="870" y="124" font-size="12" fill="#333333">2.4.2 Präsentation, Medien</text>
+  <rect x="860" y="150" width="254" height="76" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="870" y="171" font-size="14" font-weight="bold" fill="#333333">2.5 Marketing</text>
+  <text x="870" y="192" font-size="12" fill="#333333">2.5.1 Marketingaktivitäten</text>
+  <text x="870" y="210" font-size="12" fill="#333333">2.5.2 Vertriebsformen</text>
+  <text x="62" y="250" font-size="12" font-weight="bold" fill="#9370db">Dabei gebraucht:</text>
+  <rect x="178" y="236" width="206" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="187" y="251" font-size="12" fill="#333333">6.1.5 Datenschutz bei Befragungen</text>
+  <rect x="392" y="236" width="229" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="401" y="251" font-size="12" fill="#333333">3.1 Systeme kennen, die man empfiehlt</text>
+  <path d="M108 270 V301" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="122" y="291" font-size="13" font-weight="bold" fill="#9370db">Ergebnis: Bedarf ist geklärt</text>
+  <rect x="48" y="304" width="1078" height="276" rx="10" fill="none" stroke="#9370db" stroke-width="1.6"/>
+  <path d="M48 342 V314 a10 10 0 0 1 10 -10 H1116 a10 10 0 0 1 10 10 V342 Z" fill="#ececff" stroke="#9370db" stroke-width="1.6"/>
+  <text x="62" y="331" font-size="18" font-weight="bold" fill="#333333">2. Vereinbaren und planen</text>
+  <text x="300" y="331" font-size="14" fill="#333333">Lohnt es sich? Wie gehen wir vor?</text>
+  <rect x="60" y="354" width="343" height="94" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="71" y="375" font-size="14" font-weight="bold" fill="#333333">1.2 Machbarkeit, Kalkulation</text>
+  <text x="71" y="396" font-size="12" fill="#333333">1.2.1 Machbarkeits- und Risikoanalyse</text>
+  <text x="71" y="414" font-size="12" fill="#333333">1.2.2 Vor- und Nachkalkulation</text>
+  <text x="71" y="432" font-size="12" fill="#333333">1.2.3 Handelskalkulation</text>
+  <rect x="60" y="458" width="343" height="80" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="71" y="479" font-size="14" font-weight="bold" fill="#333333">7.3 Leistungserbringung</text>
+  <text x="393" y="479" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆</text>
+  <text x="71" y="500" font-size="12" fill="#333333">7.3.1 Varianten der Leistungserbringung</text>
+  <text x="71" y="518" font-size="12" fill="#333333">7.3.2 Vorgaben für die Leistungserbringung</text>
+  <rect x="415" y="354" width="343" height="184" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="426" y="375" font-size="14" font-weight="bold" fill="#333333">7.1 Verträge</text>
+  <text x="749" y="375" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆</text>
+  <text x="426" y="396" font-size="12" fill="#333333">7.1.1 Vertragsarten und Vertragsbestandteile</text>
+  <text x="426" y="414" font-size="12" fill="#333333">7.1.2 Leistungsbeschreibung in Verträgen</text>
+  <text x="426" y="432" font-size="12" fill="#333333">7.1.3 Vertragsstörungen</text>
+  <text x="426" y="450" font-size="12" fill="#333333">7.1.4 Verbraucherverträge und digitale Produkte</text>
+  <rect x="771" y="354" width="343" height="184" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="782" y="375" font-size="14" font-weight="bold" fill="#333333">1.1 Projektmanagement</text>
+  <text x="1104" y="375" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆</text>
+  <text x="782" y="396" font-size="12" fill="#333333">1.1.1 Merkmale eines Projekts</text>
+  <text x="782" y="414" font-size="12" fill="#333333">1.1.2.1 Projektstrukturplan</text>
+  <text x="782" y="432" font-size="12" fill="#333333">1.1.2.2 Netzplantechnik</text>
+  <text x="782" y="450" font-size="12" fill="#333333">1.1.2.3 Gantt-Diagramm</text>
+  <text x="782" y="468" font-size="12" fill="#333333">1.1.3 Wasserfall, Scrum, Kanban …</text>
+  <text x="782" y="486" font-size="12" fill="#333333">1.1.4 Teamentwicklung und Reflexion</text>
+  <text x="782" y="504" font-size="12" fill="#333333">1.1.5 Stakeholder und Kommunikation</text>
+  <text x="782" y="522" font-size="12" fill="#333333">1.1.6 Zeitmanagement und Priorisierung</text>
+  <text x="62" y="562" font-size="12" font-weight="bold" fill="#9370db">Dabei gebraucht:</text>
+  <rect x="178" y="548" width="235" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="187" y="563" font-size="12" fill="#333333">4.1.1 Pflichtenheft als Vertragsgrundlage</text>
+  <rect x="421" y="548" width="238" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="430" y="563" font-size="12" fill="#333333">7.4 Ansprechpartner und Zuständigkeiten</text>
+  <path d="M108 582 V613" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="122" y="603" font-size="13" font-weight="bold" fill="#9370db">Ergebnis: Vertrag und Projektplan</text>
+  <rect x="48" y="616" width="1078" height="272" rx="10" fill="none" stroke="#9370db" stroke-width="1.6"/>
+  <path d="M48 654 V626 a10 10 0 0 1 10 -10 H1116 a10 10 0 0 1 10 10 V654 Z" fill="#ececff" stroke="#9370db" stroke-width="1.6"/>
+  <text x="62" y="643" font-size="18" font-weight="bold" fill="#333333">3. Entwerfen und auswählen</text>
+  <text x="317" y="643" font-size="14" fill="#333333">Welche Lösung passt?</text>
+  <rect x="60" y="666" width="343" height="180" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="71" y="687" font-size="14" font-weight="bold" fill="#333333">4.1 IT-Konzeption</text>
+  <text x="393" y="687" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆◆</text>
+  <text x="71" y="708" font-size="12" fill="#333333">4.1.1 Lastenheft und Pflichtenheft</text>
+  <text x="71" y="726" font-size="12" fill="#333333">4.1.2 IT-Systeme analysieren und beurteilen</text>
+  <text x="71" y="744" font-size="12" fill="#333333">4.1.3 Barrierefreiheit in IT-Lösungen</text>
+  <text x="71" y="762" font-size="12" fill="#333333">4.1.4 Pseudocode und Struktogramm</text>
+  <text x="71" y="780" font-size="12" fill="#333333">4.1.5 UML-Diagramme</text>
+  <text x="71" y="798" font-size="12" fill="#333333">4.1.6 Benutzeroberflächen entwerfen</text>
+  <rect x="415" y="666" width="343" height="76" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="426" y="687" font-size="14" font-weight="bold" fill="#333333">4.2 Hardware-Auswahl</text>
+  <text x="749" y="687" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆</text>
+  <text x="426" y="708" font-size="12" fill="#333333">4.2.1 Hardware bedarfsgerecht auswählen</text>
+  <text x="426" y="726" font-size="12" fill="#333333">4.2.2 Ergonomischer Arbeitsplatz</text>
+  <rect x="415" y="752" width="343" height="94" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="426" y="773" font-size="14" font-weight="bold" fill="#333333">4.3 Software-Auswahl</text>
+  <text x="749" y="773" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆</text>
+  <text x="426" y="794" font-size="12" fill="#333333">4.3.1 Standardsoftware und Individualsoftware</text>
+  <text x="426" y="812" font-size="12" fill="#333333">4.3.2 Betriebssysteme auswählen</text>
+  <rect x="771" y="666" width="343" height="76" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="782" y="687" font-size="14" font-weight="bold" fill="#333333">4.4 Recht und Lizenzen</text>
+  <text x="782" y="708" font-size="12" fill="#333333">4.4.1 Urheberrecht bei Software</text>
+  <text x="782" y="726" font-size="12" fill="#333333">4.4.2 Lizenzmodelle</text>
+  <rect x="771" y="752" width="343" height="94" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="782" y="773" font-size="14" font-weight="bold" fill="#333333">3.4 Wirtschaftlichkeit</text>
+  <text x="1104" y="773" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆</text>
+  <text x="782" y="794" font-size="12" fill="#333333">3.4.1 Kostenkategorien</text>
+  <text x="782" y="812" font-size="12" fill="#333333">3.4.2 Kauf, Leasing und Finanzierung</text>
+  <text x="782" y="830" font-size="12" fill="#333333">3.4.3 Wirtschaftlichkeit beurteilen</text>
+  <text x="62" y="870" font-size="12" font-weight="bold" fill="#9370db">Dabei gebraucht:</text>
+  <rect x="178" y="856" width="175" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="187" y="871" font-size="12" fill="#333333">3.1 bis 3.3 Technik beurteilen</text>
+  <rect x="361" y="856" width="136" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="370" y="871" font-size="12" fill="#333333">2.3.3 Nutzwertanalyse</text>
+  <rect x="505" y="856" width="145" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="514" y="871" font-size="12" fill="#333333">6.2 Schutzbedarf klären</text>
+  <path d="M108 890 V921" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="122" y="911" font-size="13" font-weight="bold" fill="#9370db">Ergebnis: Konzept und Auswahl</text>
+  <rect x="48" y="924" width="1078" height="204" rx="10" fill="none" stroke="#9370db" stroke-width="1.6"/>
+  <path d="M48 962 V934 a10 10 0 0 1 10 -10 H1116 a10 10 0 0 1 10 10 V962 Z" fill="#ececff" stroke="#9370db" stroke-width="1.6"/>
+  <text x="62" y="951" font-size="18" font-weight="bold" fill="#333333">4. Umsetzen</text>
+  <text x="179" y="951" font-size="14" fill="#333333">Wie bauen wir es?</text>
+  <rect x="60" y="974" width="254" height="112" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="71" y="995" font-size="14" font-weight="bold" fill="#333333">4.5 Installation</text>
+  <text x="304" y="995" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆</text>
+  <text x="71" y="1016" font-size="12" fill="#333333">4.5.1 Installieren und einrichten</text>
+  <text x="71" y="1034" font-size="12" fill="#333333">4.5.2 Freigaben und Rechte</text>
+  <text x="71" y="1052" font-size="12" fill="#333333">4.5.3 Netzwerk einrichten</text>
+  <text x="71" y="1070" font-size="12" fill="#333333">4.5.4 Konsolenbefehle</text>
+  <rect x="326" y="974" width="254" height="112" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="338" y="995" font-size="14" font-weight="bold" fill="#333333">4.6 Programmieren</text>
+  <text x="338" y="1016" font-size="12" fill="#333333">4.6.1 Prozedural und objektorientiert</text>
+  <text x="338" y="1034" font-size="12" fill="#333333">4.6.2 Klassen, Attribute, Objekte</text>
+  <text x="338" y="1052" font-size="12" fill="#333333">4.6.3 Datentypen und Datenstrukturen</text>
+  <rect x="593" y="974" width="254" height="112" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="604" y="995" font-size="14" font-weight="bold" fill="#333333">4.7 Werkzeuge, Tests</text>
+  <text x="838" y="995" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆◆</text>
+  <text x="604" y="1016" font-size="12" fill="#333333">4.7.1 IDEs, Bibliotheken</text>
+  <text x="604" y="1034" font-size="12" fill="#333333">4.7.2 Compiler, Interpreter</text>
+  <text x="604" y="1052" font-size="12" fill="#333333">4.7.3 Fehlersuche und Debugging</text>
+  <text x="604" y="1070" font-size="12" fill="#333333">4.7.4 Schreibtischtest</text>
+  <rect x="860" y="974" width="254" height="112" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="870" y="995" font-size="14" font-weight="bold" fill="#333333">4.8 Datenbanken</text>
+  <text x="1104" y="995" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆</text>
+  <text x="870" y="1016" font-size="12" fill="#333333">4.8.1 Relationale Datenbanken</text>
+  <text x="870" y="1034" font-size="12" fill="#333333">4.8.2 Entity-Relationship-Modell</text>
+  <text x="870" y="1052" font-size="12" fill="#333333">4.8.3 Datenbankmodelle, Transaktionen</text>
+  <text x="870" y="1070" font-size="12" fill="#333333">4.8.4 SQL-Abfragen</text>
+  <text x="62" y="1110" font-size="12" font-weight="bold" fill="#9370db">Dabei gebraucht:</text>
+  <rect x="178" y="1096" width="153" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="187" y="1111" font-size="12" fill="#333333">3.1.3 Netzwerk einrichten</text>
+  <rect x="339" y="1096" width="170" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="348" y="1111" font-size="12" fill="#333333">3.2 Betriebssystem und VMs</text>
+  <rect x="518" y="1096" width="133" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="527" y="1111" font-size="12" fill="#333333">6.4 System absichern</text>
+  <path d="M108 1130 V1161" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="122" y="1151" font-size="13" font-weight="bold" fill="#9370db">Ergebnis: Fertiges System</text>
+  <rect x="48" y="1164" width="1078" height="186" rx="10" fill="none" stroke="#9370db" stroke-width="1.6"/>
+  <path d="M48 1202 V1174 a10 10 0 0 1 10 -10 H1116 a10 10 0 0 1 10 10 V1202 Z" fill="#ececff" stroke="#9370db" stroke-width="1.6"/>
+  <text x="62" y="1191" font-size="18" font-weight="bold" fill="#333333">5. Prüfen und übergeben</text>
+  <text x="287" y="1191" font-size="14" fill="#333333">Erfüllt es die Anforderungen?</text>
+  <rect x="60" y="1214" width="343" height="94" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="71" y="1235" font-size="14" font-weight="bold" fill="#333333">5.2 Qualität prüfen</text>
+  <text x="71" y="1256" font-size="12" fill="#333333">5.2.1 Qualitätsplanung und Qualitätslenkung</text>
+  <text x="71" y="1274" font-size="12" fill="#333333">5.2.2 PDCA-Zyklus</text>
+  <text x="71" y="1292" font-size="12" fill="#333333">5.2.3 Testprotokoll für einen Arbeitsplatz</text>
+  <rect x="415" y="1214" width="343" height="94" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="426" y="1235" font-size="14" font-weight="bold" fill="#333333">7.5 Veränderungen</text>
+  <text x="749" y="1235" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆</text>
+  <text x="426" y="1256" font-size="12" fill="#333333">7.5.1 Veränderungen umsetzen</text>
+  <text x="426" y="1274" font-size="12" fill="#333333">7.5.2 Mitarbeiter einbinden und Widerstände</text>
+  <rect x="771" y="1214" width="343" height="94" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="782" y="1235" font-size="14" font-weight="bold" fill="#333333">7.6 Übergabe, Abnahme</text>
+  <text x="782" y="1256" font-size="12" fill="#333333">7.6.1 Leistungsübergabe und Abnahme</text>
+  <text x="782" y="1274" font-size="12" fill="#333333">7.6.2 Mängel bei der Leistungsübergabe</text>
+  <text x="782" y="1292" font-size="12" fill="#333333">7.6.3 Rechnungen prüfen und E-Rechnung</text>
+  <text x="62" y="1332" font-size="12" font-weight="bold" fill="#9370db">Dabei gebraucht:</text>
+  <rect x="178" y="1318" width="183" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="187" y="1333" font-size="12" fill="#333333">4.1.1 Pflichtenheft als Maßstab</text>
+  <rect x="369" y="1318" width="210" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="378" y="1333" font-size="12" fill="#333333">7.1 Rechte bei Mängeln und Verzug</text>
+  <path d="M108 1352 V1383" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="122" y="1373" font-size="13" font-weight="bold" fill="#9370db">Ergebnis: Abnahme und Rechnung</text>
+  <rect x="48" y="1386" width="1078" height="186" rx="10" fill="none" stroke="#9370db" stroke-width="1.6"/>
+  <path d="M48 1424 V1396 a10 10 0 0 1 10 -10 H1116 a10 10 0 0 1 10 10 V1424 Z" fill="#ececff" stroke="#9370db" stroke-width="1.6"/>
+  <text x="62" y="1413" font-size="18" font-weight="bold" fill="#333333">6. Betreiben und auswerten</text>
+  <text x="310" y="1413" font-size="14" fill="#333333">Läuft es? Was lernen wir?</text>
+  <rect x="60" y="1436" width="521" height="94" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="71" y="1457" font-size="14" font-weight="bold" fill="#333333">1.3 Störungen und Support</text>
+  <text x="71" y="1478" font-size="12" fill="#333333">1.3.1 Fehler- und Störungsmanagement</text>
+  <text x="71" y="1496" font-size="12" fill="#333333">1.3.2 Support und Ticketsysteme</text>
+  <text x="71" y="1514" font-size="12" fill="#333333">1.3.3 KI nutzen</text>
+  <rect x="593" y="1436" width="521" height="94" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="604" y="1457" font-size="14" font-weight="bold" fill="#333333">7.7 Auswertung</text>
+  <text x="604" y="1478" font-size="12" fill="#333333">7.7.1 Leistungen erfassen und Soll-Ist-Vergleich</text>
+  <text x="604" y="1496" font-size="12" fill="#333333">7.7.2 Nachkalkulation</text>
+  <text x="604" y="1514" font-size="12" fill="#333333">7.7.3 Lessons Learned und Nachfolgeaufträge</text>
+  <text x="62" y="1554" font-size="12" font-weight="bold" fill="#9370db">Dabei gebraucht:</text>
+  <rect x="178" y="1540" width="123" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="187" y="1555" font-size="12" fill="#333333">7.1.2 SLA einhalten</text>
+  <rect x="309" y="1540" width="94" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="318" y="1555" font-size="12" fill="#333333">6.4.7 Backups</text>
+  <rect x="411" y="1540" width="217" height="21" rx="10" fill="#ececff" stroke="#9370db" stroke-width="1"/>
+  <text x="420" y="1555" font-size="12" fill="#333333">1.2.2 Vergleich mit der Vorkalkulation</text>
+  <path d="M46 1405 H26 V33 H45" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#pfeil)"/>
+  <text transform="translate(17 719) rotate(-90)" font-size="13" font-weight="bold" text-anchor="middle" fill="#9370db">Folgeauftrag: Erfahrungen fließen in den nächsten Auftrag ein</text>
+  <text x="14" y="1616" font-size="18" font-weight="bold" fill="#9370db">In allen Phasen wichtig</text>
+  <text x="28" y="1654" font-size="15" font-weight="bold" fill="#9370db">Technisches Wissen</text>
+  <text x="186" y="1654" font-size="13" fill="#9370db">braucht man vor allem beim Beraten, Auswählen und Umsetzen</text>
+  <rect x="14" y="1630" width="1112" height="304" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <rect x="26" y="1666" width="355" height="256" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="37" y="1687" font-size="14" font-weight="bold" fill="#333333">3.1 IT-Systeme und Netze</text>
+  <text x="371" y="1687" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆</text>
+  <text x="37" y="1708" font-size="12" fill="#333333">3.1.1 Kommunikationssysteme</text>
+  <text x="37" y="1726" font-size="12" fill="#333333">3.1.2 Mobile Endgeräte</text>
+  <text x="37" y="1744" font-size="12" fill="#333333">3.1.3.1 OSI-Schichtenmodell</text>
+  <text x="37" y="1762" font-size="12" fill="#333333">3.1.3.2 TCP/IP-Modell</text>
+  <text x="37" y="1780" font-size="12" fill="#333333">3.1.3.3 Netzwerkprotokolle</text>
+  <text x="37" y="1798" font-size="12" fill="#333333">3.1.3.4 MAC-Adressen, Switching und VLAN</text>
+  <text x="37" y="1816" font-size="12" fill="#333333">3.1.3.5 Routing und Subnetting</text>
+  <text x="37" y="1834" font-size="12" fill="#333333">3.1.3.6 IPv6-Adressen im Detail</text>
+  <text x="37" y="1852" font-size="12" fill="#333333">3.1.4 Client-Server-Systeme</text>
+  <text x="37" y="1870" font-size="12" fill="#333333">3.1.5 Cloud-Lösungen</text>
+  <text x="37" y="1888" font-size="12" fill="#333333">3.1.6 KI-gestützte Softwarelösungen</text>
+  <text x="37" y="1906" font-size="12" fill="#333333">3.1.7 Virtuelle Desktops</text>
+  <rect x="393" y="1666" width="355" height="256" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="404" y="1687" font-size="14" font-weight="bold" fill="#333333">3.3 Hardware und Rechnen</text>
+  <text x="737" y="1687" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆◆</text>
+  <text x="404" y="1708" font-size="12" fill="#333333">3.3.1 Hardwarekomponenten</text>
+  <text x="404" y="1726" font-size="12" fill="#333333">3.3.2 Netzwerktechnik</text>
+  <text x="404" y="1744" font-size="12" fill="#333333">3.3.3 Nutzungsdauer und Energieverbrauch</text>
+  <text x="404" y="1762" font-size="12" fill="#333333">3.3.4 Datenmengen, Übertragungsraten</text>
+  <text x="404" y="1780" font-size="12" fill="#333333">3.3.5 Strom, Spannung und Leistung</text>
+  <text x="404" y="1798" font-size="12" fill="#333333">3.3.6 Peripheriegeräte und Anschlüsse</text>
+  <text x="404" y="1816" font-size="12" fill="#333333">3.3.7 Zahlensysteme umrechnen</text>
+  <text x="404" y="1834" font-size="12" fill="#333333">3.3.8 Rechnerarchitektur und Bussysteme</text>
+  <text x="404" y="1852" font-size="12" fill="#333333">3.3.9 RAM, SSD und Soundkarte im Detail</text>
+  <text x="404" y="1870" font-size="12" fill="#333333">3.3.10 Netzwerktopologien und Verkabelung</text>
+  <rect x="759" y="1666" width="355" height="256" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="770" y="1687" font-size="14" font-weight="bold" fill="#333333">3.2 Software und VMs</text>
+  <text x="1104" y="1687" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆</text>
+  <text x="770" y="1708" font-size="12" fill="#333333">3.2.1 Anwendungs- und Branchensoftware</text>
+  <text x="770" y="1726" font-size="12" fill="#333333">3.2.2 Betriebssysteme und Systemsoftware</text>
+  <text x="770" y="1744" font-size="12" fill="#333333">3.2.3 Entwicklungstools und virtuelle Maschinen</text>
+  <text x="28" y="1972" font-size="15" font-weight="bold" fill="#9370db">IT-Sicherheit</text>
+  <text x="129" y="1972" font-size="13" fill="#9370db">von Anfang an mitdenken, nicht erst am Ende</text>
+  <rect x="14" y="1948" width="1112" height="250" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <rect x="26" y="1984" width="252" height="202" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="37" y="2005" font-size="14" font-weight="bold" fill="#333333">6.1 Schutzziele und Recht</text>
+  <text x="268" y="2005" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆</text>
+  <text x="37" y="2026" font-size="12" fill="#333333">6.1.1 Schutzziele</text>
+  <text x="37" y="2044" font-size="12" fill="#333333">6.1.2 TOM nach DSGVO</text>
+  <text x="37" y="2062" font-size="12" fill="#333333">6.1.3 ISB und DSB</text>
+  <text x="37" y="2080" font-size="12" fill="#333333">6.1.4 Richtlinien und Policies</text>
+  <text x="37" y="2098" font-size="12" fill="#333333">6.1.5 Datenschutz (DSGVO)</text>
+  <text x="37" y="2116" font-size="12" fill="#333333">6.1.6 NIS-2 und BSI-Gesetz</text>
+  <path d="M280 2034 H302" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <rect x="304" y="1984" width="252" height="202" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="316" y="2005" font-size="14" font-weight="bold" fill="#333333">6.2 Schutzbedarf, Risiko</text>
+  <text x="316" y="2026" font-size="12" fill="#333333">6.2.1 Schutzbedarfsfeststellung</text>
+  <text x="316" y="2044" font-size="12" fill="#333333">6.2.2 Risikoanalyse</text>
+  <path d="M559 2034 H581" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <rect x="583" y="1984" width="252" height="202" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="594" y="2005" font-size="14" font-weight="bold" fill="#333333">6.3 Sicherheitskonzept</text>
+  <text x="594" y="2026" font-size="12" fill="#333333">6.3.1 IT-Grundschutz-Kompendium</text>
+  <text x="594" y="2044" font-size="12" fill="#333333">6.3.2 ISMS</text>
+  <text x="594" y="2062" font-size="12" fill="#333333">6.3.3 Security by Design</text>
+  <text x="594" y="2080" font-size="12" fill="#333333">6.3.4 Organisation und Personal</text>
+  <path d="M838 2034 H860" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <rect x="862" y="1984" width="252" height="202" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="872" y="2005" font-size="14" font-weight="bold" fill="#333333">6.4 Schutzmaßnahmen</text>
+  <text x="1104" y="2005" font-size="13" font-weight="bold" text-anchor="end" fill="#333333">◆◆◆</text>
+  <text x="872" y="2026" font-size="12" fill="#333333">6.4.1 Firewalls</text>
+  <text x="872" y="2044" font-size="12" fill="#333333">6.4.2 Virenschutz, Schadsoftware</text>
+  <text x="872" y="2062" font-size="12" fill="#333333">6.4.3 Verschlüsselungsverfahren</text>
+  <text x="872" y="2080" font-size="12" fill="#333333">6.4.4 Hashverfahren</text>
+  <text x="872" y="2098" font-size="12" fill="#333333">6.4.5 Signaturen, Zertifikate</text>
+  <text x="872" y="2116" font-size="12" fill="#333333">6.4.6 Authentifizierung</text>
+  <text x="872" y="2134" font-size="12" fill="#333333">6.4.7 Datensicherung (Backup)</text>
+  <text x="872" y="2152" font-size="12" fill="#333333">6.4.8 Datenwiederherstellung</text>
+  <text x="872" y="2170" font-size="12" fill="#333333">6.4.9 Härtung des Betriebssystems</text>
+  <text x="28" y="2236" font-size="15" font-weight="bold" fill="#9370db">Qualität und Unternehmen</text>
+  <text x="228" y="2236" font-size="13" fill="#9370db">der Rahmen, in dem jeder Auftrag abläuft</text>
+  <rect x="14" y="2212" width="1112" height="142" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <rect x="26" y="2248" width="355" height="94" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="37" y="2269" font-size="14" font-weight="bold" fill="#333333">5.1 Qualitätsbegriffe</text>
+  <text x="37" y="2290" font-size="12" fill="#333333">5.1.1 Qualitätsmanagement (QM, QMS)</text>
+  <text x="37" y="2308" font-size="12" fill="#333333">5.1.2 Qualitätsnormen und Zertifizierung</text>
+  <rect x="393" y="2248" width="355" height="94" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="404" y="2269" font-size="14" font-weight="bold" fill="#333333">7.2 Unternehmensziele</text>
+  <text x="404" y="2290" font-size="12" fill="#333333">7.2.1 Unternehmensziele und Leitbild</text>
+  <rect x="759" y="2248" width="355" height="94" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="770" y="2269" font-size="14" font-weight="bold" fill="#333333">7.4 Organisation</text>
+  <text x="770" y="2290" font-size="12" fill="#333333">7.4.1 Organisationsstrukturen</text>
+  <text x="770" y="2308" font-size="12" fill="#333333">7.4.2 Leistungen mit Kunden abstimmen</text>
+  <text x="770" y="2326" font-size="12" fill="#333333">7.4.3 Rechtsformen und Firma</text>
+  <text x="14" y="2384" font-size="12" font-weight="bold" fill="#9370db">Prüfungsrelevanz:</text>
+  <rect x="138" y="2372" width="22" height="15" rx="3" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="167" y="2384" font-size="12" fill="#9370db">◆◆◆ sehr wichtig</text>
+  <rect x="296" y="2372" width="22" height="15" rx="3" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="325" y="2384" font-size="12" fill="#9370db">◆◆ wichtig</text>
+  <rect x="414" y="2372" width="22" height="15" rx="3" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="444" y="2384" font-size="12" fill="#9370db">◆ weniger wichtig</text>
+  <rect x="567" y="2372" width="22" height="15" rx="3" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="596" y="2384" font-size="12" fill="#9370db">ohne ◆: nicht gesondert hervorgehoben</text>
+</svg>

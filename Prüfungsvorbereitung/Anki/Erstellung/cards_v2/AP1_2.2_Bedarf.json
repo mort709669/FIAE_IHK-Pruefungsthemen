@@ -1,0 +1,168 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::2 Beratung::2.2 Bedarf",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Bedarfsanalyse"
+ ],
+ "cards": [
+  {
+   "id": "v2-2-2-zielgruppe",
+   "nr": 91,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.1"
+   ],
+   "Question": "Was ist eine Zielgruppe, und warum grenzt man sie ab?",
+   "Back": "Gruppe von Kunden mit <b>ähnlichen Merkmalen und Bedürfnissen</b>, die man gezielt ansprechen will.<br>Nutzen: passende Produkte und Werbung, <b>weniger Streuverluste</b>.<br>Mehr: [[wiki:Zielgruppe]], [[wiki:Marktsegmentierung]]"
+  },
+  {
+   "id": "v2-2-2-segmentierung",
+   "nr": 92,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.1",
+    "Zuordnung"
+   ],
+   "Question": "Welches Segmentierungskriterium ist das?",
+   "Front": "1) Alter und Einkommen<br>2) Region<br>3) Lebensstil und Werte<br>4) Nutzungshäufigkeit, Markentreue<br>5) Branche, Zahl der Mitarbeitenden",
+   "Back": "1) <b>demografisch</b><br>2) <b>geografisch</b><br>3) <b>psychografisch</b><br>4) <b>verhaltensorientiert</b><br>5) <b>firmenbezogen</b> (B2B)<br>Mehr: [[wiki:Marktsegmentierung]]"
+  },
+  {
+   "id": "v2-2-2-b2b-b2c",
+   "nr": 93,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.1"
+   ],
+   "Question": "Wodurch unterscheiden sich B2C und B2B?",
+   "Back": "<table><tr><th></th><th>B2C</th><th>B2B</th></tr><tr><td>Kunde</td><td>Privat&shy;person</td><td>Firma, Behörde</td></tr><tr><td>Kauf</td><td>schnell, oft emotional</td><td>rational, mehrere entscheiden</td></tr><tr><td>Bedarf</td><td>Standard</td><td>individuell, mit Service</td></tr></table>Mehr: [[wiki:Business-to-Business]], [[wiki:Business-to-Consumer]]"
+  },
+  {
+   "id": "v2-2-2-persona",
+   "nr": 94,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.1"
+   ],
+   "Question": "Was ist eine Persona, und wobei hilft sie?",
+   "Back": "Ein <b>erfundener, typischer Vertreter</b> der Zielgruppe mit Steckbrief, Zielen und Problemen. Beispiel: „Sabine, 48, Büroleiterin, kein Admin-Wissen“.<br>Sie hilft, Software und Beratung auf <b>echte Bedürfnisse</b> auszurichten.<br>Mehr: [[wiki:Persona (Mensch-Computer-Interaktion)|Persona]]"
+  },
+  {
+   "id": "v2-2-2-primaer-sekundaer",
+   "nr": 95,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.2"
+   ],
+   "Question": "Was ist der Unterschied zwischen Primärforschung und Sekundärforschung?",
+   "Back": "[[svg:marktforschung]]Mehr: [[wiki:Marktforschung]]"
+  },
+  {
+   "id": "v2-2-2-quali-quanti",
+   "nr": 96,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.2"
+   ],
+   "Question": "Wann befragst du qualitativ, wann quantitativ?",
+   "Back": "<ul><li><b>qualitativ:</b> Motive und Meinungen verstehen, wenige Personen, zum Beispiel ein Interview</li><li><b>quantitativ:</b> Zahlen und Häufigkeiten, viele Personen, zum Beispiel eine Online-Umfrage</li></ul>Mehr: [[wiki:Befragung]]"
+  },
+  {
+   "id": "v2-2-2-befragung-arten",
+   "nr": 97,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.2"
+   ],
+   "Question": "Nenne je einen Vor- und Nachteil von Interview, Online-Befragung und Beobachtung.",
+   "Back": "<table><tr><th></th><th>+</th><th>−</th></tr><tr><td><b>Interview</b></td><td>Rückfragen möglich</td><td>teuer, Einfluss</td></tr><tr><td><b>Online</b></td><td>schnell, günstig</td><td>viele Abbrüche</td></tr><tr><td><b>Beobach&shy;tung</b></td><td>echtes Verhalten</td><td>Motive unklar</td></tr></table>Mehr: [[wiki:Befragung]], [[wiki:Beobachtung]]"
+  },
+  {
+   "id": "v2-2-2-fragetypen",
+   "nr": 98,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.2",
+    "Zuordnung"
+   ],
+   "Question": "Welcher Fragetyp ist das im Fragebogen?",
+   "Front": "1) „Was gefällt Ihnen an der Software nicht?“<br>2) „Nutzen Sie ein Smartphone? Ja / Nein“<br>3) „Welches System? Windows / Linux / Sonstiges: ___“<br>4) „Wie zufrieden sind Sie? 1 bis 5“",
+   "Back": "1) <b>offen</b><br>2) <b>geschlossen</b><br>3) <b>halboffen</b><br>4) <b>Skalenfrage</b><br>Mehr: [[wiki:Fragebogen]]"
+  },
+  {
+   "id": "v2-2-2-guetekriterien",
+   "nr": 99,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.2"
+   ],
+   "Question": "Was bedeuten Objektivität, Reliabilität, Validität und Repräsentativität?",
+   "Back": "<ul><li><b>Objektivität:</b> unabhängig davon, wer misst</li><li><b>Reliabilität:</b> bei Wiederholung gleiches Ergebnis</li><li><b>Validität:</b> misst wirklich, was gemessen werden soll</li><li><b>Repräsentativität:</b> Stichprobe bildet die Zielgruppe ab</li></ul>Mehr: [[wiki:Gütekriterien psychologisch-diagnostischer Verfahren|Gütekriterien]]"
+  },
+  {
+   "id": "v2-2-2-ist-soll",
+   "nr": 100,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.3"
+   ],
+   "Question": "Wie gehst du bei einer Bedarfsanalyse vor? Nenne fünf Schritte.",
+   "Back": "<ol><li><b>Ist-Zustand</b> erfassen</li><li><b>Soll-Zustand</b> und Ziele klären</li><li><b>Anforderungen</b> sammeln und priorisieren</li><li><b>Rahmen</b> klären: Budget, Termin, Datenschutz</li><li>dokumentieren und <b>bestätigen lassen</b></li></ol>Mehr: [[wiki:Anforderungserhebung]]"
+  },
+  {
+   "id": "v2-2-2-bedarf-bis-auftrag",
+   "nr": 101,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.3"
+   ],
+   "Question": "Welche Schritte liegen zwischen der Anfrage eines Kunden und dem Auftrag?",
+   "Back": "[[svg:bedarf-angebot]]Mehr: [[wiki:Angebot (Betriebswirtschaftslehre)|Angebot]]"
+  },
+  {
+   "id": "v2-2-2-angebot-inhalt",
+   "nr": 102,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.3"
+   ],
+   "Question": "Welche Angaben gehören in ein Angebot? Nenne sechs.",
+   "Back": "<ul><li>Anbieter, Kunde, Datum</li><li><b>Leistung:</b> Art, Menge, Qualität</li><li><b>Preis:</b> netto, Umsatzsteuer, brutto</li><li><b>Lieferung:</b> Zeit, Ort, Versandkosten</li><li><b>Zahlung:</b> Ziel, Skonto, Rabatt</li><li><b>Bindungsfrist</b>, Gewährleistung, AGB</li></ul>Mehr: [[wiki:Angebot (Betriebswirtschaftslehre)|Angebot]]"
+  },
+  {
+   "id": "v2-2-2-angebot-bindend",
+   "nr": 103,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.3",
+    "Prüfungsfalle",
+    "Zuordnung"
+   ],
+   "Question": "Verbindlicher Antrag oder unverbindlich?",
+   "Front": "1) Angebot per E-Mail an Firma Muster<br>2) Ware im Onlineshop<br>3) Bestellung des Kunden im Onlineshop<br>4) „Angebot freibleibend“<br>5) Anfrage eines Kunden",
+   "Back": "<b>Verbindlich:</b> 1 und 3<br><b>Unverbindlich:</b> 2 (nur Aufforderung zum Angebot), 4 (Freizeichnungsklausel), 5<br>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__145.html|§ 145 BGB]], [[wiki:Invitatio ad offerendum]]"
+  },
+  {
+   "id": "v2-2-2-angebot-frist",
+   "nr": 104,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.3"
+   ],
+   "Question": "Wie lange bist du an ein Angebot gebunden?",
+   "Back": "<ul><li><b>am Telefon oder persönlich:</b> nur sofort</li><li><b>per Brief oder E-Mail:</b> so lange, wie üblicherweise mit einer Antwort zu rechnen ist</li><li><b>mit Frist:</b> bis zum Fristende</li></ul>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__147.html|§ 147 BGB]], [[link:https://www.gesetze-im-internet.de/bgb/__148.html|§ 148 BGB]]"
+  },
+  {
+   "id": "v2-2-2-annahme-geaendert",
+   "nr": 105,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.2.3",
+    "Prüfungsfalle"
+   ],
+   "Question": "Du bietest 10 Notebooks für je 900 € an. Der Kunde antwortet: „Ich nehme sie für 850 €.“ Ist ein Vertrag entstanden?",
+   "Back": "<b>Nein.</b> Eine geänderte Annahme gilt als <b>Ablehnung mit neuem Antrag</b>. Den kannst du annehmen oder ablehnen.<br>Auch eine <b>verspätete</b> Annahme ist ein neuer Antrag.<br>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__150.html|§ 150 BGB]]"
+  }
+ ]
+}

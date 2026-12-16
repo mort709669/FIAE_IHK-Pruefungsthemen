@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="236" viewBox="0 0 770 236" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Vorgehen bei der Zielgruppenbestimmung in sechs Schritten</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M229.8 48L273.8 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M494.7 48L538.7 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M649.1 87L649.1 108L119.4 108L119.4 129" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M229.8 177L273.8 177" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M494.7 177L538.7 177" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="218.8" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="119.4" y="35" font-size="15" fill="#333333" font-weight="bold">1. Markt analysieren</text>
+<text x="119.4" y="53" font-size="14" fill="#333333">Marktforschung,</text>
+<text x="119.4" y="71" font-size="14" fill="#333333">Kundendaten, Statistiken</text>
+<rect x="274.8" y="10" width="218.8" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="384.3" y="44" font-size="15" fill="#333333" font-weight="bold">2. Segmente bilden</text>
+<text x="384.3" y="62" font-size="14" fill="#333333">Kriterien auswählen</text>
+<rect x="539.7" y="10" width="218.8" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="649.1" y="35" font-size="15" fill="#333333" font-weight="bold">3. Segmente bewerten</text>
+<text x="649.1" y="53" font-size="14" fill="#333333">Größe, Kaufkraft,</text>
+<text x="649.1" y="71" font-size="14" fill="#333333">Wettbewerb</text>
+<rect x="10" y="130" width="218.8" height="94" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="119.4" y="173" font-size="15" fill="#333333" font-weight="bold">4. Zielgruppe(n)</text>
+<text x="119.4" y="191" font-size="15" fill="#333333" font-weight="bold">auswählen</text>
+<rect x="274.8" y="130" width="218.8" height="94" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="384.3" y="173" font-size="15" fill="#333333" font-weight="bold">5. Zielgruppe beschreiben</text>
+<text x="384.3" y="191" font-size="14" fill="#333333">z. B. als Persona</text>
+<rect x="539.7" y="130" width="218.8" height="94" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="649.1" y="155" font-size="15" fill="#333333" font-weight="bold">6. Angebot und</text>
+<text x="649.1" y="173" font-size="15" fill="#333333" font-weight="bold">Ansprache anpassen</text>
+<text x="649.1" y="191" font-size="14" fill="#333333">Produkt, Preis, Kanal,</text>
+<text x="649.1" y="209" font-size="14" fill="#333333">Sprache</text>
+</svg>

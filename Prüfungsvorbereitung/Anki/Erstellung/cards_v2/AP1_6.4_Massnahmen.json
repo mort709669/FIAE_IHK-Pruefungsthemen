@@ -1,0 +1,1193 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::6 Sicherheit::6.4 Maßnahmen ◆◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::3",
+  "Sicherheitsmaßnahmen"
+ ],
+ "cards": [
+  {
+   "id": "v2-6-4-firewall",
+   "nr": 646,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Was macht eine Firewall? Wonach entscheidet sie?",
+   "Warning": "<b>Achtung:</b> Eine Firewall ersetzt <b>weder</b> Virenschutz <b>noch</b> Updates.",
+   "Back": "Sie überwacht den Datenverkehr <b>zwischen Netzen</b> und lässt nur durch, was die <b>Regeln</b> erlauben.<br>Sie entscheidet nach <b>Absender</b>, <b>Ziel</b> und <b>Dienst</b> (Port) und prüft <b>ein- und ausgehenden</b> Verkehr.<br>Mehr: [[wiki:Firewall]]"
+  },
+  {
+   "id": "v2-6-4-firewall-techniken",
+   "nr": 647,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Was unterscheidet Paketfilter, Stateful Packet Inspection und Application-Level-Gateway?",
+   "Back": "[[svg:firewall-techniken]]Je tiefer die Prüfung, desto <b>sicherer</b>, aber auch <b>langsamer</b>. Mehr: [[wiki:Firewall]], [[wiki:Stateful Packet Inspection]]"
+  },
+  {
+   "id": "v2-6-4-stateful",
+   "nr": 648,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Warum braucht eine Stateful Firewall keine eigene Regel für die Antwort des Webservers?",
+   "Back": "Sie speichert jede Verbindung in einer <b>Zustandstabelle</b> und erlaubt die passende Antwort automatisch.[[svg:stateful]]Mehr: [[wiki:Stateful Packet Inspection]]"
+  },
+  {
+   "id": "v2-6-4-firewall-arten",
+   "nr": 649,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Was unterscheidet Netzwerk-Firewall und Personal Firewall?",
+   "Back": "[[svg:firewall-arten]]Beide <b>ergänzen</b> sich. Schadsoftware auf dem PC kann eine Personal Firewall abschalten. Mehr: [[wiki:Personal Firewall]]"
+  },
+  {
+   "id": "v2-6-4-firewall-notebook",
+   "nr": 650,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1",
+    "Prüfungsfalle"
+   ],
+   "Question": "Die Firma hat eine teure Netzwerk-Firewall. Warum brauchen die Notebooks trotzdem eine Personal Firewall?",
+   "Back": "<ul><li><b>Unterwegs</b> (Hotel, Homeoffice) fehlt der Schutz der Firma</li><li>Verkehr <b>innerhalb</b> des LAN läuft nicht über die Netzwerk-Firewall: Ein befallener PC kann andere angreifen</li></ul>Mehr: [[wiki:Personal Firewall]]"
+  },
+  {
+   "id": "v2-6-4-default-deny",
+   "nr": 651,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Was bedeutet Default Deny, und wo steht die Regel?",
+   "Back": "Alles ist <b>verboten</b>, außer es ist <b>ausdrücklich erlaubt</b>.<br>Die Regeln werden <b>von oben nach unten</b> geprüft, die erste passende gilt. Deshalb steht „alles verwerfen“ als <b>letzte</b> Regel.<br>Mehr: [[wiki:Firewall-Regelwerk]], [[wiki:Weiße Liste|Whitelist]]"
+  },
+  {
+   "id": "v2-6-4-regelwerk-lesen",
+   "nr": 652,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1",
+    "FehlerFinden"
+   ],
+   "Question": "Alle sollen im Internet surfen dürfen, es klappt aber nicht. Was ist falsch?",
+   "Front": "<table><tr><th>Nr.</th><th>Quelle</th><th>Ziel</th><th>Port</th><th>Aktion</th></tr><tr><td>1</td><td>LAN</td><td>Internet</td><td>TCP 80</td><td>ALLOW</td></tr><tr><td>2</td><td>alle</td><td>alle</td><td>alle</td><td>DROP</td></tr><tr><td>3</td><td>LAN</td><td>Internet</td><td>TCP 443</td><td>ALLOW</td></tr></table>",
+   "Back": "Regel 2 <b>verwirft alles</b>, Regel 3 wird <b>nie erreicht</b>. HTTPS (443) bleibt gesperrt.<br>Lösung: Regel 3 <b>vor</b> die DROP-Regel setzen.<br>Mehr: [[wiki:Firewall-Regelwerk]]"
+  },
+  {
+   "id": "v2-6-4-regel-bestandteile",
+   "nr": 653,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Welche Angaben gehören in eine Firewall-Regel? Schreibe eine Regel für SSH vom Admin-PC zum Webserver.",
+   "Back": "<b>Quelle, Ziel, Protokoll, Port, Aktion</b>, dazu: protokollieren ja/nein<table><tr><th>Quelle</th><th>Ziel</th><th>Port</th><th>Aktion</th></tr><tr><td>Admin-PC</td><td>Webserver</td><td>TCP 22</td><td>ALLOW</td></tr></table>Mehr: [[wiki:Firewall-Regelwerk]], [[wiki:Port (Netzwerkadresse)|Port]]"
+  },
+  {
+   "id": "v2-6-4-drop-reject",
+   "nr": 654,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Was unterscheidet die Aktionen DROP und REJECT?",
+   "Back": "[[svg:drop-reject]]Mehr: [[wiki:Firewall-Regelwerk]]"
+  },
+  {
+   "id": "v2-6-4-dmz",
+   "nr": 655,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Was ist eine DMZ? Welche Server stehen dort?",
+   "Back": "Ein <b>eigenes Netz</b> zwischen Internet und LAN für Server, die <b>von außen erreichbar</b> sein müssen.[[svg:dmz]]Wird ein Server gehackt, ist das LAN <b>noch geschützt</b>. Mehr: [[wiki:Demilitarisierte Zone (Informatik)|Demilitarisierte Zone]]"
+  },
+  {
+   "id": "v2-6-4-dmz-zuordnen",
+   "nr": 656,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1",
+    "Zuordnung"
+   ],
+   "Question": "DMZ oder LAN?",
+   "Front": "1) Webserver für den Online-Shop<br>2) Fileserver der Personalabteilung<br>3) Mailserver, der Mails aus dem Internet annimmt<br>4) Datenbank mit Kundendaten",
+   "Back": "<b>DMZ:</b> 1 und 3 – von außen erreichbar<br><b>LAN:</b> 2 und 4 – nur intern<br>Der Webshop darf <b>gezielt</b> auf die Datenbank zugreifen: eine Regel, ein Port. Mehr: [[wiki:Demilitarisierte Zone (Informatik)|Demilitarisierte Zone]]"
+  },
+  {
+   "id": "v2-6-4-exposed-host",
+   "nr": 657,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1",
+    "Prüfungsfalle"
+   ],
+   "Question": "Im Heimrouter gibt es die Option „DMZ“. Warum ist sie gefährlich?",
+   "Back": "Gemeint ist meist ein <b>Exposed Host:</b> <b>Alle</b> Anfragen aus dem Internet gehen an einen Rechner im <b>internen</b> Netz.<br>Besser: nur <b>einzelne Ports</b> weiterleiten oder ein <b>VPN</b> nutzen.<br>Mehr: [[wiki:Demilitarisierte Zone (Informatik)|Exposed Host]], [[wiki:Portweiterleitung]]"
+  },
+  {
+   "id": "v2-6-4-firewall-grenzen",
+   "nr": 658,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Wovor schützt eine Firewall nicht?",
+   "Back": "<ul><li>Lücken in einem <b>erlaubten</b> Dienst → Updates</li><li>Schadsoftware per <b>Mail oder USB-Stick</b> → Virenschutz, Schulung</li><li>Angriffe <b>innerhalb</b> des LAN → Personal Firewall, VLANs</li></ul>Mehr: [[wiki:Firewall]]"
+  },
+  {
+   "id": "v2-6-4-waf-ids",
+   "nr": 659,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1"
+   ],
+   "Question": "Was unterscheidet Firewall, IDS/IPS und WAF?",
+   "Back": "<ul><li><b>Firewall:</b> setzt Regeln durch</li><li><b>IDS:</b> <b>erkennt</b> Angriffe und meldet sie</li><li><b>IPS:</b> erkennt und <b>blockiert</b> sie</li><li><b>WAF:</b> schützt <b>Webanwendungen</b>, filtert HTTP</li></ul>Mehr: [[wiki:Intrusion Detection System]], [[wiki:Web Application Firewall]]"
+  },
+  {
+   "id": "v2-6-4-virus-wurm-trojaner",
+   "nr": 660,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2"
+   ],
+   "Question": "Was unterscheidet Virus, Wurm und Trojaner?",
+   "Back": "[[svg:virus-wurm-trojaner]]Mehr: [[wiki:Computervirus]], [[wiki:Computerwurm]], [[wiki:Trojanisches Pferd (Computerprogramm)|Trojanisches Pferd]]"
+  },
+  {
+   "id": "v2-6-4-malware-zuordnen",
+   "nr": 661,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2",
+    "Zuordnung"
+   ],
+   "Question": "Welche Art Schadsoftware ist das?",
+   "Front": "1) Dateien sind verschlüsselt, 2.000 € gefordert.<br>2) Ein Gratis-Spiel öffnet heimlich eine Hintertür.<br>3) Ein Programm verbreitet sich ohne Zutun im Netz.<br>4) Tastatureingaben werden mitgeschrieben.<br>5) Ein PC verschickt ferngesteuert Spam.",
+   "Back": "1) <b>Ransomware</b><br>2) <b>Trojaner</b> mit Backdoor<br>3) <b>Wurm</b><br>4) <b>Keylogger</b> (Spyware)<br>5) <b>Bot</b> in einem Botnetz<br>Mehr: [[wiki:Schadprogramm]], [[wiki:Botnet]]"
+  },
+  {
+   "id": "v2-6-4-rootkit-adware",
+   "nr": 662,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2"
+   ],
+   "Question": "Was machen Rootkit, Spyware, Adware und Scareware?",
+   "Back": "<ul><li><b>Rootkit:</b> <b>versteckt</b> Angreifer und Schadsoftware im System</li><li><b>Spyware:</b> <b>spioniert</b> Daten und Verhalten aus</li><li><b>Adware:</b> zeigt unerwünschte <b>Werbung</b></li><li><b>Scareware:</b> macht mit falschen Warnungen <b>Angst</b>, damit du zahlst</li></ul>Mehr: [[wiki:Rootkit]], [[wiki:Spyware]], [[wiki:Scareware]]"
+  },
+  {
+   "id": "v2-6-4-ransomware",
+   "nr": 663,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2"
+   ],
+   "Question": "Wie läuft ein Ransomware-Angriff ab? Was ist Double Extortion?",
+   "Back": "[[svg:ransomware]]<b>Double Extortion:</b> Die Täter drohen zusätzlich, gestohlene Daten zu <b>veröffentlichen</b>. Mehr: [[wiki:Ransomware]]"
+  },
+  {
+   "id": "v2-6-4-ransomware-zahlen",
+   "nr": 664,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2",
+    "Prüfungsfalle"
+   ],
+   "Question": "Solltest du nach einem Ransomware-Angriff zahlen? Was ist die wichtigste Vorsorge?",
+   "Back": "<div class=\"result\">Nein, sagt das BSI</div>Es gibt <b>keine Garantie</b> für die Daten. Stattdessen <b>Anzeige</b> erstatten.<br><b>Vorsorge:</b> regelmäßige Backups, mindestens eines <b>offline</b>. Sonst wird es mit verschlüsselt.<br>Mehr: [[wiki:Ransomware]], [[link:https://www.bsi.bund.de/ransomware|BSI zu Ransomware]]"
+  },
+  {
+   "id": "v2-6-4-virenscan",
+   "nr": 665,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2"
+   ],
+   "Question": "Wie erkennt ein Virenschutzprogramm Schadsoftware?",
+   "Back": "[[svg:virenscan]]<b>Signaturen</b> finden nur <b>Bekanntes</b>. Die anderen finden auch <b>Neues</b>, melden aber öfter <b>falschen Alarm</b>. Mehr: [[wiki:Antivirenprogramm]]"
+  },
+  {
+   "id": "v2-6-4-virenscan-beginn",
+   "nr": 666,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2"
+   ],
+   "Question": "Was unterscheidet Echtzeitscan und On-Demand-Scan?",
+   "Back": "<ul><li><b>Echtzeitscan</b> (On-Access): prüft <b>ständig</b> beim Öffnen und Speichern</li><li><b>On-Demand-Scan:</b> wird <b>gestartet</b> oder läuft nach Zeitplan, zum Beispiel jede Nacht über die ganze Platte</li></ul>Beides zusammen nutzen. Mehr: [[wiki:Antivirenprogramm]]"
+  },
+  {
+   "id": "v2-6-4-infektion",
+   "nr": 667,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2"
+   ],
+   "Question": "Ein PC ist mit Schadsoftware befallen. Was tust du der Reihe nach?",
+   "Back": "[[svg:infektion]]Mehr: [[wiki:Schadprogramm]], [[link:https://www.bsi.bund.de/|BSI-Tipps]]"
+  },
+  {
+   "id": "v2-6-4-malware-schutz",
+   "nr": 668,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2"
+   ],
+   "Question": "Nenne je drei technische und organisatorische Maßnahmen gegen Schadsoftware.",
+   "Back": "<b>Technisch:</b><ul><li><b>Updates</b> zeitnah einspielen</li><li><b>Virenschutz</b> und Firewall</li><li>im Alltag <b>ohne Adminrechte</b> arbeiten</li></ul><b>Organisatorisch:</b><ul><li><b>Schulung</b></li><li>Software nur aus <b>vertrauenswürdigen Quellen</b></li><li>fester <b>Ansprechpartner</b> bei Verdacht</li></ul>Mehr: [[wiki:Schadprogramm]]"
+  },
+  {
+   "id": "v2-6-4-doppelte-endung",
+   "nr": 669,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2",
+    "FehlerFinden"
+   ],
+   "Question": "Woran erkennst du, dass diese Mail verdächtig ist?",
+   "Front": "Von: <code>rechnung@paypa1-service.com</code><br>Betreff: Letzte Mahnung! Heute zahlen!<br>Anhang: <code>rechnung.pdf.exe</code>",
+   "Back": "<ul><li><b>Absender:</b> „paypa1“ mit Ziffer 1 statt l</li><li><b>Zeitdruck</b> und Drohung</li><li><b>doppelte Endung:</b> <code>.exe</code> ist ein Programm, keine PDF-Datei</li></ul>Nicht öffnen, sondern der IT <b>melden</b>. Mehr: [[wiki:Phishing]]"
+  },
+  {
+   "id": "v2-6-4-ceo-fraud",
+   "nr": 670,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2"
+   ],
+   "Question": "„Überweisen Sie heute 48.000 €. Sprechen Sie mit niemandem!“, schreibt angeblich die Chefin. Was tust du?",
+   "Back": "Das ist <b>CEO-Fraud</b>, eine Form von <b>Social Engineering</b>.<ol><li><b>Nicht</b> überweisen, nicht antworten</li><li>Über eine <b>bekannte Nummer</b> zurückrufen</li><li>Der IT-Sicherheit <b>melden</b></li></ol>Vorbeugen: <b>Vier-Augen-Prinzip</b> bei Zahlungen. Mehr: [[wiki:CEO Fraud|CEO-Fraud]], [[wiki:Social Engineering (Sicherheit)|Social Engineering]]"
+  },
+  {
+   "id": "v2-6-4-apt-botnetz",
+   "nr": 671,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2"
+   ],
+   "Question": "Was unterscheidet einen APT von einem DDoS-Angriff?",
+   "Back": "<ul><li><b>APT</b> (Advanced Persistent Threat): <b>gezielt</b>, <b>langfristig</b> und heimlich, um zu spionieren</li><li><b>DDoS:</b> viele Rechner (Botnetz) <b>überlasten</b> einen Dienst, bis er ausfällt</li></ul>APT bedroht vor allem die <b>Vertraulichkeit</b>, DDoS die <b>Verfügbarkeit</b>. Mehr: [[wiki:Advanced Persistent Threat|APT]], [[wiki:Denial of Service]]"
+  },
+  {
+   "id": "v2-6-4-symmetrisch",
+   "nr": 672,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.3"
+   ],
+   "Question": "Wie funktioniert symmetrische Verschlüsselung? Nenne ein Verfahren und das größte Problem.",
+   "Back": "[[svg:symmetrisch]]Verfahren: <b>AES</b>. Problem: Der Schlüssel muss vorher <b>sicher übergeben</b> werden. Mehr: [[wiki:Symmetrisches Kryptosystem]], [[wiki:Advanced Encryption Standard|AES]]"
+  },
+  {
+   "id": "v2-6-4-asymmetrisch",
+   "nr": 673,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.3"
+   ],
+   "Question": "Wie funktioniert asymmetrische Verschlüsselung? Welcher Schlüssel macht was?",
+   "Back": "[[svg:asymmetrisch]]Verfahren: <b>RSA</b>, ECC. Der private Schlüssel bleibt <b>geheim</b>. Mehr: [[wiki:Asymmetrisches Kryptosystem]], [[wiki:RSA-Kryptosystem|RSA]]",
+   "abk": {
+    "ECC": "Elliptic Curve Cryptography"
+   }
+  },
+  {
+   "id": "v2-6-4-verschluesselungs-vergleich",
+   "nr": 674,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.3"
+   ],
+   "Question": "Vergleiche symmetrische und asymmetrische Verschlüsselung.",
+   "Back": "[[svg:verschluesselungs-vergleich]]Mehr: [[wiki:Symmetrisches Kryptosystem]], [[wiki:Asymmetrisches Kryptosystem]]"
+  },
+  {
+   "id": "v2-6-4-schluessel-wahl",
+   "nr": 675,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.3",
+    "Zuordnung"
+   ],
+   "Question": "Anna schickt Ben eine asymmetrisch verschlüsselte Nachricht. Welcher Schlüssel wird wofür benutzt?",
+   "Front": "1) Anna verschlüsselt mit …<br>2) Ben entschlüsselt mit …",
+   "Back": "1) <b>Bens öffentlichem</b> Schlüssel<br>2) <b>Bens privatem</b> Schlüssel<br>Annas Schlüssel werden <b>nicht</b> gebraucht. Erst zum <b>Signieren</b> braucht sie ihren eigenen privaten Schlüssel.<br>Mehr: [[wiki:Public-Key-Verschlüsselungsverfahren]]"
+  },
+  {
+   "id": "v2-6-4-hybrid",
+   "nr": 676,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.3"
+   ],
+   "Question": "Wie funktioniert hybride Verschlüsselung, und warum nutzt man sie?",
+   "Back": "[[svg:hybrid]]So sind die Daten <b>schnell</b> verschlüsselt und der Schlüssel <b>sicher</b> übergeben. Einsatz: <b>HTTPS/TLS</b>, VPN. Mehr: [[wiki:Hybride Verschlüsselung]]"
+  },
+  {
+   "id": "v2-6-4-schluessel-symmetrisch",
+   "nr": 677,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.3",
+    "Rechnen"
+   ],
+   "Question": "12 Personen sollen paarweise vertraulich kommunizieren, symmetrisch verschlüsselt. Wie viele Schlüssel sind nötig?",
+   "Answer": "66",
+   "Example": "n · (n − 1) / 2<br>12 · 11 / 2 = <b>66</b>",
+   "Back": "Jedes <b>Paar</b> braucht einen eigenen Schlüssel. Mehr: [[wiki:Symmetrisches Kryptosystem]]",
+   "Tipp": "Jedes Paar braucht einen Schlüssel: n · (n − 1) / 2"
+  },
+  {
+   "id": "v2-6-4-schluessel-asymmetrisch",
+   "nr": 678,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.3",
+    "Rechnen"
+   ],
+   "Question": "12 Personen verschlüsseln asymmetrisch. Wie viele Schlüssel gibt es, öffentliche und private zusammen?",
+   "Answer": "24",
+   "Example": "2 · n<br>2 · 12 = <b>24</b> (12 Schlüsselpaare)",
+   "Back": "Jede Person braucht nur <b>ein</b> Paar, egal mit wie vielen sie schreibt. Mehr: [[wiki:Asymmetrisches Kryptosystem]]",
+   "Tipp": "Jede Person hat ein Schlüsselpaar: einen öffentlichen und einen privaten Schlüssel."
+  },
+  {
+   "id": "v2-6-4-schluessel-neu",
+   "nr": 679,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.3",
+    "Rechnen"
+   ],
+   "Question": "Zu 12 Personen kommt eine 13. dazu. Wie viele neue symmetrische Schlüssel sind nötig?",
+   "Answer": "12",
+   "Example": "Vorher: 12 · 11 / 2 = 66<br>Nachher: 13 · 12 / 2 = 78<br>78 − 66 = <b>12</b>",
+   "Back": "Die neue Person braucht einen Schlüssel mit <b>jeder</b> der 12 anderen. Asymmetrisch wäre es nur ein neues Paar. Mehr: [[wiki:Symmetrisches Kryptosystem]]",
+   "Tipp": "Mit wie vielen Personen muss die neue Person einen gemeinsamen Schlüssel haben?"
+  },
+  {
+   "id": "v2-6-4-kerckhoffs",
+   "nr": 680,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.3"
+   ],
+   "Question": "Was besagt Kerckhoffs’ Prinzip?",
+   "Back": "Ein Verfahren muss auch dann sicher sein, wenn jeder den <b>Algorithmus</b> kennt. Geheim ist nur der <b>Schlüssel</b>.<br>Gegenteil: <b>Security through Obscurity</b>, also Sicherheit durch Verheimlichen. Darauf solltest du dich <b>nicht</b> verlassen.<br>Mehr: [[wiki:Kerckhoffs’ Prinzip]], [[wiki:Security through obscurity]]"
+  },
+  {
+   "id": "v2-6-4-krypto-zuordnen",
+   "nr": 681,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.3",
+    "Zuordnung"
+   ],
+   "Question": "Symmetrisch, asymmetrisch oder Hashverfahren?",
+   "Front": "1) AES-256<br>2) RSA<br>3) SHA-256<br>4) ECC<br>5) DES",
+   "Back": "1) <b>symmetrisch</b>, aktueller Standard<br>2) <b>asymmetrisch</b><br>3) <b>Hashverfahren</b><br>4) <b>asymmetrisch</b>, elliptische Kurven<br>5) <b>symmetrisch</b>, mit 56 Bit <b>veraltet</b><br>Mehr: [[wiki:Advanced Encryption Standard|AES]], [[wiki:SHA-2]], [[wiki:Data Encryption Standard|DES]]",
+   "abk": {
+    "ECC": "Elliptic Curve Cryptography"
+   }
+  },
+  {
+   "id": "v2-6-4-hash",
+   "nr": 682,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.4"
+   ],
+   "Question": "Was ist ein Hashwert? Nenne vier Eigenschaften einer guten Hashfunktion.",
+   "Back": "Ein <b>Fingerabdruck</b> von Daten:<ul><li><b>feste Länge</b>, egal wie groß die Datei ist</li><li><b>Einwegfunktion:</b> nicht zurückrechenbar</li><li><b>kollisionsresistent:</b> kaum zwei Eingaben mit gleichem Wert zu finden</li><li><b>Lawineneffekt:</b> kleine Änderung, völlig anderer Wert</li></ul>Mehr: [[wiki:Hashfunktion]], [[wiki:Kryptographische Hashfunktion]]"
+  },
+  {
+   "id": "v2-6-4-hash-verschluesselung",
+   "nr": 683,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.4",
+    "Prüfungsfalle"
+   ],
+   "Question": "„Wir haben die Passwörter mit SHA-256 verschlüsselt.“ Was ist an dem Satz falsch?",
+   "Back": "SHA-256 ist ein <b>Hashverfahren</b>, keine Verschlüsselung. Es gibt <b>keinen Schlüssel</b> und <b>kein Zurück</b>.[[svg:hash-vergleich]]Mehr: [[wiki:Kryptographische Hashfunktion]]"
+  },
+  {
+   "id": "v2-6-4-sha256-hex",
+   "nr": 684,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.4",
+    "Rechnen"
+   ],
+   "Question": "Ein SHA-256-Wert ist 256 Bit lang. Wie viele Hexadezimalzeichen sind das?",
+   "Answer": "64",
+   "Example": "1 Hexzeichen = 4 Bit<br>256 / 4 = <b>64</b>",
+   "Back": "Die Länge ist <b>immer gleich</b>, für ein Wort und für eine Datei mit 5 GB. Mehr: [[wiki:SHA-2]]",
+   "Tipp": "Wie viele Bit stecken in einem Hexadezimalzeichen (0 bis F)?"
+  },
+  {
+   "id": "v2-6-4-pruefsumme",
+   "nr": 685,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.4"
+   ],
+   "Question": "Wie prüfst du mit einem Hashwert, ob ein Download unverändert ist?",
+   "Warning": "<b>Achtung:</b> Der Hash beweist nicht, dass die Datei <b>harmlos</b> ist oder von wem sie stammt.",
+   "Back": "[[svg:pruefsumme]]Schutzziel: <b>Integrität</b>. Mehr: [[wiki:Prüfsumme]]"
+  },
+  {
+   "id": "v2-6-4-salt",
+   "nr": 686,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.4"
+   ],
+   "Question": "Was ist ein Salt, und wovor schützt es?",
+   "Back": "Eine <b>Zufallsfolge pro Benutzer</b>, die vor dem Hashen zum Passwort kommt. Sie wird <b>neben</b> dem Hash gespeichert und ist nicht geheim.[[svg:salt]]Schützt vor <b>Rainbow Tables</b>. Mehr: [[wiki:Salt (Kryptologie)|Salt]], [[wiki:Rainbow Table]]"
+  },
+  {
+   "id": "v2-6-4-pepper",
+   "nr": 687,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.4"
+   ],
+   "Question": "Was unterscheidet Salt und Pepper?",
+   "Back": "<ul><li><b>Salt:</b> für jeden Benutzer <b>anders</b>, steht in der <b>Datenbank</b>, nicht geheim</li><li><b>Pepper:</b> meist für alle <b>gleich</b>, <b>geheim</b> und <b>getrennt</b> von der Datenbank gespeichert</li></ul>Wird nur die Datenbank gestohlen, fehlt den Angreifern der Pepper. Mehr: [[wiki:Salt (Kryptologie)|Salt]]"
+  },
+  {
+   "id": "v2-6-4-passwort-speichern",
+   "nr": 688,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.4",
+    "FehlerFinden"
+   ],
+   "Question": "Wie bewertest du diese drei Arten, Passwörter zu speichern?",
+   "Front": "1) im Klartext<br>2) als MD5-Hash<br>3) mit Argon2id und Salt",
+   "Back": "✘ 1) Ein Datenleck reicht, und alle Passwörter sind bekannt<br>✘ 2) MD5 ist <b>veraltet</b> und viel zu <b>schnell</b> durchzuprobieren<br>✔ 3) <b>bewusst langsam</b>, jeder Versuch kostet Zeit. Ähnlich gut: bcrypt, scrypt<br>Mehr: [[wiki:Argon2]], [[wiki:bcrypt]]"
+  },
+  {
+   "id": "v2-6-4-hash-sicher",
+   "nr": 689,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.4",
+    "Zuordnung"
+   ],
+   "Question": "Welche Hashverfahren gelten noch als sicher?",
+   "Front": "MD5, SHA-1, SHA-256, SHA-512, SHA3-256",
+   "Back": "✔ <b>SHA-256, SHA-512</b> (Familie SHA-2) und <b>SHA3-256</b><br>✘ <b>MD5</b> und <b>SHA-1:</b> Es wurden <b>Kollisionen</b> gefunden, also zwei Dateien mit gleichem Hashwert<br>Mehr: [[wiki:SHA-2]], [[wiki:SHA-3]], [[wiki:Kollisionsresistenz|Kollision]]"
+  },
+  {
+   "id": "v2-6-4-signatur",
+   "nr": 690,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5"
+   ],
+   "Question": "Wie funktioniert eine digitale Signatur?",
+   "Back": "[[svg:signatur]]Mehr: [[wiki:Digitale Signatur]]"
+  },
+  {
+   "id": "v2-6-4-signatur-schutzziele",
+   "nr": 691,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5",
+    "Prüfungsfalle"
+   ],
+   "Question": "Welche Schutzziele erfüllt eine digitale Signatur, und welches nicht?",
+   "Back": "✔ <b>Integrität:</b> unverändert<br>✔ <b>Authentizität:</b> vom echten Absender<br>✔ <b>Nichtabstreitbarkeit:</b> Absender kann es nicht leugnen<br>✘ <b>Vertraulichkeit:</b> Jeder kann die Nachricht <b>lesen</b><br>Wer sie geheim halten will, muss <b>zusätzlich verschlüsseln</b>. Mehr: [[wiki:Digitale Signatur]]"
+  },
+  {
+   "id": "v2-6-4-signieren-verschluesseln",
+   "nr": 692,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5"
+   ],
+   "Question": "Welche Schlüssel brauchst du zum Verschlüsseln und welche zum Signieren?",
+   "Back": "[[svg:signieren-verschluesseln]]Eselsbrücke: <b>Geheim</b> für den Empfänger → <b>sein</b> Schlüssel. <b>Unterschrift</b> → <b>mein</b> Schlüssel. Mehr: [[wiki:Asymmetrisches Kryptosystem]]"
+  },
+  {
+   "id": "v2-6-4-zertifikat",
+   "nr": 693,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5"
+   ],
+   "Question": "Wozu braucht man ein digitales Zertifikat? Was steht darin?",
+   "Back": "Es bestätigt: Dieser <b>öffentliche Schlüssel</b> gehört wirklich zu <b>dieser Person oder Domain</b>.<br>Inhalt (Standard <b>X.509</b>):<ul><li>Inhaber und <b>öffentlicher Schlüssel</b></li><li><b>Aussteller</b> (CA) und seine Signatur</li><li><b>Gültigkeit</b> von–bis, Seriennummer</li></ul>Mehr: [[wiki:Digitales Zertifikat]], [[wiki:X.509]]"
+  },
+  {
+   "id": "v2-6-4-pki",
+   "nr": 694,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5"
+   ],
+   "Question": "Was ist eine PKI, und wie entsteht ein Zertifikat?",
+   "Back": "<b>Public-Key-Infrastruktur:</b> stellt Zertifikate aus, verteilt, prüft und sperrt sie.[[svg:pki]]Mehr: [[wiki:Public-Key-Infrastruktur]], [[wiki:Zertifizierungsstelle (Digitale Zertifikate)|Zertifizierungsstelle]]"
+  },
+  {
+   "id": "v2-6-4-vertrauenskette",
+   "nr": 695,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5"
+   ],
+   "Question": "Warum vertraut dein Browser dem Zertifikat einer fremden Webseite?",
+   "Back": "Er folgt der <b>Vertrauenskette</b> bis zu einer <b>Root-CA</b>, die er schon kennt.[[svg:vertrauenskette]]Mehr: [[wiki:Public-Key-Infrastruktur]], [[wiki:Zertifizierungsstelle (Digitale Zertifikate)|Zertifizierungsstelle]]"
+  },
+  {
+   "id": "v2-6-4-zertifikat-fehler",
+   "nr": 696,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5",
+    "FehlerFinden"
+   ],
+   "Question": "Der Browser warnt: „Diese Verbindung ist nicht sicher.“ Welche vier Ursachen kann ein Zertifikatsfehler haben?",
+   "Back": "<ul><li>Zertifikat ist <b>abgelaufen</b> (oder die Uhr des PCs geht falsch)</li><li>ausgestellt für einen <b>anderen Domainnamen</b></li><li><b>unbekannte CA</b> oder selbstsigniert</li><li>Zertifikat wurde <b>gesperrt</b></li></ul>Mehr: [[wiki:Digitales Zertifikat]], [[wiki:Transport Layer Security|TLS]]"
+  },
+  {
+   "id": "v2-6-4-selbstsigniert",
+   "nr": 697,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5"
+   ],
+   "Question": "Wann darfst du ein selbstsigniertes Zertifikat verwenden und wann nicht?",
+   "Back": "✔ interne <b>Testumgebung:</b> kostenlos, Verbindung ist verschlüsselt<br>✘ öffentlicher <b>Webshop:</b> Niemand bestätigt, wem der Server gehört, Browser <b>warnen</b><br>Kostenlose anerkannte Zertifikate gibt es zum Beispiel bei <b>Let’s Encrypt</b>. Mehr: [[wiki:Let’s Encrypt]]"
+  },
+  {
+   "id": "v2-6-4-tls-zertifikate",
+   "nr": 698,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5"
+   ],
+   "Question": "Was unterscheidet DV-, OV- und EV-Zertifikate?",
+   "Warning": "<b>Achtung:</b> EV verschlüsselt <b>nicht stärker</b>. Nur der Inhaber wird gründlicher geprüft.",
+   "Back": "[[svg:tls-zertifikate]]Mehr: [[wiki:Extended-Validation-Zertifikat]]"
+  },
+  {
+   "id": "v2-6-4-https-schloss",
+   "nr": 699,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5",
+    "RichtigFalsch"
+   ],
+   "Question": "„Die Seite hat HTTPS, also ist der Anbieter seriös.“ Stimmt das?",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>HTTPS heißt nur: Die Verbindung ist <b>verschlüsselt</b>, und die <b>Domain</b> passt zum Zertifikat. Auch <b>Phishing-Seiten</b> nutzen HTTPS.<br>Prüfe deshalb immer die <b>Adresse</b>. Mehr: [[wiki:Hypertext Transfer Protocol Secure|HTTPS]], [[wiki:Phishing]]"
+  },
+  {
+   "id": "v2-6-4-eidas",
+   "nr": 700,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5"
+   ],
+   "Question": "Welche drei Stufen der elektronischen Signatur kennt die eIDAS-Verordnung?",
+   "Back": "[[svg:eidas]]Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__126a.html|§ 126a BGB]], [[wiki:Elektronische Signatur]]"
+  },
+  {
+   "id": "v2-6-4-code-signing",
+   "nr": 701,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5"
+   ],
+   "Question": "Wozu wird Software signiert (Code Signing)?",
+   "Back": "Der Nutzer erkennt, <b>wer</b> das Programm herausgegeben hat und dass es seitdem <b>nicht verändert</b> wurde.<br>Ohne Signatur warnt zum Beispiel <b>Windows</b> vor einem unbekannten Herausgeber.<br>Mehr: [[wiki:Digitale Signatur]]"
+  },
+  {
+   "id": "v2-6-4-anmeldung",
+   "nr": 702,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6"
+   ],
+   "Question": "Was unterscheidet Identifikation, Authentisierung, Authentifizierung und Autorisierung?",
+   "Back": "[[svg:anmeldung]]Mehr: [[wiki:Authentifizierung]], [[wiki:Autorisierung]]"
+  },
+  {
+   "id": "v2-6-4-auth-zuordnen",
+   "nr": 703,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6",
+    "Zuordnung"
+   ],
+   "Question": "Authentifizierung oder Autorisierung?",
+   "Front": "1) Der Server prüft dein Passwort.<br>2) Du darfst den Ordner „Projekte“ öffnen, „Personal“ nicht.<br>3) Das Handy erkennt dein Gesicht.<br>4) Nur Admins dürfen Benutzer löschen.",
+   "Back": "<b>Authentifizierung</b> („Wer bist du?“): 1 und 3<br><b>Autorisierung</b> („Was darfst du?“): 2 und 4<br>Mehr: [[wiki:Authentifizierung]], [[wiki:Autorisierung]]"
+  },
+  {
+   "id": "v2-6-4-faktoren",
+   "nr": 704,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6"
+   ],
+   "Question": "Welche drei Arten von Faktoren gibt es, um sich auszuweisen?",
+   "Back": "[[svg:faktoren]]Merke: etwas, das ich <b>weiß</b>, <b>habe</b> oder <b>bin</b>. Mehr: [[wiki:Authentifizierung]], [[wiki:Biometrie]]"
+  },
+  {
+   "id": "v2-6-4-echte-2fa",
+   "nr": 705,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6",
+    "Prüfungsfalle"
+   ],
+   "Question": "Was davon ist eine echte Zwei-Faktor-Authentisierung?",
+   "Front": "1) Passwort + Sicherheitsfrage<br>2) Bankkarte + PIN<br>3) Passwort + Code aus der App<br>4) Fingerabdruck + Gesicht",
+   "Back": "✔ 2) <b>Besitz + Wissen</b><br>✔ 3) <b>Wissen + Besitz</b> (Smartphone)<br>✘ 1) zweimal <b>Wissen</b><br>✘ 4) zweimal <b>Biometrie</b><br>Die Faktoren müssen aus <b>verschiedenen</b> Kategorien kommen. Mehr: [[wiki:Zwei-Faktor-Authentisierung]]"
+  },
+  {
+   "id": "v2-6-4-2fa-verfahren",
+   "nr": 706,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6"
+   ],
+   "Question": "Ordne SMS-Code, Authenticator-App und Hardware-Token (FIDO2) nach Sicherheit.",
+   "Back": "<ol><li><b>Hardware-Token:</b> privater Schlüssel verlässt das Gerät nie, schützt auch vor Phishing</li><li><b>Authenticator-App:</b> ständig neuer Einmalcode (TOTP)</li><li><b>SMS:</b> kann abgefangen werden, aber besser als <b>kein</b> zweiter Faktor</li></ol>Mehr: [[wiki:FIDO2]], [[wiki:Time-based One-time Password Algorithmus|TOTP]]"
+  },
+  {
+   "id": "v2-6-4-passkey",
+   "nr": 707,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6"
+   ],
+   "Question": "Was ist ein Passkey, und warum ist er sicherer als ein Passwort?",
+   "Back": "Ein <b>Schlüsselpaar</b> ersetzt das Passwort:[[svg:passkey]]Es gibt <b>nichts abzufischen</b> und nichts zu vergessen. Mehr: [[wiki:FIDO2|Passkey]]"
+  },
+  {
+   "id": "v2-6-4-sso",
+   "nr": 708,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6"
+   ],
+   "Question": "Was ist Single Sign-on? Nenne zwei Vorteile und einen Nachteil.",
+   "Back": "[[svg:sso]]✔ nur <b>ein</b> starkes Passwort merken<br>✔ Konto an <b>einer</b> Stelle sperren<br>✘ Fällt der Identity Provider aus, geht <b>nichts</b> mehr<br>Mehr: [[wiki:Single Sign-on]]"
+  },
+  {
+   "id": "v2-6-4-passwort-bsi",
+   "nr": 709,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6"
+   ],
+   "Question": "Welche Passwortlängen empfiehlt das BSI?",
+   "Back": "<table><tr><th>Art</th><th>Länge</th><th>Zeichen&shy;arten</th></tr><tr><td>lang, einfach</td><td>20–25</td><td>2</td></tr><tr><td>kurz, komplex</td><td>8–12</td><td>4</td></tr><tr><td>mit MFA</td><td>8</td><td>3</td></tr><tr><td>WLAN</td><td>ab 20</td><td>–</td></tr></table>Faustregel: <b>Je länger, desto besser.</b> Mehr: [[link:https://www.bsi.bund.de/dok/6596574|BSI: sichere Passwörter]], [[wiki:Passwort]]"
+  },
+  {
+   "id": "v2-6-4-passwort-wechsel",
+   "nr": 710,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6",
+    "Prüfungsfalle"
+   ],
+   "Question": "Die Firma verlangt alle 90 Tage ein neues Passwort. Ist das noch sinnvoll?",
+   "Back": "<div class=\"result\">Nein, das gilt als überholt</div>Viele zählen dann nur hoch: <code>Sommer1</code>, <code>Sommer2</code>. Das BSI empfiehlt den Wechsel <b>bei einem Grund</b>, zum Beispiel nach einem <b>Datenleck</b>.<br>Besser: lange Passwörter und <b>MFA</b>. Mehr: [[wiki:Passwort]]"
+  },
+  {
+   "id": "v2-6-4-passwortrichtlinie",
+   "nr": 711,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6"
+   ],
+   "Question": "Du schreibst eine Passwortrichtlinie. Nenne fünf Regeln für Benutzer.",
+   "Back": "<ul><li>für jeden Dienst ein <b>eigenes</b> Passwort</li><li>keine Namen, Geburtsdaten, Tastaturmuster</li><li><b>nicht weitergeben</b>, nicht auf Zettel oder per Mail</li><li><b>Passwort-Manager</b> nutzen</li><li>bei Verdacht <b>sofort ändern</b> und melden</li></ul>Mehr: [[wiki:Kennwortverwaltung|Passwortverwaltung]]"
+  },
+  {
+   "id": "v2-6-4-login-entwickeln",
+   "nr": 712,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6"
+   ],
+   "Question": "Du programmierst eine Anmeldung. Was muss die Anwendung für die Sicherheit tun?",
+   "Back": "<ul><li>Übertragung nur mit <b>TLS</b>, Passwort <b>gehasht</b> mit Salt speichern</li><li>Meldung <b>neutral:</b> „Benutzername oder Passwort falsch“</li><li>nach Fehlversuchen <b>verzögern</b> oder <b>sperren</b></li><li>bekannte schwache Passwörter <b>ablehnen</b></li></ul>Mehr: [[wiki:Brute-Force-Methode]], [[wiki:OWASP]]"
+  },
+  {
+   "id": "v2-6-4-passwort-kombinationen",
+   "nr": 713,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.6",
+    "Rechnen"
+   ],
+   "Question": "Wie viele verschiedene PINs mit 4 Ziffern gibt es?",
+   "Note": "ohne Tausenderpunkt",
+   "Answer": "10000",
+   "Example": "Zeichenvorrat hoch Länge<br>10⁴ = <b>10.000</b>",
+   "Back": "Jede weitere Stelle <b>verzehnfacht</b> die Möglichkeiten. Deshalb bringt <b>Länge</b> so viel. Mehr: [[wiki:Brute-Force-Methode]]",
+   "Tipp": "Kombinationen = Zeichenvorrat hoch Länge"
+  },
+  {
+   "id": "v2-6-4-sicherungsarten",
+   "nr": 714,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7"
+   ],
+   "Question": "Was unterscheidet inkrementelle und differenzielle Sicherung?",
+   "Back": "[[svg:sicherungsarten]]Mehr: [[wiki:Datensicherung]], [[wiki:Datensicherung|Inkrementelles Backup]]"
+  },
+  {
+   "id": "v2-6-4-sicherungsarten-vergleich",
+   "nr": 715,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7"
+   ],
+   "Question": "Welche Sicherungsart braucht am wenigsten Platz, welche ist am einfachsten zurückzuspielen?",
+   "Back": "<table><tr><th></th><th>Voll</th><th>Inkre&shy;mentell</th><th>Differen&shy;ziell</th></tr><tr><td>Platz</td><td>viel</td><td>wenig</td><td>mittel</td></tr><tr><td>Sichern</td><td>langsam</td><td>schnell</td><td>mittel</td></tr><tr><td>Restore</td><td>einfach</td><td>auf&shy;wendig</td><td>mittel</td></tr></table>Mehr: [[wiki:Datensicherung]]"
+  },
+  {
+   "id": "v2-6-4-restore-kette",
+   "nr": 716,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7"
+   ],
+   "Question": "Voll am Freitag, dann täglich abends. Am Donnerstagmittag fällt der Server aus. Was spielst du zurück?",
+   "Back": "[[svg:restore-kette]]Die Änderungen von <b>Donnerstag</b> sind in beiden Fällen verloren. Mehr: [[wiki:Datensicherung]]"
+  },
+  {
+   "id": "v2-6-4-inkrementell-gb",
+   "nr": 717,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.7",
+    "Rechnen"
+   ],
+   "Question": "Freitag Vollsicherung 500 GB, Montag bis Donnerstag je 20 GB Änderungen, inkrementell. Wie viel GB sind es pro Woche?",
+   "Answer": "580",
+   "Example": "500 + 4 · 20 = <b>580 GB</b>",
+   "Back": "Jeden Tag kommen nur die <b>neuen</b> 20 GB dazu. Mehr: [[wiki:Datensicherung]]",
+   "Tipp": "Inkrementell: Jede Sicherung enthält nur die Änderungen seit der <b>letzten</b> Sicherung."
+  },
+  {
+   "id": "v2-6-4-differenziell-gb",
+   "nr": 718,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.7",
+    "Rechnen"
+   ],
+   "Question": "Freitag Vollsicherung 500 GB, Montag bis Donnerstag je 20 GB Änderungen, differenziell. Wie viel GB sind es pro Woche?",
+   "Answer": "700",
+   "Example": "20 + 40 + 60 + 80 = 200<br>500 + 200 = <b>700 GB</b>",
+   "Back": "Jede Sicherung enthält <b>alles seit Freitag</b> und wächst täglich. Mehr: [[wiki:Datensicherung]]",
+   "Tipp": "Differenziell: Jede Sicherung enthält alles seit der <b>Vollsicherung</b> und wird täglich größer."
+  },
+  {
+   "id": "v2-6-4-archivbit",
+   "nr": 719,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7"
+   ],
+   "Question": "Was ist das Archivbit, und welche Sicherungen setzen es zurück?",
+   "Back": "Windows setzt es, sobald sich eine Datei <b>ändert</b>: „muss noch gesichert werden“.<ul><li><b>Voll</b> und <b>inkrementell:</b> setzen es <b>zurück</b></li><li><b>Differenziell:</b> lässt es <b>stehen</b>, deshalb kommt die Datei morgen wieder mit</li></ul>Mehr: [[wiki:Archivbit]]"
+  },
+  {
+   "id": "v2-6-4-regel-321",
+   "nr": 720,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7"
+   ],
+   "Question": "Was besagt die 3-2-1-Regel?",
+   "Back": "[[svg:regel-321]]Erweiterung <b>3-2-1-1-0:</b> eine Kopie <b>offline</b> oder unveränderbar, <b>0 Fehler</b> beim Test. Mehr: [[wiki:Datensicherung]]"
+  },
+  {
+   "id": "v2-6-4-backup-bewerten",
+   "nr": 721,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7",
+    "FehlerFinden"
+   ],
+   "Question": "Eine Firma sichert jede Nacht auf eine USB-Platte, die dauerhaft am Server steckt. Was ist falsch?",
+   "Back": "<ul><li><b>Ransomware</b> verschlüsselt die Platte mit</li><li><b>Brand</b> oder Diebstahl trifft Original und Kopie</li><li>nur <b>ein</b> Medium, kein zweiter Standort</li></ul>Besser nach <b>3-2-1:</b> Platten wechseln und trennen, eine Kopie außer Haus, <b>verschlüsselt</b>. Mehr: [[wiki:Datensicherung]]"
+  },
+  {
+   "id": "v2-6-4-generationen",
+   "nr": 722,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7"
+   ],
+   "Question": "Wie funktioniert das Generationenprinzip (Großvater-Vater-Sohn)?",
+   "Back": "[[svg:generationen]]20 Medien reichen, um bis zu <b>ein Jahr</b> zurückzugehen. Mehr: [[wiki:Generationenprinzip]]"
+  },
+  {
+   "id": "v2-6-4-datensicherungsplan",
+   "nr": 723,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7"
+   ],
+   "Question": "Welche Fragen beantwortet ein Datensicherungsplan?",
+   "Back": "[[svg:datensicherungsplan]]Mehr: [[wiki:Datensicherung]], [[link:https://www.bsi.bund.de/grundschutz|BSI CON.3]]"
+  },
+  {
+   "id": "v2-6-4-hot-cold",
+   "nr": 724,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7"
+   ],
+   "Question": "Was unterscheidet Cold Backup und Hot Backup bei einer Datenbank?",
+   "Back": "<ul><li><b>Cold:</b> Datenbank ist <b>aus</b>. Daten sind sicher konsistent, aber der Dienst steht still.</li><li><b>Hot:</b> Sicherung im <b>laufenden Betrieb</b>. Keine Pause, aber die Datenbank muss das unterstützen.</li></ul>Online-Shop rund um die Uhr → <b>Hot Backup</b>. Mehr: [[wiki:Datensicherung]]"
+  },
+  {
+   "id": "v2-6-4-backup-archiv",
+   "nr": 725,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7",
+    "Prüfungsfalle"
+   ],
+   "Question": "Was unterscheidet Backup und Archivierung?",
+   "Back": "<ul><li><b>Backup:</b> <b>Kopie</b>, um Daten nach einem Verlust wiederherzustellen. Wird regelmäßig überschrieben.</li><li><b>Archiv:</b> <b>langfristige</b>, unveränderbare Aufbewahrung, oft wegen <b>gesetzlicher Fristen</b></li></ul>Mehr: [[wiki:Datensicherung]], [[wiki:Elektronische Archivierung]]"
+  },
+  {
+   "id": "v2-6-4-aufbewahrungsfristen",
+   "nr": 726,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.7"
+   ],
+   "Question": "Wie lange müssen Jahresabschlüsse, Buchungsbelege und Handelsbriefe aufbewahrt werden?",
+   "Back": "<table><tr><th>Unterlage</th><th>Jahre</th></tr><tr><td>Jahresabschluss, Handelsbücher</td><td><b>10</b></td></tr><tr><td>Buchungsbelege (Rechnungen)</td><td><b>8</b></td></tr><tr><td>Handelsbriefe</td><td><b>6</b></td></tr></table>Die Frist beginnt am <b>Ende des Kalenderjahres</b>. Mehr: [[link:https://www.gesetze-im-internet.de/hgb/__257.html|§ 257 HGB]]"
+  },
+  {
+   "id": "v2-6-4-aufbewahrung-ende",
+   "nr": 727,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.7",
+    "Rechnen"
+   ],
+   "Question": "Eine Rechnung ist vom 12.03.2026. Bis zum Ende welches Jahres musst du sie aufbewahren?",
+   "Answer": "2034",
+   "Example": "Beginn: 31.12.2026<br>Buchungsbeleg: 8 Jahre<br>2026 + 8 = <b>2034</b>",
+   "Back": "Ab dem 1. Januar 2035 darf sie weg. Mehr: [[link:https://www.gesetze-im-internet.de/hgb/__257.html|§ 257 HGB]]",
+   "Tipp": "Die Frist beginnt am <b>Ende des Kalenderjahres</b>. Für Buchungsbelege gelten 8 Jahre."
+  },
+  {
+   "id": "v2-6-4-dedup",
+   "nr": 728,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.7",
+    "Rechnen"
+   ],
+   "Question": "20 Personen speichern dieselbe Präsentation mit 50 MB. Wie viel MB spart Deduplizierung?",
+   "Answer": "950",
+   "Example": "ohne: 20 · 50 = 1.000 MB<br>mit: 1 · 50 = 50 MB<br>1.000 − 50 = <b>950 MB</b> (95 %)",
+   "Back": "Gleiche Blöcke werden <b>einmal</b> gespeichert, sonst steht dort nur ein <b>Verweis</b>. Mehr: [[wiki:Deduplikation]]",
+   "Tipp": "Ohne Deduplizierung: Anzahl × Größe. Mit Deduplizierung liegt die Datei nur einmal da."
+  },
+  {
+   "id": "v2-6-4-rpo-rto",
+   "nr": 729,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8"
+   ],
+   "Question": "Was unterscheidet RPO und RTO?",
+   "Back": "[[svg:rpo-rto]]<ul><li><b>RPO:</b> Wie viel <b>Datenverlust</b> ist erlaubt? → wie oft sichern</li><li><b>RTO:</b> Wie lange darf es <b>dauern</b>? → wie schnell zurückspielen</li></ul>Mehr: [[wiki:Disaster Recovery]]"
+  },
+  {
+   "id": "v2-6-4-rpo-anwenden",
+   "nr": 730,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8",
+    "Rechnen"
+   ],
+   "Question": "Für einen Online-Shop gilt RPO = 1 Stunde und RTO = 4 Stunden. Gesichert wird jede Nacht. Reicht das?",
+   "Back": "<div class=\"result\">Nein</div>Bei einer Nachtsicherung gehen bis zu <b>24 Stunden</b> Daten verloren. Es muss mindestens <b>stündlich</b> gesichert werden.<br>Außerdem muss das System samt Daten in <b>4 Stunden</b> wieder laufen. Das musst du <b>testen</b>. Mehr: [[wiki:Disaster Recovery]]",
+   "Tipp": "Wie viel Zeit liegt höchstens zwischen zwei Sicherungen? Vergleiche das mit dem <b>RPO</b>."
+  },
+  {
+   "id": "v2-6-4-restore-arten",
+   "nr": 731,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8",
+    "Zuordnung"
+   ],
+   "Question": "Datei-Restore, Image zurückspielen oder Datenrettung?",
+   "Front": "1) Jemand hat eine Excel-Datei gelöscht.<br>2) Die Systemplatte ist defekt, der PC soll laufen wie vorher.<br>3) Die Platte ist kaputt, es gibt kein Backup.",
+   "Back": "1) <b>Datei-Restore:</b> nur diese Datei<br>2) <b>Image:</b> Betriebssystem, Programme und Einstellungen auf einmal<br>3) <b>Datenrettung:</b> Spezialfirma, teuer und <b>ohne Garantie</b><br>Mehr: [[wiki:Datenwiederherstellung]]"
+  },
+  {
+   "id": "v2-6-4-restore-test",
+   "nr": 732,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8"
+   ],
+   "Question": "Das Backup läuft seit zwei Jahren ohne Fehlermeldung. Warum musst du es trotzdem testen?",
+   "Back": "Nur ein <b>Wiederherstellungstest</b> beweist, dass es funktioniert. Prüfe:<ul><li>Sind die Daten <b>vollständig</b> und lesbar?</li><li>Reicht die <b>Zeit</b> (RTO)?</li><li>Ist der <b>Schlüssel</b> da?</li><li>Stimmt die <b>Anleitung</b>?</li></ul>Mehr: [[wiki:Datensicherung]]"
+  },
+  {
+   "id": "v2-6-4-raid-backup",
+   "nr": 733,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8",
+    "Zuordnung"
+   ],
+   "Question": "Wovor schützen Backup, RAID, Snapshot und USV? Wovor nicht?",
+   "Back": "[[svg:schutz-wovor]]Mehr: [[wiki:RAID]], [[wiki:Datensicherung]], [[wiki:Unterbrechungsfreie Stromversorgung|USV]]"
+  },
+  {
+   "id": "v2-6-4-raid10",
+   "nr": 734,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::6.4.8",
+    "Rechnen"
+   ],
+   "Question": "RAID 10 aus vier Platten mit je 1 TB. Wie viele TB sind nutzbar?",
+   "Answer": "2",
+   "Example": "4 · 1 TB = 4 TB<br>Hälfte wegen Spiegelung: <b>2 TB</b>",
+   "Back": "RAID 10 = <b>Spiegelung</b> (1) und <b>Striping</b> (0). Mehr: [[wiki:RAID]]",
+   "Tipp": "Die Daten werden gespiegelt. Wie viel bleibt dann von der Gesamtkapazität?"
+  },
+  {
+   "id": "v2-6-4-hardware-raid",
+   "nr": 735,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8"
+   ],
+   "Question": "Was unterscheidet Hardware-RAID und Software-RAID? Was ist JBOD?",
+   "Back": "<ul><li><b>Hardware-RAID:</b> eigener <b>Controller</b>, entlastet die CPU, teurer. Bei Defekt braucht man oft den gleichen Controller.</li><li><b>Software-RAID:</b> macht das <b>Betriebssystem</b>, günstig</li><li><b>JBOD:</b> mehrere Platten <b>ohne</b> RAID, <b>keine</b> Ausfallsicherheit</li></ul>Mehr: [[wiki:RAID]]"
+  },
+  {
+   "id": "v2-6-4-usv",
+   "nr": 736,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8"
+   ],
+   "Question": "Wozu dient eine USV, und was passiert, wenn der Strom lange ausfällt?",
+   "Back": "Sie überbrückt Stromausfälle mit einem <b>Akku</b> und gleicht Spannungsschwankungen aus.<br>Vor dem Ende des Akkus werden die Server <b>kontrolliert heruntergefahren</b>. Große Rechenzentren starten bis dahin ein <b>Notstromaggregat</b>.<br>Mehr: [[wiki:Unterbrechungsfreie Stromversorgung|USV]]"
+  },
+  {
+   "id": "v2-6-4-usv-klassen",
+   "nr": 737,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8"
+   ],
+   "Question": "Welche drei Bauarten von USV gibt es? Welche passt für ein Rechenzentrum?",
+   "Back": "[[svg:usv-klassen]]Rechenzentrum → <b>Online-USV</b>. Mehr: [[wiki:Unterbrechungsfreie Stromversorgung|USV]]"
+  },
+  {
+   "id": "v2-6-4-notfallhandbuch",
+   "nr": 738,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8"
+   ],
+   "Question": "Was gehört in ein Notfallhandbuch? Wo muss es liegen?",
+   "Back": "<ul><li><b>Rollen</b>, Zuständigkeiten, Telefonnummern</li><li><b>Sofortmaßnahmen</b></li><li><b>Alarmierung</b> und Eskalation</li><li><b>Wiederanlaufpläne</b> mit Reihenfolge</li></ul>Auch <b>auf Papier</b> oder offline: Wenn die Server ausfallen, nützt eine Datei auf dem Server nichts. Mehr: [[wiki:Betriebliches Kontinuitätsmanagement|BCM]]"
+  },
+  {
+   "id": "v2-6-4-bcm-dr",
+   "nr": 739,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8"
+   ],
+   "Question": "Was unterscheidet Business Continuity und Disaster Recovery?",
+   "Back": "<ul><li><b>Business Continuity:</b> Der <b>Geschäftsbetrieb</b> läuft weiter, notfalls mit Papierformularen.</li><li><b>Disaster Recovery:</b> Die <b>IT</b> wird nach dem Ausfall wiederhergestellt.</li></ul>Disaster Recovery ist ein <b>Teil</b> davon. Mehr: [[wiki:Betriebliches Kontinuitätsmanagement|BCM]], [[wiki:Disaster Recovery]]"
+  },
+  {
+   "id": "v2-6-4-haertung",
+   "nr": 740,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.9"
+   ],
+   "Question": "Was bedeutet Härten (Hardening) eines Systems?",
+   "Back": "Alles <b>entfernen oder abschalten</b>, was nicht gebraucht wird. So wird die <b>Angriffsfläche</b> kleiner.<br>Merke: Was nicht läuft, kann <b>nicht angegriffen</b> werden.<br>Mehr: [[wiki:Härten (Computer)|Härten]]"
+  },
+  {
+   "id": "v2-6-4-haertung-massnahmen",
+   "nr": 741,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.9"
+   ],
+   "Question": "Nenne sechs Maßnahmen, um einen Windows-PC zu härten.",
+   "Back": "<ul><li><b>unnötige Software</b> und Dienste entfernen</li><li><b>Ports</b> schließen</li><li><b>Standardkonto</b> statt Administrator</li><li><b>Gast- und Altkonten</b> löschen, Standardpasswörter ändern</li><li>Festplatte <b>verschlüsseln</b> (BitLocker)</li><li><b>USB-Speicher</b> und Autostart sperren</li></ul>Mehr: [[wiki:Härten (Computer)|Härten]], [[wiki:BitLocker]]"
+  },
+  {
+   "id": "v2-6-4-haertung-ablauf",
+   "nr": 742,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.9"
+   ],
+   "Question": "In welcher Reihenfolge härtest du einen Arbeitsplatz?",
+   "Back": "[[svg:haertung]]Mehr: [[wiki:Härten (Computer)|Härten]]"
+  },
+  {
+   "id": "v2-6-4-empfangs-pc",
+   "nr": 743,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.9"
+   ],
+   "Question": "Der PC am Empfang steht in Reichweite von Besuchern. Nenne vier Maßnahmen mit Begründung.",
+   "Back": "<ul><li><b>USB-Ports sperren:</b> Niemand steckt heimlich einen Stick ein.</li><li><b>Bildschirmsperre</b> nach 2 Minuten: Der Platz ist oft kurz leer.</li><li><b>Standardkonto:</b> Schadsoftware bekommt keine Adminrechte.</li><li><b>Unnötige Programme entfernen:</b> kleinere Angriffsfläche</li></ul>Mehr: [[wiki:Härten (Computer)|Härten]]"
+  },
+  {
+   "id": "v2-6-4-haertung-befehle",
+   "nr": 744,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.9"
+   ],
+   "Question": "Mit welchen Befehlen siehst du offene Ports und laufende Dienste unter Windows und Linux?",
+   "Back": "<table><tr><th></th><th>Windows</th><th>Linux</th></tr><tr><td>Ports</td><td><code>netstat -ano</code></td><td><code>ss -tuln</code></td></tr><tr><td>Dienste</td><td><code>Get-Service</code></td><td><code>systemctl</code></td></tr></table>Mehr: [[wiki:netstat]], [[wiki:systemd]]"
+  },
+  {
+   "id": "v2-6-4-firewall-luecke",
+   "nr": 886,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.1",
+    "Lückenbild"
+   ],
+   "Question": "Welche Firewall-Technik gehört in welche Zeile?",
+   "Front": "[[svg:firewall-techniken?Paketfilter;Stateful Inspection;Application-Level-Gateway]]",
+   "Back": "Je mehr geprüft wird, desto genauer und langsamer ist die Firewall.<br>Mehr: [[wiki:Firewall]], [[wiki:Stateful Packet Inspection]]"
+  },
+  {
+   "id": "v2-6-4-ransomware-luecke",
+   "nr": 887,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2",
+    "Lückenbild"
+   ],
+   "Question": "Ablauf eines Ransomware-Angriffs: Welche zwei Schritte fehlen?",
+   "Front": "[[svg:ransomware?Daten kopieren;Daten verschlüsseln]]",
+   "Back": "Kopieren <b>und</b> verschlüsseln nennt man Double Extortion.<br>Mehr: [[wiki:Ransomware]]"
+  },
+  {
+   "id": "v2-6-4-virenscan-luecke",
+   "nr": 888,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.2",
+    "Lückenbild"
+   ],
+   "Question": "Wie heißen die drei fehlenden Erkennungsverfahren?",
+   "Front": "[[svg:virenscan?Signatur;Heuristik;Sandbox]]",
+   "Back": "Nur die <b>Signatur</b> braucht ein bereits bekanntes Muster.<br>Mehr: [[wiki:Antivirenprogramm]]"
+  },
+  {
+   "id": "v2-6-4-hybrid-luecke",
+   "nr": 889,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.3",
+    "Lückenbild"
+   ],
+   "Question": "Hybride Verschlüsselung: Womit wird in Schritt 2 und 3 verschlüsselt?",
+   "Front": "[[svg:hybrid?mit dem Sitzungsschlüssel (schnell);mit dem öffentlichen Schlüssel des Empfängers]]",
+   "Back": "Symmetrisch für die <b>Daten</b>, asymmetrisch für den <b>Schlüssel</b>.<br>Mehr: [[wiki:Hybride Verschlüsselung]]"
+  },
+  {
+   "id": "v2-6-4-signieren-luecke",
+   "nr": 890,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5",
+    "Lückenbild"
+   ],
+   "Question": "Welchen Schlüssel nutzt der Absender zum Verschlüsseln, welchen zum Signieren?",
+   "Front": "[[svg:signieren-verschluesseln?öffentlicher Schlüssel|des Empfängers;privater Schlüssel|des Absenders]]",
+   "Back": "Eselsbrücke: <b>Geheim</b> für den Empfänger → <b>sein</b> Schlüssel. <b>Unterschrift</b> → <b>mein</b> Schlüssel.<br>Mehr: [[wiki:Asymmetrisches Kryptosystem]]"
+  },
+  {
+   "id": "v2-6-4-pki-luecke",
+   "nr": 891,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.5",
+    "Lückenbild"
+   ],
+   "Question": "Welche zwei Stellen fehlen auf dem Weg zum Zertifikat?",
+   "Front": "[[svg:pki?Registrierungsstelle (RA);Zertifizierungsstelle (CA)]]",
+   "Back": "Eine Stelle <b>prüft</b>, die andere <b>signiert</b>.<br>Mehr: [[wiki:Public-Key-Infrastruktur]], [[wiki:Zertifizierungsstelle (Digitale Zertifikate)|Zertifizierungsstelle]]"
+  },
+  {
+   "id": "v2-6-4-anmeldung-luecke",
+   "nr": 892,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.6",
+    "Lückenbild"
+   ],
+   "Question": "Anmeldung am System: Wie heißen die Schritte 2, 3 und 4?",
+   "Front": "[[svg:anmeldung?Authentisierung;Authentifizierung;Autorisierung]]",
+   "Back": "Anna <b>weist nach</b>, das System <b>prüft</b>, dann gibt es <b>Rechte</b>.<br>Mehr: [[wiki:Authentifizierung]], [[wiki:Autorisierung]]"
+  },
+  {
+   "id": "v2-6-4-schutz-luecke",
+   "nr": 893,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8",
+    "Lückenbild"
+   ],
+   "Question": "Welche zwei Schutzmaßnahmen fehlen in der Tabelle?",
+   "Front": "[[svg:schutz-wovor?RAID;Snapshot]]",
+   "Back": "Beide ersetzen <b>kein Backup</b>.<br>Mehr: [[wiki:RAID]], [[wiki:Datensicherung]], [[wiki:Unterbrechungsfreie Stromversorgung|USV]]"
+  },
+  {
+   "id": "v2-6-4-usv-luecke",
+   "nr": 894,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.4.8",
+    "Lückenbild"
+   ],
+   "Question": "Welche USV-Bauart gehört in welche Zeile?",
+   "Front": "[[svg:usv-klassen?Offline (VFD);Line-Interactive (VI);Online (VFI)]]",
+   "Back": "Je kürzer die Umschaltzeit, desto besser der Schutz.<br>Mehr: [[wiki:Unterbrechungsfreie Stromversorgung|USV]]"
+  }
+ ]
+}

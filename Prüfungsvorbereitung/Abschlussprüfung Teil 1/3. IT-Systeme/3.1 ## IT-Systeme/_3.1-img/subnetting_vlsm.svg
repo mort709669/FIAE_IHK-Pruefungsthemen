@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="185" viewBox="0 0 808 185" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>VLSM: 192.168.20.0/24 in /25, /26, /27 und /30 geteilt, der Rest bleibt frei</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<text x="20" y="26" font-size="14" fill="#9370db" font-weight="bold" text-anchor="start">192.168.20.0/24 → verschieden große Netze, größtes zuerst</text>
+<rect x="20" y="44" width="384" height="58" rx="3" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="212" y="69" font-size="14" fill="#333333" font-weight="bold">/25</text>
+<text x="212" y="89" font-size="12" fill="#333333">100 Hosts: .0 bis .127</text>
+<rect x="404" y="44" width="192" height="58" rx="3" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="500" y="69" font-size="14" fill="#333333" font-weight="bold">/26</text>
+<text x="500" y="89" font-size="12" fill="#333333">50 Hosts: .128 bis .191</text>
+<rect x="596" y="44" width="96" height="58" rx="3" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="644" y="69" font-size="14" fill="#333333" font-weight="bold">/27</text>
+<text x="644" y="89" font-size="12" fill="#333333">20: .192–.223</text>
+<rect x="692" y="44" width="12" height="58" rx="3" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<rect x="704" y="44" width="84" height="58" rx="3" fill="#ececff" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="746" y="69" font-size="14" fill="#333333" font-weight="bold">frei</text>
+<text x="746" y="89" font-size="12" fill="#333333">.228–.255</text>
+<path d="M20 108v8" fill="none" stroke="#9e9e9e" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="20" y="132" font-size="12" fill="#9370db">.0</text>
+<path d="M404 108v8" fill="none" stroke="#9e9e9e" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="404" y="132" font-size="12" fill="#9370db">.128</text>
+<path d="M596 108v8" fill="none" stroke="#9e9e9e" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="596" y="132" font-size="12" fill="#9370db">.192</text>
+<path d="M788 108v8" fill="none" stroke="#9e9e9e" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="788" y="132" font-size="12" fill="#9370db">.255</text>
+<path d="M698 145V106" fill="none" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<text x="698" y="162" font-size="13" fill="#9370db" text-anchor="end">/30: 2 Hosts, .224 bis .227</text>
+</svg>

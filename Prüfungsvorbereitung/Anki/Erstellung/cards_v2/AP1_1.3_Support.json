@@ -1,0 +1,164 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::1 Planung::1.3 Support und KI",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Support"
+ ],
+ "cards": [
+  {
+   "id": "v2-1-3-incident-problem",
+   "nr": 61,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.1"
+   ],
+   "Question": "Was ist der Unterschied zwischen einem Incident und einem Problem nach ITIL?",
+   "Back": "[[svg:incident-problem]]<b>Incident</b> = Störung (Symptom), Ziel: Service schnell wiederherstellen.<br><b>Problem</b> = Ursache dahinter, Ziel: dauerhaft beheben.<br>Mehr: [[wiki:IT Infrastructure Library|ITIL]]"
+  },
+  {
+   "id": "v2-1-3-incident-problem-fall",
+   "nr": 62,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.1",
+    "Zuordnung"
+   ],
+   "Question": "Incident Management oder Problem Management?",
+   "Front": "1) Druckaufträge auf einen anderen Drucker umleiten<br>2) untersuchen, warum der Server jeden Montag ausfällt<br>3) Nutzerin kann sich nicht anmelden, Passwort zurücksetzen<br>4) Treiber-Update als Ursache nachweisen",
+   "Back": "<b>Incident Management:</b> 1 und 3<br><b>Problem Management:</b> 2 und 4<br>Mehr: [[wiki:Incident Management]], [[wiki:Problem Management]]"
+  },
+  {
+   "id": "v2-1-3-workaround",
+   "nr": 63,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.1"
+   ],
+   "Question": "Was ist ein Workaround, was ein Known Error?",
+   "Back": "<ul><li><b>Workaround:</b> Umgehungslösung. Der Betrieb läuft wieder, die Ursache bleibt.</li><li><b>Known Error:</b> Die Ursache ist <b>bekannt</b>, aber noch nicht behoben.</li></ul>Mehr: [[wiki:Workaround]]"
+  },
+  {
+   "id": "v2-1-3-support-level",
+   "nr": 64,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.2"
+   ],
+   "Question": "Welche Aufgaben haben 1st, 2nd und 3rd Level im Support?",
+   "Back": "[[svg:support-level]]<ul><li><b>1st:</b> Anfrage erfassen, Einfaches sofort lösen</li><li><b>2nd:</b> komplexere Fälle, pflegt die Wissensdatenbank</li><li><b>3rd:</b> Spezialisten oder Hersteller</li></ul>Mehr: [[wiki:Helpdesk|Help Desk]]"
+  },
+  {
+   "id": "v2-1-3-eskalation",
+   "nr": 65,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.2"
+   ],
+   "Question": "Was ist der Unterschied zwischen funktionaler und hierarchischer Eskalation?",
+   "Back": "<ul><li><b>funktional:</b> an ein höheres Supportlevel, weil mehr <b>Fachwissen</b> nötig ist</li><li><b>hierarchisch:</b> an Vorgesetzte, weil mehr <b>Entscheidungsbefugnis</b> nötig ist, zum Beispiel bei drohendem SLA-Bruch</li></ul>Mehr: [[wiki:IT Infrastructure Library|ITIL]]"
+  },
+  {
+   "id": "v2-1-3-ticket-nutzen",
+   "nr": 66,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.2"
+   ],
+   "Question": "Nenne vier Vorteile eines Ticketsystems.",
+   "Back": "<ul><li><b>keine Anfrage</b> geht verloren</li><li><b>Überblick</b> über Status und Bearbeiter</li><li><b>SLA-Fristen</b> werden überwacht</li><li><b>Statistik</b> und Wissensdatenbank für wiederkehrende Fälle</li></ul>Mehr: [[wiki:Issue-Tracking-System]]"
+  },
+  {
+   "id": "v2-1-3-ticket-felder",
+   "nr": 67,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.2"
+   ],
+   "Question": "Ein Kunde meldet: „Drucker geht nicht.“ Welche Angaben gehören ins Ticket?",
+   "Back": "<ul><li>Ticketnummer, Zeitpunkt, <b>Melder</b> mit Kontakt</li><li><b>Kategorie</b> und <b>Priorität</b></li><li>betroffenes <b>Gerät</b> und Standort</li><li>genaue <b>Fehlerbeschreibung</b> (Meldung, seit wann, was wurde geändert)</li><li>Status, Bearbeiter, später die <b>Lösung</b></li></ul>Mehr: [[wiki:Issue-Tracking-System]]"
+  },
+  {
+   "id": "v2-1-3-ticket-status",
+   "nr": 68,
+   "type": "cloze",
+   "tags": [
+    "Quelle::1.3.2"
+   ],
+   "Question": "Welche Status durchläuft ein Ticket?",
+   "Text": "offen → {{c1::zugewiesen}} → {{c1::in Arbeit}} (bei Bedarf {{c1::Wiedervorlage}}) → {{c1::gelöst}}",
+   "Back Extra": "[[svg:ticket-status]]Mehr: [[wiki:Issue-Tracking-System]]"
+  },
+  {
+   "id": "v2-1-3-prioritaet",
+   "nr": 69,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.2"
+   ],
+   "Question": "Woraus ergibt sich die Priorität eines Tickets? Was bearbeitest du zuerst: ein Ausfall für 30 Personen oder eine defekte Maus?",
+   "Back": "Priorität = <b>Auswirkung</b> (wie viele, wie schwer?) und <b>Dringlichkeit</b> (wie schnell nötig?).<br>Zuerst der <b>Ausfall für 30 Personen</b>: Viele können nicht arbeiten.<br>Mehr: [[wiki:Service-Level-Agreement]]"
+  },
+  {
+   "id": "v2-1-3-ki-halluzination",
+   "nr": 70,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.3"
+   ],
+   "Question": "Was ist eine Halluzination bei KI, und wie gehst du damit um?",
+   "Back": "Ein <b>überzeugend formuliertes, aber falsches</b> Ergebnis, zum Beispiel eine erfundene Quelle oder ein erfundener Befehl.<br><b>Umgang:</b> Ergebnisse immer prüfen, Quellen nachschlagen, Code testen.<br>Mehr: [[wiki:Halluzination (Künstliche Intelligenz)|Halluzination]]"
+  },
+  {
+   "id": "v2-1-3-ki-risiken",
+   "nr": 71,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.3"
+   ],
+   "Question": "Nenne vier Risiken beim Einsatz von KI im Betrieb und je eine Gegenmaßnahme.",
+   "Back": "<table><tr><th>Risiko</th><th>Maßnahme</th></tr><tr><td>Datenschutz</td><td>nur freigegebene Tools, anonymisieren</td></tr><tr><td>Geschäfts&shy;geheimnisse</td><td>Richtlinie zur KI-Nutzung</td></tr><tr><td>fehlerhafter Code</td><td>Code-Review, Tests</td></tr><tr><td>Urheberrecht</td><td>Ergebnis und Lizenz prüfen</td></tr></table>Mehr: [[wiki:Generative künstliche Intelligenz|Generative KI]]"
+  },
+  {
+   "id": "v2-1-3-ki-verordnung",
+   "nr": 72,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.3"
+   ],
+   "Question": "Welche vier Risikoklassen kennt die EU-KI-Verordnung? Nenne je ein Beispiel.",
+   "Back": "[[svg:ki-risiko]]<ul><li><b>verboten:</b> Social Scoring</li><li><b>hoch:</b> Bewerberauswahl (strenge Anforderungen)</li><li><b>begrenzt:</b> Chatbot (Nutzer informieren)</li><li><b>kein oder geringes Risiko:</b> frei nutzbar</li></ul>Mehr: [[wiki:Verordnung über künstliche Intelligenz|KI-Verordnung]]"
+  },
+  {
+   "id": "v2-1-3-prompt-bausteine",
+   "nr": 73,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.3"
+   ],
+   "Question": "Aus welchen fünf Bausteinen besteht ein guter Prompt?",
+   "Back": "<ul><li><b>Rolle:</b> „Du bist im IT-Support.“</li><li><b>Aufgabe:</b> „Schreibe eine VPN-Anleitung.“</li><li><b>Kontext:</b> „Leser ohne IT-Kenntnisse“</li><li><b>Format:</b> „höchstens 8 Schritte“</li><li><b>Grenzen:</b> „Frage nach, wenn etwas fehlt.“</li></ul>Mehr: [[wiki:Prompt Engineering]]"
+  },
+  {
+   "id": "v2-1-3-shot",
+   "nr": 74,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.3"
+   ],
+   "Question": "Was bedeuten Zero-Shot, Few-Shot und Chain-of-Thought?",
+   "Back": "<ul><li><b>Zero-Shot:</b> Aufgabe <b>ohne</b> Beispiel</li><li><b>Few-Shot:</b> <b>einige Beispiele</b> mitgeben, gut für ein festes Format</li><li><b>Chain-of-Thought:</b> <b>schrittweise</b> vorgehen, gut für Rechnen und Logik</li></ul>Mehr: [[wiki:Prompt Engineering]]"
+  },
+  {
+   "id": "v2-1-3-temperature",
+   "nr": 75,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.3.3",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „Mit Temperature 0 sind die Antworten einer KI immer richtig.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>[[svg:temperatur]]Eine niedrige <b>Temperature</b> macht Antworten nur <b>gleichmäßiger</b>: Das wahrscheinlichste Wort gewinnt fast immer (hier bei 0,5). Halluzinationen bleiben möglich.<br>Mehr: [[wiki:Large Language Model|Großes Sprachmodell]]"
+  }
+ ]
+}

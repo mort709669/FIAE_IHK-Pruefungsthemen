@@ -1,0 +1,136 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::4 IT-Lösungen::4.2 Hardware-Wahl ◆",
+ "tags": [
+  "AP1",
+  "Relevanz::1",
+  "Hardware auswählen"
+ ],
+ "cards": [
+  {
+   "id": "v2-4-2-auswahl-vorgehen",
+   "nr": 407,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.1"
+   ],
+   "Question": "Wie gehst du vor, um Hardware bedarfsgerecht auszuwählen?",
+   "Back": "[[svg:hardware-auswahl]]Bedarfsgerecht heißt: Anforderungen erfüllt, aber <b>nicht unnötig teuer</b>. Mehr: [[wiki:Ist-Analyse]], [[wiki:Nutzwertanalyse]]"
+  },
+  {
+   "id": "v2-4-2-arbeitsplatzprofile",
+   "nr": 408,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.1"
+   ],
+   "Question": "Welche Ausstattung passt zu Büro, Softwareentwicklung, CAD, Außendienst und Empfang (Richtwerte)?",
+   "Back": "[[svg:arbeitsplatzprofile]]Das sind <b>Richtwerte</b>. Entscheidend sind Aufgaben und Software. Mehr: [[wiki:Workstation]], [[wiki:Thin Client]]"
+  },
+  {
+   "id": "v2-4-2-geraeteklassen",
+   "nr": 409,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.1",
+    "Zuordnung"
+   ],
+   "Question": "Welches Gerät passt?",
+   "Front": "1) Empfang im Hotel: wenig Platz, schickes Aussehen<br>2) CAD-Konstruktion mit wechselnden Grafikkarten<br>3) Callcenter mit 80 zentral verwalteten Plätzen<br>4) Beraterin, die beim Kunden mit Stift zeichnet",
+   "Back": "1) <b>All-in-One-PC</b><br>2) <b>Workstation</b> im Desktop-Gehäuse<br>3) <b>Thin Client</b><br>4) <b>Convertible</b> (2-in-1)<br>Mehr: [[wiki:All-in-one-Computer|All-in-One-PC]], [[wiki:Convertible (Computer)|Convertible]]"
+  },
+  {
+   "id": "v2-4-2-all-in-one-nachteil",
+   "nr": 410,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.1"
+   ],
+   "Question": "Nenne je zwei Vor- und Nachteile eines All-in-One-PCs.",
+   "Back": "+ platzsparend<br>+ wenige Kabel<br>+ gepflegtes Aussehen<br>− kaum <b>aufrüstbar</b><br>− bei einem Defekt (zum Beispiel Display) fällt <b>alles</b> aus<br>Mehr: [[wiki:All-in-one-Computer|All-in-One-PC]]"
+  },
+  {
+   "id": "v2-4-2-muss-kriterien-notebook",
+   "nr": 411,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.1"
+   ],
+   "Question": "Welches Notebook empfiehlst du? Muss: mindestens 32 GB RAM, 1 TB SSD, höchstens 1.800 € netto.",
+   "Front": "<table><tr><th></th><th>A</th><th>B</th><th>C</th></tr><tr><td>RAM</td><td>16 GB, verlötet</td><td>32 GB</td><td>32 GB</td></tr><tr><td>SSD</td><td>1 TB</td><td>1 TB</td><td>2 TB</td></tr><tr><td>Preis</td><td>1.250 €</td><td>1.650 €</td><td>2.150 €</td></tr></table>",
+   "Back": "<div class=\"result\">Gerät B</div>Es erfüllt als einziges <b>alle Muss-Kriterien</b>.<ul><li><b>Gerät A:</b> zu wenig RAM, <b>verlötet</b> und damit nicht nachrüstbar</li><li><b>Gerät C:</b> zu teuer</li></ul>Begründe in der Prüfung immer auch, warum die <b>anderen</b> ausscheiden. Mehr: [[wiki:Nutzwertanalyse]]"
+  },
+  {
+   "id": "v2-4-2-auswahlkriterien",
+   "nr": 412,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.1"
+   ],
+   "Question": "Nenne fünf Kriterien für die Hardwareauswahl außer Preis und Leistung.",
+   "Back": "<ul><li><b>Kompatibilität:</b> Anschlüsse, Treiber, Betriebssystem</li><li><b>Erweiterbarkeit:</b> freie RAM- und SSD-Plätze</li><li><b>Ergonomie:</b> Monitor, Lautstärke</li><li><b>Sicherheit:</b> TPM, Verschlüsselung</li><li><b>Service:</b> Garantie, Vor-Ort-Service</li><li><b>Energieverbrauch</b></li></ul>Mehr: [[wiki:Trusted Platform Module]], [[wiki:Kompatibilität (Technik)|Kompatibilität]]"
+  },
+  {
+   "id": "v2-4-2-ergonomie-einrichten",
+   "nr": 413,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.2"
+   ],
+   "Question": "Wie richtest du einen Bildschirmarbeitsplatz ergonomisch ein?",
+   "Back": "[[svg:arbeitsplatz-ergonomie]]Mehr: [[wiki:Ergonomie]], [[wiki:Bildschirmarbeit|Bildschirmarbeitsplatz]]"
+  },
+  {
+   "id": "v2-4-2-fenster-monitor",
+   "nr": 414,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.2",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „Der Monitor steht am besten direkt vor dem Fenster, dann ist es hell genug.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>Das Fenster <b>blendet</b> dann. Liegt es im Rücken, <b>spiegelt</b> es sich im Monitor.<br>Richtig: Fenster <b>seitlich</b>, Blickrichtung parallel zum Fenster.<br>Mehr: [[wiki:Bildschirmarbeit]]"
+  },
+  {
+   "id": "v2-4-2-arbstaettv",
+   "nr": 415,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.2"
+   ],
+   "Question": "Welches Regelwerk gilt für Bildschirmarbeitsplätze, und was verlangt es? Nenne vier Punkte.",
+   "Back": "<b>Arbeitsstättenverordnung</b> (Anhang Nr. 6):<ul><li>Arbeit am Bildschirm regelmäßig <b>unterbrechen</b></li><li><b>keine Blendung</b> oder Spiegelung</li><li>Bildschirm <b>dreh- und neigbar</b>, flimmerfrei</li><li>Tastatur <b>getrennt</b> vom Bildschirm</li></ul>Außerdem muss der Arbeitgeber die <b>Gefährdung beurteilen</b>. Mehr: [[link:https://www.gesetze-im-internet.de/arbst_ttv_2004/|ArbStättV]]"
+  },
+  {
+   "id": "v2-4-2-notebook-ergonomie",
+   "nr": 416,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.2"
+   ],
+   "Question": "Warum ist ein Notebook allein kein ergonomischer Dauerarbeitsplatz? Was ergänzt du?",
+   "Back": "Bildschirm und Tastatur sind <b>fest verbunden</b>: Der Bildschirm steht zu niedrig, der Nacken wird belastet.<br>Ergänzen: <b>externer Monitor</b> (oder Ständer), <b>separate Tastatur und Maus</b>, am besten per <b>Dockingstation</b>.<br>Mehr: [[wiki:Dockingstation]], [[wiki:Ergonomie]]"
+  },
+  {
+   "id": "v2-4-2-maengel-arbeitsplatz",
+   "nr": 417,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.2",
+    "FehlerFinden"
+   ],
+   "Question": "Ein Mitarbeiter hat Nackenschmerzen und müde Augen. Finde die Mängel und nenne Maßnahmen.",
+   "Front": "Acht Stunden nur am Notebook, Fenster im Rücken, Füße erreichen den Boden nicht ganz.",
+   "Back": "1) nur Notebook → <b>externer Monitor</b>, Tastatur, Maus<br>2) Fenster im Rücken → Tisch <b>drehen</b>, Jalousie<br>3) Füße in der Luft → <b>Fußstütze</b> oder Stuhl niedriger<br>4) acht Stunden ohne Wechsel → <b>Pausen</b>, Aufgaben mischen<br>Mehr: [[wiki:Ergonomie]]"
+  },
+  {
+   "id": "v2-4-2-ergonomie-nutzen",
+   "nr": 418,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.2.2"
+   ],
+   "Question": "Deine Chefin fragt: „Warum sollen wir Geld für Ergonomie ausgeben?“ Nenne drei Argumente.",
+   "Back": "<ul><li><b>weniger Krankheitstage</b> (Rücken, Nacken, Augen)</li><li>bessere <b>Konzentration</b>, weniger Fehler</li><li>zufriedene Mitarbeitende, weniger Kündigungen</li></ul>Vieles ist außerdem <b>Pflicht</b> nach der Arbeitsstättenverordnung. Mehr: [[wiki:Ergonomie]]"
+  }
+ ]
+}

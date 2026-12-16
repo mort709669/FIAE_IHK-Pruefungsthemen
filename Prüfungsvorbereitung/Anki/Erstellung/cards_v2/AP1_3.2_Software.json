@@ -1,0 +1,148 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::3 IT-Systeme::3.2 Software ◆",
+ "tags": [
+  "AP1",
+  "Relevanz::1",
+  "Software"
+ ],
+ "cards": [
+  {
+   "id": "v2-3-2-software-arten",
+   "nr": 220,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.1"
+   ],
+   "Question": "Wie teilt man Software ein? Was ist der Unterschied zwischen System- und Anwendungssoftware?",
+   "Back": "[[svg:software-baum]]<b>Systemsoftware</b> steuert den Computer. <b>Anwendungssoftware</b> löst Aufgaben der Nutzer.<br>Mehr: [[wiki:Systemsoftware]], [[wiki:Anwendungssoftware]]"
+  },
+  {
+   "id": "v2-3-2-branchensoftware",
+   "nr": 221,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.1"
+   ],
+   "Question": "Was ist Branchensoftware? Nenne zwei Vorteile und einen Nachteil.",
+   "Back": "Software für ein bestimmtes <b>Marktsegment</b>, zum Beispiel Handwerk oder Arztpraxis.<br>+ günstiger als Individualsoftware<br>+ bringt Branchenwissen mit<br>+ schnell verfügbar<br>− Bindung an den Anbieter<br>Mehr: [[wiki:Branchensoftware]]"
+  },
+  {
+   "id": "v2-3-2-erp-crm-scm",
+   "nr": 222,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.1"
+   ],
+   "Question": "Wofür stehen ERP, CRM und SCM, und wohin blicken sie?",
+   "Back": "<ul><li><b>ERP:</b> Enterprise Resource Planning</li><li><b>CRM:</b> Customer Relationship Management</li><li><b>SCM:</b> Supply Chain Management</li></ul>[[svg:erp-crm-scm]]Mehr: [[wiki:Enterprise-Resource-Planning|ERP]], [[wiki:Customer-Relationship-Management|CRM]], [[wiki:Supply-Chain-Management|SCM]]"
+  },
+  {
+   "id": "v2-3-2-erp-crm-fall",
+   "nr": 223,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.1",
+    "Zuordnung"
+   ],
+   "Question": "ERP, CRM oder SCM?",
+   "Front": "1) Gesprächsnotizen zu Kunden<br>2) Lagerbestand und Buchhaltung<br>3) Liefertermine mit Lieferanten abstimmen<br>4) Verkaufschancen verfolgen",
+   "Back": "<b>ERP:</b> 2 · <b>CRM:</b> 1 und 4 · <b>SCM:</b> 3<br>CRM-Daten sind meist personenbezogen, deshalb gilt die <b>DSGVO</b>. Mehr: [[wiki:Customer-Relationship-Management|CRM]]"
+  },
+  {
+   "id": "v2-3-2-erp-vorteil",
+   "nr": 224,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.1"
+   ],
+   "Question": "Was ist der größte Vorteil eines ERP-Systems gegenüber einzelnen Programmen?",
+   "Back": "Eine <b>gemeinsame Datenbasis</b>: Daten werden nur <b>einmal</b> erfasst und sind in allen Modulen gleich (Einkauf, Lager, Buchhaltung, Personal).<br>Mehr: [[wiki:Enterprise-Resource-Planning|ERP]]"
+  },
+  {
+   "id": "v2-3-2-office-funktionen",
+   "nr": 225,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.1",
+    "Zuordnung"
+   ],
+   "Question": "Welche Standardanwendung passt?",
+   "Front": "1) Monatsumsätze auswerten und filtern<br>2) 200 gleiche Briefe mit verschiedenen Adressen<br>3) Daten in verknüpften Tabellen abfragen",
+   "Back": "1) <b>Tabellenkalkulation</b> (Pivot-Tabelle)<br>2) <b>Textverarbeitung</b> (Serienbrief)<br>3) <b>Datenbankanwendung</b><br>Mehr: [[wiki:Tabellenkalkulation]], [[wiki:Serienbrief]]"
+  },
+  {
+   "id": "v2-3-2-os-aufgaben",
+   "nr": 226,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.2"
+   ],
+   "Question": "Welche Aufgaben hat ein Betriebssystem? Nenne fünf.",
+   "Back": "[[svg:os-schichten]]<ul><li><b>Prozesse</b> starten und CPU-Zeit verteilen</li><li><b>Speicher</b> verwalten</li><li><b>Geräte</b> über Treiber ansprechen</li><li><b>Dateien</b> und <b>Benutzerrechte</b> verwalten</li><li><b>Oberfläche</b> bereitstellen</li></ul>Mehr: [[wiki:Betriebssystem]]"
+  },
+  {
+   "id": "v2-3-2-kernel-treiber",
+   "nr": 227,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.2"
+   ],
+   "Question": "Was machen Kernel, Treiber und Firmware (UEFI)?",
+   "Back": "<ul><li><b>Kernel:</b> Kern des Betriebssystems, verwaltet die Hardware</li><li><b>Treiber:</b> verbindet das Betriebssystem mit <b>einem Gerät</b></li><li><b>Firmware (UEFI):</b> startet den Rechner und <b>initialisiert</b> die Hardware</li></ul>Mehr: [[wiki:Kernel (Betriebssystem)|Kernel]], [[wiki:Unified Extensible Firmware Interface|UEFI]]"
+  },
+  {
+   "id": "v2-3-2-os-arten",
+   "nr": 228,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.2",
+    "Zuordnung"
+   ],
+   "Question": "Welche Art von Betriebssystem passt?",
+   "Front": "1) Webserver im Dauerbetrieb<br>2) Steuerung eines Airbags<br>3) Arbeitsplatz im Büro<br>4) Tablet",
+   "Back": "1) <b>Server</b> – Debian, Windows Server<br>2) <b>Echtzeit</b> – reagiert garantiert rechtzeitig<br>3) <b>Desktop</b> – Windows 11, Ubuntu<br>4) <b>Mobil</b> – Android, iOS<br>Mehr: [[wiki:Echtzeitbetriebssystem]]"
+  },
+  {
+   "id": "v2-3-2-windows-linux",
+   "nr": 229,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.2"
+   ],
+   "Question": "Vergleiche Windows und Linux nach Lizenz, Pfaden und typischem Einsatz.",
+   "Back": "<table><tr><th></th><th>Windows</th><th>Linux</th></tr><tr><td>Lizenz</td><td>proprietär</td><td>frei (GPL)</td></tr><tr><td>Pfad</td><td><code>C:\\Daten</code></td><td><code>/home</code></td></tr><tr><td>Datei&shy;namen</td><td>Groß/klein egal</td><td>Groß/klein zählt</td></tr><tr><td>Einsatz</td><td>Büro, AD</td><td>Server, Cloud</td></tr></table>Mehr: [[wiki:Linux]], [[wiki:Microsoft Windows]]"
+  },
+  {
+   "id": "v2-3-2-vm",
+   "nr": 230,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.3"
+   ],
+   "Question": "Was ist eine virtuelle Maschine? Nenne drei Vorteile.",
+   "Warning": "<b>Achtung:</b> Ein Snapshot ist <b>kein Backup</b>.",
+   "Back": "Ein <b>kompletter Rechner als Software</b> innerhalb eines anderen Rechners.<ul><li>mehrere Betriebssysteme auf <b>einer Hardware</b>, bessere Auslastung</li><li><b>Snapshots:</b> schnell zum alten Zustand zurück</li><li><b>getrennt:</b> gut zum Testen</li></ul>Mehr: [[wiki:Virtuelle Maschine]]"
+  },
+  {
+   "id": "v2-3-2-hypervisor-typen",
+   "nr": 231,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.3"
+   ],
+   "Question": "Was unterscheidet Hypervisor Typ 1, Typ 2 und Container?",
+   "Back": "[[svg:hypervisor]]<ul><li><b>Typ 1:</b> direkt auf der Hardware, für Rechenzentren (ESXi, Hyper-V)</li><li><b>Typ 2:</b> auf einem Betriebssystem, für Tests (VirtualBox)</li><li><b>Container:</b> teilen sich den <b>Kernel</b> des Hosts, starten schneller</li></ul>Mehr: [[wiki:Hypervisor]], [[wiki:Containervirtualisierung]]"
+  },
+  {
+   "id": "v2-3-2-textverarbeitung-editor",
+   "nr": 232,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.2.3",
+    "Prüfungsfalle"
+   ],
+   "Question": "Warum schreibst du Quellcode nicht in einer Textverarbeitung?",
+   "Back": "Sie speichert <b>Formatierungen</b> mit, die ein Compiler nicht lesen kann. Ein <b>Editor</b> speichert reinen Text und hilft mit Syntaxhervorhebung und Autovervollständigung.<br>Mehr: [[wiki:Texteditor]]"
+  }
+ ]
+}

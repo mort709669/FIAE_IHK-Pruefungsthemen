@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="798" height="218" viewBox="0 0 798 218" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Installation und Einrichtung eines IT-Systems in sieben Schritten</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M157.5 48L191.5 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M373.9 48L407.9 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M560.8 48L594.8 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M690.9 87L690.9 108L83.2 108L83.2 129" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M157.5 168L191.5 168" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M373.9 168L407.9 168" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="146.5" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="83.2" y="35" font-size="15" fill="#333333" font-weight="bold">1. Vorbereiten</text>
+<text x="83.2" y="53" font-size="14" fill="#333333">Anforderungen,</text>
+<text x="83.2" y="71" font-size="14" fill="#333333">Backup</text>
+<rect x="192.5" y="10" width="180.4" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="282.7" y="35" font-size="15" fill="#333333" font-weight="bold">2. Hardware aufbauen</text>
+<text x="282.7" y="53" font-size="14" fill="#333333">anschließen,</text>
+<text x="282.7" y="71" font-size="14" fill="#333333">Firmware prüfen</text>
+<rect x="408.9" y="10" width="150.8" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="484.3" y="44" font-size="15" fill="#333333" font-weight="bold">3. Betriebssystem</text>
+<text x="484.3" y="62" font-size="14" fill="#333333">installieren, Updates</text>
+<rect x="595.8" y="10" width="190.3" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="690.9" y="44" font-size="15" fill="#333333" font-weight="bold">4. Treiber und Software</text>
+<text x="690.9" y="62" font-size="14" fill="#333333">installieren</text>
+<rect x="10" y="130" width="146.5" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="83.2" y="155" font-size="15" fill="#333333" font-weight="bold">5. Konfigurieren</text>
+<text x="83.2" y="173" font-size="14" fill="#333333">Netzwerk, Benutzer,</text>
+<text x="83.2" y="191" font-size="14" fill="#333333">Sicherheit</text>
+<rect x="192.5" y="130" width="180.4" height="76" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="282.7" y="164" font-size="15" fill="#333333" font-weight="bold">6. Testen</text>
+<text x="282.7" y="182" font-size="14" fill="#333333">Funktion und Zugriffe</text>
+<rect x="408.9" y="130" width="150.8" height="76" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="484.3" y="164" font-size="15" fill="#333333" font-weight="bold">7. Dokumentieren</text>
+<text x="484.3" y="182" font-size="14" fill="#333333">und übergeben</text>
+</svg>

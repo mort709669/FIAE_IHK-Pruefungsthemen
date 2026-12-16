@@ -1,0 +1,998 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::3 IT-Systeme::3.1 Netze ◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::2",
+  "Netzwerk"
+ ],
+ "cards": [
+  {
+   "id": "v2-3-1-synchron-asynchron",
+   "nr": 148,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.1",
+    "Zuordnung"
+   ],
+   "Question": "Synchrone oder asynchrone Kommunikation?",
+   "Front": "1) Videokonferenz<br>2) E-Mail<br>3) Ticketsystem<br>4) Telefonat",
+   "Back": "<b>Synchron</b> (gleichzeitig): 1 und 4 – gut für dringende Fragen<br><b>Asynchron</b> (zeitversetzt): 2 und 3 – gut zum Dokumentieren<br>Mehr: [[wiki:Kollaborative Software]]"
+  },
+  {
+   "id": "v2-3-1-voip",
+   "nr": 149,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.1"
+   ],
+   "Question": "Was ist VoIP? Nenne zwei Vorteile und zwei Nachteile.",
+   "Back": "Telefonieren über das <b>Datennetz</b> statt über eine eigene Telefonleitung.<br>+ ein Netz für alles<br>+ Nummer gilt auch im Homeoffice<br>− ohne Strom und Netz kein Telefon<br>− Qualität hängt von Bandbreite und Latenz ab<br>Mehr: [[wiki:IP-Telefonie]]"
+  },
+  {
+   "id": "v2-3-1-voip-technik",
+   "nr": 150,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.1"
+   ],
+   "Question": "Welche Aufgabe haben SIP, QoS und PoE bei der IP-Telefonie?",
+   "Back": "<ul><li><b>SIP:</b> meldet Telefone an und <b>vermittelt</b> Anrufe</li><li><b>QoS:</b> gibt Sprache <b>Vorrang</b> im Netz</li><li><b>PoE:</b> versorgt Telefone über das <b>Netzwerkkabel mit Strom</b></li></ul>Mehr: [[wiki:Session Initiation Protocol|SIP]], [[wiki:Quality of Service|QoS]], [[wiki:Power over Ethernet|PoE]]"
+  },
+  {
+   "id": "v2-3-1-unified-communications",
+   "nr": 151,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.1"
+   ],
+   "Question": "Was bedeuten Unified Communications und Groupware?",
+   "Back": "<ul><li><b>Unified Communications:</b> Telefon, Chat und Video in <b>einer Anwendung</b>, mit Anzeige, wer erreichbar ist</li><li><b>Groupware:</b> gemeinsame Arbeit, zum Beispiel Kalender und Dokumente</li></ul>Mehr: [[wiki:Unified Communications]], [[wiki:Kollaborative Software|Groupware]]"
+  },
+  {
+   "id": "v2-3-1-social-media",
+   "nr": 152,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.1"
+   ],
+   "Question": "Was regelt eine Social-Media-Richtlinie im Betrieb?",
+   "Back": "<ul><li><b>wer</b> im Namen der Firma schreibt</li><li>keine <b>Betriebsgeheimnisse</b></li><li>keine Fotos von Personen <b>ohne Einwilligung</b></li><li>Konten mit <b>MFA</b> schützen</li></ul>Mehr: [[wiki:Soziale Medien]]"
+  },
+  {
+   "id": "v2-3-1-byod",
+   "nr": 153,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.2"
+   ],
+   "Question": "Was bedeuten BYOD, COPE und COBO?",
+   "Back": "<ul><li><b>BYOD:</b> Bring Your Own Device</li><li><b>COPE:</b> Corporate Owned, Personally Enabled</li><li><b>COBO:</b> Corporate Owned, Business Only</li></ul>[[svg:bereitstellung]]Mehr: [[wiki:Bring your own device|BYOD]]"
+  },
+  {
+   "id": "v2-3-1-byod-risiken",
+   "nr": 154,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.2"
+   ],
+   "Question": "Der Chef will BYOD, um Geld zu sparen. Welche Risiken nennst du?",
+   "Back": "<ul><li>Firmendaten auf <b>nicht kontrollierten</b> Geräten</li><li><b>Datenschutz</b> gilt auch auf dem Privatgerät</li><li>viele verschiedene Geräte → <b>mehr Aufwand</b></li><li><b>Haftung</b> und <b>Lizenzen</b> sind oft unklar</li></ul>Lösung: klare Regeln und MDM mit getrenntem Bereich. Mehr: [[wiki:Bring your own device|BYOD]]"
+  },
+  {
+   "id": "v2-3-1-mdm",
+   "nr": 155,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.2"
+   ],
+   "Question": "Was ist Mobile Device Management (MDM)? Nenne vier Funktionen.",
+   "Back": "<b>Zentrale Verwaltung</b> mobiler Geräte:<ul><li>PIN und <b>Verschlüsselung</b> erzwingen</li><li><b>Fernlöschung</b> bei Verlust</li><li><b>Apps</b> und <b>Updates</b> verteilen</li><li>private und dienstliche Daten <b>trennen</b> (Container)</li></ul>Mehr: [[wiki:Mobile-Device-Management|Mobile Device Management]]"
+  },
+  {
+   "id": "v2-3-1-mobil-schutz",
+   "nr": 156,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.2",
+    "Zuordnung"
+   ],
+   "Question": "Welche Maßnahme passt zu welchem Risiko bei mobilen Geräten?",
+   "Front": "1) Diebstahl<br>2) öffentliches WLAN<br>3) neugierige Blicke im Zug<br>4) Schadsoftware",
+   "Back": "1) <b>Verschlüsselung</b>, Sperre, Fernlöschung<br>2) <b>VPN</b><br>3) <b>Sichtschutzfolie</b><br>4) nur <b>geprüfte App-Quellen</b>, Updates<br>Mehr: [[wiki:Virtual Private Network|VPN]]"
+  },
+  {
+   "id": "v2-3-1-osi-schichten",
+   "nr": 157,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.1"
+   ],
+   "Question": "Nenne die sieben OSI-Schichten mit je einem Beispiel.",
+   "Back": "[[svg:osi]]<b>Merksatz (7 → 1):</b> <b>A</b>lle <b>d</b>eutschen <b>S</b>tudenten <b>t</b>rinken <b>v</b>erschiedene <b>S</b>orten <b>B</b>ier. Mehr: [[wiki:OSI-Modell]]"
+  },
+  {
+   "id": "v2-3-1-osi-pdu",
+   "nr": 158,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.1"
+   ],
+   "Question": "Wie heißen die Dateneinheiten und Adressen auf den OSI-Schichten 1 bis 4?",
+   "Back": "[[svg:osi-pdu]]Bei UDP heißt die Einheit auf Schicht 4 <b>Datagramm</b>. Mehr: [[wiki:OSI-Modell]]"
+  },
+  {
+   "id": "v2-3-1-osi-geraete",
+   "nr": 159,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.1.3.1",
+    "Zuordnung"
+   ],
+   "Question": "Auf welcher OSI-Schicht arbeiten (a) Hub, (b) Router, (c) Switch, (d) Proxy?",
+   "Note": "Vier Ziffern in der Reihenfolge a, b, c, d eingeben",
+   "Answer": "1327",
+   "Back": "<ul><li><b>Hub: 1</b> – gibt nur Signale weiter</li><li><b>Router: 3</b> – verbindet Netze über IP-Adressen</li><li><b>Switch: 2</b> – leitet nach MAC-Adressen weiter</li><li><b>Proxy: 7</b> – versteht die Anwendung</li></ul>Mehr: [[wiki:Router]], [[wiki:Switch (Netzwerktechnik)|Switch]]"
+  },
+  {
+   "id": "v2-3-1-osi-nutzen",
+   "nr": 160,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.1"
+   ],
+   "Question": "Warum teilt man Netzwerkkommunikation in Schichten auf? Nenne zwei Vorteile.",
+   "Back": "<ul><li><b>Kompatibel:</b> Geräte verschiedener Hersteller arbeiten zusammen</li><li><b>Austauschbar:</b> Kabel gegen WLAN tauschen, ohne die Anwendung zu ändern</li><li><b>Fehlersuche:</b> Ein Problem lässt sich einer Schicht zuordnen</li></ul>Mehr: [[wiki:OSI-Modell]]"
+  },
+  {
+   "id": "v2-3-1-kapselung",
+   "nr": 161,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.1",
+    "Quelle::3.1.3.2"
+   ],
+   "Question": "Was passiert bei der Kapselung (Encapsulation)?",
+   "Back": "[[svg:kapselung]]Jede Schicht setzt ihren eigenen <b>Header</b> vor die Daten. Der Empfänger entfernt sie in umgekehrter Reihenfolge.<br>Mehr: [[wiki:Datenkapselung (Netzwerktechnik)|Datenkapselung]]"
+  },
+  {
+   "id": "v2-3-1-osi-tcpip",
+   "nr": 162,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.2"
+   ],
+   "Question": "Welche OSI-Schichten entsprechen den vier Schichten des TCP/IP-Modells?",
+   "Back": "[[svg:osi-tcpip]]OSI ist das theoretische <b>Referenzmodell</b>, TCP/IP wird in der <b>Praxis</b> genutzt. Mehr: [[wiki:Internetprotokollfamilie|TCP/IP-Modell]]"
+  },
+  {
+   "id": "v2-3-1-duplex",
+   "nr": 163,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Simplex, Halbduplex, Vollduplex: Was bedeutet das? Nenne je ein Beispiel.",
+   "Back": "<ul><li><b>Simplex:</b> nur eine Richtung – Rundfunk</li><li><b>Halbduplex:</b> beide Richtungen <b>abwechselnd</b> – Funkgerät</li><li><b>Vollduplex:</b> beide <b>gleichzeitig</b> – Telefon, Ethernet mit Switch</li></ul>Mehr: [[wiki:Duplex (Nachrichtentechnik)|Duplex]]"
+  },
+  {
+   "id": "v2-3-1-tcp-udp",
+   "nr": 164,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Vergleiche TCP und UDP. Wofür nimmst du was?",
+   "Back": "<table><tr><th></th><th>TCP</th><th>UDP</th></tr><tr><td>Aufbau</td><td>mit Verbindung</td><td>ohne</td></tr><tr><td>sicher?</td><td>ja, mit Bestätigung</td><td>nein</td></tr><tr><td>Tempo</td><td>langsamer</td><td>schneller</td></tr><tr><td>Einsatz</td><td>Web, Mail, Dateien</td><td>VoIP, Streaming, DNS</td></tr></table>Mehr: [[wiki:Transmission Control Protocol|TCP]], [[wiki:User Datagram Protocol|UDP]]"
+  },
+  {
+   "id": "v2-3-1-handshake",
+   "nr": 165,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Wie baut TCP eine Verbindung auf?",
+   "Back": "[[svg:handshake]]Das ist der <b>3-Way-Handshake</b>. Abgebaut wird mit FIN und ACK in jeder Richtung. Mehr: [[wiki:Drei-Wege-Handshake]]"
+  },
+  {
+   "id": "v2-3-1-dhcp-aufgabe",
+   "nr": 166,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Was macht DHCP, und welche vier Angaben verteilt es?",
+   "Back": "DHCP gibt Geräten <b>automatisch</b> ihre IP-Konfiguration:<ul><li><b>IP-Adresse</b></li><li><b>Subnetzmaske</b></li><li><b>Standard-Gateway</b></li><li><b>DNS-Server</b></li></ul>Dazu kommt die <b>Lease-Time</b> (Gültigkeit). Mehr: [[wiki:Dynamic Host Configuration Protocol|DHCP]]"
+  },
+  {
+   "id": "v2-3-1-dhcp-dora",
+   "nr": 167,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Wie läuft die Adressvergabe per DHCP ab?",
+   "Back": "[[svg:dora]]Merkwort: <b>DORA</b>. Mehr: [[wiki:Dynamic Host Configuration Protocol|DHCP]]"
+  },
+  {
+   "id": "v2-3-1-apipa",
+   "nr": 168,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "FehlerFinden"
+   ],
+   "Question": "Ein PC hat die Adresse 169.254.17.8 und kommt nicht ins Internet. Was ist los?",
+   "Back": "Er hat <b>keinen DHCP-Server erreicht</b> und sich selbst eine Adresse gegeben (<b>APIPA</b>).<br>Prüfen: Kabel oder WLAN, Switch-Port, DHCP-Server. Danach <code>ipconfig /renew</code>.<br>Mehr: [[wiki:Zeroconf]]"
+  },
+  {
+   "id": "v2-3-1-dns-aufgabe",
+   "nr": 169,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Was macht DNS, und wie ist der Name www.beispiel.de aufgebaut?",
+   "Back": "DNS übersetzt <b>Namen in IP-Adressen</b>.[[svg:fqdn]]Mehr: [[wiki:Domain Name System]]"
+  },
+  {
+   "id": "v2-3-1-dns-records",
+   "nr": 170,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "Zuordnung"
+   ],
+   "Question": "Welcher DNS-Eintrag ist es?",
+   "Front": "1) Name → IPv4-Adresse<br>2) Name → IPv6-Adresse<br>3) zuständiger Mailserver<br>4) Alias auf einen anderen Namen",
+   "Back": "1) <b>A</b><br>2) <b>AAAA</b><br>3) <b>MX</b><br>4) <b>CNAME</b><br>Mehr: [[wiki:Resource Record]]"
+  },
+  {
+   "id": "v2-3-1-arp",
+   "nr": 171,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Wozu dient ARP, und wie läuft es ab?",
+   "Back": "ARP findet zur <b>IP-Adresse</b> die <b>MAC-Adresse</b> im lokalen Netz.[[svg:arp]]Liegt das Ziel in einem anderen Netz, fragt der PC nach der MAC des <b>Gateways</b>. Mehr: [[wiki:Address Resolution Protocol]]"
+  },
+  {
+   "id": "v2-3-1-icmp",
+   "nr": 172,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Welche zwei Befehle nutzen ICMP, und was zeigen sie?",
+   "Back": "<ul><li><b>ping:</b> Ist das Ziel <b>erreichbar</b>? Wie lange dauert es?</li><li><b>tracert</b> (Linux: traceroute): <b>Welche Router</b> liegen auf dem Weg?</li></ul>Mehr: [[wiki:Internet Control Message Protocol|ICMP]], [[wiki:Ping (Datenübertragung)|Ping]]"
+  },
+  {
+   "id": "v2-3-1-ping-reihenfolge",
+   "nr": 173,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "FehlerFinden"
+   ],
+   "Question": "Ein PC kommt nicht ins Internet. In welcher Reihenfolge testest du mit ping?",
+   "Back": "[[svg:ping-suche]]Der erste Schritt, der fehlschlägt, zeigt den Ort des Fehlers. Mehr: [[wiki:Ping (Datenübertragung)|Ping]]"
+  },
+  {
+   "id": "v2-3-1-ports-web",
+   "nr": 174,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "Zuordnung"
+   ],
+   "Question": "Welche Ports gehören zu HTTP, HTTPS, SSH, DNS und FTP?",
+   "Back": "<table><tr><th>Protokoll</th><th>Port</th></tr><tr><td><b>HTTP</b></td><td>80</td></tr><tr><td><b>HTTPS</b></td><td>443</td></tr><tr><td><b>SSH</b></td><td>22</td></tr><tr><td><b>DNS</b></td><td>53</td></tr><tr><td><b>FTP</b></td><td>20 und 21</td></tr></table>Mehr: [[wiki:Liste der Portnummern]]"
+  },
+  {
+   "id": "v2-3-1-mailprotokolle",
+   "nr": 175,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "SMTP, POP3, IMAP: Wer macht was, und auf welchem Port?",
+   "Back": "<ul><li><b>SMTP (25):</b> E-Mails <b>senden</b></li><li><b>POP3 (110):</b> E-Mails <b>herunterladen</b>, je nach Einstellung vom Server gelöscht</li><li><b>IMAP (143):</b> E-Mails <b>auf dem Server</b> verwalten, gut für mehrere Geräte</li></ul>Mehr: [[wiki:Simple Mail Transfer Protocol|SMTP]], [[wiki:Internet Message Access Protocol|IMAP]]"
+  },
+  {
+   "id": "v2-3-1-unsichere-protokolle",
+   "nr": 176,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "Zuordnung"
+   ],
+   "Question": "Welche sichere Alternative gibt es zu HTTP, Telnet und FTP? Warum?",
+   "Back": "<ul><li>HTTP → <b>HTTPS</b> (TLS)</li><li>Telnet → <b>SSH</b></li><li>FTP → <b>SFTP</b> oder <b>FTPS</b></li></ul>Die alten Protokolle übertragen alles im <b>Klartext</b>, auch Passwörter. Mehr: [[wiki:Secure Shell]], [[wiki:Hypertext Transfer Protocol Secure|HTTPS]]"
+  },
+  {
+   "id": "v2-3-1-portbereiche",
+   "nr": 177,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Welche drei Portbereiche gibt es?",
+   "Back": "<ul><li><b>0 bis 1023:</b> Well-Known, feste Dienste</li><li><b>1024 bis 49151:</b> registriert</li><li><b>49152 bis 65535:</b> dynamisch, Quell-Ports von Clients</li></ul>Ports sind 16 Bit lang. Mehr: [[wiki:Port (Netzwerkadresse)|Port]]"
+  },
+  {
+   "id": "v2-3-1-private-ip",
+   "nr": 178,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3"
+   ],
+   "Question": "Welche drei IPv4-Bereiche sind privat? Was heißt das?",
+   "Back": "<ul><li><code>10.0.0.0/8</code></li><li><code>172.16.0.0/12</code> (bis 172.31.255.255)</li><li><code>192.168.0.0/16</code></li></ul>Sie werden im <b>Internet nicht geroutet</b>. Nach außen übersetzt NAT. Mehr: [[wiki:Private IP-Adresse]]"
+  },
+  {
+   "id": "v2-3-1-private-ip-pruefen",
+   "nr": 179,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "Prüfungsfalle",
+    "MultipleChoice"
+   ],
+   "Question": "Welche Adresse ist privat?",
+   "Note": "Einen Buchstaben eingeben",
+   "Front": "A) 172.32.0.5<br>B) 11.0.0.1<br>C) 172.20.4.9<br>D) 192.169.1.1",
+   "Answer": "C",
+   "Back": "Der private Bereich geht von 172.16 bis <b>172.31</b>. 172.32, 11.x und 192.169 sind öffentlich. Mehr: [[wiki:Private IP-Adresse]]"
+  },
+  {
+   "id": "v2-3-1-mac-ip",
+   "nr": 180,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.4"
+   ],
+   "Question": "Was unterscheidet MAC-Adresse und IPv4-Adresse?",
+   "Back": "<table><tr><th></th><th>MAC</th><th>IPv4</th></tr><tr><td>Schicht</td><td>2</td><td>3</td></tr><tr><td>Länge</td><td>48 Bit</td><td>32 Bit</td></tr><tr><td>Schreibweise</td><td>hexa&shy;dezimal</td><td>dezimal</td></tr><tr><td>Reichweite</td><td>lokales Netz</td><td>netz&shy;übergreifend</td></tr></table>Mehr: [[wiki:MAC-Adresse]], [[wiki:IPv4]]"
+  },
+  {
+   "id": "v2-3-1-mac-aufbau",
+   "nr": 181,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.4"
+   ],
+   "Question": "Wie ist eine MAC-Adresse aufgebaut? Ist ein MAC-Filter im WLAN ein sicherer Schutz?",
+   "Back": "[[svg:mac-adresse]]<b>Nein.</b> MAC-Adressen lassen sich leicht <b>fälschen</b>. Besser: WPA2/WPA3 mit starkem Passwort.<br>Mehr: [[wiki:MAC-Adresse]], [[wiki:MAC-Filter]]"
+  },
+  {
+   "id": "v2-3-1-switch-arbeit",
+   "nr": 182,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.4"
+   ],
+   "Question": "Wie entscheidet ein Switch, wohin er einen Frame schickt?",
+   "Back": "<ol><li><b>lernt</b> die Absender-MAC mit dem Port</li><li><b>sucht</b> die Ziel-MAC in seiner Tabelle</li><li><b>bekannt:</b> nur an diesen Port</li><li><b>unbekannt oder Broadcast:</b> an alle anderen Ports</li></ol>Mehr: [[wiki:Switch (Netzwerktechnik)|Switch]]"
+  },
+  {
+   "id": "v2-3-1-domaenen",
+   "nr": 183,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.4"
+   ],
+   "Question": "Was begrenzt eine Broadcast-Domäne, was eine Kollisionsdomäne?",
+   "Back": "<ul><li><b>Broadcast-Domäne:</b> alle Geräte, die ein Broadcast erreicht. Grenze: <b>Router</b> oder <b>VLAN</b></li><li><b>Kollisionsdomäne:</b> Bereich, in dem sich Signale stören können. Grenze: <b>jeder Switch-Port</b></li></ul>Mehr: [[wiki:Broadcast-Domäne]], [[wiki:Kollisionsdomäne]]"
+  },
+  {
+   "id": "v2-3-1-spanning-tree",
+   "nr": 184,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.4"
+   ],
+   "Question": "Zwei Switches sind doppelt verbunden. Was kann passieren, und was hilft?",
+   "Back": "Es entsteht eine <b>Schleife</b>: Broadcasts kreisen endlos und legen das Netz lahm.<br><b>Spanning Tree (STP/RSTP)</b> lässt nur <b>einen Weg</b> aktiv. Fällt er aus, wird der blockierte frei.<br>Mehr: [[wiki:Spanning Tree Protocol]]"
+  },
+  {
+   "id": "v2-3-1-vlan",
+   "nr": 185,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.4"
+   ],
+   "Question": "Was ist ein VLAN, und welche Vorteile bringt es?",
+   "Back": "[[svg:vlan]]Ein physisches Netz wird in <b>mehrere logische Netze</b> geteilt: mehr Sicherheit, weniger Broadcasts, keine neuen Kabel.<br>Mehr: [[wiki:Virtual Local Area Network|VLAN]]"
+  },
+  {
+   "id": "v2-3-1-vlan-tagged",
+   "nr": 186,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.4"
+   ],
+   "Question": "Untagged oder tagged: Wann nimmst du was? Was brauchen Geräte, um zwischen zwei VLANs zu kommunizieren?",
+   "Back": "<ul><li><b>untagged</b> (portbasiert): Anschluss für <b>Endgeräte</b></li><li><b>tagged</b> (802.1Q): <b>Trunk</b>, mehrere VLANs über ein Kabel, zum Beispiel zwischen Switches</li></ul>Zwischen VLANs: <b>Router</b> oder <b>Layer-3-Switch</b>. Mehr: [[wiki:IEEE 802.1Q]]"
+  },
+  {
+   "id": "v2-3-1-subnetz-tabelle",
+   "nr": 187,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.5"
+   ],
+   "Question": "Wie viele nutzbare Hosts haben /24, /25, /26, /27, /28 und /30? Nenne die Formel.",
+   "Back": "<div class=\"result\">Hosts = 2^(32 − Präfix) − 2</div><table><tr><th>Präfix</th><th>Maske endet auf</th><th>Hosts</th></tr><tr><td>/24</td><td>.0</td><td>254</td></tr><tr><td>/25</td><td>.128</td><td>126</td></tr><tr><td>/26</td><td>.192</td><td>62</td></tr><tr><td>/27</td><td>.224</td><td>30</td></tr><tr><td>/28</td><td>.240</td><td>14</td></tr><tr><td>/30</td><td>.252</td><td>2</td></tr></table>Minus 2, weil Netz- und Broadcast-Adresse wegfallen. Mehr: [[wiki:Subnetz]]"
+  },
+  {
+   "id": "v2-3-1-subnetz-teilen",
+   "nr": 188,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.5",
+    "Rechnen"
+   ],
+   "Question": "Teile 192.168.10.0/24 in vier gleich große Subnetze. Wie gehst du vor?",
+   "Example": "2² = 4 → <b>2 Bit</b> leihen<br>Präfix: 24 + 2 = <b>/26</b><br>Blockgröße: 256 − 192 = <b>64</b>",
+   "Back": "[[svg:subnetz-26]]Mehr: [[wiki:Subnetz]]",
+   "Tipp": "Wie viele Bits brauchst du für vier Netze (2ⁿ = 4)? Die Bits kommen zum Präfix dazu.<br>Blockgröße = 256 − Maskenwert"
+  },
+  {
+   "id": "v2-3-1-subnetz-broadcast",
+   "nr": 189,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.1.3.5",
+    "Rechnen"
+   ],
+   "Question": "Wie lautet die Broadcast-Adresse zum Host 192.168.5.77/27?",
+   "Note": "Nur die letzte Zahl der Adresse eingeben",
+   "Answer": "95",
+   "Example": "Maske .224 → Blockgröße 256 − 224 = 32<br>Netze: .0, .32, <b>.64</b>, .96 …<br>77 liegt im Netz .64<br>Broadcast: 64 + 32 − 1 = <b>95</b>",
+   "Back": "Der Broadcast ist immer die Adresse <b>vor dem nächsten Netz</b>. Mehr: [[wiki:Broadcast]]",
+   "Tipp": "/27 hat die Maske .224.<br>Blockgröße = 256 − Maskenwert<br>Broadcast = nächstes Netz − 1"
+  },
+  {
+   "id": "v2-3-1-subnetz-werte",
+   "nr": 190,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.5",
+    "Rechnen"
+   ],
+   "Question": "Ein PC hat 192.168.30.100/25. Nenne Subnetzmaske, Netzadresse, Broadcast, Anzahl der Hosts und Hostbereich.",
+   "Back": "Blockgröße: 256 − 128 = <b>128</b>, also Netze .0 und .128<table><tr><th>Gesucht</th><th>Wert</th></tr><tr><td>Maske</td><td>255.255.255.128</td></tr><tr><td>Netz</td><td>192.168.30.0</td></tr><tr><td>Broadcast</td><td>192.168.30.127</td></tr><tr><td>Hosts</td><td>126</td></tr><tr><td>Bereich</td><td>.1 bis .126</td></tr></table>Mehr: [[wiki:Subnetz]]",
+   "Tipp": "/25 hat die Maske .128.<br>Blockgröße = 256 − Maskenwert<br>Hosts = Blockgröße − 2"
+  },
+  {
+   "id": "v2-3-1-subnetz-vorletzte",
+   "nr": 191,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.1.3.5",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Wie lautet die vorletzte nutzbare Adresse im Netz 192.168.20.64/26?",
+   "Answer": "192.168.20.125",
+   "Example": "Blockgröße 64: .64 bis .127<br>Broadcast: .127<br>letzte nutzbare: .126<br>vorletzte: <b>.125</b>",
+   "Back": "Zähle vom <b>Broadcast</b> rückwärts. Der Router bekommt oft die erste oder letzte nutzbare Adresse. Mehr: [[wiki:Subnetz]]",
+   "Tipp": "Blockgröße bestimmen, dann den Broadcast. Von dort rückwärts zählen."
+  },
+  {
+   "id": "v2-3-1-subnetz-praefix",
+   "nr": 192,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.1.3.5",
+    "Rechnen"
+   ],
+   "Question": "Eine Abteilung braucht 50 IP-Adressen für Geräte. Welches Präfix ist das kleinste passende Netz?",
+   "Note": "Nur die Zahl hinter dem Schrägstrich eingeben",
+   "Answer": "26",
+   "Example": "/27 → 2⁵ − 2 = 30 Hosts, zu klein<br>/26 → 2⁶ − 2 = <b>62 Hosts</b>, passt",
+   "Back": "Rechne in der Praxis noch etwas Reserve ein. Mehr: [[wiki:Subnetz]]",
+   "Tipp": "Hosts = 2ⁿ − 2 (n = Anzahl der Hostbits)<br>Präfix = 32 − n"
+  },
+  {
+   "id": "v2-3-1-gleiches-netz",
+   "nr": 193,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.5",
+    "Rechnen"
+   ],
+   "Question": "Können 10.0.0.60/26 und 10.0.0.70/26 direkt miteinander sprechen?",
+   "Example": "Blockgröße: 64 → Netze .0, .64 …<br>60 liegt in <b>.0</b> (0 bis 63)<br>70 liegt in <b>.64</b> (64 bis 127)",
+   "Back": "<div class=\"result\">Nein, es sind zwei verschiedene Netze</div>Sie brauchen einen <b>Router</b> als Standard-Gateway. Mehr: [[wiki:Routing]]",
+   "Tipp": "Blockgröße = 256 − Maskenwert (/26 → .192). In welchem Block liegt jede Adresse?"
+  },
+  {
+   "id": "v2-3-1-gateway-falsch",
+   "nr": 194,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.5",
+    "FehlerFinden"
+   ],
+   "Question": "Der PC erreicht das lokale Netz, aber nicht das Internet. Welche Einstellung ist falsch?",
+   "Front": "IP-Adresse: <code>192.168.7.140/25</code><br>Standardgateway: <code>192.168.7.1</code><br>DNS-Server: <code>9.9.9.9</code>",
+   "Back": "Das <b>Standardgateway</b>. Es muss im <b>selben Netz</b> liegen wie der PC.<ul><li>Netz des PCs: 192.168.7.<b>128</b>/25</li><li>nutzbar: .129 bis .254</li></ul>Das Gateway .1 gehört zum <b>anderen</b> Netz (.0/25). Richtig wäre zum Beispiel <b>192.168.7.129</b>. Mehr: [[wiki:Standardgateway]]"
+  },
+  {
+   "id": "v2-3-1-vlsm",
+   "nr": 195,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.5"
+   ],
+   "Question": "Was ist VLSM, und mit welchem Netz beginnst du beim Aufteilen?",
+   "Back": "Teilnetze bekommen <b>unterschiedlich große</b> Masken, damit wenige Adressen verschwendet werden.<br>Immer mit dem <b>größten</b> Netz beginnen, zum Beispiel 100 Hosts (/25), dann 50 (/26), dann 2 (/30).<br>Mehr: [[wiki:Variable Length Subnet Mask|VLSM]]"
+  },
+  {
+   "id": "v2-3-1-routingtabelle",
+   "nr": 196,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.5"
+   ],
+   "Question": "Ein Router hat Routen für 10.0.0.0/8, 10.1.0.0/16 und 0.0.0.0/0. Welche nimmt er für 10.1.5.5, welche für 8.8.8.8?",
+   "Back": "<ul><li>10.1.5.5 → <b>10.1.0.0/16</b>: Das <b>längste Präfix</b> gewinnt (Longest Match)</li><li>8.8.8.8 → <b>0.0.0.0/0</b>: die <b>Standardroute</b>, wenn nichts anderes passt</li></ul>Mehr: [[wiki:Routingtabelle]]"
+  },
+  {
+   "id": "v2-3-1-routing-statisch",
+   "nr": 197,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.5"
+   ],
+   "Question": "Wann nimmst du statisches, wann dynamisches Routing?",
+   "Back": "<ul><li><b>Statisch:</b> Routen von Hand, für <b>kleine</b> Netze</li><li><b>Dynamisch:</b> Router tauschen Wege selbst aus (OSPF, RIP), für <b>große</b> Netze, leitet bei Ausfall automatisch um</li></ul>Mehr: [[wiki:Routing]], [[wiki:Open Shortest Path First|OSPF]]"
+  },
+  {
+   "id": "v2-3-1-ipv4-ipv6",
+   "nr": 198,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "Quelle::3.1.3.6"
+   ],
+   "Question": "Vergleiche IPv4 und IPv6 nach Länge, Schreibweise, Rundruf und Autokonfiguration.",
+   "Back": "<table><tr><th></th><th>IPv4</th><th>IPv6</th></tr><tr><td>Länge</td><td>32 Bit</td><td>128 Bit</td></tr><tr><td>Schrift</td><td>dezimal</td><td>hexa&shy;dezimal</td></tr><tr><td>Rundruf</td><td>Broad&shy;cast</td><td>Multicast</td></tr><tr><td>Auto</td><td>DHCP</td><td>SLAAC</td></tr></table>Mehr: [[wiki:IPv6]]"
+  },
+  {
+   "id": "v2-3-1-ipv6-aufbau",
+   "nr": 199,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6"
+   ],
+   "Question": "Wie ist eine IPv6-Adresse aufgebaut?",
+   "Back": "[[svg:ipv6-aufbau]]8 Blöcke zu je 16 Bit. Vordere 64 Bit = <b>Netz</b>, hintere 64 Bit = <b>Gerät</b>. Mehr: [[wiki:IPv6]]"
+  },
+  {
+   "id": "v2-3-1-ipv6-kuerzen",
+   "nr": 200,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6"
+   ],
+   "Question": "Kürze diese Adresse: 2001:0DB8:0000:0000:0008:0800:200C:417A",
+   "Warning": "<b>Achtung:</b> <code>::</code> darf nur <b>einmal</b> vorkommen, sonst ist die Adresse nicht eindeutig.",
+   "Back": "<div class=\"result\">2001:db8::8:800:200c:417a</div><ul><li>führende <b>Nullen</b> weglassen</li><li>längste Folge von Nullblöcken <b>einmal</b> durch <code>::</code> ersetzen</li><li>klein schreiben</li></ul>Mehr: [[wiki:IPv6#Adressnotation|IPv6]]"
+  },
+  {
+   "id": "v2-3-1-ipv6-subnetz-teil",
+   "nr": 935,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6"
+   ],
+   "Question": "Welchen Teil einer IPv6-Adresse nutzt du beim Subnetting, und welches Präfix hat ein normales Teilnetz?",
+   "Back": "Den Teil <b>zwischen</b> dem zugeteilten Präfix und der Interface-ID, also die <b>Subnetz-ID</b>.<br>Ein normales Teilnetz hat <b>/64</b>, weil die Interface-ID 64 Bit lang ist.<br>Mehr: [[wiki:IPv6]]"
+  },
+  {
+   "id": "v2-3-1-ipv6-subnetz-vergleich",
+   "nr": 936,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6"
+   ],
+   "Question": "Was ist beim Subnetting mit IPv6 anders als mit IPv4?",
+   "Back": "<table><tr><th></th><th>IPv4</th><th>IPv6</th></tr><tr><td>Zählen</td><td>dezimal</td><td>hexa&shy;dezimal</td></tr><tr><td>Broadcast</td><td>ja</td><td>nein</td></tr><tr><td>Hosts</td><td>2ⁿ − 2 berechnen</td><td>nicht nötig</td></tr><tr><td>Teilnetz</td><td>je nach Bedarf</td><td>/64</td></tr></table>Mehr: [[wiki:IPv6]], [[wiki:Subnetz]]"
+  },
+  {
+   "id": "v2-3-1-ipv6-subnetz-anzahl",
+   "nr": 937,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.1.3.6",
+    "Rechnen"
+   ],
+   "Question": "Ein Anbieter teilt dir ein /56 zu. Wie viele /64-Netze kannst du daraus bilden?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "256",
+   "Example": "64 − 56 = <b>8 Bit</b><br>2⁸ = <b>256</b>",
+   "Back": "Zum Vergleich: Ein /48 ergibt 2¹⁶ = <b>65.536</b> Netze. Mehr: [[wiki:IPv6]]",
+   "Tipp": "Anzahl = 2ⁿ<br>n = neues Präfix − altes Präfix"
+  },
+  {
+   "id": "v2-3-1-ipv6-subnetz-praefix",
+   "nr": 938,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.1.3.6",
+    "Rechnen"
+   ],
+   "Question": "Du teilst ein /48 in 16 gleich große Bereiche. Welches Präfix haben sie?",
+   "Note": "Nur die Zahl hinter dem Schrägstrich eingeben",
+   "Answer": "52",
+   "Example": "16 = 2⁴ → <b>4 Bit</b><br>48 + 4 = <b>52</b>",
+   "Back": "4 Bit sind genau <b>eine Hexziffer</b>. Darum zählt nur die erste Ziffer im 4. Block. Mehr: [[wiki:IPv6]]",
+   "Tipp": "Wie viele Bits brauchst du für 16 Bereiche (2ⁿ = 16)? Die Bits kommen zum Präfix dazu."
+  },
+  {
+   "id": "v2-3-1-ipv6-subnetz-teilen",
+   "nr": 939,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Teile 2001:db8:10::/48 in 16 Bereiche mit /52. Nenne die ersten drei und den letzten.",
+   "Warning": "<b>Achtung:</b> 2001:db8:10:<b>1</b>:: bedeutet im 4. Block <b>0001</b>, nicht 1000.",
+   "Back": "[[svg:ipv6-subnetz-52]]Mehr: [[wiki:IPv6]]",
+   "Tipp": "Schreibe den 4. Block vierstellig.<br>4 Bit = eine Hexziffer: Nur die erste Ziffer zählt hoch, von 0 bis f."
+  },
+  {
+   "id": "v2-3-1-ipv6-subnetz-bestimmen",
+   "nr": 940,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6"
+   ],
+   "Question": "In welchem Teilnetz liegt 2001:db8:ab:2f::15/64?",
+   "Back": "<div class=\"result\">2001:db8:ab:2f::/64</div>Bei /64 gehören die <b>ersten vier Blöcke</b> zum Netz, der Rest ist die Interface-ID.<br>Mehr: [[wiki:IPv6]]"
+  },
+  {
+   "id": "v2-3-1-ipv6-subnetz-zugehoerig",
+   "nr": 941,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6",
+    "Prüfungsfalle"
+   ],
+   "Question": "Gehört 2001:db8:50:b01::7 zum Netz 2001:db8:50:a00::/56?",
+   "Back": "<div class=\"falsch\">✘ Nein</div>Schreibe den 4. Block vierstellig:<br><b>Netz:</b> 0a00, fest ist <b>0a</b><br><b>Adresse:</b> 0b01, beginnt mit <b>0b</b><br>Mehr: [[wiki:IPv6]]"
+  },
+  {
+   "id": "v2-3-1-ipv6-arten",
+   "nr": 201,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6",
+    "Zuordnung"
+   ],
+   "Question": "Welche IPv6-Adressart ist das?",
+   "Front": "1) fe80::1<br>2) 2001:db8::5<br>3) fd12::10<br>4) ::1<br>5) ff02::1",
+   "Back": "1) <b>Link-Local</b> – nur im lokalen Segment<br>2) <b>Global Unicast</b> – weltweit (2000::/3)<br>3) <b>Unique Local</b> – im Unternehmen<br>4) <b>Loopback</b> – eigenes Gerät<br>5) <b>Multicast</b> – Gruppe<br>Mehr: [[wiki:IPv6]]"
+  },
+  {
+   "id": "v2-3-1-slaac-privacy",
+   "nr": 202,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6"
+   ],
+   "Question": "Was leistet SLAAC, und wozu gibt es Privacy Extensions?",
+   "Back": "<ul><li><b>SLAAC:</b> Das Gerät bildet seine IPv6-Adresse <b>selbst</b>, ohne DHCP-Server.</li><li><b>Privacy Extensions:</b> <b>zufällige, wechselnde</b> Adressen, damit man ein Gerät nicht wiedererkennt.</li></ul>Mehr: [[wiki:IPv6#Autokonfiguration|IPv6]]"
+  },
+  {
+   "id": "v2-3-1-client-server",
+   "nr": 203,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.4"
+   ],
+   "Question": "Wie arbeiten Client und Server zusammen? Ist ein Server immer ein Gerät?",
+   "Back": "[[svg:client-server]]<b>Nein.</b> Server ist eine <b>Rolle</b>: Es kann auch ein Programm (Dienst) sein, sogar auf demselben Rechner.<br>Mehr: [[wiki:Client-Server-Modell]]"
+  },
+  {
+   "id": "v2-3-1-server-p2p",
+   "nr": 204,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.4"
+   ],
+   "Question": "Client-Server oder Peer-to-Peer: Was passt für einen Betrieb mit 40 Personen? Begründe.",
+   "Back": "<b>Client-Server:</b> zentrale Rechte, zentrale Datensicherung, gut erweiterbar.<br>Nachteil: Der Server ist ein <b>Single Point of Failure</b>. Abhilfe: Redundanz und Backup.<br>Peer-to-Peer passt nur für sehr <b>kleine</b> Netze. Mehr: [[wiki:Peer-to-Peer]]"
+  },
+  {
+   "id": "v2-3-1-fat-thin",
+   "nr": 205,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.4"
+   ],
+   "Question": "Was ist der Unterschied zwischen Fat Client und Thin Client?",
+   "Back": "<table><tr><th></th><th>Fat Client</th><th>Thin Client</th></tr><tr><td>rechnet</td><td>selbst</td><td>der Server</td></tr><tr><td>ohne Netz</td><td>nutzbar</td><td>nicht nutzbar</td></tr><tr><td>Verwaltung</td><td>aufwendig</td><td>zentral</td></tr><tr><td>Strom</td><td>mehr</td><td>10–20 Watt</td></tr></table>Mehr: [[wiki:Thin Client]], [[wiki:Fat Client]]"
+  },
+  {
+   "id": "v2-3-1-serverarten",
+   "nr": 206,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.4",
+    "Zuordnung"
+   ],
+   "Question": "Welcher Server übernimmt die Aufgabe, und welches Protokoll passt?",
+   "Front": "1) Dateien freigeben<br>2) Webseiten ausliefern<br>3) Benutzer und Gruppen verwalten<br>4) Druckaufträge verwalten",
+   "Back": "1) <b>Dateiserver</b> – SMB<br>2) <b>Webserver</b> – HTTPS<br>3) <b>Verzeichnisdienst</b> – LDAP<br>4) <b>Druckserver</b> – IPP<br>Mehr: [[wiki:Server]], [[wiki:Verzeichnisdienst]]"
+  },
+  {
+   "id": "v2-3-1-web-statisch",
+   "nr": 207,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.4"
+   ],
+   "Question": "Statische oder dynamische Website: Was passt für eine Arztpraxis-Visitenkarte, was für einen Webshop?",
+   "Back": "<ul><li><b>Statisch</b> (Visitenkarte): Seiten liegen fertig auf dem Server, schnell, wenig Angriffsfläche</li><li><b>Dynamisch</b> (Webshop): Seite entsteht bei der Anfrage aus der <b>Datenbank</b></li></ul>Mehr: [[wiki:Website|Statische Website]], [[wiki:Dynamische Webseite]]"
+  },
+  {
+   "id": "v2-3-1-web-sprachen",
+   "nr": 208,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.4",
+    "Prüfungsfalle"
+   ],
+   "Question": "Welche Aufgabe haben HTML, CSS, JavaScript und PHP? Welche davon sind keine Programmiersprachen?",
+   "Back": "<ul><li><b>HTML:</b> Struktur</li><li><b>CSS:</b> Gestaltung</li><li><b>JavaScript:</b> Interaktion im Browser</li><li><b>PHP:</b> erzeugt Seiten auf dem Server</li></ul><b>HTML und CSS</b> sind keine Programmiersprachen, sondern Auszeichnungs- und Gestaltungssprache. Mehr: [[wiki:Hypertext Markup Language|HTML]], [[wiki:Cascading Style Sheets|CSS]]"
+  },
+  {
+   "id": "v2-3-1-cloud-nist",
+   "nr": 209,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.5"
+   ],
+   "Question": "Nenne die fünf Merkmale von Cloud Computing nach NIST.",
+   "Back": "<ul><li><b>Selbstbedienung</b></li><li><b>Netzwerkzugriff</b> von überall</li><li><b>Ressourcenbündelung:</b> viele Kunden teilen sich die Technik</li><li><b>schnelle Anpassung</b> der Leistung</li><li><b>messbare Nutzung</b></li></ul>Mehr: [[wiki:Cloud Computing]]"
+  },
+  {
+   "id": "v2-3-1-cloud-servicemodelle",
+   "nr": 210,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.5"
+   ],
+   "Question": "Wer ist bei IaaS, PaaS und SaaS wofür zuständig?",
+   "Back": "[[svg:cloud-modelle]]Beispiele: virtueller Server (IaaS), Plattform für Web-Apps (PaaS), Webmail (SaaS).<br>Für seine <b>Daten</b> bleibt der Kunde immer verantwortlich. Mehr: [[wiki:Cloud Computing#Servicemodelle|Cloud Computing]]"
+  },
+  {
+   "id": "v2-3-1-cloud-liefermodelle",
+   "nr": 211,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.5",
+    "Zuordnung"
+   ],
+   "Question": "Public, Private, Hybrid oder Community Cloud?",
+   "Front": "1) Patientendaten im eigenen Rechenzentrum, Website beim großen Anbieter<br>2) mehrere Hochschulen teilen sich eine Cloud<br>3) nur für eine Organisation<br>4) für alle buchbar",
+   "Back": "1) <b>Hybrid</b><br>2) <b>Community</b><br>3) <b>Private</b><br>4) <b>Public</b><br>Mehr: [[wiki:Cloud Computing#Liefermodelle|Cloud Computing]]"
+  },
+  {
+   "id": "v2-3-1-cloud-pro-contra",
+   "nr": 212,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.5"
+   ],
+   "Question": "Ein Kunde fragt: Cloud oder eigener Server? Nenne je drei Vor- und Nachteile der Cloud.",
+   "Back": "+ kaum Anfangsinvestition<br>+ skalierbar<br>+ Anbieter kümmert sich um Wartung<br>− laufende Kosten<br>− ohne Internet kein Zugriff<br>− Abhängigkeit vom Anbieter (<b>Vendor-Lock-in</b>)<br>− Datenschutz prüfen<br>Mehr: [[wiki:Cloud Computing]], [[wiki:Lock-in-Effekt]]"
+  },
+  {
+   "id": "v2-3-1-cloud-break-even",
+   "nr": 213,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.1.5",
+    "Rechnen"
+   ],
+   "Question": "Eigener Server: 4.800 € Kauf + 80 € pro Monat. Cloud: 280 € pro Monat. Nach wie vielen Monaten sind die Kosten gleich?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "24",
+   "Example": "4.800 + 80 × m = 280 × m<br>4.800 = 200 × m<br>m = <b>24 Monate</b>",
+   "Back": "Vorher ist die <b>Cloud</b> günstiger, danach der <b>eigene Server</b>. Mehr: [[wiki:Gewinnschwelle|Break-even-Point]]",
+   "Tipp": "Kauf + Monatskosten × m = Cloudkosten × m<br>Nach m auflösen."
+  },
+  {
+   "id": "v2-3-1-ki-arten",
+   "nr": 214,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.6"
+   ],
+   "Question": "Was ist der Unterschied zwischen generativer und diskriminativer KI?",
+   "Back": "[[svg:ki-arten]]Ein <b>LLM</b> (Sprachmodell) ist generativ: Es sagt wahrscheinliche Wortfolgen voraus. Mehr: [[wiki:Generative künstliche Intelligenz|Generative KI]]"
+  },
+  {
+   "id": "v2-3-1-ki-lokal-cloud",
+   "nr": 215,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.6"
+   ],
+   "Question": "KI als Cloud-Dienst oder lokal betreiben? Vergleiche Kosten, Datenschutz und Leistung.",
+   "Back": "<table><tr><th></th><th>Cloud</th><th>Lokal</th></tr><tr><td>Start&shy;kosten</td><td>gering</td><td>hoch (GPU)</td></tr><tr><td>Daten</td><td>Vertrag prüfen</td><td>bleiben im Haus</td></tr><tr><td>Leistung</td><td>sehr große Modelle</td><td>durch Hardware begrenzt</td></tr></table>Mehr: [[wiki:Large Language Model]]"
+  },
+  {
+   "id": "v2-3-1-ki-bias",
+   "nr": 216,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.6"
+   ],
+   "Question": "Was bedeuten Bias und Blackbox bei KI?",
+   "Back": "<ul><li><b>Bias:</b> <b>Verzerrung</b> aus den Trainingsdaten, zum Beispiel werden Gruppen benachteiligt</li><li><b>Blackbox:</b> Der <b>Weg zum Ergebnis</b> ist nicht nachvollziehbar</li></ul>Deshalb prüft und entscheidet am Ende ein <b>Mensch</b>. Mehr: [[wiki:Algorithmic Bias|Algorithmische Verzerrung]]"
+  },
+  {
+   "id": "v2-3-1-vdi",
+   "nr": 217,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.7"
+   ],
+   "Question": "Wie funktioniert eine Virtual Desktop Infrastructure (VDI)?",
+   "Back": "[[svg:vdi]]Die Daten bleiben im Rechenzentrum. Ohne Netzwerk kann niemand arbeiten. Mehr: [[wiki:Virtual Desktop Infrastructure]]"
+  },
+  {
+   "id": "v2-3-1-vdi-terminal",
+   "nr": 218,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.7"
+   ],
+   "Question": "VDI oder Terminalserver: Was ist der Unterschied?",
+   "Back": "<ul><li><b>VDI:</b> jede Person hat eine <b>eigene VM</b> – gut getrennt, anpassbar, mehr Ressourcen</li><li><b>Terminalserver:</b> alle teilen sich <b>ein Server-Betriebssystem</b> – sparsam, für gleichartige Arbeitsplätze</li></ul><b>DaaS</b> = virtueller Desktop vom Cloud-Anbieter. Mehr: [[wiki:Terminalserver]]"
+  },
+  {
+   "id": "v2-3-1-vdi-ram",
+   "nr": 219,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.1.7",
+    "Rechnen"
+   ],
+   "Question": "Ein Server soll 20 virtuelle Desktops mit je 8 GB RAM tragen, dazu 10 GB für den Hypervisor und 20 % Reserve. Wie viel GB RAM sind nötig?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "204",
+   "Example": "20 × 8 = 160 GB<br>160 + 10 = 170 GB<br>170 × 1,2 = <b>204 GB</b>",
+   "Back": "Gekauft wird die nächste verfügbare Größe, zum Beispiel 256 GB. Mehr: [[wiki:Hypervisor]]",
+   "Tipp": "Erst alle Desktops, dann den Hypervisor addieren. Die Reserve kommt auf die <b>Summe</b>."
+  },
+  {
+   "id": "v2-3-1-bereitstellung-luecke",
+   "nr": 862,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.2",
+    "Lückenbild"
+   ],
+   "Question": "Welches Bereitstellungsmodell gehört in welche Zeile?",
+   "Front": "[[svg:bereitstellung?BYOD;COPE;COBO]]",
+   "Back": "Entscheidend ist, wem das Gerät <b>gehört</b> und ob man es <b>privat</b> nutzen darf.<br>Mehr: [[wiki:Bring your own device|BYOD]]"
+  },
+  {
+   "id": "v2-3-1-osi-luecke",
+   "nr": 863,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.1",
+    "Lückenbild"
+   ],
+   "Question": "Welche drei Schichten fehlen im OSI-Modell?",
+   "Front": "[[svg:osi?Sitzung;Transport;Sicherung]]",
+   "Back": "Merksatz (7 → 1): <b>A</b>lle <b>d</b>eutschen <b>S</b>tudenten <b>t</b>rinken <b>v</b>erschiedene <b>S</b>orten <b>B</b>ier.<br>Mehr: [[wiki:OSI-Modell]]"
+  },
+  {
+   "id": "v2-3-1-osi-pdu-luecke",
+   "nr": 864,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.1",
+    "Lückenbild"
+   ],
+   "Question": "Wie heißen die Dateneinheiten auf den Schichten 4, 3 und 2?",
+   "Front": "[[svg:osi-pdu?Segment;Paket;Frame]]",
+   "Back": "Von oben nach unten: Segment, Paket, Frame, Bits.<br>Mehr: [[wiki:OSI-Modell]]"
+  },
+  {
+   "id": "v2-3-1-handshake-luecke",
+   "nr": 865,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "Lückenbild"
+   ],
+   "Question": "TCP-Verbindungsaufbau: Welche zwei Nachrichten fehlen?",
+   "Front": "[[svg:handshake?SYN + ACK – „Ja!“;ACK – „Los geht's.“]]",
+   "Back": "Drei Nachrichten, deshalb <b>Drei-Wege-Handshake</b>.<br>Mehr: [[wiki:Drei-Wege-Handshake]]"
+  },
+  {
+   "id": "v2-3-1-dora-luecke",
+   "nr": 866,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "Lückenbild"
+   ],
+   "Question": "DHCP: Welche zwei Nachrichten fehlen?",
+   "Front": "[[svg:dora?Offer: Ich biete 192.168.1.50;Request: Die möchte ich]]",
+   "Back": "Merkwort: <b>DORA</b>.<br>Mehr: [[wiki:Dynamic Host Configuration Protocol|DHCP]]"
+  },
+  {
+   "id": "v2-3-1-ping-luecke",
+   "nr": 867,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.3",
+    "Lückenbild"
+   ],
+   "Question": "Fehlersuche mit ping: Welche zwei Schritte fehlen?",
+   "Front": "[[svg:ping-suche?ping Gateway;ping 8.8.8.8]]",
+   "Back": "Du testest von <b>nah nach fern</b>.<br>Mehr: [[wiki:Ping (Datenübertragung)|Ping]]"
+  },
+  {
+   "id": "v2-3-1-subnetz-luecke",
+   "nr": 868,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.5",
+    "Lückenbild"
+   ],
+   "Question": "192.168.10.0/24 ist in vier /26-Netze geteilt. Welche Werte fehlen?",
+   "Front": "[[svg:subnetz-26?.64;.127;.129 bis .190]]",
+   "Back": "Die Netze haben den Abstand <b>64</b>. Der Broadcast liegt direkt vor dem nächsten Netz.<br>Mehr: [[wiki:Subnetz]]"
+  },
+  {
+   "id": "v2-3-1-ipv6-luecke",
+   "nr": 869,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6",
+    "Lückenbild"
+   ],
+   "Question": "Wie heißen die zwei fehlenden Teile der IPv6-Adresse?",
+   "Front": "[[svg:ipv6-aufbau?Präfix;Interface-ID]]",
+   "Back": "48 + 16 + 64 = <b>128 Bit</b>.<br>Mehr: [[wiki:IPv6]]"
+  },
+  {
+   "id": "v2-3-1-ipv6-subnetz-luecke",
+   "nr": 942,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.3.6",
+    "Lückenbild"
+   ],
+   "Question": "2001:db8:10::/48 ist in 16 Bereiche mit /52 geteilt. Welche Werte fehlen?",
+   "Front": "[[svg:ipv6-subnetz-52?1000;2001:db8:10:2000::;f000]]",
+   "Back": "Die <b>erste</b> Ziffer im 4. Block zählt hexadezimal hoch, von 0 bis f.<br>Mehr: [[wiki:IPv6]]"
+  },
+  {
+   "id": "v2-3-1-cloud-luecke",
+   "nr": 870,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.1.5",
+    "Lückenbild"
+   ],
+   "Question": "Welche Spalte gehört zu IaaS, PaaS und SaaS?",
+   "Front": "[[svg:cloud-modelle?IaaS;PaaS;SaaS]]",
+   "Back": "Von IaaS zu SaaS übernimmt der <b>Anbieter</b> immer mehr.<br>Mehr: [[wiki:Cloud Computing#Servicemodelle|Cloud Computing]]"
+  }
+ ]
+}

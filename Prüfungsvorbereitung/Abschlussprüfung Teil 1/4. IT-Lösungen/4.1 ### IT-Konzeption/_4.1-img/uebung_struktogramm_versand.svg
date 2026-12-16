@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="392" viewBox="0 0 560 392" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Struktogramm: Gewicht einlesen, bis es größer als 0 ist, Grundpreis nach Gewicht wählen, bei Express 8 Euro Zuschlag, Kosten ausgeben</title>
+  <rect x="10" y="10" width="540" height="372" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="50,10 50,50 550,50" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="62" y="35" text-anchor="start" fill="#333333" font-size="14">Eingabe: gewicht</text>
+  <text x="22" y="75" text-anchor="start" fill="#333333" font-size="14" font-weight="bold">WIEDERHOLE BIS gewicht &gt; 0</text>
+  <polyline points="10,90 550,90" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="10,90 280,156 550,90" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="280" y="115" text-anchor="middle" fill="#333333" font-size="14" font-weight="bold">gewicht &lt;= 10 ?</text>
+  <text x="22" y="148" text-anchor="start" fill="#333333" font-size="14">ja</text>
+  <text x="538" y="148" text-anchor="end" fill="#333333" font-size="14">nein</text>
+  <polyline points="10,156 550,156" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="280,156 280,196" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="22" y="181" text-anchor="start" fill="#333333" font-size="14">kosten = 6</text>
+  <text x="292" y="181" text-anchor="start" fill="#333333" font-size="14">kosten = 12</text>
+  <polyline points="10,196 550,196" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="22" y="221" text-anchor="start" fill="#333333" font-size="14">Eingabe: express</text>
+  <polyline points="10,236 550,236" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="10,236 280,302 550,236" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="280" y="261" text-anchor="middle" fill="#333333" font-size="14" font-weight="bold">express = wahr ?</text>
+  <text x="22" y="294" text-anchor="start" fill="#333333" font-size="14">ja</text>
+  <text x="538" y="294" text-anchor="end" fill="#333333" font-size="14">nein</text>
+  <polyline points="10,302 550,302" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="280,302 280,342" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="22" y="327" text-anchor="start" fill="#333333" font-size="14">kosten = kosten + 8</text>
+  <text x="415" y="327" text-anchor="middle" fill="#333333" font-size="14">∅</text>
+  <polyline points="10,342 550,342" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="22" y="367" text-anchor="start" fill="#333333" font-size="14">Ausgabe: kosten</text>
+</svg>

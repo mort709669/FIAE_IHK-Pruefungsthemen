@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="620" viewBox="0 0 860 620" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Hybride Verschlüsselung: Alice sendet Bob verschlüsselte Daten und den verschlüsselten Sitzungsschlüssel</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<rect x="20" y="15" width="390" height="555" rx="8" fill="none" stroke="#9370db" stroke-width="2"/>
+<text x="215" y="42" font-size="17" fill="#9370db" font-weight="bold">Alice</text>
+<text x="215" y="61" font-size="13" fill="#9370db">Absenderin</text>
+<rect x="450" y="15" width="390" height="555" rx="8" fill="none" stroke="#9370db" stroke-width="2"/>
+<text x="645" y="42" font-size="17" fill="#9370db" font-weight="bold">Bob</text>
+<text x="645" y="61" font-size="13" fill="#9370db">Empfänger</text>
+<path d="M215 133V153" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M215 213V233" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M215 293V313" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M215 373V393" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M470 104H392" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M390 424H468" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M645 453V473" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M645 133V393" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#g)"/>
+<rect x="40" y="75" width="350" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="215" y="100" font-size="15" fill="#333333" font-weight="bold">Bobs öffentlicher Schlüssel</text>
+<text x="215" y="118" font-size="13" fill="#333333">darf jeder kennen</text>
+<rect x="40" y="155" width="350" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="215" y="180" font-size="15" fill="#333333" font-weight="bold">1. Sitzungsschlüssel erzeugen</text>
+<text x="215" y="198" font-size="13" fill="#333333">zufällig, für jede Sitzung neu</text>
+<rect x="40" y="235" width="350" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="215" y="260" font-size="15" fill="#333333" font-weight="bold">2. Daten verschlüsseln</text>
+<text x="215" y="278" font-size="13" fill="#333333">symmetrisch mit dem Sitzungsschlüssel</text>
+<rect x="40" y="315" width="350" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="215" y="340" font-size="15" fill="#333333" font-weight="bold">3. Sitzungsschlüssel verschlüsseln</text>
+<text x="215" y="358" font-size="13" fill="#333333">asymmetrisch mit Bobs öffentlichem Schlüssel</text>
+<rect x="40" y="395" width="350" height="58" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="215" y="420" font-size="15" fill="#333333" font-weight="bold">4. Beides senden</text>
+<text x="215" y="438" font-size="13" fill="#333333">verschlüsselte Daten und verschlüsselter Schlüssel</text>
+<rect x="470" y="75" width="350" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="645" y="100" font-size="15" fill="#333333" font-weight="bold">Schlüsselpaar</text>
+<text x="645" y="118" font-size="13" fill="#333333">öffentlicher und privater Schlüssel</text>
+<rect x="509" y="251" width="272" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="645" y="268.5" font-size="13" fill="#333333">privater Schlüssel bleibt geheim bei Bob</text>
+<rect x="470" y="395" width="350" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="645" y="420" font-size="15" fill="#333333" font-weight="bold">5a. Sitzungsschlüssel entschlüsseln</text>
+<text x="645" y="438" font-size="13" fill="#333333">asymmetrisch mit Bobs privatem Schlüssel</text>
+<rect x="470" y="475" width="350" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="645" y="500" font-size="15" fill="#333333" font-weight="bold">5b. Daten entschlüsseln</text>
+<text x="645" y="518" font-size="13" fill="#333333">symmetrisch mit dem Sitzungsschlüssel</text>
+<rect x="190" y="580" width="480" height="32" rx="8" fill="#ececff" stroke="#9e9e9e" stroke-width="2"/>
+<rect x="210" y="588" width="24" height="16" rx="3" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="244" y="601" font-size="13" fill="#333333" text-anchor="start">asymmetrisch (langsam)</text>
+<rect x="440" y="588" width="24" height="16" rx="3" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="474" y="601" font-size="13" fill="#333333" text-anchor="start">symmetrisch (schnell)</text>
+</svg>

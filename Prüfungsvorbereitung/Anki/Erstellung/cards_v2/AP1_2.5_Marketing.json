@@ -1,0 +1,107 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::2 Beratung::2.5 Marketing",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Marketing"
+ ],
+ "cards": [
+  {
+   "id": "v2-2-5-vier-p",
+   "nr": 139,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.5.1"
+   ],
+   "Question": "Welche vier P gehören zum Marketing-Mix?",
+   "Back": "[[svg:marketing-mix]]Auf Deutsch: Produkt-, Preis-, Distributions- und Kommunikationspolitik. Mehr: [[wiki:Marketing-Mix]]"
+  },
+  {
+   "id": "v2-2-5-vier-p-fall",
+   "nr": 140,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.5.1",
+    "Zuordnung"
+   ],
+   "Question": "Zu welchem P des Marketing-Mix gehört das?",
+   "Front": "1) Verkauf über einen App-Store<br>2) Abo statt Einmalkauf<br>3) Messeauftritt<br>4) neues Wartungspaket",
+   "Back": "1) <b>Place</b><br>2) <b>Price</b><br>3) <b>Promotion</b><br>4) <b>Product</b><br>Mehr: [[wiki:Marketing-Mix]]"
+  },
+  {
+   "id": "v2-2-5-aida",
+   "nr": 141,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.5.1"
+   ],
+   "Question": "Wofür steht AIDA in der Werbung? Erkläre es an einem Newsletter.",
+   "Back": "[[svg:aida]]Mehr: [[wiki:AIDA-Modell]]"
+  },
+  {
+   "id": "v2-2-5-email-werbung",
+   "nr": 142,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.5.1"
+   ],
+   "Question": "Wann darfst du Werbung per E-Mail verschicken?",
+   "Back": "Grundsätzlich nur mit <b>Einwilligung</b>, nachweisbar durch <b>Double-Opt-in</b>. Jede Mail braucht eine <b>Abmeldemöglichkeit</b>.<br>Ausnahme: <b>Bestandskunden</b> für ähnliche Produkte, wenn sie widersprechen können.<br>Mehr: [[link:https://www.gesetze-im-internet.de/uwg_2004/__7.html|§ 7 UWG]], [[wiki:Opt-in|Double-Opt-in]]"
+  },
+  {
+   "id": "v2-2-5-website-recht",
+   "nr": 143,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.5.1"
+   ],
+   "Question": "Welche rechtlichen Punkte prüfst du vor dem Start einer Firmenwebsite?",
+   "Back": "<ul><li><b>Impressum</b> (§ 5 DDG)</li><li><b>Cookies</b> nur mit Einwilligung, außer sie sind unbedingt nötig (§ 25 TDDDG)</li><li><b>Datenschutzerklärung</b> (DSGVO)</li><li><b>Urheberrecht</b> bei Bildern und Texten</li></ul>Mehr: [[wiki:Impressumspflicht]], [[link:https://www.gesetze-im-internet.de/ttdsg/__25.html|§ 25 TDDDG]]"
+  },
+  {
+   "id": "v2-2-5-direkt-indirekt",
+   "nr": 144,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.5.2"
+   ],
+   "Question": "Was ist der Unterschied zwischen direktem und indirektem Vertrieb? Nenne je einen Vorteil.",
+   "Back": "[[svg:vertriebswege]]<b>Direkt:</b> volle Gewinnspanne, direkter Kundenkontakt<br><b>Indirekt:</b> große Reichweite, weniger eigener Aufwand<br>Mehr: [[wiki:Direktvertrieb]], [[wiki:Absatzweg]]"
+  },
+  {
+   "id": "v2-2-5-absatzorgane",
+   "nr": 145,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.5.2"
+   ],
+   "Question": "In wessen Namen und auf wessen Rechnung handeln Handelsvertreter, Kommissionär und Händler?",
+   "Back": "<table><tr><th></th><th>Name</th><th>Rechnung</th></tr><tr><td><b>Handels&shy;vertreter</b></td><td>fremd</td><td>fremd</td></tr><tr><td><b>Kommis&shy;sionär</b></td><td>eigen</td><td>fremd</td></tr><tr><td><b>Händler</b></td><td>eigen</td><td>eigen</td></tr></table>Mehr: [[wiki:Handelsvertreter]], [[wiki:Kommissionär]]"
+  },
+  {
+   "id": "v2-2-5-reisender-vertreter",
+   "nr": 146,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.5.2"
+   ],
+   "Question": "Was unterscheidet einen Reisenden von einem Handelsvertreter?",
+   "Back": "<ul><li><b>Reisender:</b> <b>angestellt</b>, Fixum und Provision, weisungsgebunden</li><li><b>Handelsvertreter:</b> <b>selbstständig</b>, nur Provision</li></ul>Bei kleinem Umsatz ist der Vertreter günstiger, bei großem der Reisende. Mehr: [[wiki:Handlungsreisender]], [[link:https://www.gesetze-im-internet.de/hgb/__84.html|§ 84 HGB]]"
+  },
+  {
+   "id": "v2-2-5-kritischer-umsatz",
+   "nr": 147,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::2.5.2",
+    "Rechnen"
+   ],
+   "Question": "Reisender: 2.400 € Fixum + 3 % Provision. Handelsvertreter: 9 % Provision. Bei welchem Umsatz in € kosten beide gleich viel?",
+   "Note": "Nur die Zahl ohne Punkt eingeben",
+   "Answer": "40000",
+   "Example": "2.400 + 0,03 × U = 0,09 × U<br>2.400 = 0,06 × U<br>U = <b>40.000 €</b>",
+   "Back": "Darüber ist der <b>Reisende</b> günstiger, darunter der <b>Handelsvertreter</b>. Mehr: [[wiki:Handelsvertreter]]",
+   "Tipp": "Stelle für beide eine Kostenformel mit dem Umsatz U auf und setze sie <b>gleich</b>."
+  }
+ ]
+}

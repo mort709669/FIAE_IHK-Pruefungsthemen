@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="590" viewBox="0 0 760 590" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Klassendiagramm eines Ticketsystems</title>
+  <rect x="265" y="10" width="230" height="110" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="380.0" y="30" text-anchor="middle" fill="#333333" font-size="15" font-weight="bold">Person</text>
+  <polyline points="265,40 495,40" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="265,90 495,90" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="275" y="59" text-anchor="start" fill="#333333" font-size="14"># name : String</text>
+  <text x="275" y="79" text-anchor="start" fill="#333333" font-size="14"># email : String</text>
+  <text x="275" y="109" text-anchor="start" fill="#333333" font-size="14">+ anmelden() : boolean</text>
+  <rect x="20" y="200" width="230" height="90" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="135.0" y="220" text-anchor="middle" fill="#333333" font-size="15" font-weight="bold">Kunde</text>
+  <polyline points="20,230 250,230" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="20,260 250,260" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="30" y="249" text-anchor="start" fill="#333333" font-size="14">- kundenNr : int</text>
+  <text x="30" y="279" text-anchor="start" fill="#333333" font-size="14">+ ticketErstellen() : Ticket</text>
+  <rect x="510" y="200" width="230" height="90" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="625.0" y="220" text-anchor="middle" fill="#333333" font-size="15" font-weight="bold">Techniker</text>
+  <polyline points="510,230 740,230" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="510,260 740,260" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="520" y="249" text-anchor="start" fill="#333333" font-size="14">- fachgebiet : String</text>
+  <text x="520" y="279" text-anchor="start" fill="#333333" font-size="14">+ loesen(t : Ticket) : void</text>
+  <rect x="255" y="380" width="250" height="150" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="380.0" y="400" text-anchor="middle" fill="#333333" font-size="15" font-weight="bold">Ticket</text>
+  <polyline points="255,410 505,410" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="255,480 505,480" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="265" y="429" text-anchor="start" fill="#333333" font-size="14">- nummer : int</text>
+  <text x="265" y="449" text-anchor="start" fill="#333333" font-size="14">- titel : String</text>
+  <text x="265" y="469" text-anchor="start" fill="#333333" font-size="14">- status : String</text>
+  <text x="265" y="499" text-anchor="start" fill="#333333" font-size="14">+ zuweisen(t : Techniker) : void</text>
+  <text x="265" y="519" text-anchor="start" fill="#333333" font-size="14">+ schliessen() : void</text>
+  <rect x="570" y="405" width="170" height="110" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="655.0" y="425" text-anchor="middle" fill="#333333" font-size="15" font-weight="bold">Kommentar</text>
+  <polyline points="570,435 740,435" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="570,485 740,485" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="580" y="454" text-anchor="start" fill="#333333" font-size="14">- text : String</text>
+  <text x="580" y="474" text-anchor="start" fill="#333333" font-size="14">- datum : Date</text>
+  <text x="580" y="504" text-anchor="start" fill="#333333" font-size="14">+ anzeigen() : void</text>
+  <polyline points="135,200 135,165 625,165 625,200" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="380,165 380,136" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polygon points="380,120 370,136 390,136" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="135,290 135,450 255,450" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <text x="143" y="308" text-anchor="start" fill="#9370db" font-size="14">1</text>
+  <text x="246" y="442" text-anchor="end" fill="#9370db" font-size="14">*</text>
+  <text x="143" y="375" text-anchor="start" fill="#9370db" font-size="14" font-style="italic">erstellt</text>
+  <polyline points="625,290 625,330 440,330 440,380" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <text x="633" y="308" text-anchor="start" fill="#9370db" font-size="14">0..1</text>
+  <text x="448" y="372" text-anchor="start" fill="#9370db" font-size="14">*</text>
+  <text x="530" y="323" text-anchor="middle" fill="#9370db" font-size="14" font-style="italic">bearbeitet</text>
+  <polyline points="525,455 570,455" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polygon points="505,455 515,449 525,455 515,461" fill="#9e9e9e" stroke="#9e9e9e" stroke-width="1.5"/>
+  <text x="510" y="443" text-anchor="start" fill="#9370db" font-size="14">1</text>
+  <text x="562" y="447" text-anchor="end" fill="#9370db" font-size="14">*</text>
+</svg>

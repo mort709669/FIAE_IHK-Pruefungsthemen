@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="676" height="268" viewBox="0 0 676 268" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Vom Angebotsvergleich über die Nutzwertanalyse zum Geschäftsbrief, getragen von guter Kommunikation</title>
+  <defs>
+    <marker id="pfeil" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <rect x="16" y="16" width="644" height="92" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="30" y="34" font-size="12" font-weight="bold" fill="#9370db">Vom Angebot zur Entscheidung</text>
+  <rect x="32" y="42" width="189" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="126" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.3.2 Angebotsvergleich</text>
+  <text x="126" y="82" font-size="12" text-anchor="middle" fill="#333333">Bezugspreis und Qualität</text>
+  <rect x="265" y="42" width="174" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="352" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.3.3 Nutzwertanalyse</text>
+  <text x="352" y="82" font-size="12" text-anchor="middle" fill="#333333">gewichten und entscheiden</text>
+  <rect x="483" y="42" width="161" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="564" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.3.4 Geschäftsbrief</text>
+  <text x="564" y="82" font-size="12" text-anchor="middle" fill="#333333">schriftlich festhalten</text>
+  <rect x="85" y="160" width="506" height="92" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="99" y="178" font-size="12" font-weight="bold" fill="#9370db">Grundlage: gute Kommunikation</text>
+  <rect x="101" y="186" width="230" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="216" y="209" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.3.1 Kommunikationsmodelle</text>
+  <text x="216" y="226" font-size="12" text-anchor="middle" fill="#333333">Vier Ohren, Fragetechniken</text>
+  <rect x="353" y="186" width="222" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="464" y="209" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.3.5 Feedback und Konflikte</text>
+  <text x="464" y="226" font-size="12" text-anchor="middle" fill="#333333">Ich-Botschaft, Win-win</text>
+  <path d="M223 68 H262" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M441 68 H480" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M338 158 V111" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <text x="347" y="138" font-size="12" text-anchor="start" fill="#9370db">trägt</text>
+</svg>

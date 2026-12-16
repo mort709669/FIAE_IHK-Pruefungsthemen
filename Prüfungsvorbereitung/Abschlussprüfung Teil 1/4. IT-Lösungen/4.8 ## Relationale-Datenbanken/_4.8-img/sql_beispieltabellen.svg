@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="180" viewBox="0 0 854 180" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Beispieldatenbank mit den Tabellen Kunde, Bestellung, Position und Artikel</title>
+<rect x="12" y="30" width="158" height="30" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="91" y="51" font-size="15" fill="#333333" font-weight="bold">Kunde</text>
+<rect x="12" y="60" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="22" y="78" font-size="14" fill="#333333" text-anchor="start">KundenNr</text>
+<text x="160" y="78" font-size="13" fill="#333333" font-weight="bold" text-anchor="end">PK</text>
+<rect x="12" y="86" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="22" y="104" font-size="14" fill="#333333" text-anchor="start">Name</text>
+<text x="160" y="104" font-size="13" fill="#333333" font-weight="bold" text-anchor="end"></text>
+<rect x="12" y="112" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="22" y="130" font-size="14" fill="#333333" text-anchor="start">Ort</text>
+<text x="160" y="130" font-size="13" fill="#333333" font-weight="bold" text-anchor="end"></text>
+<rect x="236" y="30" width="158" height="30" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="315" y="51" font-size="15" fill="#333333" font-weight="bold">Bestellung</text>
+<rect x="236" y="60" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="246" y="78" font-size="14" fill="#333333" text-anchor="start">BestellNr</text>
+<text x="384" y="78" font-size="13" fill="#333333" font-weight="bold" text-anchor="end">PK</text>
+<rect x="236" y="86" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="246" y="104" font-size="14" fill="#333333" text-anchor="start">Datum</text>
+<text x="384" y="104" font-size="13" fill="#333333" font-weight="bold" text-anchor="end"></text>
+<rect x="236" y="112" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="246" y="130" font-size="14" fill="#333333" text-anchor="start">KundenNr</text>
+<text x="384" y="130" font-size="13" fill="#333333" font-weight="bold" text-anchor="end">FK</text>
+<rect x="460" y="30" width="158" height="30" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="539" y="51" font-size="15" fill="#333333" font-weight="bold">Position</text>
+<rect x="460" y="60" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="470" y="78" font-size="14" fill="#333333" text-anchor="start">BestellNr</text>
+<text x="608" y="78" font-size="13" fill="#333333" font-weight="bold" text-anchor="end">PK, FK</text>
+<rect x="460" y="86" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="470" y="104" font-size="14" fill="#333333" text-anchor="start">ArtikelNr</text>
+<text x="608" y="104" font-size="13" fill="#333333" font-weight="bold" text-anchor="end">PK, FK</text>
+<rect x="460" y="112" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="470" y="130" font-size="14" fill="#333333" text-anchor="start">Menge</text>
+<text x="608" y="130" font-size="13" fill="#333333" font-weight="bold" text-anchor="end"></text>
+<rect x="684" y="30" width="158" height="30" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="763" y="51" font-size="15" fill="#333333" font-weight="bold">Artikel</text>
+<rect x="684" y="60" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="694" y="78" font-size="14" fill="#333333" text-anchor="start">ArtikelNr</text>
+<text x="832" y="78" font-size="13" fill="#333333" font-weight="bold" text-anchor="end">PK</text>
+<rect x="684" y="86" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="694" y="104" font-size="14" fill="#333333" text-anchor="start">Bezeichnung</text>
+<text x="832" y="104" font-size="13" fill="#333333" font-weight="bold" text-anchor="end"></text>
+<rect x="684" y="112" width="158" height="26" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="694" y="130" font-size="14" fill="#333333" text-anchor="start">Preis</text>
+<text x="832" y="130" font-size="13" fill="#333333" font-weight="bold" text-anchor="end"></text>
+<path d="M172 73L203 73L203 125L234 125" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="183" y="66" font-size="15" fill="#9370db" font-weight="bold">1</text>
+<text x="223" y="118" font-size="15" fill="#9370db" font-weight="bold">n</text>
+<path d="M396 73L458 73" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="407" y="66" font-size="15" fill="#9370db" font-weight="bold">1</text>
+<text x="447" y="66" font-size="15" fill="#9370db" font-weight="bold">n</text>
+<path d="M620 99L651 99L651 73L682 73" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="631" y="92" font-size="15" fill="#9370db" font-weight="bold">n</text>
+<text x="671" y="66" font-size="15" fill="#9370db" font-weight="bold">1</text>
+<text x="12" y="166" font-size="13" fill="#9370db" text-anchor="start">PK = Primärschlüssel, FK = Fremdschlüssel, 1 und n = Kardinalität der Beziehung</text>
+</svg>

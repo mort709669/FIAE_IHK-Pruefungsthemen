@@ -1,0 +1,129 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::5 Qualität::5.1 Begriffe",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Qualitätsmanagement"
+ ],
+ "cards": [
+  {
+   "id": "v2-5-1-qualitaet",
+   "nr": 547,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.1"
+   ],
+   "Question": "Was bedeutet Qualität im Qualitätsmanagement? Kann ein Billigprodukt Qualität haben?",
+   "Back": "Das Maß, in dem ein Produkt oder Prozess die <b>Anforderungen erfüllt</b>.<div class=\"result\">Ja</div>Erfüllt das Billigprodukt die vorgegebenen Anforderungen, stimmt die Qualität. Qualität heißt nicht „teuer“.<br>Mehr: [[wiki:Qualität]], [[wiki:Qualitätsmanagement]]"
+  },
+  {
+   "id": "v2-5-1-zertifikat-produkt",
+   "nr": 548,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.1",
+    "RichtigFalsch",
+    "Prüfungsfalle"
+   ],
+   "Question": "Richtig oder falsch? „Das ISO-9001-Zertifikat beweist, dass die Produkte der Firma gut sind.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>Es bestätigt nur das <b>Qualitätsmanagementsystem</b>, also geregelte und geprüfte <b>Abläufe</b>. Über das einzelne Produkt sagt es nichts.<br>Mehr: [[wiki:Qualitätsmanagementnorm|ISO 9001]]"
+  },
+  {
+   "id": "v2-5-1-qm-begriffe",
+   "nr": 549,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.1",
+    "Zuordnung"
+   ],
+   "Question": "QM-System, Qualitätssicherung oder KVP?",
+   "Front": "1) laufend kleine Verbesserungen an den Abläufen<br>2) ein bestimmtes Produkt gegen seine Vorgaben prüfen<br>3) Rahmen für das ganze Unternehmen mit Zielen, Rollen und Prozessen",
+   "Back": "1) <b>KVP</b> – kontinuierlicher Verbesserungsprozess<br>2) <b>Qualitätssicherung</b> – auf das Produkt bezogen<br>3) <b>Qualitätsmanagementsystem</b> – auf die Organisation bezogen<br>Mehr: [[wiki:Qualitätssicherung]], [[wiki:Kontinuierlicher Verbesserungsprozess|KVP]]"
+  },
+  {
+   "id": "v2-5-1-qm-grundsaetze",
+   "nr": 550,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.1"
+   ],
+   "Question": "Wie heißen die sieben Grundsätze des Qualitätsmanagements nach ISO 9000?",
+   "Back": "<ol><li><b>Kundenorientierung</b></li><li><b>Führung</b></li><li><b>Einbeziehung von Personen</b></li><li><b>Prozessorientierter</b> Ansatz</li><li><b>Verbesserung</b></li><li>Entscheidungen auf Basis von <b>Fakten</b></li><li><b>Beziehungen</b> pflegen, zum Beispiel zu Lieferanten</li></ol>Mehr: [[wiki:Qualitätsmanagement]]"
+  },
+  {
+   "id": "v2-5-1-qm-grundsatz-beispiel",
+   "nr": 551,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.1",
+    "Zuordnung"
+   ],
+   "Question": "Welcher QM-Grundsatz steckt dahinter?",
+   "Front": "1) Kurzumfrage nach jedem Support-Ticket<br>2) Fehlerquote je Release auswerten, dann entscheiden<br>3) Retrospektive nach jedem Sprint<br>4) Hardware-Lieferanten jährlich bewerten",
+   "Back": "1) <b>Kundenorientierung</b><br>2) <b>Faktengestützte Entscheidung</b><br>3) <b>Verbesserung</b><br>4) <b>Beziehungsmanagement</b><br>Mehr: [[wiki:Qualitätsmanagement]]"
+  },
+  {
+   "id": "v2-5-1-iso-familie",
+   "nr": 552,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.2"
+   ],
+   "Question": "Was regeln ISO 9000, 9001, 9004 und 19011?",
+   "Back": "[[svg:iso-familie]]Nur nach der <b>ISO 9001</b> kann man sich zertifizieren lassen. Mehr: [[wiki:Qualitätsmanagementnorm]]"
+  },
+  {
+   "id": "v2-5-1-din-en-iso",
+   "nr": 553,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.2"
+   ],
+   "Question": "Was sagen die Kürzel in „DIN EN ISO 9001“ aus?",
+   "Back": "Die Norm gilt auf allen drei Ebenen:<ul><li><b>DIN:</b> deutsch</li><li><b>EN:</b> europäisch</li><li><b>ISO:</b> international</li></ul>Mehr: [[wiki:DIN-Norm]], [[wiki:Internationale Organisation für Normung|ISO]]"
+  },
+  {
+   "id": "v2-5-1-zertifizierung-ablauf",
+   "nr": 554,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.2"
+   ],
+   "Question": "Wie läuft eine Zertifizierung nach ISO 9001 ab?",
+   "Back": "[[svg:zertifizierung]]Geprüft wird von einer <b>unabhängigen</b> Stelle, zum Beispiel TÜV oder DEKRA. Mehr: [[wiki:Zertifizierung]]"
+  },
+  {
+   "id": "v2-5-1-audit-arten",
+   "nr": 555,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.2"
+   ],
+   "Question": "Was ist ein Audit? Welche drei Arten gibt es nach dem Prüfer?",
+   "Back": "Eine Prüfung, ob ein System die Anforderungen <b>erfüllt</b> und <b>wirksam</b> ist.[[svg:audit-arten]]Mehr: [[wiki:Audit]]"
+  },
+  {
+   "id": "v2-5-1-audit-it",
+   "nr": 556,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.2",
+    "Zuordnung"
+   ],
+   "Question": "Welches Audit passt?",
+   "Front": "1) Sind genug Lizenzen gekauft?<br>2) Gibt es Sicherheitslücken im System?<br>3) Ist der Quellcode sauber und dokumentiert?",
+   "Back": "1) <b>Lizenz-Audit</b><br>2) <b>Security-Audit</b><br>3) <b>Code-Audit</b><br>Mehr: [[wiki:IT-Sicherheitsaudit]]"
+  },
+  {
+   "id": "v2-5-1-weitere-normen",
+   "nr": 557,
+   "type": "basic",
+   "tags": [
+    "Quelle::5.1.2",
+    "Zuordnung"
+   ],
+   "Question": "Wofür stehen ISO/IEC 27001, ISO 14001 und ISO/IEC 20000?",
+   "Back": "<ul><li><b>ISO/IEC 27001:</b> Informationssicherheit (ISMS)</li><li><b>ISO 14001:</b> Umweltmanagement</li><li><b>ISO/IEC 20000:</b> IT-Service-Management</li></ul>Alle arbeiten mit <b>ständiger Verbesserung</b> nach dem PDCA-Zyklus.<br>Mehr: [[wiki:ISO/IEC 27001]], [[wiki:ISO 14001]], [[wiki:ISO/IEC 20000]]"
+  }
+ ]
+}

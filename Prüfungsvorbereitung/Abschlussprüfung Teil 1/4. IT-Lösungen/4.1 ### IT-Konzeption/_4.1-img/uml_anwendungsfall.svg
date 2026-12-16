@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Anwendungsfalldiagramm eines Ticketsystems</title>
+  <rect x="130" y="10" width="500" height="400" rx="0" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="380" y="33" text-anchor="middle" fill="#9370db" font-size="15" font-weight="bold">Ticketsystem</text>
+  <circle cx="60" cy="130" r="12" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="60,142 60,178" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="40,155 80,155" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="44,204 60,178 76,204" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="60" y="224" text-anchor="middle" fill="#9370db" font-size="14" font-weight="bold">Kunde</text>
+  <circle cx="700" cy="230" r="12" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="700,242 700,278" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="680,255 720,255" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="684,304 700,278 716,304" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="700" y="324" text-anchor="middle" fill="#9370db" font-size="14" font-weight="bold">Techniker</text>
+  <polyline points="82,155 155,85" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="82,155 155,190" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="678,255 345,190" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <polyline points="678,255 605,290" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <ellipse cx="250" cy="85" rx="95" ry="27" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="250" y="90" text-anchor="middle" fill="#333333" font-size="14">Ticket erstellen</text>
+  <ellipse cx="250" cy="190" rx="95" ry="27" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="250" y="195" text-anchor="middle" fill="#333333" font-size="14">Status ansehen</text>
+  <ellipse cx="510" cy="85" rx="95" ry="27" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="510" y="90" text-anchor="middle" fill="#333333" font-size="14">Anmelden</text>
+  <ellipse cx="510" cy="290" rx="95" ry="27" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="510" y="295" text-anchor="middle" fill="#333333" font-size="14">Ticket bearbeiten</text>
+  <ellipse cx="250" cy="365" rx="95" ry="27" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="250" y="370" text-anchor="middle" fill="#333333" font-size="14">Ticket eskalieren</text>
+  <polyline points="345,85 415,85" fill="none" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polyline points="405.1,80.2 415,85 405.1,89.8" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <text x="380" y="70" text-anchor="middle" fill="#9370db" font-size="13">«include»</text>
+  <polyline points="510,263 510,112" fill="none" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polyline points="505.2,121.9 510,112 514.8,121.9" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <text x="518" y="150" text-anchor="start" fill="#9370db" font-size="13">«include»</text>
+  <polyline points="330,350 428,305" fill="none" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <polyline points="417.0,304.8 428,305 421.0,313.5" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <text x="350" y="318" text-anchor="middle" fill="#9370db" font-size="13">«extend»</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="722" height="84" viewBox="0 0 722 84" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Kosten erfassen, Finanzierung wählen, Wirtschaftlichkeit beurteilen und Empfehlung begründen</title>
+  <defs>
+    <marker id="pfeil" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <rect x="16" y="16" width="120" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="76" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">3.4.1 Kosten</text>
+  <text x="76" y="56" font-size="12" text-anchor="middle" fill="#333333">fix, variabel, TCO</text>
+  <rect x="180" y="16" width="150" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="256" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">3.4.2 Finanzierung</text>
+  <text x="256" y="56" font-size="12" text-anchor="middle" fill="#333333">Kauf, Kredit, Leasing</text>
+  <rect x="375" y="16" width="163" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="456" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">3.4.3 Beurteilung</text>
+  <text x="456" y="56" font-size="12" text-anchor="middle" fill="#333333">Amortisation, Break-even</text>
+  <rect x="582" y="16" width="124" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="644" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Empfehlung</text>
+  <text x="644" y="56" font-size="12" text-anchor="middle" fill="#333333">immer begründen</text>
+  <path d="M138 42 H178" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M333 42 H372" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M540 42 H579" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+</svg>

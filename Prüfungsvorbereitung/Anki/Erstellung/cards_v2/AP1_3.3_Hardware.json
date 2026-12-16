@@ -1,0 +1,1256 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::3 IT-Systeme::3.3 Hardware ◆◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::3",
+  "Hardware"
+ ],
+ "cards": [
+  {
+   "id": "v2-3-3-flaschenhals",
+   "nr": 233,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Ein PC mit schneller CPU startet Programme sehr langsam. Er hat 4 GB RAM und eine HDD. Was ist der Flaschenhals, und was rüstest du auf?",
+   "Back": "<b>HDD und RAM</b> bremsen. Die langsamste Komponente bestimmt das Tempo (<b>Flaschenhals</b>).<br>Zuerst eine <b>SSD</b> einbauen, dann mehr <b>RAM</b>, damit nicht ausgelagert wird.<br>Mehr: [[wiki:Solid-State-Drive]], [[wiki:Arbeitsspeicher]]"
+  },
+  {
+   "id": "v2-3-3-cpu-kennzahlen",
+   "nr": 234,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Was sagen Kerne, Takt, Cache und TDP über eine CPU aus?",
+   "Back": "<ul><li><b>Kerne:</b> wie viel gleichzeitig läuft</li><li><b>Takt (GHz):</b> Tempo je Kern</li><li><b>Cache:</b> sehr schneller Zwischenspeicher in der CPU</li><li><b>TDP (Watt):</b> Wärme, für die die Kühlung ausgelegt sein muss</li></ul>Mehr: [[wiki:Prozessor]], [[wiki:Thermal Design Power]]"
+  },
+  {
+   "id": "v2-3-3-cpu-kerne-nutzen",
+   "nr": 235,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „Eine CPU mit doppelt so vielen Kernen ist immer doppelt so schnell.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>Viele Kerne helfen nur, wenn die Software <b>parallel</b> arbeitet, zum Beispiel Rendern oder mehrere VMs. Im Büro reicht die Mittelklasse.<br>Mehr: [[wiki:Mehrkernprozessor]]"
+  },
+  {
+   "id": "v2-3-3-ram",
+   "nr": 236,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Wozu dient der Arbeitsspeicher, und was passiert, wenn er zu klein ist?",
+   "Back": "Er hält <b>laufende Programme und Daten</b>. Er ist <b>flüchtig</b>: Ohne Strom ist alles weg.<br>Zu wenig RAM → Daten werden auf die <b>SSD ausgelagert</b> → das System wird langsam.<br>Mehr: [[wiki:Arbeitsspeicher]]"
+  },
+  {
+   "id": "v2-3-3-ecc",
+   "nr": 237,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Was ist ECC-RAM, und wo setzt man ihn ein?",
+   "Back": "RAM, der <b>Speicherfehler erkennt und korrigiert</b> (Error Correcting Code). Einsatz vor allem in <b>Servern</b>, weil sie dauerhaft und fehlerfrei laufen müssen.<br>Mehr: [[wiki:Fehlerkorrekturverfahren]]"
+  },
+  {
+   "id": "v2-3-3-speicherhierarchie",
+   "nr": 238,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Ordne Cache, RAM, SSD und HDD nach Geschwindigkeit und Größe.",
+   "Back": "[[svg:speicherhierarchie]]Nach oben: <b>schneller, kleiner, teurer</b>. Nach unten: langsamer, größer, günstiger.<br>Mehr: [[wiki:Speicherhierarchie]]"
+  },
+  {
+   "id": "v2-3-3-hdd-ssd",
+   "nr": 239,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "HDD oder SSD? Vergleiche Tempo, Stoßschutz und Preis. Wann nimmst du was?",
+   "Back": "<table><tr><th></th><th>HDD</th><th>SSD</th></tr><tr><td>Tempo</td><td>langsam</td><td>sehr schnell</td></tr><tr><td>Stöße</td><td>empfindlich</td><td>robust</td></tr><tr><td>Preis je TB</td><td>günstig</td><td>teurer</td></tr><tr><td>Einsatz</td><td>Archiv, Backup</td><td>System, Programme</td></tr></table>Mehr: [[wiki:Solid-State-Drive|SSD]], [[wiki:Festplattenlaufwerk]]"
+  },
+  {
+   "id": "v2-3-3-sata-nvme",
+   "nr": 240,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Was ist der Unterschied zwischen SATA und NVMe bei SSDs?",
+   "Back": "<ul><li><b>SATA:</b> bis <b>6 Gbit/s</b>, für HDD und ältere SSD</li><li><b>NVMe:</b> über <b>PCI Express</b>, um ein Vielfaches schneller, meist im Format <b>M.2</b></li></ul>Mehr: [[wiki:NVM Express]], [[wiki:Serial ATA]]"
+  },
+  {
+   "id": "v2-3-3-raid-level",
+   "nr": 241,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Was unterscheidet RAID 0, 1, 5 und 6?",
+   "Warning": "<b>Achtung:</b> RAID ersetzt <b>kein Backup</b>: Gelöschte oder verschlüsselte Daten sind auf allen Platten weg.",
+   "Back": "[[svg:raid]]Mehr: [[wiki:RAID]]"
+  },
+  {
+   "id": "v2-3-3-raid5-kapazitaet",
+   "nr": 242,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.1",
+    "Rechnen"
+   ],
+   "Question": "RAID 5 aus fünf Platten mit je 4 TB. Wie viele TB sind nutzbar?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "16",
+   "Example": "(5 − 1) × 4 TB = <b>16 TB</b>",
+   "Back": "Bei RAID 5 geht die Kapazität <b>einer</b> Platte für Prüfdaten weg. Mehr: [[wiki:RAID]]",
+   "Tipp": "(Anzahl der Platten − 1) × Größe"
+  },
+  {
+   "id": "v2-3-3-raid6-kapazitaet",
+   "nr": 243,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.1",
+    "Rechnen"
+   ],
+   "Question": "RAID 6 aus sechs Platten mit je 8 TB. Wie viele TB sind nutzbar?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "32",
+   "Example": "(6 − 2) × 8 TB = <b>32 TB</b>",
+   "Back": "RAID 6 verträgt den Ausfall von <b>zwei</b> Platten, deshalb fehlt die Kapazität von zwei. Mehr: [[wiki:RAID]]",
+   "Tipp": "(Anzahl der Platten − 2) × Größe"
+  },
+  {
+   "id": "v2-3-3-nas",
+   "nr": 244,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Was ist ein NAS, und was kann es besser als eine externe Festplatte?",
+   "Back": "Ein <b>Dateiserver direkt am Netzwerk</b> mit eigenem Betriebssystem.<ul><li>alle Geräte greifen per <b>LAN</b> zu</li><li><b>Benutzer und Rechte</b></li><li><b>RAID</b> schützt beim Ausfall einer Platte</li></ul>Trotzdem ein Backup an einem anderen Ort anlegen. Mehr: [[wiki:Network Attached Storage]]"
+  },
+  {
+   "id": "v2-3-3-grafik",
+   "nr": 245,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Integrierte oder dedizierte Grafik: Was passt für Büro, was für CAD?",
+   "Back": "<ul><li><b>Integriert (iGPU):</b> in der CPU, nutzt den RAM mit, sparsam → <b>Büro</b></li><li><b>Dediziert (dGPU):</b> eigene Karte mit eigenem Speicher, mehr Leistung und Strom → <b>CAD, Video, KI</b></li></ul>Mehr: [[wiki:Grafikkarte]]"
+  },
+  {
+   "id": "v2-3-3-mainboard-kompatibel",
+   "nr": 246,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Du tauschst das Mainboard. Was muss zusammenpassen?",
+   "Back": "<ul><li><b>CPU-Sockel</b> und Chipsatz</li><li><b>RAM-Typ</b>: DDR4 passt nicht in DDR5-Steckplätze</li><li><b>Formfaktor</b> zum Gehäuse (ATX, Micro-ATX, Mini-ITX)</li><li>Steckplätze, zum Beispiel <b>M.2</b></li></ul>Mehr: [[wiki:Hauptplatine]]"
+  },
+  {
+   "id": "v2-3-3-netzteil-dimension",
+   "nr": 247,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.1",
+    "Rechnen"
+   ],
+   "Question": "CPU 105 W, Grafikkarte 200 W, übrige Teile 75 W, dazu 25 % Reserve. Wie viel Watt muss das Netzteil mindestens liefern?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "475",
+   "Example": "105 + 200 + 75 = 380 W<br>380 × 1,25 = <b>475 W</b>",
+   "Back": "Gewählt wird die nächste Größe, zum Beispiel 500 W. Mehr: [[wiki:PC-Netzteil]]",
+   "Tipp": "Erst alle Teile addieren, dann die Reserve aufschlagen (× 1,25)."
+  },
+  {
+   "id": "v2-3-3-netzgeraete",
+   "nr": 248,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2",
+    "Zuordnung"
+   ],
+   "Question": "Welche Aufgabe haben Switch, Router und Access Point? Auf welcher OSI-Schicht arbeiten sie?",
+   "Back": "<ul><li><b>Switch (2):</b> verbindet Geräte im <b>selben Netz</b> nach MAC-Adresse</li><li><b>Router (3):</b> verbindet <b>verschiedene Netze</b> nach IP-Adresse</li><li><b>Access Point (2):</b> bindet <b>WLAN-Geräte</b> ans LAN an</li></ul>Mehr: [[wiki:Switch (Netzwerktechnik)|Switch]], [[wiki:Router]], [[wiki:Wireless Access Point]]"
+  },
+  {
+   "id": "v2-3-3-managed-switch",
+   "nr": 249,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2"
+   ],
+   "Question": "Wann brauchst du einen Managed Switch statt eines Unmanaged Switch?",
+   "Back": "Wenn du <b>VLANs</b>, <b>Priorisierung (QoS)</b> oder <b>Überwachung</b> brauchst, also fast immer im <b>Unternehmen</b>.<br>Ein Unmanaged Switch leitet nur weiter und reicht zu Hause. Mehr: [[wiki:Switch (Netzwerktechnik)|Switch]]"
+  },
+  {
+   "id": "v2-3-3-nat",
+   "nr": 250,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2"
+   ],
+   "Question": "Wozu dient NAT/PAT in einem Router?",
+   "Back": "Er übersetzt <b>private IP-Adressen</b> in <b>eine öffentliche</b>. So teilen sich viele Geräte einen Internetanschluss. PAT unterscheidet sie über <b>Portnummern</b>.<br>Mehr: [[wiki:Netzwerkadressübersetzung]]"
+  },
+  {
+   "id": "v2-3-3-wlan-baender",
+   "nr": 251,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2"
+   ],
+   "Question": "Vergleiche die WLAN-Bänder 2,4 GHz, 5 GHz und 6 GHz.",
+   "Back": "[[svg:wlan-baender]]Merke: höhere Frequenz = schneller, aber kürzere Reichweite. Mehr: [[wiki:Wireless Local Area Network|WLAN]]"
+  },
+  {
+   "id": "v2-3-3-wlan-sicher",
+   "nr": 252,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2"
+   ],
+   "Question": "Wie sicherst du ein Firmen-WLAN ab? Nenne vier Maßnahmen.",
+   "Back": "<ul><li><b>WPA3</b> oder mindestens WPA2, niemals WEP</li><li>Anmeldung <b>pro Person</b> (WPA-Enterprise mit RADIUS)</li><li><b>Gast-WLAN</b> getrennt (VLAN)</li><li>Standardpasswort ändern, <b>Firmware</b> aktualisieren</li></ul>Mehr: [[wiki:WPA3]]"
+  },
+  {
+   "id": "v2-3-3-wpa-personal-enterprise",
+   "nr": 253,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2"
+   ],
+   "Question": "Eine Mitarbeiterin verlässt die Firma. Was bedeutet das bei WPA-Personal, was bei WPA-Enterprise?",
+   "Back": "<ul><li><b>WPA-Personal:</b> ein Schlüssel für alle → Schlüssel auf <b>allen Geräten</b> ändern</li><li><b>WPA-Enterprise:</b> eigenes Konto je Person (RADIUS) → nur <b>ein Konto sperren</b></li></ul>Mehr: [[wiki:Remote Authentication Dial-In User Service|RADIUS]]"
+  },
+  {
+   "id": "v2-3-3-wifi-standards",
+   "nr": 254,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2",
+    "Zuordnung"
+   ],
+   "Question": "Welche IEEE-Norm gehört zu Wi-Fi 4, 5, 6 und 7?",
+   "Back": "<table><tr><th>Name</th><th>Norm</th></tr><tr><td><b>Wi-Fi 4</b></td><td>802.11n</td></tr><tr><td><b>Wi-Fi 5</b></td><td>802.11ac</td></tr><tr><td><b>Wi-Fi 6 / 6E</b></td><td>802.11ax</td></tr><tr><td><b>Wi-Fi 7</b></td><td>802.11be</td></tr></table>Die echte Datenrate ist viel niedriger als die Werbeangabe. Mehr: [[wiki:IEEE 802.11]]"
+  },
+  {
+   "id": "v2-3-3-poe",
+   "nr": 255,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2"
+   ],
+   "Question": "Was ist Power over Ethernet, und welche drei Standards gibt es?",
+   "Back": "Strom über das <b>Netzwerkkabel</b>, ohne eigenes Netzteil.<ul><li><b>802.3af (PoE):</b> etwa 13 W – IP-Telefon</li><li><b>802.3at (PoE+):</b> etwa 25 W – Access Point, Kamera</li><li><b>802.3bt (4PPoE):</b> etwa 71 W – Display</li></ul>Mehr: [[wiki:Power over Ethernet]]"
+  },
+  {
+   "id": "v2-3-3-poe-budget",
+   "nr": 256,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.2",
+    "Rechnen"
+   ],
+   "Question": "Ein Switch versorgt 10 IP-Telefone mit je 6 W und 5 Access Points mit je 18 W. Wie viel Watt PoE-Budget braucht er mindestens?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "150",
+   "Example": "10 × 6 + 5 × 18 = 60 + 90 = <b>150 W</b>",
+   "Back": "Plane zusätzlich <b>Reserve</b> ein. Mehr: [[wiki:Power over Ethernet]]",
+   "Tipp": "Anzahl × Watt für jede Geräteart, dann addieren."
+  },
+  {
+   "id": "v2-3-3-ethernet-namen",
+   "nr": 257,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2"
+   ],
+   "Question": "Was bedeutet 1000BASE-T?",
+   "Back": "<ul><li><b>1000:</b> 1.000 Mbit/s</li><li><b>BASE:</b> Basisband</li><li><b>T:</b> Twisted Pair (Kupferkabel), mindestens <b>Cat 5e</b></li></ul>10GBASE-SR dagegen läuft über <b>Glasfaser</b>. Mehr: [[wiki:Ethernet]]"
+  },
+  {
+   "id": "v2-3-3-langsamstes-glied",
+   "nr": 258,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2",
+    "FehlerFinden"
+   ],
+   "Question": "Neuer Gigabit-Switch, Cat-6A-Kabel in der Wand, trotzdem nur 100 Mbit/s am PC. Was prüfst du?",
+   "Back": "<b>Das langsamste Glied bestimmt das Tempo.</b> Prüfen:<ul><li><b>Netzwerkkarte</b> des PCs</li><li><b>Patchkabel</b> (alt oder beschädigt?)</li><li>Port-Einstellung am Switch</li></ul>Mehr: [[wiki:Gigabit-Ethernet]]"
+  },
+  {
+   "id": "v2-3-3-patchfeld",
+   "nr": 259,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2"
+   ],
+   "Question": "Welchen Weg nehmen die Daten vom PC bis zum Switch im Bürogebäude? Was ist ein Patchfeld?",
+   "Back": "[[svg:patchweg]]Das <b>Patchfeld</b> bündelt alle fest verlegten Kabel. Es ist <b>passiv</b>, also ohne Elektronik.<br>Mehr: [[wiki:Rangierfeld|Patchpanel]]"
+  },
+  {
+   "id": "v2-3-3-nutzungsdauer-arten",
+   "nr": 260,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.3"
+   ],
+   "Question": "Welche vier Arten der Nutzungsdauer gibt es?",
+   "Back": "<ul><li><b>technisch:</b> solange das Gerät funktioniert</li><li><b>wirtschaftlich:</b> solange es sich lohnt, meist kürzer</li><li><b>rechtlich:</b> durch Vertrag, zum Beispiel Leasing</li><li><b>betriebsgewöhnlich:</b> steuerlich, Grundlage der <b>Abschreibung</b></li></ul>Mehr: [[wiki:Nutzungsdauer]]"
+  },
+  {
+   "id": "v2-3-3-nutzungsende",
+   "nr": 261,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.3"
+   ],
+   "Question": "Die PCs laufen noch einwandfrei, trotzdem sollen sie ersetzt werden. Nenne drei gute Gründe.",
+   "Back": "<ul><li><b>End of Life:</b> keine Sicherheitsupdates mehr</li><li>neue Software braucht <b>mehr Leistung</b></li><li>hoher <b>Stromverbrauch</b> oder teure Reparaturen</li></ul>Mehr: [[wiki:Obsoleszenz]]"
+  },
+  {
+   "id": "v2-3-3-stromkosten",
+   "nr": 262,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.3",
+    "Rechnen"
+   ],
+   "Question": "20 PCs mit je 90 W laufen 8 Stunden an 220 Tagen. Strompreis 0,30 €/kWh. Wie hoch sind die Stromkosten im Jahr in €?",
+   "Note": "Zahl mit zwei Stellen nach dem Komma, ohne €",
+   "Answer": "950,40",
+   "Example": "0,09 kW × 8 h × 220 = 158,4 kWh je PC<br>158,4 × 20 = 3.168 kWh<br>3.168 × 0,30 = <b>950,40 €</b>",
+   "Back": "Zuerst <b>Watt in Kilowatt</b> umrechnen (durch 1.000). Mehr: [[wiki:Wattstunde]]",
+   "Tipp": "kWh = Watt : 1.000 × Stunden × Tage<br>Kosten = kWh × Anzahl × Strompreis"
+  },
+  {
+   "id": "v2-3-3-standby",
+   "nr": 263,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.3",
+    "Rechnen"
+   ],
+   "Question": "50 Monitore brauchen im Standby je 1 W, 6.000 Stunden im Jahr. Wie viele kWh sind das?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "300",
+   "Example": "1 W × 6.000 h × 50 = 300.000 Wh = <b>300 kWh</b>",
+   "Back": "Abhilfe: schaltbare <b>Steckdosenleiste</b>. Mehr: [[wiki:Bereitschaftsbetrieb]]",
+   "Tipp": "Watt × Stunden × Anzahl = Wh<br>: 1.000 = kWh"
+  },
+  {
+   "id": "v2-3-3-green-it",
+   "nr": 264,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.3"
+   ],
+   "Question": "Was ist der Unterschied zwischen „Green in der IT“ und „Green durch IT“?",
+   "Back": "<ul><li><b>Green in der IT:</b> Die IT selbst ist sparsam, zum Beispiel effiziente Server.</li><li><b>Green durch IT:</b> IT spart woanders, zum Beispiel Videokonferenz statt Dienstreise.</li></ul>Mehr: [[wiki:Green IT]]"
+  },
+  {
+   "id": "v2-3-3-energie-sparen",
+   "nr": 265,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.3"
+   ],
+   "Question": "Nenne fünf Maßnahmen, um Energie in der IT zu sparen.",
+   "Back": "<ul><li>Geräte mit gutem <b>Energielabel</b> kaufen</li><li><b>Thin Client</b> oder Notebook statt Desktop</li><li><b>Energiesparmodus</b>, Display aus</li><li>Server <b>virtualisieren</b></li><li>Geräte <b>länger nutzen</b>, RAM und SSD aufrüsten</li></ul>Mehr: [[wiki:Green IT]], [[wiki:Energy Star]]"
+  },
+  {
+   "id": "v2-3-3-entsorgung",
+   "nr": 266,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.3"
+   ],
+   "Question": "Worauf achtest du, wenn alte PCs entsorgt oder verkauft werden?",
+   "Back": "<ul><li><b>Daten sicher löschen</b> oder Datenträger zerstören</li><li><b>nicht in den Hausmüll</b>, sondern Sammelstelle oder Händler (ElektroG)</li><li><b>Wiederverwenden</b> geht vor Recycling</li></ul>Mehr: [[link:https://www.gesetze-im-internet.de/elektrog_2015/|ElektroG]], [[wiki:Refurbishing]]"
+  },
+  {
+   "id": "v2-3-3-praefixe",
+   "nr": 267,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.4"
+   ],
+   "Question": "Was ist der Unterschied zwischen MB und MiB?",
+   "Back": "<ul><li><b>MB</b> (Mega): 1.000 × 1.000 Byte</li><li><b>MiB</b> (Mebi): 1.024 × 1.024 Byte = 1.048.576 Byte</li></ul>Genauso GB und GiB. Datenraten wie <b>Mbit/s</b> rechnen immer mit <b>1.000</b>.<br>Mehr: [[wiki:Binärpräfix]]"
+  },
+  {
+   "id": "v2-3-3-einheit-weg",
+   "nr": 921,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.4"
+   ],
+   "Question": "Wie rechnest du GB in GiB um?",
+   "Back": "[[svg:einheiten]]Der Weg führt immer über <b>Byte</b>:<br>1) GB in Byte: <b>× 1.000³</b><br>2) Byte in GiB: <b>: 1.024³</b><br>Mehr: [[wiki:Binärpräfix]]"
+  },
+  {
+   "id": "v2-3-3-einheit-faktor",
+   "nr": 922,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.4",
+    "Zuordnung"
+   ],
+   "Question": "Wie rechnest du um?",
+   "Front": "1) MB → GB<br>2) MiB → GiB<br>3) GiB → MiB<br>4) MB → MiB<br>5) Mbit → MB",
+   "Back": "1) <b>: 1.000</b><br>2) <b>: 1.024</b><br>3) <b>× 1.024</b><br>4) <b>× 1.000² : 1.024²</b> (über Byte)<br>5) <b>: 8</b><br>Merke: Zur größeren Einheit teilen, zur kleineren malnehmen.<br>Mehr: [[wiki:Binärpräfix]]"
+  },
+  {
+   "id": "v2-3-3-einheit-mb-gb",
+   "nr": 923,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Rechne 7.500 MB in GB um.",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "7,5",
+   "Example": "7.500 : 1.000 = <b>7,5 GB</b>",
+   "Back": "Mega → Giga ist <b>eine Stufe</b> größer, also teilen. Mehr: [[wiki:Binärpräfix]]",
+   "Tipp": "Beide Einheiten gehören zur gleichen Reihe.<br>Zur größeren Einheit teilen."
+  },
+  {
+   "id": "v2-3-3-einheit-tb-gb",
+   "nr": 924,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Rechne 0,75 TB in GB um.",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "750",
+   "Example": "0,75 × 1.000 = <b>750 GB</b>",
+   "Back": "Tera → Giga ist <b>eine Stufe</b> kleiner, also malnehmen. Mehr: [[wiki:Binärpräfix]]",
+   "Tipp": "Beide Einheiten gehören zur gleichen Reihe.<br>Zur kleineren Einheit malnehmen."
+  },
+  {
+   "id": "v2-3-3-einheit-mib-gib",
+   "nr": 925,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Rechne 5.120 MiB in GiB um.",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "5",
+   "Example": "5.120 : 1.024 = <b>5 GiB</b>",
+   "Back": "Mit „i“ rechnest du mit <b>1.024</b>. Mehr: [[wiki:Binärpräfix]]",
+   "Tipp": "Beide Einheiten gehören zur gleichen Reihe.<br>Achte auf das „i“."
+  },
+  {
+   "id": "v2-3-3-einheit-gib-mib",
+   "nr": 926,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Rechne 1,5 GiB in MiB um.",
+   "Note": "Nur die Zahl eingeben, ohne Punkt",
+   "Answer": "1536",
+   "Example": "1,5 × 1.024 = <b>1.536 MiB</b>",
+   "Back": "Mit „i“ rechnest du mit <b>1.024</b>. Mehr: [[wiki:Binärpräfix]]",
+   "Tipp": "Beide Einheiten gehören zur gleichen Reihe.<br>Achte auf das „i“."
+  },
+  {
+   "id": "v2-3-3-einheit-gb-gib",
+   "nr": 927,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Rechne 120 GB in GiB um.",
+   "Note": "Auf zwei Nachkommastellen runden",
+   "Answer": "111,76",
+   "Example": "120 × 1.000³ = 120.000.000.000 Byte<br>: 1.024³ ≈ <b>111,76 GiB</b>",
+   "Back": "Probe: Die Zahl in GiB ist <b>kleiner</b> als die in GB. Mehr: [[wiki:Binärpräfix]]",
+   "Tipp": "Verschiedene Reihen: zuerst in Byte umrechnen.<br>GB: × 1.000³, GiB: : 1.024³"
+  },
+  {
+   "id": "v2-3-3-einheit-mb-mib",
+   "nr": 928,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Rechne 900 MB in MiB um.",
+   "Note": "Auf zwei Nachkommastellen runden",
+   "Answer": "858,31",
+   "Example": "900 × 1.000² = 900.000.000 Byte<br>: 1.024² ≈ <b>858,31 MiB</b>",
+   "Back": "Probe: Bei Mega beträgt der Unterschied rund <b>5 %</b>. Mehr: [[wiki:Binärpräfix]]",
+   "Tipp": "Verschiedene Reihen: zuerst in Byte umrechnen.<br>MB: × 1.000², MiB: : 1.024²"
+  },
+  {
+   "id": "v2-3-3-einheit-gib-gb",
+   "nr": 929,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Rechne 32 GiB in GB um.",
+   "Note": "Auf zwei Nachkommastellen runden",
+   "Answer": "34,36",
+   "Example": "32 × 1.024³ = 34.359.738.368 Byte<br>: 1.000³ ≈ <b>34,36 GB</b>",
+   "Back": "Probe: Die Zahl in GB ist <b>größer</b>, bei Giga um rund 7 %. Mehr: [[wiki:Binärpräfix]]",
+   "Tipp": "Verschiedene Reihen: zuerst in Byte umrechnen.<br>GiB: × 1.024³, GB: : 1.000³"
+  },
+  {
+   "id": "v2-3-3-einheit-mbit-mb",
+   "nr": 930,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Ein Anschluss schafft 250 Mbit/s. Wie viel ist das in MB/s?",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "31,25",
+   "Example": "250 : 8 = <b>31,25 MB/s</b>",
+   "Back": "1 Byte = <b>8 Bit</b>. Mega bleibt Mega. Mehr: [[wiki:Datenübertragungsrate]]",
+   "Tipp": "1 Byte = 8 Bit"
+  },
+  {
+   "id": "v2-3-3-einheit-mb-mbit",
+   "nr": 931,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Eine Datei hat 75 MB. Wie viel ist das in Mbit?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "600",
+   "Example": "75 × 8 = <b>600 Mbit</b>",
+   "Back": "So beginnt jede Rechnung zur <b>Übertragungsdauer</b>. Mehr: [[wiki:Datenübertragungsrate]]",
+   "Tipp": "1 Byte = 8 Bit"
+  },
+  {
+   "id": "v2-3-3-einheit-probe",
+   "nr": 932,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.4",
+    "FehlerFinden",
+    "Prüfungsfalle"
+   ],
+   "Question": "Jemand rechnet: 500 GB ≈ 536,87 GiB. Woran erkennst du ohne Taschenrechner, dass das falsch ist?",
+   "Back": "1 GiB ist <b>größer</b> als 1 GB. Deshalb muss die <b>Zahl</b> in GiB <b>kleiner</b> sein.<br>Richtig: 500 × 1.000³ : 1.024³ ≈ 465,66 GiB<br>Hier wurden 1.000 und 1.024 vertauscht.<br>Mehr: [[wiki:Binärpräfix]]"
+  },
+  {
+   "id": "v2-3-3-einheit-bit-byte",
+   "nr": 933,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Ein Download läuft mit 12 MB/s. Nutzt er eine Leitung mit 100 Mbit/s fast aus?",
+   "Back": "<div class=\"richtig\">✔ JA</div>12 MB/s × 8 = <b>96 Mbit/s</b><br>Merke: Kleines <b>b</b> = Bit, großes <b>B</b> = Byte. Dazwischen liegt der Faktor 8.<br>Mehr: [[wiki:Datenübertragungsrate]]",
+   "Tipp": "Beide Werte in dieselbe Einheit umrechnen.<br>1 Byte = 8 Bit"
+  },
+  {
+   "id": "v2-3-3-bild-mb",
+   "nr": 268,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Wie groß ist ein unkomprimiertes Bild mit 1.600 × 900 Pixeln und 24 Bit Farbtiefe in MB?",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "4,32",
+   "Example": "1.600 × 900 = 1.440.000 Pixel<br>× 24 Bit : 8 = 4.320.000 Byte<br>: 1.000 : 1.000 = <b>4,32 MB</b>",
+   "Back": "Formel: Breite × Höhe × Farbtiefe : 8 = Byte. Mehr: [[wiki:Farbtiefe (Computergrafik)|Farbtiefe]]",
+   "Tipp": "Breite × Höhe × Farbtiefe : 8 = Byte<br>MB: zweimal durch 1.000 teilen"
+  },
+  {
+   "id": "v2-3-3-bild-mib",
+   "nr": 269,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Wie groß ist ein unkomprimiertes Bild mit 2.048 × 1.024 Pixeln und 24 Bit Farbtiefe in MiB?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "6",
+   "Example": "2.048 × 1.024 × 24 : 8 = 6.291.456 Byte<br>: 1.024 : 1.024 = <b>6 MiB</b>",
+   "Warning": "<b>Achtung:</b> Bei <b>MiB</b> durch <b>1.024</b> teilen, bei MB durch 1.000.",
+   "Back": "Mehr: [[wiki:Binärpräfix]]",
+   "Tipp": "Breite × Höhe × Farbtiefe : 8 = Byte<br>MiB: zweimal durch <b>1.024</b> teilen"
+  },
+  {
+   "id": "v2-3-3-scan",
+   "nr": 270,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "Ein Foto von 10,16 cm × 15,24 cm wird mit 300 dpi und 24 Bit gescannt. Wie groß ist die Datei unkomprimiert in MB? (1 Zoll = 2,54 cm)",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "6,48",
+   "Example": "10,16 : 2,54 = 4 Zoll → 1.200 Pixel<br>15,24 : 2,54 = 6 Zoll → 1.800 Pixel<br>1.200 × 1.800 × 24 : 8 = 6.480.000 Byte = <b>6,48 MB</b>",
+   "Back": "Doppelte dpi bedeuten die <b>vierfache</b> Datenmenge, weil Breite und Höhe wachsen. Mehr: [[wiki:Punktdichte]]",
+   "Tipp": "Pixel = cm : 2,54 × dpi (für Breite und Höhe)<br>Breite × Höhe × Farbtiefe : 8 = Byte"
+  },
+  {
+   "id": "v2-3-3-kamera-speicher",
+   "nr": 271,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "4 Kameras senden je 6 Mbit/s. Die Aufnahmen werden 2 Tage gespeichert. Wie viele GB sind nötig?",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "518,4",
+   "Example": "4 × 6 = 24 Mbit/s : 8 = 3 MB/s<br>3 × 86.400 s = 259.200 MB = 259,2 GB am Tag<br>× 2 = <b>518,4 GB</b>",
+   "Back": "1 Tag = <b>86.400 Sekunden</b>. Speicher immer <b>aufrunden</b>. Mehr: [[wiki:Datenübertragungsrate]]",
+   "Tipp": "Mbit/s : 8 = MB/s<br>× Sekunden (1 Tag = 86.400 s) × Tage"
+  },
+  {
+   "id": "v2-3-3-komprimierung",
+   "nr": 272,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Eine Datei hat 800 MB. Wie groß ist sie, wenn sie auf 20 % und wenn sie um 20 % komprimiert wird?",
+   "Back": "<ul><li><b>auf</b> 20 %: 800 × 0,20 = <b>160 MB</b> (20 % bleiben)</li><li><b>um</b> 20 %: 800 × 0,80 = <b>640 MB</b> (20 % fallen weg)</li></ul>Verhältnis 4 : 1 hieße 800 : 4 = 200 MB. Mehr: [[wiki:Datenkompression]]",
+   "Tipp": "<b>auf</b> 20 %: Es bleiben 20 %.<br><b>um</b> 20 %: Es fallen 20 % weg."
+  },
+  {
+   "id": "v2-3-3-uebertragungsdauer",
+   "nr": 273,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.4",
+    "Rechnen"
+   ],
+   "Question": "1,5 GB werden über 40 Mbit/s hochgeladen, davon sind 75 % nutzbar. Wie viele Sekunden dauert es?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "400",
+   "Example": "1,5 GB × 8 = 12 Gbit = 12.000 Mbit<br>40 × 0,75 = 30 Mbit/s<br>12.000 : 30 = <b>400 s</b> (6 min 40 s)",
+   "Back": "Dauer = Datenmenge in <b>Bit</b> : Datenrate. Beim Senden zählt die <b>Upload-Rate</b>. Mehr: [[wiki:Datenübertragungsrate]]",
+   "Tipp": "Datenmenge in Mbit umrechnen (Byte × 8). Nutzbare Rate = Rate × 0,75<br>Dauer = Datenmenge : Rate"
+  },
+  {
+   "id": "v2-3-3-platte-kleiner",
+   "nr": 274,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.4"
+   ],
+   "Question": "Eine Festplatte mit 2 TB zeigt im Betriebssystem nur etwa 1,82 TB an. Warum?",
+   "Back": "Der Hersteller rechnet mit <b>1.000</b>, Windows mit <b>1.024</b>, zeigt aber „TB“ statt „TiB“ an.<br>2 × 1.000⁴ : 1.024⁴ ≈ <b>1,82 TiB</b>. Es fehlt also nichts.<br>Mehr: [[wiki:Binärpräfix]]"
+  },
+  {
+   "id": "v2-3-3-leistung-formeln",
+   "nr": 275,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.5"
+   ],
+   "Question": "Wie hängen Leistung, Spannung, Strom und Energie zusammen?",
+   "Back": "[[svg:leistung]]Vorher <b>mA in A</b> umrechnen: 400 mA = 0,4 A. Mehr: [[wiki:Elektrische Leistung]]"
+  },
+  {
+   "id": "v2-3-3-netzteil-strom",
+   "nr": 276,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.5",
+    "Rechnen"
+   ],
+   "Question": "Ein Router braucht 18 W bei 12 V. Wie viel Ampere muss das Netzteil mindestens liefern?",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "1,5",
+   "Example": "I = P : U = 18 : 12 = <b>1,5 A</b>",
+   "Back": "<ul><li><b>Spannung</b> muss genau passen</li><li><b>Strom</b> muss mindestens reichen, mehr schadet nicht</li><li><b>Polung und Stecker</b> müssen stimmen</li></ul>Mehr: [[wiki:Elektrische Stromstärke]]",
+   "Tipp": "P = U × I, also I = P : U"
+  },
+  {
+   "id": "v2-3-3-usb-strom",
+   "nr": 277,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.5",
+    "Rechnen"
+   ],
+   "Question": "Eine externe Platte braucht 4 W bei 5 V. Reicht ein USB-2.0-Anschluss (500 mA)?",
+   "Example": "I = 4 W : 5 V = 0,8 A = <b>800 mA</b>",
+   "Back": "<div class=\"result\">Nein, 800 mA sind mehr als 500 mA</div>USB 3.x (Typ A) liefert 900 mA und reicht. Alternative: USB-Hub mit eigenem Netzteil.<br>Mehr: [[wiki:Universal Serial Bus]]",
+   "Tipp": "I = P : U. Vergleiche das Ergebnis in mA."
+  },
+  {
+   "id": "v2-3-3-poe-strom",
+   "nr": 278,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.5",
+    "Rechnen"
+   ],
+   "Question": "Eine PoE-Kamera braucht 9,6 W bei 48 V. Wie groß ist der Strom in mA?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "200",
+   "Example": "I = P : U<br>9,6 : 48 = 0,2 A<br>0,2 · 1.000 = <b>200 mA</b>",
+   "Back": "Am Ende auf die gefragte <b>Einheit</b> achten: 1 A = 1.000 mA. Mehr: [[wiki:Power over Ethernet]]",
+   "Tipp": "I = P : U<br>1 A = 1.000 mA"
+  },
+  {
+   "id": "v2-3-3-stromkreis",
+   "nr": 279,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.5",
+    "Rechnen"
+   ],
+   "Question": "An einem Stromkreis mit 230 V und 16 A hängen 10 Arbeitsplätze mit je 300 W. Darf noch ein Laserdrucker mit 900 W dazu?",
+   "Example": "Maximal: 230 V × 16 A = <b>3.680 W</b><br>Bedarf: 10 × 300 + 900 = <b>3.900 W</b>",
+   "Back": "<div class=\"result\">Nein, der Stromkreis wäre überlastet</div>Die Sicherung löst aus. Den Drucker an einen <b>anderen Stromkreis</b> anschließen. Mehr: [[wiki:Leitungsschutzschalter]]",
+   "Tipp": "Maximale Leistung = Spannung × Stromstärke<br>Vergleiche sie mit der Summe aller Geräte."
+  },
+  {
+   "id": "v2-3-3-wirkungsgrad",
+   "nr": 280,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.5",
+    "Rechnen"
+   ],
+   "Question": "Die Bauteile eines PCs brauchen 360 W. Das Netzteil hat 90 % Wirkungsgrad. Wie viel Watt nimmt es aus der Steckdose auf?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "400",
+   "Example": "360 : 0,90 = <b>400 W</b>",
+   "Warning": "<b>Teilen</b>, nicht malnehmen: Aus der Steckdose kommt immer mehr, als abgegeben wird.",
+   "Back": "Die übrigen 40 W werden zu <b>Wärme</b>. Das Siegel <b>80 PLUS</b> steht für mindestens 80 %. Mehr: [[wiki:Wirkungsgrad]]",
+   "Tipp": "Wirkungsgrad = abgegebene : aufgenommene Leistung<br>Gesucht ist die <b>aufgenommene</b>."
+  },
+  {
+   "id": "v2-3-3-akku",
+   "nr": 281,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.5",
+    "Rechnen"
+   ],
+   "Question": "Ein Notebook-Akku hat 60 Wh, das Gerät braucht im Mittel 12 W. Wie viele Stunden hält der Akku?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "5",
+   "Example": "60 Wh : 12 W = <b>5 h</b>",
+   "Back": "Steht nur die Ladung da: Wh = <b>Volt × Ah</b>. Mehr: [[wiki:Akkumulator]]",
+   "Tipp": "Laufzeit = Energie (Wh) : Leistung (W)"
+  },
+  {
+   "id": "v2-3-3-usv-va",
+   "nr": 282,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.5",
+    "Rechnen"
+   ],
+   "Question": "Eine USV hat 1.500 VA und einen Leistungsfaktor von 0,8. Reicht sie für drei Server mit je 350 W?",
+   "Example": "1.500 VA × 0,8 = <b>1.200 W</b><br>3 × 350 W = <b>1.050 W</b>",
+   "Back": "<div class=\"result\">Ja, 1.050 W sind weniger als 1.200 W</div><b>VA</b> ist Scheinleistung, <b>Watt</b> ist Wirkleistung. Mehr: [[wiki:Scheinleistung]], [[wiki:Unterbrechungsfreie Stromversorgung|USV]]",
+   "Tipp": "Watt = VA × Leistungsfaktor<br>Vergleiche mit dem Bedarf aller Server."
+  },
+  {
+   "id": "v2-3-3-anschluesse",
+   "nr": 283,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.6"
+   ],
+   "Question": "Woran erkennst du USB-A, USB-C, HDMI, DisplayPort und RJ45? Was übertragen sie?",
+   "Back": "[[svg:stecker]]HDMI ist unten <b>beidseitig</b> abgeschrägt, DisplayPort nur an <b>einer Ecke</b>. Mehr: [[wiki:High Definition Multimedia Interface|HDMI]], [[wiki:DisplayPort]]"
+  },
+  {
+   "id": "v2-3-3-usb-c-falle",
+   "nr": 284,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.6",
+    "RichtigFalsch",
+    "Prüfungsfalle"
+   ],
+   "Question": "Richtig oder falsch? „Jeder USB-C-Anschluss überträgt 40 Gbit/s und gibt Bild aus.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>USB-C ist nur die <b>Steckerform</b>. Tempo, Bildausgabe und Laden stehen im <b>Datenblatt</b>.<br>Mehr: [[wiki:Universal Serial Bus|USB]]"
+  },
+  {
+   "id": "v2-3-3-usb-tempo",
+   "nr": 285,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.6"
+   ],
+   "Question": "Wie schnell sind USB 2.0, USB 3.0 und USB4 (brutto)?",
+   "Back": "<ul><li><b>USB 2.0:</b> 480 Mbit/s</li><li><b>USB 3.0</b> (3.2 Gen 1): 5 Gbit/s</li><li><b>USB4:</b> 40 Gbit/s, Version 2.0 bis 80 Gbit/s</li></ul>Mehr: [[wiki:Universal Serial Bus]]"
+  },
+  {
+   "id": "v2-3-3-monitor-wahl",
+   "nr": 286,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.6"
+   ],
+   "Question": "Worauf achtest du bei einem Monitor für das Büro?",
+   "Back": "<ul><li><b>24 bis 27 Zoll</b>, mindestens <b>Full HD</b> (1.920 × 1.080)</li><li><b>IPS-Panel:</b> gute Farben und Blickwinkel</li><li><b>60 Hz</b> reichen</li><li><b>höhenverstellbar</b>, entspiegelt</li></ul>Mehr: [[wiki:Flachbildschirm]]",
+   "abk": {
+    "IPS": "In-Plane Switching"
+   }
+  },
+  {
+   "id": "v2-3-3-daisy-chain",
+   "nr": 287,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.6"
+   ],
+   "Question": "Was ist Daisy Chaining bei Monitoren?",
+   "Back": "[[svg:daisy-chain]]Monitore werden <b>hintereinander</b> geschaltet, nur der erste hängt am PC. Das geht mit <b>DisplayPort</b> ab Version 1.2 (MST).<br>Mehr: [[wiki:DisplayPort]]"
+  },
+  {
+   "id": "v2-3-3-laser-tinte",
+   "nr": 288,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.6"
+   ],
+   "Question": "Laser- oder Tintenstrahldrucker? Was empfiehlst du einem Büro mit viel Textdruck?",
+   "Back": "<b>Laser:</b> niedrige Seitenkosten, schnell, Toner trocknet nicht ein.<br><b>Tinte:</b> günstig im Kauf, gute Fotos, aber Düsen können eintrocknen.<br>Weitere Kriterien: Duplex, Netzwerk, PIN-Druck. Mehr: [[wiki:Laserdrucker]], [[wiki:Tintenstrahldrucker]]"
+  },
+  {
+   "id": "v2-3-3-drucker-kosten",
+   "nr": 289,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.6",
+    "Rechnen"
+   ],
+   "Question": "Laserdrucker: 220 € und 2 Cent je Seite. Tintenstrahl: 100 € und 8 Cent je Seite. Bei wie vielen Seiten sind beide gleich teuer?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "2000",
+   "Example": "Mehrpreis: 220 − 100 = 120 €<br>Ersparnis: 0,08 − 0,02 = 0,06 € je Seite<br>120 : 0,06 = <b>2.000 Seiten</b>",
+   "Back": "Danach ist der <b>Laserdrucker</b> günstiger. Mehr: [[wiki:Gewinnschwelle]]",
+   "Tipp": "Mehrpreis beim Kauf : Ersparnis je Seite"
+  },
+  {
+   "id": "v2-3-3-sensor-aktor",
+   "nr": 290,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.6",
+    "Zuordnung"
+   ],
+   "Question": "Sensor oder Aktor?",
+   "Front": "1) Temperaturfühler im Serverraum<br>2) Türöffner<br>3) RFID-Leser<br>4) Lüftermotor",
+   "Back": "<b>Sensor</b> (misst, Eingabe): 1 und 3<br><b>Aktor</b> (bewirkt etwas, Ausgabe): 2 und 4<br>Mehr: [[wiki:Sensor]], [[wiki:Aktor]]"
+  },
+  {
+   "id": "v2-3-3-zahlensysteme",
+   "nr": 291,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.7"
+   ],
+   "Question": "Wo nutzt man in der IT binär und hexadezimal?",
+   "Back": "<ul><li><b>Binär</b> (0, 1): Rechnen im Computer, Subnetzmasken</li><li><b>Hexadezimal</b> (0–9, A–F): MAC-Adressen, IPv6, Farbcodes</li></ul>Eine Hex-Ziffer steht für genau <b>4 Bit</b>. Mehr: [[wiki:Hexadezimalsystem]], [[wiki:Dualsystem]]"
+  },
+  {
+   "id": "v2-3-3-bin-dez",
+   "nr": 292,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.7",
+    "Rechnen"
+   ],
+   "Question": "Rechne 1010 0110 in eine Dezimalzahl um.",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "166",
+   "Example": "128 + 32 + 4 + 2 = <b>166</b>",
+   "Back": "[[svg:stellenwerte]]Die Stellen mit einer <b>1</b> addieren. Mehr: [[wiki:Dualsystem]]",
+   "Tipp": "Stellenwerte: 128, 64, 32, 16, 8, 4, 2, 1. Addiere die Stellen mit einer 1."
+  },
+  {
+   "id": "v2-3-3-dez-bin",
+   "nr": 293,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.7",
+    "Rechnen"
+   ],
+   "Question": "Rechne 93 in eine 8-stellige Binärzahl um.",
+   "Note": "Acht Ziffern ohne Leerzeichen eingeben",
+   "Answer": "01011101",
+   "Example": "Probe: 64 + 16 + 8 + 4 + 1 = <b>93</b>",
+   "Back": "[[svg:restwert]]Reste <b>von unten nach oben</b> lesen: 1011101, vorne mit 0 auffüllen. Mehr: [[wiki:Dualsystem]]",
+   "Tipp": "Immer wieder durch 2 teilen und die Reste notieren. Gelesen wird von <b>unten nach oben</b>."
+  },
+  {
+   "id": "v2-3-3-hex-dez",
+   "nr": 294,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.7",
+    "Rechnen"
+   ],
+   "Question": "Welche Dezimalzahl ist 0xB4?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "180",
+   "Example": "B = 11 → 11 × 16 + 4 = <b>180</b>",
+   "Back": "A = 10, B = 11, C = 12, D = 13, E = 14, F = 15. Mehr: [[wiki:Hexadezimalsystem]]",
+   "Tipp": "Linke Ziffer × 16 + rechte Ziffer<br>A = 10, B = 11, C = 12 …"
+  },
+  {
+   "id": "v2-3-3-bin-hex",
+   "nr": 295,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.7",
+    "Rechnen"
+   ],
+   "Question": "Schreibe 1110 1001 hexadezimal.",
+   "Note": "Zwei Zeichen in Großbuchstaben eingeben",
+   "Answer": "E9",
+   "Example": "1110 = 14 = <b>E</b><br>1001 = 9 = <b>9</b>",
+   "Back": "Von rechts in <b>Vierergruppen</b> teilen und jede Gruppe einzeln umrechnen. Mehr: [[wiki:Hexadezimalsystem]]",
+   "Tipp": "Jede Vierergruppe hat die Stellenwerte 8, 4, 2, 1. Ab 10 kommen Buchstaben (A = 10)."
+  },
+  {
+   "id": "v2-3-3-bin-add",
+   "nr": 296,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.7",
+    "Rechnen"
+   ],
+   "Question": "Addiere binär: 0101 0111 + 0010 1101",
+   "Note": "Acht Ziffern ohne Leerzeichen eingeben",
+   "Answer": "10000100",
+   "Example": "Probe: 87 + 45 = 132 = <b>1000 0100</b>",
+   "Back": "1 + 1 = 0 mit <b>Übertrag 1</b>. Mehr: [[wiki:Dualsystem]]",
+   "Tipp": "Von rechts nach links rechnen.<br>1 + 1 = 0, Übertrag 1<br>1 + 1 + 1 = 1, Übertrag 1"
+  },
+  {
+   "id": "v2-3-3-werte-bit",
+   "nr": 297,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.7",
+    "Rechnen"
+   ],
+   "Question": "Wie viele verschiedene Werte lassen sich mit 10 Bit darstellen?",
+   "Note": "Nur die Zahl ohne Punkt eingeben",
+   "Answer": "1024",
+   "Example": "2¹⁰ = <b>1.024</b>",
+   "Back": "Mit n Bit gibt es <b>2ⁿ</b> Werte, also 0 bis 2ⁿ − 1. Bei 8 Bit: 0 bis 255. Mehr: [[wiki:Bit]]",
+   "Tipp": "Anzahl der Werte = 2ⁿ (n = Anzahl der Bits)"
+  },
+  {
+   "id": "v2-3-3-eva",
+   "nr": 298,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.8"
+   ],
+   "Question": "Was beschreibt das EVA-Prinzip? Nenne ein Beispiel.",
+   "Back": "[[svg:eva]]Beispiel: Artikel eintippen → Summe berechnen → Bestellung anzeigen.<br>Ein <b>Touchscreen</b> ist Ein- <b>und</b> Ausgabegerät. Mehr: [[wiki:EVA-Prinzip]]"
+  },
+  {
+   "id": "v2-3-3-von-neumann",
+   "nr": 299,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.8"
+   ],
+   "Question": "Aus welchen Teilen besteht ein Rechner nach Von Neumann, und was ist der Flaschenhals?",
+   "Back": "[[svg:von-neumann]]Programme und Daten liegen im <b>selben Speicher</b> und teilen sich einen <b>Bus</b>. Das bremst (Flaschenhals). Ein <b>Cache</b> hilft.<br>Mehr: [[wiki:Von-Neumann-Architektur]]"
+  },
+  {
+   "id": "v2-3-3-busse",
+   "nr": 300,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.8"
+   ],
+   "Question": "Was übertragen Adressbus, Datenbus und Steuerbus?",
+   "Back": "<ul><li><b>Adressbus:</b> <b>wo</b> gelesen oder geschrieben wird</li><li><b>Datenbus:</b> <b>was</b> übertragen wird, in beide Richtungen</li><li><b>Steuerbus:</b> <b>wie</b>, zum Beispiel lesen oder schreiben</li></ul>32 Adressleitungen erreichen 2³² Byte = <b>4 GiB</b>. Mehr: [[wiki:Bus (Datenverarbeitung)|Bus]]"
+  },
+  {
+   "id": "v2-3-3-parallel-seriell",
+   "nr": 301,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.8"
+   ],
+   "Question": "Warum sind moderne Schnittstellen wie USB und PCI Express seriell?",
+   "Back": "Bei <b>paralleler</b> Übertragung müssen alle Leitungen exakt <b>gleichzeitig</b> ankommen, und sie stören sich gegenseitig.<br><b>Seriell</b> läuft Bit für Bit über eine Leitung und erlaubt deshalb <b>höhere Takte</b>.<br>Mehr: [[wiki:PCI Express]]"
+  },
+  {
+   "id": "v2-3-3-hyperthreading",
+   "nr": 302,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.8"
+   ],
+   "Question": "Was bedeutet „8 Kerne, 16 Threads“?",
+   "Back": "8 <b>echte Kerne</b> mit je zwei Threads (<b>Hyper-Threading</b>). Das Betriebssystem sieht 16 logische Prozessoren.<br>Die Leistung verdoppelt sich <b>nicht</b>, weil sich zwei Threads einen Kern teilen.<br>Mehr: [[wiki:Hyper-Threading]]"
+  },
+  {
+   "id": "v2-3-3-post",
+   "nr": 303,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.8",
+    "FehlerFinden"
+   ],
+   "Question": "Ein PC piept nach dem Einschalten dreimal und startet nicht. Was ist passiert, und wie gehst du vor?",
+   "Back": "Der Einschalttest (<b>POST</b>) hat einen Hardwarefehler gefunden.<ol><li>Töne <b>notieren</b></li><li>Bedeutung im <b>Handbuch</b> der Hauptplatine suchen</li><li>PC vom <b>Strom trennen</b>, Bauteil (oft RAM) neu einsetzen</li><li>erneut testen</li></ol>Mehr: [[wiki:Power-on self-test]]"
+  },
+  {
+   "id": "v2-3-3-dual-channel",
+   "nr": 304,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.9"
+   ],
+   "Question": "Ein PC soll 32 GB RAM bekommen: 1 × 32 GB oder 2 × 16 GB? Begründe.",
+   "Back": "<b>2 × 16 GB.</b> Damit läuft <b>Dual Channel</b>: zwei Speicherkanäle, theoretisch <b>doppelte Bandbreite</b>.<br>Die Module in die Steckplätze stecken, die das Handbuch nennt. Mehr: [[wiki:Dual Channel]]"
+  },
+  {
+   "id": "v2-3-3-ddr-rate",
+   "nr": 305,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.9",
+    "Rechnen"
+   ],
+   "Question": "Wie hoch ist die theoretische Datenrate von einem Modul DDR5-6000 in GB/s?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "48",
+   "Example": "6.000 MT/s × 64 Bit : 8<br>= 6.000 × 8 = 48.000 MB/s = <b>48 GB/s</b>",
+   "Back": "<b>DDR</b> = Double Data Rate: zwei Übertragungen je Takt. Mehr: [[wiki:DDR-SDRAM]]",
+   "Tipp": "Die Zahl hinter DDR5 sind MT/s.<br>Pro Übertragung kommen 64 Bit = 8 Byte."
+  },
+  {
+   "id": "v2-3-3-flash-zellen",
+   "nr": 306,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.9"
+   ],
+   "Question": "SLC, MLC, TLC, QLC: Was ist der Unterschied?",
+   "Back": "Sie speichern <b>1, 2, 3 oder 4 Bit je Zelle</b>.<br>Mehr Bit = <b>mehr Kapazität, billiger</b>, aber <b>weniger haltbar</b>. In PCs sind <b>TLC</b>-SSDs üblich.<br>Mehr: [[wiki:NAND-Flash]]"
+  },
+  {
+   "id": "v2-3-3-tbw",
+   "nr": 307,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.9",
+    "Rechnen"
+   ],
+   "Question": "Was bedeutet TBW? Wie viele Tage hält eine SSD mit 400 TBW, wenn täglich 40 GB geschrieben werden?",
+   "Example": "400 TB = 400.000 GB<br>400.000 : 40 = <b>10.000 Tage</b> (etwa 27 Jahre)",
+   "Back": "<b>Terabytes Written</b>: Datenmenge, die laut Hersteller geschrieben werden kann.<br>Im Büro unkritisch, bei Datenbankservern wichtig. Mehr: [[wiki:Solid-State-Drive]]",
+   "Tipp": "TBW in GB umrechnen, dann durch die tägliche Schreibmenge teilen."
+  },
+  {
+   "id": "v2-3-3-audio",
+   "nr": 308,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.9",
+    "Rechnen"
+   ],
+   "Question": "Eine Minute Stereoton mit 48.000 Hz und 16 Bit: Wie viele MB sind das unkomprimiert?",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "11,52",
+   "Example": "48.000 × 16 × 2 × 60 = 92.160.000 Bit<br>: 8 = 11.520.000 Byte = <b>11,52 MB</b>",
+   "Back": "Abtastrate × Bit × Kanäle × Sekunden : 8. Mehr: [[wiki:Abtastrate]]",
+   "Tipp": "Abtastrate × Bit × Kanäle × Sekunden : 8 = Byte<br>Stereo = 2 Kanäle"
+  },
+  {
+   "id": "v2-3-3-benchmark",
+   "nr": 309,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.9"
+   ],
+   "Question": "Was ist ein Benchmark, und worauf achtest du beim Vergleichen?",
+   "Back": "Ein festes <b>Testprogramm</b>, das die Leistung misst.<ul><li><b>synthetisch:</b> gut vergleichbar, wenig praxisnah</li><li><b>anwendungsbezogen:</b> praxisnah für diese Aufgabe</li></ul>Nur bei <b>gleichen Bedingungen</b> vergleichen. Mehr: [[wiki:Benchmark (Computer)|Benchmark]]"
+  },
+  {
+   "id": "v2-3-3-topologien",
+   "nr": 310,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.10"
+   ],
+   "Question": "Nenne fünf Netzwerktopologien mit je einem Nachteil.",
+   "Back": "[[svg:topologien]]<ul><li><b>Stern:</b> Switch defekt = alles steht</li><li><b>Ring / Bus:</b> eine Unterbrechung stört alle</li><li><b>Baum:</b> Ausfall oben trennt Bereiche</li><li><b>Vermascht:</b> viele Leitungen, teuer</li></ul>Mehr: [[wiki:Topologie (Rechnernetz)|Topologie]]"
+  },
+  {
+   "id": "v2-3-3-vollvermaschung",
+   "nr": 311,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.10",
+    "Rechnen"
+   ],
+   "Question": "Fünf Switches sollen voll vermascht werden. Wie viele Leitungen sind nötig?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "10",
+   "Example": "n × (n − 1) : 2 = 5 × 4 : 2 = <b>10</b>",
+   "Back": "Sehr <b>ausfallsicher</b>, aber teuer. Mehr: [[wiki:Vermaschtes Netz]]",
+   "Tipp": "n × (n − 1) : 2"
+  },
+  {
+   "id": "v2-3-3-verkabelung",
+   "nr": 312,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.10"
+   ],
+   "Question": "Was verbinden Primär-, Sekundär- und Tertiärbereich bei der strukturierten Verkabelung?",
+   "Back": "[[svg:verkabelung]]Die 100 m bestehen aus <b>90 m</b> festem Kabel und <b>10 m</b> Patchkabel. Mehr: [[wiki:Strukturierte Verkabelung]]"
+  },
+  {
+   "id": "v2-3-3-lwl-arten",
+   "nr": 313,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.10"
+   ],
+   "Question": "Singlemode oder Multimode: Was nimmst du zwischen zwei Gebäuden, was im Serverraum?",
+   "Warning": "<b>Achtung:</b> Nie in ein Faserende blicken: Das Licht ist oft unsichtbar und kann die Augen schädigen.",
+   "Back": "[[svg:lwl]]Mehr: [[wiki:Lichtwellenleiter]]"
+  },
+  {
+   "id": "v2-3-3-kupfer-glas",
+   "nr": 314,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2",
+    "Quelle::3.3.10"
+   ],
+   "Question": "Warum nimmt man zwischen Gebäuden Glasfaser statt Kupfer?",
+   "Back": "<ul><li><b>Reichweite:</b> mehrere Kilometer statt 100 m</li><li><b>Bandbreite:</b> 10 Gbit/s und mehr</li><li><b>störungsfrei:</b> keine elektromagnetischen Einflüsse</li><li>trennt Gebäude <b>elektrisch</b> voneinander</li></ul>Mehr: [[wiki:Lichtwellenleiter]]"
+  },
+  {
+   "id": "v2-3-3-kabel-schirmung",
+   "nr": 315,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.10"
+   ],
+   "Question": "Was bedeuten U/UTP, F/UTP und S/FTP?",
+   "Back": "Vor dem Schrägstrich steht der <b>Gesamtschirm</b>, danach der <b>Schirm der Aderpaare</b>.<ul><li><b>U/UTP:</b> ungeschirmt</li><li><b>F/UTP:</b> Folie außen</li><li><b>S/FTP:</b> Geflecht außen, Folie um jedes Paar</li></ul>Mehr: [[wiki:Twisted-Pair-Kabel]]"
+  },
+  {
+   "id": "v2-3-3-cat-kategorien",
+   "nr": 316,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.10"
+   ],
+   "Question": "Welche Kabelkategorie nimmst du für eine Neuinstallation mit 10 Gbit/s über 100 m?",
+   "Back": "Mindestens <b>Cat 6A</b>.<ul><li><b>Cat 5e:</b> 1 Gbit/s</li><li><b>Cat 6:</b> 10 Gbit/s nur auf kurzen Strecken</li><li><b>Cat 6A:</b> 10 Gbit/s bis 100 m</li></ul>Mehr: [[wiki:Twisted-Pair-Kabel]]"
+  },
+  {
+   "id": "v2-3-3-vermittlung",
+   "nr": 317,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.10"
+   ],
+   "Question": "Was unterscheidet Leitungsvermittlung und Paketvermittlung?",
+   "Back": "<ul><li><b>Leitungsvermittlung:</b> fester Kanal, Bandbreite reserviert – klassisches Telefonnetz</li><li><b>Paketvermittlung:</b> Daten in Paketen, Bandbreite geteilt, verschiedene Wege – <b>Internet</b></li></ul>Mehr: [[wiki:Paketvermittlung]]"
+  },
+  {
+   "id": "v2-3-3-wlan-kanaele",
+   "nr": 318,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.10"
+   ],
+   "Question": "Warum bekommen benachbarte Access Points im 2,4-GHz-Band verschiedene Kanäle? Welche?",
+   "Back": "Benachbarte Kanäle <b>überlappen sich</b> und stören.<br>Ohne Überlappung in Europa: <b>1, 5, 9, 13</b>. In der Praxis oft auch 1, 6, 11.<br>Mehr: [[wiki:Wireless Local Area Network|WLAN]]"
+  },
+  {
+   "id": "v2-3-3-mesh-repeater",
+   "nr": 319,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.10"
+   ],
+   "Question": "Access Points am Kabel, Mesh oder Repeater: Was passt wo?",
+   "Back": "<ul><li><b>Access Points am LAN:</b> Unternehmen, hohe Last</li><li><b>Mesh:</b> Gebäude ohne Netzwerkkabel, Stationen per Funk verbunden</li><li><b>Repeater:</b> einzelnes Funkloch, halbiert oft den Durchsatz</li></ul>Mehr: [[wiki:Repeater]], [[wiki:Vermaschtes Netz]]"
+  },
+  {
+   "id": "v2-3-3-speicher-luecke",
+   "nr": 871,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1",
+    "Lückenbild"
+   ],
+   "Question": "Welche Speicher fehlen in der Pyramide?",
+   "Front": "[[svg:speicherhierarchie?RAM;HDD, NAS, Band]]",
+   "Back": "Nach oben wird der Speicher <b>schneller</b>, nach unten <b>größer</b>.<br>Mehr: [[wiki:Speicherhierarchie]]"
+  },
+  {
+   "id": "v2-3-3-patchweg-luecke",
+   "nr": 872,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.2",
+    "Lückenbild"
+   ],
+   "Question": "Weg vom PC zum Switch: Welche zwei Stationen fehlen?",
+   "Front": "[[svg:patchweg?Netzwerkdose;Patchfeld]]",
+   "Back": "Dose und Patchfeld sind <b>passiv</b>, erst der Switch ist aktiv.<br>Mehr: [[wiki:Rangierfeld|Patchpanel]]"
+  },
+  {
+   "id": "v2-3-3-verkabelung-luecke",
+   "nr": 873,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.10",
+    "Lückenbild"
+   ],
+   "Question": "Strukturierte Verkabelung: Wie heißen die drei Bereiche?",
+   "Front": "[[svg:verkabelung?Primär;Sekundär;Tertiär]]",
+   "Back": "Von außen nach innen: Gelände, Gebäude, Stockwerk.<br>Mehr: [[wiki:Strukturierte Verkabelung]]"
+  }
+ ]
+}

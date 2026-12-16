@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="390" viewBox="0 0 700 390" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Stabliniensystem: Stabsstellen beraten die Geschäftsführung ohne Weisungsbefugnis</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<path d="M250 74V127H130V178" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M250 74V127H390V178" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M130 234V262H70V288" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M130 234V262H200V288" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M390 234V262H330V288" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M390 234V262H460V288" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M470 47H345" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M440 47V117H470" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<rect x="155" y="20" width="190" height="54" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="250" y="52" font-size="16" fill="#333333" font-weight="bold">Geschäftsführung</text>
+<rect x="470" y="20" width="210" height="54" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="575" y="43.5" font-size="16" fill="#333333" font-weight="bold">Stab Datenschutz</text>
+<text x="575" y="61.5" font-size="13" fill="#333333">berät, keine Weisung</text>
+<rect x="470" y="90" width="210" height="54" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="575" y="113.5" font-size="16" fill="#333333" font-weight="bold">Stab Controlling</text>
+<text x="575" y="131.5" font-size="13" fill="#333333">berät, keine Weisung</text>
+<rect x="40" y="180" width="180" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="130" y="203.5" font-size="16" fill="#333333" font-weight="bold">Abteilungsleitung</text>
+<text x="130" y="221.5" font-size="13" fill="#333333">IT</text>
+<rect x="300" y="180" width="180" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="390" y="203.5" font-size="16" fill="#333333" font-weight="bold">Abteilungsleitung</text>
+<text x="390" y="221.5" font-size="13" fill="#333333">Vertrieb</text>
+<rect x="12" y="290" width="116" height="42" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="70" y="315.5" font-size="15" fill="#333333" font-weight="bold">Techniker</text>
+<rect x="142" y="290" width="116" height="42" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="200" y="315.5" font-size="15" fill="#333333" font-weight="bold">Entwickler</text>
+<rect x="272" y="290" width="116" height="42" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="330" y="315.5" font-size="15" fill="#333333" font-weight="bold">Verkäufer</text>
+<rect x="402" y="290" width="116" height="42" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="460" y="315.5" font-size="15" fill="#333333" font-weight="bold">Verkäufer</text>
+<path d="M20 366H64" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="74" y="371" font-size="13" fill="#9370db" text-anchor="start">Weisung</text>
+<path d="M157 366H201" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="211" y="371" font-size="13" fill="#9370db" text-anchor="start">Beratung</text>
+</svg>

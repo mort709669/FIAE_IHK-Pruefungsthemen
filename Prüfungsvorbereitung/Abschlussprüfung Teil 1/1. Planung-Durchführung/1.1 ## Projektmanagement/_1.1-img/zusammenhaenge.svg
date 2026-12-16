@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="569" height="388" viewBox="0 0 569 388" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Projekt und Vorgehensmodell prägen die Planung aus PSP, Netzplan und Gantt; Team, Stakeholder und Zeitmanagement tragen das Projekt</title>
+  <defs>
+    <marker id="pfeil" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <rect x="108" y="16" width="129" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="172" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">1.1.1 Projekt</text>
+  <text x="172" y="56" font-size="12" text-anchor="middle" fill="#333333">Ziele nach SMART</text>
+  <rect x="281" y="16" width="181" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="371" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">1.1.3 Vorgehensmodell</text>
+  <text x="371" y="56" font-size="12" text-anchor="middle" fill="#333333">klassisch oder agil</text>
+  <rect x="26" y="120" width="517" height="108" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="40" y="138" font-size="12" font-weight="bold" fill="#9370db">1.1.2 Planung</text>
+  <rect x="42" y="146" width="110" height="68" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="97" y="177" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">PSP</text>
+  <text x="97" y="194" font-size="12" text-anchor="middle" fill="#333333">Was ist zu tun?</text>
+  <rect x="196" y="146" width="147" height="68" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="270" y="169" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Netzplan</text>
+  <text x="270" y="186" font-size="12" text-anchor="middle" fill="#333333">Was hängt wovon ab?</text>
+  <text x="270" y="202" font-size="12" text-anchor="middle" fill="#333333">Puffer, kritischer Pfad</text>
+  <rect x="387" y="146" width="140" height="68" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="457" y="177" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Gantt-Diagramm</text>
+  <text x="457" y="194" font-size="12" text-anchor="middle" fill="#333333">Wann passiert es?</text>
+  <rect x="16" y="280" width="537" height="92" rx="10" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="30" y="298" font-size="12" font-weight="bold" fill="#9370db">Begleitet das ganze Projekt</text>
+  <rect x="32" y="306" width="151" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="107" y="329" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">1.1.4 Team</text>
+  <text x="107" y="346" font-size="12" text-anchor="middle" fill="#333333">Phasen nach Tuckman</text>
+  <rect x="205" y="306" width="174" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="292" y="329" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">1.1.5 Stakeholder</text>
+  <text x="292" y="346" font-size="12" text-anchor="middle" fill="#333333">Interessen, Kommunikation</text>
+  <rect x="400" y="306" width="137" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="469" y="329" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">1.1.6 Zeit</text>
+  <text x="469" y="346" font-size="12" text-anchor="middle" fill="#333333">ALPEN, Eisenhower</text>
+  <path d="M239 42 H278" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M371 70 V117" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <text x="380" y="98" font-size="12" text-anchor="start" fill="#9370db">prägt die Planung</text>
+  <path d="M154 180 H193" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M345 180 H384" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M285 278 V231" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <text x="294" y="258" font-size="12" text-anchor="start" fill="#9370db">trägt</text>
+</svg>

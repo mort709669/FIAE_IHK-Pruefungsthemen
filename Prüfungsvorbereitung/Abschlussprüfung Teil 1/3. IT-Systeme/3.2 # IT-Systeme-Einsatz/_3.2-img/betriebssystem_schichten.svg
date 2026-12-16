@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="362" height="360" viewBox="0 0 362 360" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Betriebssystem als Schicht zwischen Anwendungssoftware und Hardware</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M180 55L180 93" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)" marker-start="url(#gs)"/>
+<path d="M180 153L180 191" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)" marker-start="url(#gs)"/>
+<path d="M180 251L180 289" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)" marker-start="url(#gs)"/>
+<rect x="10" y="10" width="340" height="44" rx="22" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="180" y="37" font-size="15" fill="#333333" font-weight="bold">Benutzer</text>
+<rect x="10" y="94" width="340" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="180" y="119" font-size="15" fill="#333333" font-weight="bold">Anwendungssoftware</text>
+<text x="180" y="137" font-size="14" fill="#333333">z. B. Browser, Office</text>
+<rect x="10" y="192" width="340" height="58" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="180" y="217" font-size="15" fill="#333333" font-weight="bold">Betriebssystem</text>
+<text x="180" y="235" font-size="14" fill="#333333">Kernel, Treiber, Dienste</text>
+<rect x="10" y="290" width="340" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="180" y="315" font-size="15" fill="#333333" font-weight="bold">Hardware</text>
+<text x="180" y="333" font-size="14" fill="#333333">CPU, RAM, SSD, Geräte</text>
+</svg>

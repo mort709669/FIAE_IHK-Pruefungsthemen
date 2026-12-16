@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="292" viewBox="0 0 1000 292" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Finanzierungsarten: Innenfinanzierung und Außenfinanzierung, jeweils unterteilt in Eigenfinanzierung, Fremdfinanzierung und Sonderformen</title>
+  <rect x="12" y="12" width="976" height="112" rx="10" fill="none" stroke="#9370db" stroke-width="1.6"/>
+  <text x="26" y="38" font-size="16" font-weight="bold" fill="#9370db">Innenfinanzierung</text>
+  <text x="178" y="38" font-size="13" fill="#9370db">Das Geld kommt aus dem eigenen Unternehmen.</text>
+  <rect x="24" y="54" width="230" height="56" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="139" y="77" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Selbstfinanzierung</text>
+  <text x="139" y="97" font-size="12" text-anchor="middle" fill="#333333">Gewinn einbehalten</text>
+  <rect x="264" y="54" width="230" height="56" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="380" y="77" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Rückstellungen</text>
+  <text x="380" y="97" font-size="12" text-anchor="middle" fill="#333333">Geld für spätere Zahlungen</text>
+  <rect x="505" y="54" width="230" height="56" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="620" y="77" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Abschreibungen</text>
+  <text x="620" y="97" font-size="12" text-anchor="middle" fill="#333333">fließen über Preise zurück</text>
+  <rect x="746" y="54" width="230" height="56" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="861" y="77" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Vermögensumschichtung</text>
+  <text x="861" y="97" font-size="12" text-anchor="middle" fill="#333333">Anlagen oder Lager verkaufen</text>
+  <rect x="12" y="138" width="976" height="112" rx="10" fill="none" stroke="#9370db" stroke-width="1.6"/>
+  <text x="26" y="164" font-size="16" font-weight="bold" fill="#9370db">Außenfinanzierung</text>
+  <text x="185" y="164" font-size="13" fill="#9370db">Das Geld kommt von Gesellschaftern, Banken oder Lieferanten.</text>
+  <rect x="24" y="180" width="182" height="56" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="115" y="203" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Beteiligung</text>
+  <text x="115" y="223" font-size="12" text-anchor="middle" fill="#333333">Einlage von Gesellschaftern</text>
+  <rect x="216" y="180" width="182" height="56" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="308" y="203" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Bankkredit</text>
+  <text x="308" y="223" font-size="12" text-anchor="middle" fill="#333333">Darlehen, Kontokorrent</text>
+  <rect x="409" y="180" width="182" height="56" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="500" y="203" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Lieferantenkredit</text>
+  <text x="500" y="223" font-size="12" text-anchor="middle" fill="#333333">Zahlungsziel ausnutzen</text>
+  <rect x="601" y="180" width="182" height="56" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="692" y="203" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Leasing</text>
+  <text x="692" y="223" font-size="12" text-anchor="middle" fill="#333333">Nutzung gegen Raten</text>
+  <rect x="794" y="180" width="182" height="56" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="885" y="203" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">Factoring</text>
+  <text x="885" y="223" font-size="12" text-anchor="middle" fill="#333333">Rechnungen verkaufen</text>
+  <rect x="12" y="264" width="22" height="15" rx="3" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="41" y="276" font-size="12" fill="#9370db">Eigenfinanzierung (Eigentümer)</text>
+  <rect x="240" y="264" width="22" height="15" rx="3" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="269" y="276" font-size="12" fill="#9370db">Fremdfinanzierung (Gläubiger)</text>
+  <rect x="463" y="264" width="22" height="15" rx="3" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="492" y="276" font-size="12" fill="#9370db">weder noch oder Sonderform</text>
+</svg>

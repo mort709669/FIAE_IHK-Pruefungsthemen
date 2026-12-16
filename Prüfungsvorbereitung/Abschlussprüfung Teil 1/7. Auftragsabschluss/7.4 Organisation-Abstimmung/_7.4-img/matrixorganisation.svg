@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="465" viewBox="0 0 780 465" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Matrixorganisation: Mitarbeiter sind der Fachabteilung und einem Projekt zugeordnet</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<path d="M200 43H660V83" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M320 43V83" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M490 43V83" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M22 70V195H34" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M22 195V285H34" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M22 285V375H34" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M190 187H428" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M380 187H428" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M190 277H598" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M380 277H598" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M190 367H598" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M550 367H598" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M320 137V171" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M320 217V261" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M490 137V171" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M490 217V351" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M660 137V261" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M660 307V351" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M240 187H258" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M240 277H258" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M410 367H428" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<rect x="15" y="16" width="185" height="54" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="107.5" y="48" font-size="16" fill="#333333" font-weight="bold">Geschäftsführung</text>
+<rect x="245" y="85" width="150" height="52" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="320" y="107" font-size="15" fill="#333333" font-weight="bold">Projektleitung</text>
+<text x="320" y="125" font-size="13" fill="#333333">Projekt A</text>
+<rect x="415" y="85" width="150" height="52" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="490" y="107" font-size="15" fill="#333333" font-weight="bold">Projektleitung</text>
+<text x="490" y="125" font-size="13" fill="#333333">Projekt B</text>
+<rect x="585" y="85" width="150" height="52" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="660" y="107" font-size="15" fill="#333333" font-weight="bold">Projektleitung</text>
+<text x="660" y="125" font-size="13" fill="#333333">Projekt C</text>
+<rect x="34" y="168" width="156" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="112" y="191" font-size="15" fill="#333333" font-weight="bold">Abteilungsleitung</text>
+<text x="112" y="209" font-size="13" fill="#333333">Entwicklung</text>
+<rect x="34" y="258" width="156" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="112" y="281" font-size="15" fill="#333333" font-weight="bold">Abteilungsleitung</text>
+<text x="112" y="299" font-size="13" fill="#333333">Netzwerk</text>
+<rect x="34" y="348" width="156" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="112" y="371" font-size="15" fill="#333333" font-weight="bold">Abteilungsleitung</text>
+<text x="112" y="389" font-size="13" fill="#333333">Support</text>
+<rect x="260" y="173" width="120" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="320" y="199" font-size="14" fill="#333333" font-weight="bold">Mitarbeiter</text>
+<rect x="430" y="173" width="120" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="490" y="199" font-size="14" fill="#333333" font-weight="bold">Mitarbeiter</text>
+<rect x="260" y="263" width="120" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="320" y="289" font-size="14" fill="#333333" font-weight="bold">Mitarbeiter</text>
+<rect x="600" y="263" width="120" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="660" y="289" font-size="14" fill="#333333" font-weight="bold">Mitarbeiter</text>
+<rect x="430" y="353" width="120" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="490" y="379" font-size="14" fill="#333333" font-weight="bold">Mitarbeiter</text>
+<rect x="600" y="353" width="120" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="660" y="379" font-size="14" fill="#333333" font-weight="bold">Mitarbeiter</text>
+<path d="M20 443H64" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<text x="74" y="448" font-size="13" fill="#9370db" text-anchor="start">fachliche Weisung (Abteilung)</text>
+<path d="M311 443H355" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="365" y="448" font-size="13" fill="#9370db" text-anchor="start">Weisung im Projekt</text>
+</svg>

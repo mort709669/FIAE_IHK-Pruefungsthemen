@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="795" height="346" viewBox="0 0 795 346" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Ablauf einer Datenwiederherstellung in sechs Schritten</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M199.7 48L243.7 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M419.6 48L493.8 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M595.6 87L595.6 129" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M595.6 207L595.6 249" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M727.7 292L747.7 292L747.7 48L697.5 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M463.6 292L419.6 292" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="188.7" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="104.4" y="35" font-size="15" fill="#333333" font-weight="bold">1. Schaden feststellen</text>
+<text x="104.4" y="53" font-size="14" fill="#333333">Was ist betroffen?</text>
+<text x="104.4" y="71" font-size="14" fill="#333333">Notfallhandbuch nötig?</text>
+<rect x="244.7" y="10" width="173.9" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="331.7" y="35" font-size="15" fill="#333333" font-weight="bold">2. Ursache beheben</text>
+<text x="331.7" y="53" font-size="14" fill="#333333">z. B. defekte</text>
+<text x="331.7" y="71" font-size="14" fill="#333333">Hardware ersetzen</text>
+<rect x="494.8" y="10" width="201.7" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="595.6" y="35" font-size="15" fill="#333333" font-weight="bold">3. Sicherung auswählen</text>
+<text x="595.6" y="53" font-size="14" fill="#333333">letzter intakter Stand</text>
+<text x="595.6" y="71" font-size="14" fill="#333333">vor dem Schaden</text>
+<rect x="494.8" y="130" width="201.7" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="595.6" y="155" font-size="15" fill="#333333" font-weight="bold">4. Wiederherstellen</text>
+<text x="595.6" y="173" font-size="14" fill="#333333">in der Reihenfolge laut</text>
+<text x="595.6" y="191" font-size="14" fill="#333333">Datensicherungsplan</text>
+<polygon points="595.6,250 726.7,292 595.6,334 464.6,292" fill="#ffe082" stroke="#9370db" stroke-width="2" stroke-linejoin="round"/>
+<text x="595.6" y="288" font-size="15" fill="#333333" font-weight="bold">5. Daten vollständig</text>
+<text x="595.6" y="306" font-size="15" fill="#333333" font-weight="bold">und funktionsfähig?</text>
+<rect x="244.7" y="263" width="173.9" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="331.7" y="288" font-size="15" fill="#333333" font-weight="bold">6. Freigeben und</text>
+<text x="331.7" y="306" font-size="15" fill="#333333" font-weight="bold">dokumentieren</text>
+<text x="756.7" y="175" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">nein</text>
+<text x="445.6" y="284" font-size="13" fill="#9370db" font-weight="bold">ja</text>
+</svg>

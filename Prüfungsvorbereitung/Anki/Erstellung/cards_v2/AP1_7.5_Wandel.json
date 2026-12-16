@@ -1,0 +1,158 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::7 Abschluss::7.5 Wandel ◆",
+ "tags": [
+  "AP1",
+  "Relevanz::1",
+  "Veränderungsprozesse"
+ ],
+ "cards": [
+  {
+   "id": "v2-7-5-change-management",
+   "nr": 809,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.1"
+   ],
+   "Question": "Was ist Change Management? Nenne je zwei interne und externe Auslöser.",
+   "Back": "Die <b>geplante Steuerung</b> von Veränderungen, damit die Menschen <b>mitgehen</b>.<ul><li><b>Intern:</b> hohe Fehlerquote, neue Strategie</li><li><b>Extern:</b> neue Gesetze (DSGVO), neue Technik</li></ul>Mehr: [[wiki:Veränderungsmanagement]]"
+  },
+  {
+   "id": "v2-7-5-change-arten",
+   "nr": 810,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.1",
+    "Zuordnung"
+   ],
+   "Question": "Technologische, prozessbezogene, strukturelle oder kulturelle Veränderung?",
+   "Front": "1) Umzug der Server in die Cloud<br>2) Zwei Abteilungen werden zusammengelegt.<br>3) Homeoffice und flache Hierarchien werden normal.<br>4) Bestellungen laufen künftig digital statt auf Papier.",
+   "Back": "1) <b>technologisch</b><br>2) <b>strukturell</b><br>3) <b>kulturell</b><br>4) <b>prozessbezogen</b><br>Mehr: [[wiki:Veränderungsmanagement]]"
+  },
+  {
+   "id": "v2-7-5-change-umsetzung",
+   "nr": 811,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.1"
+   ],
+   "Question": "Der Support soll ein Ticketsystem bekommen. In welchen Schritten setzt du die Veränderung um?",
+   "Back": "[[svg:change-umsetzung]]Mehr: [[wiki:Veränderungsmanagement]], [[wiki:Pilotprojekt]]"
+  },
+  {
+   "id": "v2-7-5-prozess-darstellen",
+   "nr": 812,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.1",
+    "Zuordnung"
+   ],
+   "Question": "Womit stellst du das dar?",
+   "Front": "1) Ablauf mit Ereignissen und Funktionen<br>2) standardisiertes Prozessmodell mit Bahnen für Rollen<br>3) neue Abteilungsstruktur<br>4) Unterschied zwischen heute und morgen",
+   "Back": "1) <b>EPK</b> (Ereignisgesteuerte Prozesskette)<br>2) <b>BPMN</b><br>3) <b>Organigramm</b><br>4) <b>Ist-Soll-Vergleich</b> als Tabelle<br>Mehr: [[wiki:Ereignisgesteuerte Prozesskette|EPK]], [[wiki:Business Process Model and Notation|BPMN]]"
+  },
+  {
+   "id": "v2-7-5-epk",
+   "nr": 813,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.1"
+   ],
+   "Question": "Welche Symbole hat eine EPK, und womit beginnt und endet sie?",
+   "Back": "<ul><li><b>Sechseck</b> = <b>Ereignis</b> („Störung ist gemeldet“)</li><li><b>abgerundetes Rechteck</b> = <b>Funktion</b> („Ticket anlegen“)</li><li><b>Kreis</b> = <b>Konnektor:</b> UND, ODER, XOR</li></ul>Ereignis und Funktion wechseln sich ab. Beginn und Ende ist immer ein <b>Ereignis</b>.<br>Mehr: [[wiki:Ereignisgesteuerte Prozesskette|EPK]]"
+  },
+  {
+   "id": "v2-7-5-lewin",
+   "nr": 814,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.1"
+   ],
+   "Question": "Welche drei Phasen hat das Modell von Lewin?",
+   "Back": "[[svg:lewin]]Mehr: [[wiki:3-Phasen-Modell von Lewin]]"
+  },
+  {
+   "id": "v2-7-5-lewin-zuordnen",
+   "nr": 815,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.1",
+    "Zuordnung"
+   ],
+   "Question": "Welche Phase nach Lewin ist das?",
+   "Front": "1) Das alte Programm wird abgeschaltet, die neue Arbeitsweise steht im Handbuch.<br>2) Eine Pilotgruppe testet das neue Programm.<br>3) Die Leitung zeigt, wie viele Anfragen heute verloren gehen.",
+   "Back": "1) <b>Refreeze</b><br>2) <b>Change</b><br>3) <b>Unfreeze</b><br>Mehr: [[wiki:3-Phasen-Modell von Lewin]]"
+  },
+  {
+   "id": "v2-7-5-einbinden",
+   "nr": 816,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.2"
+   ],
+   "Question": "Wie bindest du Mitarbeitende bei einer Veränderung ein? Welche vier Fragen musst du beantworten?",
+   "Back": "<b>Warum? Was ändert sich? Wann? Was bedeutet das für mich?</b><ul><li><b>früh</b> und ehrlich informieren</li><li><b>beteiligen:</b> Workshops, Pilotgruppe, <b>Key-User</b></li><li><b>Betriebsrat</b> rechtzeitig einbeziehen</li><li>Erfolge <b>sichtbar</b> machen</li></ul>Mehr: [[wiki:Veränderungsmanagement]], [[wiki:Key-User]]"
+  },
+  {
+   "id": "v2-7-5-widerstand-ursachen",
+   "nr": 817,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.2"
+   ],
+   "Question": "Warum leisten Menschen Widerstand gegen Neues? Was hilft jeweils?",
+   "Back": "<table><tr><th>Ursache</th><th>Hilfe</th></tr><tr><td>Angst, es nicht zu können</td><td>Schulung</td></tr><tr><td>Angst um den Job</td><td>ehrliche Information</td></tr><tr><td>Gewohnheit</td><td>Nutzen zeigen</td></tr><tr><td>Fühlt sich übergangen</td><td>mitreden lassen</td></tr></table>Widerstand ist ein <b>Hinweis</b>, kein Angriff. Mehr: [[wiki:Veränderungsmanagement]]"
+  },
+  {
+   "id": "v2-7-5-widerstand-verdeckt",
+   "nr": 818,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.2"
+   ],
+   "Question": "Woran erkennst du offenen und verdeckten Widerstand?",
+   "Back": "<ul><li><b>Offen:</b> Kritik, Beschwerden, Verweigerung</li><li><b>Verdeckt:</b> Verzögern, Dienst nach Vorschrift, Gerüchte, mehr Krankmeldungen</li></ul>Verdeckter Widerstand ist <b>schwerer</b> zu lösen. Suche das <b>persönliche Gespräch</b>.<br>Mehr: [[wiki:Veränderungsmanagement]]"
+  },
+  {
+   "id": "v2-7-5-haltungen",
+   "nr": 819,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.2"
+   ],
+   "Question": "Welche vier Haltungen gibt es im Team bei Veränderungen? Wie gehst du damit um?",
+   "Back": "[[svg:haltungen]]Am meisten lohnt sich die Arbeit mit <b>Skeptikern</b> und <b>Bremsern</b>. Mehr: [[wiki:Veränderungsmanagement]]"
+  },
+  {
+   "id": "v2-7-5-streich",
+   "nr": 820,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.2"
+   ],
+   "Question": "Welche sieben Phasen durchlaufen Menschen bei Veränderungen nach Streich?",
+   "Back": "[[svg:streich]]Im <b>Tal</b> (Phase 4) brauchen sie am meisten Unterstützung. Mehr: [[wiki:Veränderungsmanagement]]"
+  },
+  {
+   "id": "v2-7-5-schulung",
+   "nr": 821,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.2"
+   ],
+   "Question": "Wie planst du die Schulung für ein neues Programm?",
+   "Back": "[[svg:schulungsablauf]]Mehr: [[wiki:Schulung]]"
+  },
+  {
+   "id": "v2-7-5-schulungsmethoden",
+   "nr": 822,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.5.2",
+    "Zuordnung"
+   ],
+   "Question": "Welche Schulungsmethode passt?",
+   "Front": "1) 200 Personen an zehn Standorten, wenig Zeit<br>2) Wenige lernen es gründlich und geben es im Team weiter.<br>3) Mischung aus Videos und Übungstag<br>4) Hilfe direkt am Platz in der ersten Woche",
+   "Back": "1) <b>E-Learning</b><br>2) <b>Key-User</b> (Train the Trainer)<br>3) <b>Blended Learning</b><br>4) <b>Floorwalker</b><br>Mehr: [[wiki:E-Learning]], [[wiki:Integriertes Lernen]]"
+  }
+ ]
+}

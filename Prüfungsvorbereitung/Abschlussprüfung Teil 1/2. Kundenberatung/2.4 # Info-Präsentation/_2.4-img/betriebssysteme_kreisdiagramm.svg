@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="505" height="325" viewBox="0 0 505 325" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Anteile der Desktop-Betriebssysteme in Deutschland 2025 als Kreisdiagramm</title>
+<text x="250" y="26" font-size="18" fill="#9370db" font-weight="bold">Betriebssysteme in Deutschland 2025</text>
+<path d="M150 190L150 65A125 125 0 1 1 25.4 200.5Z" fill="#ececff" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M150 190L25.4 200.5A125 125 0 0 1 100.9 75Z" fill="#90caf9" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M150 190L100.9 75A125 125 0 0 1 139.1 65.5Z" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M150 190L139.1 65.5A125 125 0 0 1 150 65Z" fill="#ffe082" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="180" y="235" font-size="15" fill="#333333" font-weight="bold">Windows</text>
+<text x="180" y="254" font-size="14" fill="#333333">73,65 %</text>
+<text x="82" y="140" font-size="15" fill="#333333" font-weight="bold">macOS</text>
+<text x="82" y="159" font-size="14" fill="#333333">19,92 %</text>
+<rect x="312" y="125" width="20" height="20" rx="3" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="342" y="140" font-size="15" fill="#9370db" font-weight="bold" text-anchor="start">Windows</text>
+<text x="490" y="140" font-size="15" fill="#9370db" text-anchor="end">73,65 %</text>
+<rect x="312" y="163" width="20" height="20" rx="3" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="342" y="178" font-size="15" fill="#9370db" font-weight="bold" text-anchor="start">macOS</text>
+<text x="490" y="178" font-size="15" fill="#9370db" text-anchor="end">19,92 %</text>
+<rect x="312" y="201" width="20" height="20" rx="3" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+<text x="342" y="216" font-size="15" fill="#9370db" font-weight="bold" text-anchor="start">Linux</text>
+<text x="490" y="216" font-size="15" fill="#9370db" text-anchor="end">5,03 %</text>
+<rect x="312" y="239" width="20" height="20" rx="3" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="342" y="254" font-size="15" fill="#9370db" font-weight="bold" text-anchor="start">ChromeOS</text>
+<text x="490" y="254" font-size="15" fill="#9370db" text-anchor="end">1,39 %</text>
+</svg>

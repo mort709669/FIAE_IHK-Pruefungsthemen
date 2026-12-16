@@ -1,0 +1,124 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::4 IT-Lösungen::4.3 Software-Wahl ◆",
+ "tags": [
+  "AP1",
+  "Relevanz::1",
+  "Software auswählen"
+ ],
+ "cards": [
+  {
+   "id": "v2-4-3-standard-individual",
+   "nr": 419,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.1"
+   ],
+   "Question": "Vergleiche Standardsoftware und Individualsoftware.",
+   "Back": "<table><tr><th></th><th>Standard</th><th>Indi&shy;viduell</th></tr><tr><td><b>Kosten</b></td><td>auf viele Kunden verteilt</td><td>trägt ein Auftrag&shy;geber</td></tr><tr><td><b>Verfügbar</b></td><td>sofort</td><td>nach der Ent&shy;wicklung</td></tr><tr><td><b>Passt</b></td><td>oft nur teil&shy;weise</td><td>genau</td></tr><tr><td><b>Reife</b></td><td>vielfach erprobt</td><td>anfangs mehr Fehler</td></tr></table>Mehr: [[wiki:Standardsoftware]], [[wiki:Individualsoftware]]"
+  },
+  {
+   "id": "v2-4-3-customizing",
+   "nr": 420,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.1"
+   ],
+   "Question": "Was ist Customizing?",
+   "Back": "Eine <b>Standardsoftware</b> wird durch <b>Einstellungen</b> an das Unternehmen angepasst, <b>ohne den Code neu zu schreiben</b>.<br>Beispiel: eigene Freigabestufen und Belegnummern im ERP-System.<br>Mehr: [[wiki:Customizing]]"
+  },
+  {
+   "id": "v2-4-3-software-entscheidung",
+   "nr": 421,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.1"
+   ],
+   "Question": "Standard- oder Individualsoftware: Wie entscheidest du?",
+   "Back": "[[svg:software-entscheidung]]Mehr: [[wiki:Individualsoftware]], [[wiki:Customizing]]"
+  },
+  {
+   "id": "v2-4-3-open-source-proprietaer",
+   "nr": 422,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.1"
+   ],
+   "Question": "Was unterscheidet Open Source und proprietäre Software?",
+   "Back": "<ul><li><b>Open Source:</b> Quelltext ist <b>offen</b>. Nutzen, ändern und weitergeben ist erlaubt (Linux, LibreOffice).</li><li><b>Proprietär:</b> Nutzung und Weitergabe sind stark <b>eingeschränkt</b>, der Code ist meist geheim (Windows).</li></ul>Mehr: [[wiki:Open Source]], [[wiki:Proprietäre Software]]"
+  },
+  {
+   "id": "v2-4-3-open-source-kostenlos",
+   "nr": 423,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.1",
+    "RichtigFalsch",
+    "Prüfungsfalle"
+   ],
+   "Question": "Richtig oder falsch? „Mit Open Source entstehen dem Unternehmen keine Kosten.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>Die Lizenz ist meist kostenlos, aber <b>Einrichtung, Schulung und Support</b> kosten Geld.<br>Umgekehrt ist <b>Freeware</b> kostenlos, aber meist <b>nicht</b> Open Source.<br>Mehr: [[wiki:Total Cost of Ownership]], [[wiki:Freeware]]"
+  },
+  {
+   "id": "v2-4-3-vendor-lock-in",
+   "nr": 424,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.1"
+   ],
+   "Question": "Was ist ein Vendor Lock-in, und wie beugst du vor?",
+   "Back": "Die <b>Abhängigkeit von einem Hersteller</b>: Ein Wechsel wäre zu teuer oder zu aufwendig.<br>Vorbeugen: <b>offene Standards und Formate</b>, Datenexport im Vertrag regeln, Open Source prüfen.<br>Mehr: [[wiki:Lock-in-Effekt]]"
+  },
+  {
+   "id": "v2-4-3-einfuehrung-strategien",
+   "nr": 425,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.1"
+   ],
+   "Question": "Welche drei Strategien gibt es, eine neue Software einzuführen?",
+   "Back": "[[svg:software-einfuehrung]]<ul><li><b>Big Bang:</b> schnell, aber <b>hohes Risiko</b></li><li><b>Schrittweise:</b> weniger Risiko, dauert länger</li><li><b>Parallel:</b> Rückfall möglich, <b>doppelte Arbeit</b></li></ul>Mehr: [[wiki:Migration (Informationstechnik)|Migration]]"
+  },
+  {
+   "id": "v2-4-3-os-kriterien",
+   "nr": 426,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.2"
+   ],
+   "Question": "Nach welchen Kriterien wählst du ein Betriebssystem für einen Betrieb aus? Nenne fünf.",
+   "Back": "<ol><li>Läuft die <b>Fachsoftware</b>? (wichtigstes Kriterium)</li><li><b>Hardware:</b> RAM, TPM, Treiber</li><li><b>Support-Zeitraum:</b> Wie lange gibt es Sicherheitsupdates?</li><li>zentrale <b>Verwaltung</b> (Domäne, Richtlinien)</li><li><b>Kosten</b> und Kenntnisse der Benutzer</li></ol>Mehr: [[wiki:Betriebssystem]], [[wiki:Produktlebenszyklus|Support-Ende]]"
+  },
+  {
+   "id": "v2-4-3-windows11",
+   "nr": 427,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.2"
+   ],
+   "Question": "Ein PC hat 8 GB RAM, eine SSD mit 256 GB und TPM 1.2. Erfüllt er die Mindestanforderungen von Windows 11?",
+   "Back": "<div class=\"result\">Nein, es fehlt TPM 2.0</div>RAM (mindestens 4 GB) und Speicher (64 GB) reichen.<br>Außerdem nötig: UEFI mit <b>Secure Boot</b> und ein <b>kompatibler 64-Bit-Prozessor</b> mit mindestens 2 Kernen.<br>Mehr: [[wiki:Microsoft Windows 11|Windows 11]], [[wiki:Trusted Platform Module|TPM]]"
+  },
+  {
+   "id": "v2-4-3-bit32-ram",
+   "nr": 428,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.2"
+   ],
+   "Question": "Warum kann ein 32-Bit-System normalerweise nur 4 GiB RAM nutzen?",
+   "Back": "Mit 32 Bit gibt es <b>2³² Adressen</b> (rund 4,3 Milliarden). Jede Adresse steht für <b>1 Byte</b>, also sind es <b>4 GiB</b>.<br>64-Bit-Systeme können weit mehr adressieren. Mehr: [[wiki:64-Bit-Architektur]]"
+  },
+  {
+   "id": "v2-4-3-os-empfehlung",
+   "nr": 429,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.3.2",
+    "Zuordnung"
+   ],
+   "Question": "Welches Betriebssystem empfiehlst du, und warum?",
+   "Front": "1) Webserver mit Datenbank<br>2) Büro mit 50 PCs, Fachsoftware nur für Windows<br>3) Entwicklung einer iOS-App",
+   "Back": "1) <b>Linux</b><br>2) <b>Windows</b><br>3) <b>macOS</b> (Xcode läuft nur dort)[[svg:os-vergleich]]Mehr: [[wiki:Linux]], [[wiki:Xcode]]"
+  }
+ ]
+}

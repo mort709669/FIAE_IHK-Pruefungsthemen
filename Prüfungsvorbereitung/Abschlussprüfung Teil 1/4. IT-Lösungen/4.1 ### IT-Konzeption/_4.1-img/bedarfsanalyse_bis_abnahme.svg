@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="208" viewBox="0 0 794 208" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Von der Bedarfsanalyse bis zur Abnahme in sechs Schritten</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M206.9 39L250.9 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M443.6 39L505 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M607.4 69L607.4 111" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M727.3 154L747.3 154L747.3 39L709.8 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M487.6 154L443.6 154" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M250.9 154L206.9 154" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="195.9" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="107.9" y="35" font-size="15" fill="#333333" font-weight="bold">1. Bedarfsanalyse</text>
+<text x="107.9" y="53" font-size="14" fill="#333333">Ist und Soll vergleichen</text>
+<rect x="251.9" y="10" width="190.7" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="347.2" y="35" font-size="15" fill="#333333" font-weight="bold">2. Lastenheft</text>
+<text x="347.2" y="53" font-size="14" fill="#333333">Auftraggeber: was, wofür</text>
+<rect x="506" y="10" width="202.8" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="607.4" y="35" font-size="15" fill="#333333" font-weight="bold">3. Pflichtenheft</text>
+<text x="607.4" y="53" font-size="14" fill="#333333">Auftragnehmer: wie, womit</text>
+<polygon points="607.4,112 726.3,154 607.4,196 488.6,154" fill="#ffe082" stroke="#9370db" stroke-width="2" stroke-linejoin="round"/>
+<text x="607.4" y="150" font-size="15" fill="#333333" font-weight="bold">4. Freigabe</text>
+<text x="607.4" y="168" font-size="14" fill="#333333">durch Auftraggeber?</text>
+<rect x="251.9" y="125" width="190.7" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="347.2" y="159" font-size="15" fill="#333333" font-weight="bold">5. Umsetzung</text>
+<rect x="10" y="125" width="195.9" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="107.9" y="150" font-size="15" fill="#333333" font-weight="bold">6. Abnahme</text>
+<text x="107.9" y="168" font-size="14" fill="#333333">gegen die Anforderungen</text>
+<text x="756.3" y="101.5" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">nein</text>
+<text x="469.6" y="146" font-size="13" fill="#9370db" font-weight="bold">ja</text>
+</svg>

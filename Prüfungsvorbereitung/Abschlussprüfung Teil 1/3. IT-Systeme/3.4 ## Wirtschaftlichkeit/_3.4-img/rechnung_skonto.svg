@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="226" viewBox="0 0 720 226" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Skonto nutzen und das Konto überziehen kostet 117,60 Euro Zinsen, Skonto verfallen lassen kostet 480 Euro; gespart werden 362,40 Euro</title>
+  <defs>
+    <marker id="pfeil" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 4.5 L0 9 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <text x="16" y="64" font-size="13" font-weight="bold" fill="#9370db">Skonto nutzen</text>
+  <text x="16" y="82" font-size="13" font-weight="bold" fill="#9370db">Konto überziehen</text>
+  <rect x="150.0" y="44.0" width="140.0" height="50.0" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="220" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">kostenlos</text>
+  <text x="220" y="83" font-size="12" text-anchor="middle" fill="#333333">10 Tage</text>
+  <rect x="290.0" y="44.0" width="280.0" height="50.0" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="430" y="65" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">117,60 €</text>
+  <text x="430" y="83" font-size="12" text-anchor="middle" fill="#333333">Zinsen für 20 Tage</text>
+  <text x="704" y="75" font-size="15" font-weight="bold" text-anchor="end" fill="#9370db">23.637,60 €</text>
+  <text x="16" y="138" font-size="13" font-weight="bold" fill="#9370db">Skonto verfallen</text>
+  <text x="16" y="156" font-size="13" font-weight="bold" fill="#9370db">lassen</text>
+  <rect x="150.0" y="118.0" width="140.0" height="50.0" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="220" y="139" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">kostenlos</text>
+  <text x="220" y="157" font-size="12" text-anchor="middle" fill="#333333">10 Tage</text>
+  <rect x="290.0" y="118.0" width="280.0" height="50.0" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="430" y="139" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">480 €</text>
+  <text x="430" y="157" font-size="12" text-anchor="middle" fill="#333333">verlorenes Skonto</text>
+  <text x="704" y="149" font-size="15" font-weight="bold" text-anchor="end" fill="#9370db">24.000 €</text>
+  <text x="704" y="30" font-size="13" text-anchor="end" fill="#9370db">insgesamt gezahlt</text>
+  <path d="M150 190 H584" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <path d="M150.0 184.0 L150.0 196.0" fill="none" stroke="#9e9e9e" stroke-width="2"/>
+  <text x="150" y="212" font-size="13" text-anchor="middle" fill="#9370db">Rechnung</text>
+  <path d="M290.0 184.0 L290.0 196.0" fill="none" stroke="#9e9e9e" stroke-width="2"/>
+  <text x="290" y="212" font-size="13" text-anchor="middle" fill="#9370db">Tag 10</text>
+  <path d="M570.0 184.0 L570.0 196.0" fill="none" stroke="#9e9e9e" stroke-width="2"/>
+  <text x="570" y="212" font-size="13" text-anchor="middle" fill="#9370db">Tag 30</text>
+  <text x="704" y="196" font-size="13" text-anchor="end" fill="#9370db">gespart:</text>
+  <text x="704" y="214" font-size="15" font-weight="bold" text-anchor="end" fill="#9370db">362,40 €</text>
+  <text x="290" y="30" font-size="13" text-anchor="middle" fill="#9370db">Skontofrist endet</text>
+</svg>

@@ -1,0 +1,219 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::1 Planung::1.2 Kalkulation",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Wirtschaftlichkeit"
+ ],
+ "cards": [
+  {
+   "id": "v2-1-2-machbarkeit-zweck",
+   "nr": 44,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.1"
+   ],
+   "Question": "Wozu dient eine Machbarkeitsstudie, und wann muss sie fertig sein?",
+   "Back": "Sie ist die Entscheidungsgrundlage, <b>ob und wie</b> ein Projekt durchgeführt wird. Sie warnt vor Projekten, deren Misserfolg absehbar ist.<br>Sie muss <b>vor Beginn der Umsetzung</b> abgeschlossen sein.<br>Mehr: [[wiki:Machbarkeitsstudie]]"
+  },
+  {
+   "id": "v2-1-2-machbarkeit-bereiche",
+   "nr": 45,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.1"
+   ],
+   "Question": "Welche sechs Bereiche prüft eine Machbarkeitsstudie?",
+   "Back": "<ul><li><b>technisch:</b> umsetzbar?</li><li><b>wirtschaftlich:</b> finanzierbar, rentabel?</li><li><b>organisatorisch:</b> passt es in die Abläufe?</li><li><b>Ressourcen:</b> Personal und Material da?</li><li><b>zeitlich:</b> Termin realistisch?</li><li><b>rechtlich:</b> Datenschutz, Lizenzen?</li></ul>Mehr: [[wiki:Machbarkeitsstudie]]"
+  },
+  {
+   "id": "v2-1-2-risiko-massnahmen",
+   "nr": 46,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.1",
+    "Zuordnung"
+   ],
+   "Question": "Nenne zu jedem Projektrisiko eine passende Maßnahme.",
+   "Front": "1) Anforderungen sind unklar<br>2) Schlüsselperson fällt aus<br>3) Hardware kommt zu spät<br>4) Schnittstelle funktioniert vielleicht nicht",
+   "Back": "1) <b>Lastenheft</b> und Abnahmekriterien<br>2) Wissen <b>dokumentieren</b>, Vertretung festlegen<br>3) <b>Puffer</b> einplanen, zweiter Lieferant<br>4) <b>Prototyp</b> vorab testen<br>Mehr: [[wiki:Risikomanagement]]"
+  },
+  {
+   "id": "v2-1-2-swot",
+   "nr": 47,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.1"
+   ],
+   "Question": "Wofür steht SWOT, und welche Felder sind intern, welche extern?",
+   "Back": "[[svg:swot]]<b>Intern</b> = selbst beeinflussbar. <b>Extern</b> = Umfeld und Markt.<br>Mehr: [[wiki:SWOT-Analyse]]"
+  },
+  {
+   "id": "v2-1-2-swot-fall",
+   "nr": 48,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.1",
+    "Zuordnung",
+    "Prüfungsfalle"
+   ],
+   "Question": "Ein Systemhaus will Cloud-Dienste anbieten. Ordne in die SWOT-Analyse ein:",
+   "Front": "1) steigende Nachfrage nach Cloud<br>2) gute Kundenbindung<br>3) große Anbieter mit niedrigen Preisen<br>4) wenig Cloud-Erfahrung im Team",
+   "Back": "1) <b>Chance</b> (extern)<br>2) <b>Stärke</b> (intern)<br>3) <b>Risiko</b> (extern)<br>4) <b>Schwäche</b> (intern)<br>Mehr: [[wiki:SWOT-Analyse]]"
+  },
+  {
+   "id": "v2-1-2-kalkulation-arten",
+   "nr": 49,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.2"
+   ],
+   "Question": "Vor-, Zwischen- und Nachkalkulation: Wann und wozu?",
+   "Back": "<table><tr><th>Art</th><th>Wann</th><th>Wozu</th></tr><tr><td><b>Vor</b></td><td>vor dem Angebot</td><td>Preis bestimmen</td></tr><tr><td><b>Zwischen</b></td><td>während des Auftrags</td><td>Kosten überwachen</td></tr><tr><td><b>Nach</b></td><td>nach Abschluss</td><td>Plan und Ist vergleichen</td></tr></table>Mehr: [[wiki:Kalkulation]]"
+  },
+  {
+   "id": "v2-1-2-einzel-gemein",
+   "nr": 50,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.2",
+    "Zuordnung"
+   ],
+   "Question": "Einzelkosten oder Gemeinkosten?",
+   "Front": "1) Arbeitsstunden im Kundenprojekt<br>2) Büromiete<br>3) für den Kunden gekaufte Lizenzen<br>4) Gehalt der Verwaltung",
+   "Back": "<b>Einzelkosten:</b> 1 und 3 – direkt dem Auftrag zurechenbar<br><b>Gemeinkosten:</b> 2 und 4 – nur über einen <b>Zuschlag</b> verteilbar<br>Mehr: [[wiki:Einzelkosten]], [[wiki:Gemeinkosten]]"
+  },
+  {
+   "id": "v2-1-2-angebot-schema",
+   "nr": 51,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.2"
+   ],
+   "Question": "Wie kommst du von den Einzelkosten zum Bruttoangebotspreis? Nenne das Schema.",
+   "Back": "[[svg:schema-angebot]]Jeder Zuschlag bezieht sich auf die <b>blaue Zeile darüber</b>.<br>Mehr: [[wiki:Zuschlagskalkulation]]"
+  },
+  {
+   "id": "v2-1-2-selbstkosten",
+   "nr": 52,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.2.2",
+    "Rechnen"
+   ],
+   "Question": "Einzelkosten 12.000 €, Gemeinkostenzuschlag 20 %, Gewinnzuschlag 10 %. Wie hoch ist der Nettoangebotspreis?",
+   "Note": "Nur die Zahl ohne Punkt und € eingeben",
+   "Answer": "15840",
+   "Example": "Selbstkosten: 12.000 × 1,20 = 14.400 €<br>Netto: 14.400 × 1,10 = <b>15.840 €</b>",
+   "Warning": "<b>Achtung:</b> Der Gewinn wird auf die <b>Selbstkosten</b> gerechnet, nicht auf die Einzelkosten.",
+   "Back": "Die Selbstkosten sind die langfristige Preisuntergrenze. Mehr: [[wiki:Zuschlagskalkulation]]",
+   "Tipp": "Selbstkosten = Einzelkosten + Gemeinkostenzuschlag<br>Nettopreis = Selbstkosten + Gewinnzuschlag"
+  },
+  {
+   "id": "v2-1-2-handel-richtungen",
+   "nr": 53,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.3"
+   ],
+   "Question": "Welche drei Richtungen gibt es in der Handelskalkulation? Was ist jeweils gegeben und gesucht?",
+   "Back": "<table><tr><th></th><th>gegeben</th><th>gesucht</th></tr><tr><td><b>Vorwärts</b></td><td>Einkauf</td><td>Verkauf</td></tr><tr><td><b>Rückwärts</b></td><td>Verkauf</td><td>höchster Einkauf</td></tr><tr><td><b>Differenz</b></td><td>beides</td><td>Gewinn</td></tr></table>Mehr: [[wiki:Handelskalkulation]]"
+  },
+  {
+   "id": "v2-1-2-handel-schema",
+   "nr": 54,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.3"
+   ],
+   "Question": "Nenne das Schema der Handelskalkulation vom Listeneinkaufspreis bis zum Listenverkaufspreis.",
+   "Warning": "<b>Achtung:</b> Einkauf: erst <b>Rabatt</b>, dann Skonto. Verkauf: erst <b>Skonto</b>, dann Rabatt.",
+   "Back": "[[svg:schema-handel]]Mehr: [[wiki:Handelskalkulation]]"
+  },
+  {
+   "id": "v2-1-2-bezugspreis",
+   "nr": 55,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.2.3",
+    "Rechnen"
+   ],
+   "Question": "Listeneinkaufspreis 800 €, Lieferrabatt 25 %, Lieferskonto 2 %, Bezugskosten 12 €. Wie hoch ist der Bezugspreis in €?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "600",
+   "Example": "800 − 200 = 600 € (Zieleinkaufspreis)<br>600 − 12 = 588 € (Bareinkaufspreis)<br>588 + 12 = <b>600 €</b>",
+   "Back": "Skonto wird vom <b>Zieleinkaufspreis</b> berechnet, nicht vom Listenpreis. Mehr: [[wiki:Einstandspreis|Bezugspreis]]",
+   "Tipp": "Listenpreis − Rabatt = Zieleinkaufspreis<br>− Skonto = Bareinkaufspreis<br>+ Bezugskosten = Bezugspreis"
+  },
+  {
+   "id": "v2-1-2-kundenskonto",
+   "nr": 56,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.2.3",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Barverkaufspreis 776 €, Kundenskonto 3 %. Wie hoch ist der Zielverkaufspreis in €?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "800",
+   "Example": "776 € = 97 %<br>776 : 97 × 100 = <b>800 €</b>",
+   "Warning": "<b>Achtung:</b> Nicht 776 × 1,03 rechnen. 100 % sind der <b>Zielverkaufspreis</b>.",
+   "Back": "Das ist eine Rechnung <b>im Hundert</b>: Der bekannte Betrag ist weniger als 100 %. Mehr: [[wiki:Prozentrechnung]]",
+   "Tipp": "Welcher Preis ist <b>100 %</b>? Der Barverkaufspreis ist schon um das Skonto vermindert."
+  },
+  {
+   "id": "v2-1-2-rueckwaerts-gewinn",
+   "nr": 57,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.2.3",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Rückwärtskalkulation: Barverkaufspreis 660 €, Gewinnzuschlag 10 %. Wie hoch sind die Selbstkosten in €?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "600",
+   "Example": "660 € = 110 %<br>660 : 110 × 100 = <b>600 €</b>",
+   "Back": "100 % sind die <b>Selbstkosten</b>. Deshalb durch 110 teilen und nicht 10 % abziehen (594 € wäre falsch). Mehr: [[wiki:Handelskalkulation]]",
+   "Tipp": "Welcher Wert ist <b>100 %</b>? Im Barverkaufspreis steckt der Gewinn schon drin."
+  },
+  {
+   "id": "v2-1-2-differenz-gewinn",
+   "nr": 58,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.2.3",
+    "Rechnen"
+   ],
+   "Question": "Differenzkalkulation: Selbstkosten 400 €, Barverkaufspreis 430 €. Wie viel Prozent Gewinn bleiben?",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "7,5",
+   "Example": "Gewinn: 430 − 400 = 30 €<br>30 : 400 = <b>7,5 %</b>",
+   "Back": "Gewinn in Prozent immer auf die <b>Selbstkosten</b> beziehen. Mehr: [[wiki:Handelskalkulation]]",
+   "Tipp": "Gewinn = Barverkaufspreis − Selbstkosten<br>Prozent = Gewinn : Selbstkosten × 100"
+  },
+  {
+   "id": "v2-1-2-handelsspanne",
+   "nr": 59,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.3",
+    "Rechnen"
+   ],
+   "Question": "Bezugspreis 150 €, Verkaufspreis 200 €. Berechne Kalkulationszuschlag, Kalkulationsfaktor und Handelsspanne.",
+   "Back": "<ul><li><b>Zuschlag:</b> 50 : <b>150</b> = 33,33 %</li><li><b>Faktor:</b> 200 : 150 = 1,3333</li><li><b>Handelsspanne:</b> 50 : <b>200</b> = 25 %</li></ul>Merke: Der Zuschlag bezieht sich auf den Einkauf, die Spanne auf den Verkauf. Mehr: [[wiki:Handelsspanne]]",
+   "Tipp": "Zuschlag = Differenz : Bezugspreis<br>Faktor = Verkaufspreis : Bezugspreis<br>Spanne = Differenz : Verkaufspreis"
+  },
+  {
+   "id": "v2-1-2-bezugs-handlungskosten",
+   "nr": 60,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.2.3"
+   ],
+   "Question": "Was ist der Unterschied zwischen Bezugskosten und Handlungskosten?",
+   "Back": "<ul><li><b>Bezugskosten</b> entstehen beim <b>Einkauf</b>: Fracht, Verpackung</li><li><b>Handlungskosten</b> sind die übrigen Kosten des <b>Betriebs</b>: Miete, Gehälter, Werbung</li></ul>Mehr: [[wiki:Bezugskosten]], [[wiki:Handlungskosten]]"
+  }
+ ]
+}

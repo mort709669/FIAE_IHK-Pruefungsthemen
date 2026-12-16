@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="188" viewBox="0 0 588 188" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Übergabe, Abnahme und Rechnung; Mängel werden festgehalten und nachgebessert</title>
+  <defs>
+    <marker id="pfeil" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <rect x="16" y="16" width="172" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="102" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">7.6.1 Übergabe</text>
+  <text x="102" y="56" font-size="12" text-anchor="middle" fill="#333333">Produkt, Doku, Einweisung</text>
+  <rect x="232" y="16" width="158" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="311" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">7.6.1 Abnahme</text>
+  <text x="311" y="56" font-size="12" text-anchor="middle" fill="#333333">Protokoll unterschreiben</text>
+  <rect x="434" y="16" width="138" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="503" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">7.6.3 Rechnung</text>
+  <text x="503" y="56" font-size="12" text-anchor="middle" fill="#333333">prüfen und bezahlen</text>
+  <rect x="213" y="120" width="196" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="311" y="143" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">7.6.2 Mängel</text>
+  <text x="311" y="160" font-size="12" text-anchor="middle" fill="#333333">rügen, Nacherfüllung verlangen</text>
+  <path d="M190 42 H229" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M392 42 H431" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M311 70 V117" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <text x="320" y="98" font-size="12" text-anchor="start" fill="#9370db">bei Mängeln</text>
+</svg>

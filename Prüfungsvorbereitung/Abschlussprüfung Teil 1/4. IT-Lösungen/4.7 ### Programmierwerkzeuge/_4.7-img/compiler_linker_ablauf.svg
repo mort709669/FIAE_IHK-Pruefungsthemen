@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="733" height="218" viewBox="0 0 733 218" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Vom C-Quellcode über Compiler und Linker zum ausführbaren Programm</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M154 48L240 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M388.4 48L426.4 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M487.4 129L487.4 87" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M548.4 48L586.4 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M654.3 87L654.3 129" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="143" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="81.5" y="44" font-size="15" fill="#333333" font-weight="bold">Quellcode</text>
+<text x="81.5" y="62" font-size="14" fill="#333333">main.c, rechnung.c</text>
+<rect x="241" y="10" width="146.4" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="314.2" y="44" font-size="15" fill="#333333" font-weight="bold">Objektdateien</text>
+<text x="314.2" y="62" font-size="14" fill="#333333">main.o, rechnung.o</text>
+<rect x="427.4" y="10" width="120" height="76" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="487.4" y="53" font-size="15" fill="#333333" font-weight="bold">Linker</text>
+<rect x="587.4" y="10" width="133.9" height="76" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="654.3" y="35" font-size="15" fill="#333333" font-weight="bold">Ausführbares</text>
+<text x="654.3" y="53" font-size="15" fill="#333333" font-weight="bold">Programm</text>
+<text x="654.3" y="71" font-size="14" fill="#333333">rechnung.exe</text>
+<rect x="427.4" y="130" width="120" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="487.4" y="173" font-size="15" fill="#333333" font-weight="bold">Bibliotheken</text>
+<rect x="587.4" y="130" width="133.9" height="76" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="654.3" y="155" font-size="15" fill="#333333" font-weight="bold">Prozessor</text>
+<text x="654.3" y="173" font-size="14" fill="#333333">führt Maschinen-</text>
+<text x="654.3" y="191" font-size="14" fill="#333333">code aus</text>
+<text x="193" y="40" font-size="13" fill="#9370db" font-weight="bold">Compiler</text>
+</svg>

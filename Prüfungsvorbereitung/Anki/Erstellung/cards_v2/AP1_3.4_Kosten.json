@@ -1,0 +1,451 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::3 IT-Systeme::3.4 Kosten ◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::2",
+  "Kosten und Finanzierung"
+ ],
+ "cards": [
+  {
+   "id": "v2-3-4-kostenkategorien",
+   "nr": 320,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.1"
+   ],
+   "Question": "In welche vier Kategorien teilst du die Kosten eines IT-Systems ein?",
+   "Back": "[[svg:kostenkategorien]]Mehr: [[wiki:Anschaffungskosten]], [[wiki:Betriebskosten (Betriebswirtschaftslehre)|Betriebskosten]]"
+  },
+  {
+   "id": "v2-3-4-capex-opex",
+   "nr": 321,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.1"
+   ],
+   "Question": "Was unterscheidet CapEx und OpEx?",
+   "Back": "<ul><li><b>CapEx</b> (capital expenditure): <b>Investition</b>, zum Beispiel ein eigener Server</li><li><b>OpEx</b> (operational expenditure): <b>laufende Kosten</b>, zum Beispiel Strom oder ein Cloud-Abo</li></ul>Der Wechsel in die Cloud macht aus CapEx meist OpEx. Mehr: [[wiki:Investitionsausgaben|CapEx]], [[wiki:Betriebskosten (Betriebswirtschaftslehre)|OpEx]]"
+  },
+  {
+   "id": "v2-3-4-anschaffungskosten",
+   "nr": 322,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.1",
+    "Rechnen"
+   ],
+   "Question": "Wie hoch sind die Anschaffungskosten des Servers (netto)?",
+   "Note": "Nur ganze Euro eingeben, ohne Punkt",
+   "Front": "Listenpreis 8.000 €, Rabatt 10 %, Skonto 2 %, Lieferung 94 €, Installation 450 €",
+   "Answer": "7600",
+   "Example": "8.000 − 800 = 7.200 €<br>7.200 − 144 = 7.056 €<br>7.056 + 94 + 450 = <b>7.600 €</b>",
+   "Back": "Nachlässe abziehen, <b>Nebenkosten</b> bis zur Betriebsbereitschaft dazurechnen. Mehr: [[wiki:Anschaffungskosten]]",
+   "Tipp": "Rabatt abziehen, dann Skonto vom <b>neuen</b> Betrag. Lieferung und Installation kommen dazu."
+  },
+  {
+   "id": "v2-3-4-ust-anschaffung",
+   "nr": 323,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.1",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „Bei einem Unternehmen mit Vorsteuerabzug gehört die Umsatzsteuer zu den Anschaffungskosten.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>Das Finanzamt <b>erstattet die Vorsteuer</b>, sie ist also kein Kostenfaktor. In Firmenaufgaben rechnest du <b>netto</b>, wenn nichts anderes verlangt ist.<br>Mehr: [[wiki:Umsatzsteuer (Deutschland)|Umsatzsteuer]]"
+  },
+  {
+   "id": "v2-3-4-fix-variabel",
+   "nr": 324,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.1",
+    "Zuordnung"
+   ],
+   "Question": "Fixe oder variable Kosten?",
+   "Front": "1) Miete des Serverraums<br>2) Toner und Papier<br>3) Leasingrate des Druckers<br>4) Cloud-Speicher nach Verbrauch<br>5) Lizenzabo für 20 feste Benutzer",
+   "Back": "<b>Fix</b> (unabhängig von der Menge): 1, 3, 5<br><b>Variabel</b> (steigen mit der Menge): 2, 4<br>Mehr: [[wiki:Fixkosten]], [[wiki:Variable Kosten]]"
+  },
+  {
+   "id": "v2-3-4-sprungfix",
+   "nr": 325,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.1"
+   ],
+   "Question": "Was sind sprungfixe Kosten? Nenne ein IT-Beispiel.",
+   "Back": "Sie sind nur <b>bis zu einer Grenze</b> fix, danach steigen sie auf einen Schlag.<br>Beispiel: Ein Switch hat 24 Ports. Ab dem <b>25. Gerät</b> brauchst du einen zweiten.<br>Mehr: [[wiki:Fixkosten|Sprungfixe Kosten]]"
+  },
+  {
+   "id": "v2-3-4-drucker-vergleich",
+   "nr": 326,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.1",
+    "Rechnen"
+   ],
+   "Question": "Ab welcher Seitenzahl lohnt sich Drucker B?",
+   "Front": "<b>A:</b> 200 € Kauf, 0,05 € pro Seite<br><b>B:</b> 500 € Kauf, 0,02 € pro Seite",
+   "Back": "200 + 0,05x = 500 + 0,02x<br>0,03x = 300 → <b>x = 10.000 Seiten</b>[[svg:drucker-vergleich]]<b>Unter</b> 10.000 Seiten ist A günstiger, <b>darüber</b> B. Mehr: [[wiki:Kostenvergleichsrechnung]]",
+   "Tipp": "Kosten = Kaufpreis + Seitenpreis × x<br>Setze A und B gleich."
+  },
+  {
+   "id": "v2-3-4-tco",
+   "nr": 327,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.1"
+   ],
+   "Question": "Was bedeutet TCO, und warum reicht der Kaufpreis für einen Vergleich nicht?",
+   "Back": "<b>Total Cost of Ownership:</b> alle Kosten über die <b>gesamte Nutzungsdauer</b>.[[svg:tco-eisberg]]Mehr: [[wiki:Total Cost of Ownership]]"
+  },
+  {
+   "id": "v2-3-4-tco-indirekt",
+   "nr": 328,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.1",
+    "Zuordnung"
+   ],
+   "Question": "Direkte oder indirekte Kosten im Sinne der TCO?",
+   "Front": "1) Wartungsvertrag<br>2) Kollegen helfen sich gegenseitig bei Druckerproblemen<br>3) Schulung<br>4) Mitarbeitende warten während eines Serverausfalls",
+   "Back": "<b>Direkt</b> (planbar): 1 und 3<br><b>Indirekt</b> (schwer messbar, unproduktive Zeit): 2 und 4<br>Mehr: [[wiki:Total Cost of Ownership]]"
+  },
+  {
+   "id": "v2-3-4-tco-rechnen",
+   "nr": 329,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.1",
+    "Rechnen"
+   ],
+   "Question": "Wie hoch ist die TCO des Notebooks über 4 Jahre?",
+   "Note": "Nur die Zahl eingeben (Euro)",
+   "Front": "Kaufpreis 1.100 €, Einrichtung 100 €, Strom 15 € pro Jahr, Support 85 € pro Jahr",
+   "Answer": "1600",
+   "Example": "Einmalig: 1.100 + 100 = 1.200 €<br>Laufend: (15 + 85) × 4 = 400 €<br>Summe: <b>1.600 €</b>",
+   "Back": "Laufende Kosten immer mit der <b>Nutzungsdauer</b> multiplizieren. Mehr: [[wiki:Total Cost of Ownership]]",
+   "Tipp": "TCO = einmalige Kosten + laufende Kosten × Jahre"
+  },
+  {
+   "id": "v2-3-4-innen-aussen",
+   "nr": 330,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Nach welchen zwei Fragen teilst du Finanzierungsarten ein? Ordne die wichtigsten Arten ein.",
+   "Back": "<b>Woher</b> kommt das Geld (innen/außen)? <b>Wem</b> gehört es rechtlich (Eigen-/Fremdkapital)?[[svg:finanzierung-matrix]]Mehr: [[wiki:Innenfinanzierung]], [[wiki:Außenfinanzierung]]"
+  },
+  {
+   "id": "v2-3-4-eigen-fremdkapital",
+   "nr": 331,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Vergleiche Eigenkapital und Fremdkapital.",
+   "Back": "<table><tr><th></th><th>Eigen&shy;kapital</th><th>Fremd&shy;kapital</th></tr><tr><td><b>Geber</b></td><td>Gesell&shy;schafter</td><td>Gläubiger, z. B. Bank</td></tr><tr><td><b>Kosten</b></td><td>Anteil am Gewinn</td><td>Zinsen</td></tr><tr><td><b>Rück&shy;zahlung</b></td><td>nein</td><td>Pflicht</td></tr><tr><td><b>Mit&shy;sprache</b></td><td>ja</td><td>meist nein</td></tr></table>Mehr: [[wiki:Eigenkapital]], [[wiki:Fremdkapital]]"
+  },
+  {
+   "id": "v2-3-4-rueckstellung-falle",
+   "nr": 332,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2",
+    "Prüfungsfalle",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „Innenfinanzierung bedeutet immer Eigenkapital.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div><b>Rückstellungen</b> kommen von innen, sind aber <b>Fremdkapital</b>. Umgekehrt ist die Einlage eines Gesellschafters Eigenkapital, kommt aber <b>von außen</b>.<br>Mehr: [[wiki:Rückstellung]], [[wiki:Innenfinanzierung]]"
+  },
+  {
+   "id": "v2-3-4-selbstfinanzierung",
+   "nr": 333,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Wie funktioniert die Selbstfinanzierung? Nenne einen Vor- und einen Nachteil.",
+   "Back": "Der <b>Gewinn bleibt im Unternehmen</b>, statt ausgeschüttet zu werden.<br>+ keine Zinsen<br>+ niemand redet mit<br>− weniger Ausschüttung an die Gesellschafter<br>− nur mit Gewinn möglich<br>Mehr: [[wiki:Selbstfinanzierung]]"
+  },
+  {
+   "id": "v2-3-4-abschreibung-rueckfluss",
+   "nr": 334,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.2",
+    "Rechnen"
+   ],
+   "Question": "Server für 40.000 € werden über 5 Jahre linear abgeschrieben und in die Preise einkalkuliert. Wie viel Geld ist nach 3 Jahren zurückgeflossen?",
+   "Note": "Nur die Zahl eingeben (Euro)",
+   "Answer": "24000",
+   "Example": "40.000 : 5 = 8.000 € pro Jahr, × 3 = <b>24.000 €</b>",
+   "Back": "Bis zum Ersatz der Server kann das Geld <b>anders genutzt</b> werden. Nach fünf Jahren fehlt es aber, wenn es noch gebunden ist.<br>Mehr: [[wiki:Innenfinanzierung|Finanzierung aus Abschreibungen]]",
+   "Tipp": "Abschreibung pro Jahr = Anschaffungskosten : Nutzungsdauer"
+  },
+  {
+   "id": "v2-3-4-vermoegensumschichtung",
+   "nr": 335,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Was ist Vermögensumschichtung? Nenne zwei Beispiele.",
+   "Back": "Vorhandenes Vermögen wird <b>zu Geld gemacht</b>:<ul><li>alte Geräte <b>verkaufen</b></li><li><b>Lager</b> verkleinern</li><li><b>Sale-and-lease-back:</b> verkaufen und zurückleasen</li></ul>Das geht nur <b>einmal</b>. Mehr: [[wiki:Sale-Lease-Back]]"
+  },
+  {
+   "id": "v2-3-4-beteiligung",
+   "nr": 336,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Eine neue Gesellschafterin zahlt 24.000 € ein. Das Stammkapital beträgt danach 80.000 €. Welche Folgen hat das?",
+   "Back": "Anteil: 24.000 : 80.000 = <b>30 %</b><br>+ keine Zinsen<br>+ keine Rückzahlung<br>− ihr stehen in der Regel 30 % des ausgeschütteten <b>Gewinns</b> und 30 % der <b>Stimmen</b> zu, dauerhaft<br>Mehr: [[wiki:Beteiligungsfinanzierung]]"
+  },
+  {
+   "id": "v2-3-4-lieferanten-kontokorrent",
+   "nr": 337,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Was unterscheidet Lieferantenkredit und Kontokorrentkredit?",
+   "Back": "<ul><li><b>Lieferantenkredit:</b> Du nutzt das <b>Zahlungsziel</b> und verzichtest auf Skonto. Deshalb meist <b>sehr teuer</b>.</li><li><b>Kontokorrentkredit:</b> Du <b>überziehst</b> das Geschäftskonto bis zu einem Limit.</li></ul>Beide sind nur für <b>kurze</b> Engpässe gedacht. Mehr: [[wiki:Lieferantenkredit]], [[wiki:Dispositionskredit|Kontokorrentkredit]]"
+  },
+  {
+   "id": "v2-3-4-skonto-kredit",
+   "nr": 338,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2",
+    "Rechnen"
+   ],
+   "Question": "Lohnt es sich, für den Skontoabzug das Konto 20 Tage zu überziehen?",
+   "Front": "Rechnung 24.000 €, 2 % Skonto in 10 Tagen, 30 Tage netto. Kontokorrentzins 9 % pro Jahr (360 Tage).",
+   "Example": "Skonto: 24.000 × 2 % = 480 €<br>Zinsen: 23.520 × 9 % × 20 : 360 = 117,60 €<br>Vorteil: 480 − 117,60 = <b>362,40 €</b>",
+   "Back": "<div class=\"result\">Ja, der Vorteil beträgt 362,40 €</div>Zinsen nur auf den <b>gezahlten</b> Betrag (24.000 − 480) rechnen. Mehr: [[wiki:Skonto]], [[wiki:Zinsrechnung]]",
+   "Tipp": "Skontobetrag mit den Zinsen vergleichen.<br>Zinsen = Betrag × Zinssatz × Tage : 360"
+  },
+  {
+   "id": "v2-3-4-factoring",
+   "nr": 339,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Wie funktioniert Factoring?",
+   "Back": "Du <b>verkaufst offene Rechnungen</b> und bekommst sofort Geld.[[svg:factoring]]Beim <b>echten</b> Factoring trägt der Factor auch das <b>Ausfallrisiko</b>. Mehr: [[wiki:Factoring]]"
+  },
+  {
+   "id": "v2-3-4-darlehensarten",
+   "nr": 340,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Vergleiche Tilgungsdarlehen, Annuitätendarlehen und endfälliges Darlehen.",
+   "Back": "[[svg:darlehensarten]]<ul><li><b>Tilgungsdarlehen:</b> Tilgung gleich, Rate <b>sinkt</b></li><li><b>Annuität:</b> Rate bleibt <b>gleich</b></li><li><b>Endfällig:</b> erst nur Zinsen, dann alles auf einmal</li></ul>Mehr: [[wiki:Annuitätendarlehen]], [[wiki:Tilgungsdarlehen]]"
+  },
+  {
+   "id": "v2-3-4-guenstigstes-darlehen",
+   "nr": 341,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Bei welcher Darlehensart zahlst du insgesamt am wenigsten Zinsen (gleicher Zinssatz, gleiche Laufzeit)? Warum?",
+   "Back": "Beim <b>Tilgungsdarlehen</b>. Zinsen fallen auf die <b>Restschuld</b> an, und die sinkt hier am schnellsten.<br>Am teuersten ist das <b>endfällige</b> Darlehen, weil die Schuld bis zum Schluss voll bleibt.<br>Mehr: [[wiki:Tilgungsdarlehen]], [[wiki:Endfälliges Darlehen|Fälligkeitsdarlehen]]"
+  },
+  {
+   "id": "v2-3-4-tilgung-jahr2",
+   "nr": 342,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.2",
+    "Rechnen"
+   ],
+   "Question": "Tilgungsdarlehen: 24.000 €, 3 Jahre, 6 % Zinsen pro Jahr, jährliche Zahlung. Wie viel zahlst du im 2. Jahr insgesamt?",
+   "Note": "Nur die Zahl eingeben (Euro)",
+   "Answer": "8960",
+   "Example": "Tilgung: 24.000 : 3 = 8.000 €<br>Restschuld im 2. Jahr: 16.000 €<br>Zinsen: 16.000 × 6 % = 960 €<br>Zahlung: <b>8.960 €</b>",
+   "Back": "Immer zuerst die <b>Restschuld am Jahresanfang</b> bestimmen. Mehr: [[wiki:Tilgungsdarlehen]]",
+   "Tipp": "Tilgung = Darlehen : Laufzeit (jedes Jahr gleich)<br>Zinsen = <b>Restschuld</b> × Zinssatz"
+  },
+  {
+   "id": "v2-3-4-leasing",
+   "nr": 343,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Wie funktioniert Leasing? Wer ist Eigentümer?",
+   "Back": "[[svg:leasing-dreieck]]Wartung und Risiko trägt meist der <b>Leasingnehmer</b>. Mehr: [[wiki:Leasing]]"
+  },
+  {
+   "id": "v2-3-4-amortisation-leasing",
+   "nr": 344,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Was unterscheidet Voll- und Teilamortisation beim Leasing?",
+   "Back": "<ul><li><b>Vollamortisation:</b> Die Raten decken die <b>gesamten</b> Kosten des Leasinggebers.</li><li><b>Teilamortisation:</b> Die Raten decken nur einen Teil, am Ende bleibt ein <b>Restwert</b>.</li></ul>Mehr: [[wiki:Leasing]]"
+  },
+  {
+   "id": "v2-3-4-leasing-vergleich",
+   "nr": 345,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.2",
+    "Rechnen"
+   ],
+   "Question": "Um wie viel Euro ist das günstigere Leasingangebot insgesamt billiger?",
+   "Note": "Nur die Zahl eingeben (Euro)",
+   "Front": "<b>A:</b> 36 Raten zu je 720 €<br><b>B:</b> 3.000 € Sonderzahlung und 36 Raten zu je 640 €",
+   "Answer": "120",
+   "Example": "Angebot A: 36 × 720 = 25.920 €<br>Angebot B: 3.000 + 36 × 640 = 26.040 €<br>Differenz: <b>120 €</b> zugunsten von A",
+   "Back": "Die niedrigere Rate täuscht. Vergleiche immer die <b>Gesamtkosten</b>. Mehr: [[wiki:Leasing]]",
+   "Tipp": "Gesamtkosten = Sonderzahlung + Anzahl der Raten × Rate"
+  },
+  {
+   "id": "v2-3-4-kauf-oder-leasing",
+   "nr": 346,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.2"
+   ],
+   "Question": "Nenne je zwei Argumente für den Kauf und für das Leasing von Notebooks.",
+   "Back": "<b>Kauf</b><ul><li>meist <b>günstiger</b> über die ganze Nutzungsdauer</li><li><b>Eigentum</b>, also frei verfügbar (umbauen, verkaufen)</li></ul><b>Leasing</b><ul><li>schont die <b>Liquidität</b>, feste Raten</li><li>regelmäßig <b>neue Geräte</b></li></ul>Mehr: [[wiki:Leasing]], [[wiki:Liquidität]]"
+  },
+  {
+   "id": "v2-3-4-wirtschaftlichkeit",
+   "nr": 347,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.3"
+   ],
+   "Question": "Wie berechnest du die Wirtschaftlichkeit, und was sagt das Ergebnis aus?",
+   "Back": "<b>Wirtschaftlichkeit = Ertrag : Aufwand</b>[[svg:wirtschaftlich]]Mehr: [[wiki:Wirtschaftlichkeit]]"
+  },
+  {
+   "id": "v2-3-4-verfahren-zuordnen",
+   "nr": 348,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.3",
+    "Zuordnung"
+   ],
+   "Question": "Welches Verfahren beantwortet welche Frage?",
+   "Front": "1) Wann hat sich der Server bezahlt gemacht?<br>2) Ab wie vielen Verkäufen machen wir Gewinn?<br>3) Welche Lösung ist billiger?<br>4) Welche Lösung passt insgesamt am besten?",
+   "Back": "1) <b>Amortisationsrechnung</b><br>2) <b>Break-even-Analyse</b><br>3) <b>Kostenvergleich</b><br>4) <b>Nutzwertanalyse</b><br>Nur die Nutzwertanalyse bezieht auch <b>qualitative</b> Kriterien ein. Mehr: [[wiki:Investitionsrechnung]]"
+  },
+  {
+   "id": "v2-3-4-amortisation",
+   "nr": 349,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.3",
+    "Rechnen"
+   ],
+   "Question": "Ein Server kostet 12.000 € (kein Restwert) und spart 4.800 € pro Jahr. Wie viele Jahre beträgt die Amortisationszeit?",
+   "Note": "Zahl mit Komma eingeben",
+   "Answer": "2,5",
+   "Example": "(Anschaffungskosten − Restwert) : jährlicher Rückfluss = 12.000 : 4.800 = <b>2,5 Jahre</b>",
+   "Back": "Bei 5 Jahren Nutzung <b>lohnt</b> sich die Investition: Die Amortisationszeit ist kürzer als die Nutzungsdauer. Mehr: [[wiki:Amortisationsrechnung]]",
+   "Tipp": "Anschaffungskosten : Rückfluss pro Jahr"
+  },
+  {
+   "id": "v2-3-4-amortisation-restwert",
+   "nr": 350,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.3",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Eine Anlage kostet 20.000 €, hat 2.000 € Restwert und bringt 6.000 € Rückfluss pro Jahr. Wie viele Jahre beträgt die Amortisationszeit?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "3",
+   "Example": "(20.000 − 2.000) : 6.000 = 18.000 : 6.000 = <b>3 Jahre</b>",
+   "Back": "Falle: Den <b>Restwert</b> vorher abziehen. Mehr: [[wiki:Amortisationsrechnung]]",
+   "Tipp": "(Anschaffungskosten − Restwert) : Rückfluss pro Jahr"
+  },
+  {
+   "id": "v2-3-4-break-even",
+   "nr": 351,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.3",
+    "Rechnen"
+   ],
+   "Question": "Eine App verursacht 18.000 € Fixkosten. Preis 25 €, Gebühren 7 € pro Verkauf. Ab welcher Verkaufszahl sind die Kosten gedeckt?",
+   "Note": "Nur die Zahl eingeben, ohne Punkt",
+   "Answer": "1000",
+   "Example": "Fixkosten : (Preis − variable Stückkosten) = 18.000 : (25 − 7) = 18.000 : 18 = <b>1.000 Stück</b>",
+   "Back": "[[svg:break-even-kosten]]Mehr: [[wiki:Gewinnschwelle]]",
+   "Tipp": "Fixkosten : (Preis − variable Kosten pro Stück)"
+  },
+  {
+   "id": "v2-3-4-deckungsbeitrag",
+   "nr": 352,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.3"
+   ],
+   "Question": "Was ist der Deckungsbeitrag pro Stück, und was passiert, wenn er negativ ist?",
+   "Back": "<b>Deckungsbeitrag = Preis − variable Stückkosten</b><br>Er deckt zuerst die <b>Fixkosten</b>, danach entsteht Gewinn.<br>Ist er <b>negativ</b>, steigt der Verlust mit jedem Verkauf. Es gibt dann keinen Break-even-Point.<br>Mehr: [[wiki:Deckungsbeitrag]]"
+  },
+  {
+   "id": "v2-3-4-wertschoepfung",
+   "nr": 353,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.3",
+    "Rechnen"
+   ],
+   "Question": "Ein Systemhaus verkauft eine Lösung für 20.000 €. Hardware und Lizenzen wurden für 12.000 € eingekauft. Wie hoch ist die Wertschöpfung?",
+   "Note": "Nur die Zahl eingeben (Euro)",
+   "Answer": "8000",
+   "Example": "Gesamtleistung − Vorleistungen = 20.000 − 12.000 = <b>8.000 €</b>",
+   "Back": "IT kann sie steigern, zum Beispiel durch <b>automatisierte Abläufe</b> und weniger Fehler. Mehr: [[wiki:Wertschöpfung (Wirtschaft)|Wertschöpfung]]",
+   "Tipp": "Wertschöpfung = Gesamtleistung − Vorleistungen"
+  },
+  {
+   "id": "v2-3-4-abschreibung-linear",
+   "nr": 354,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.3"
+   ],
+   "Question": "Was ist die lineare Abschreibung (AfA)? Zeige sie an einem PC für 1.200 € und 3 Jahren Nutzungsdauer.",
+   "Back": "Der <b>Wertverlust</b> wird in <b>gleichen Jahresbeträgen</b> verteilt: 1.200 : 3 = <b>400 € pro Jahr</b>[[svg:abschreibung-linear]]Mehr: [[wiki:Abschreibung]], [[wiki:Absetzung für Abnutzung]]"
+  },
+  {
+   "id": "v2-3-4-abschreibung-monat",
+   "nr": 355,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.4.3",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Ein PC für 1.200 € (3 Jahre Nutzungsdauer) wird im Oktober gekauft. Wie hoch ist die Abschreibung im ersten Jahr?",
+   "Note": "Nur die Zahl eingeben (Euro)",
+   "Answer": "100",
+   "Example": "Jahresbetrag: 1.200 : 3 = 400 €<br>Oktober bis Dezember = 3 Monate<br>400 × 3 : 12 = <b>100 €</b>",
+   "Back": "Der <b>Monat der Anschaffung</b> zählt mit. Mehr: [[link:https://www.gesetze-im-internet.de/estg/__7.html|§ 7 EStG]]",
+   "Tipp": "Jahresbetrag = Anschaffungskosten : Nutzungsdauer<br>Im ersten Jahr zählen nur die Monate ab dem Kauf, der Kaufmonat zählt mit."
+  },
+  {
+   "id": "v2-3-4-angebot-wirtschaftlich",
+   "nr": 356,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.4.3"
+   ],
+   "Question": "In welcher Reihenfolge bewertest du mehrere Angebote?",
+   "Back": "<ol><li><b>K.-o.-Kriterien</b> prüfen, ungeeignete ausschließen</li><li><b>quantitativ</b> vergleichen: Bezugspreis, Gesamtkosten</li><li><b>qualitativ</b> bewerten: Service, Qualität, Lieferzeit</li><li><b>Empfehlung</b> mit Zahlen begründen</li></ol>Das billigste Angebot ist nicht immer das wirtschaftlichste. Mehr: [[wiki:Angebotsvergleich]]"
+  }
+ ]
+}

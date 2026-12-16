@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="375" viewBox="0 0 836 375" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Ablauf einer Befragung in sieben Schritten mit Pretest</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M214 48L258 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M431.4 48L507 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M614.6 87L614.6 129" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M753.8 186.7L773.8 186.7L773.8 48L722.1 48" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M475.4 186.7L431.4 186.7" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M258 186.7L214 186.7" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M111.5 225.7L111.5 286.4" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="203" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="111.5" y="44" font-size="15" fill="#333333" font-weight="bold">1. Ziel und Zielgruppe</text>
+<text x="111.5" y="62" font-size="15" fill="#333333" font-weight="bold">festlegen</text>
+<rect x="259" y="10" width="171.4" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="344.7" y="35" font-size="15" fill="#333333" font-weight="bold">2. Methode wählen</text>
+<text x="344.7" y="53" font-size="14" fill="#333333">Kosten, Zeit,</text>
+<text x="344.7" y="71" font-size="14" fill="#333333">Aussagekraft</text>
+<rect x="508" y="10" width="213.2" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="614.6" y="44" font-size="15" fill="#333333" font-weight="bold">3. Fragebogen entwerfen</text>
+<text x="614.6" y="62" font-size="14" fill="#333333">einfach, logisch, kurz</text>
+<polygon points="614.6,130 752.8,186.7 614.6,243.4 476.4,186.7" fill="#ffe082" stroke="#9370db" stroke-width="2" stroke-linejoin="round"/>
+<text x="614.6" y="173.7" font-size="15" fill="#333333" font-weight="bold">4. Pretest</text>
+<text x="614.6" y="191.7" font-size="14" fill="#333333">mit wenigen Personen</text>
+<text x="614.6" y="209.7" font-size="14" fill="#333333">erfolgreich?</text>
+<rect x="259" y="148.7" width="171.4" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="344.7" y="173.7" font-size="15" fill="#333333" font-weight="bold">5. Befragung</text>
+<text x="344.7" y="191.7" font-size="15" fill="#333333" font-weight="bold">durchführen</text>
+<text x="344.7" y="209.7" font-size="14" fill="#333333">und Daten erfassen</text>
+<rect x="10" y="148.7" width="203" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="111.5" y="173.7" font-size="15" fill="#333333" font-weight="bold">6. Auswerten und</text>
+<text x="111.5" y="191.7" font-size="15" fill="#333333" font-weight="bold">dokumentieren</text>
+<text x="111.5" y="209.7" font-size="14" fill="#333333">Diagramme, Tabellen</text>
+<rect x="10" y="287.4" width="203" height="76" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="111.5" y="312.4" font-size="15" fill="#333333" font-weight="bold">7. Maßnahmen ableiten</text>
+<text x="111.5" y="330.4" font-size="14" fill="#333333">und Ergebnisse</text>
+<text x="111.5" y="348.4" font-size="14" fill="#333333">weitergeben</text>
+<text x="782.8" y="106.3" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">nein,</text>
+<text x="782.8" y="122.3" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">Fragen</text>
+<text x="782.8" y="138.3" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">unklar</text>
+<text x="457.4" y="178.7" font-size="13" fill="#9370db" font-weight="bold">ja</text>
+</svg>

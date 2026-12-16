@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="350" viewBox="0 0 520 350" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Struktogramm: Rechnungsbetrag mit Rabatt</title>
+  <rect x="10" y="10" width="500" height="330" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="22" y="34" text-anchor="start" fill="#333333" font-size="14">Eingabe: preise, anzahl</text>
+  <polyline points="10,48 510,48" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="22" y="72" text-anchor="start" fill="#333333" font-size="14">summe = 0</text>
+  <polyline points="10,86 510,86" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="22" y="110" text-anchor="start" fill="#333333" font-size="14" font-weight="bold">FÜR i = 0 BIS anzahl - 1</text>
+  <rect x="50" y="124" width="460" height="40" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="62" y="149" text-anchor="start" fill="#333333" font-size="14">summe = summe + preise[i]</text>
+  <polyline points="10,164 510,164" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="10,164 260,234 510,164" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="260" y="190" text-anchor="middle" fill="#333333" font-size="14" font-weight="bold">summe &gt;= 1000 ?</text>
+  <text x="22" y="224" text-anchor="start" fill="#333333" font-size="14">ja</text>
+  <text x="498" y="224" text-anchor="end" fill="#333333" font-size="14">nein</text>
+  <polyline points="10,234 510,234" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="260,234 260,292" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="22" y="268" text-anchor="start" fill="#333333" font-size="14">summe = summe * 0,9</text>
+  <text x="385" y="268" text-anchor="middle" fill="#333333" font-size="14">∅</text>
+  <polyline points="10,292 510,292" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="22" y="321" text-anchor="start" fill="#333333" font-size="14">Rückgabe: summe</text>
+</svg>

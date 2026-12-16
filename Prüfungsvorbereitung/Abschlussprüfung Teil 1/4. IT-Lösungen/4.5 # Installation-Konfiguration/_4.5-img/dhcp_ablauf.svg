@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="468" height="226" viewBox="0 0 468 226" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>DHCP-Ablauf mit den vier Nachrichten DISCOVER, OFFER, REQUEST und ACK</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M70 48V216" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<rect x="10" y="10" width="120" height="38" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="70" y="34" font-size="15" fill="#333333" font-weight="bold">Client</text>
+<path d="M395.9 48V216" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<rect x="334.9" y="10" width="121.9" height="38" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="395.9" y="34" font-size="15" fill="#333333" font-weight="bold">DHCP-Server</text>
+<path d="M72 94L393.9 94" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M393.9 128L72 128" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M72 162L393.9 162" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M393.9 196L72 196" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="232.9" y="86" font-size="13.5" fill="#9370db">1. DISCOVER: Wer ist DHCP-Server? (Broadcast)</text>
+<text x="232.9" y="120" font-size="13.5" fill="#9370db">2. OFFER: Angebot einer IP-Adresse</text>
+<text x="232.9" y="154" font-size="13.5" fill="#9370db">3. REQUEST: Diese Adresse möchte ich</text>
+<text x="232.9" y="188" font-size="13.5" fill="#9370db">4. ACK: Bestätigung mit Lease-Zeit</text>
+</svg>

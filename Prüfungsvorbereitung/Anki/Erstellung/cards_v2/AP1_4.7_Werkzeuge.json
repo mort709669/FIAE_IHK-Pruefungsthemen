@@ -1,0 +1,361 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::4 IT-Lösungen::4.7 Werkzeuge ◆◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::3",
+  "Entwicklungswerkzeuge"
+ ],
+ "cards": [
+  {
+   "id": "v2-4-7-ide",
+   "nr": 494,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.1"
+   ],
+   "Question": "Was ist eine IDE, und welche Werkzeuge enthält sie?",
+   "Back": "<b>Integrated Development Environment:</b> alle Entwicklungswerkzeuge unter einer Oberfläche.<ul><li><b>Editor</b> mit Syntaxhervorhebung</li><li><b>Compiler</b> oder Interpreter</li><li><b>Debugger</b></li><li><b>Build</b>- und Testwerkzeug</li><li><b>Versionsverwaltung</b></li></ul>Beispiele: Visual Studio, IntelliJ IDEA, Eclipse. Mehr: [[wiki:Integrierte Entwicklungsumgebung|IDE]]"
+  },
+  {
+   "id": "v2-4-7-ide-editor",
+   "nr": 495,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.1"
+   ],
+   "Question": "IDE oder einfacher Texteditor: Was nimmst du für ein großes Java-Projekt, was für eine Konfigurationsdatei auf dem Server?",
+   "Back": "<ul><li>Java-Projekt: <b>IDE</b> – Debugger, Refactoring und Tests sind integriert</li><li>Konfigurationsdatei: <b>Texteditor</b> – startet schnell, braucht wenig Ressourcen</li></ul>Mehr: [[wiki:Texteditor]], [[wiki:Integrierte Entwicklungsumgebung|IDE]]"
+  },
+  {
+   "id": "v2-4-7-bibliothek-framework",
+   "nr": 496,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.1"
+   ],
+   "Question": "Was unterscheidet Bibliothek und Framework?",
+   "Back": "[[svg:bibliothek-framework]]Merksatz (Inversion of Control): „Don’t call us, we call you.“ Mehr: [[wiki:Programmbibliothek]], [[wiki:Framework]]"
+  },
+  {
+   "id": "v2-4-7-bibliothek-auswahl",
+   "nr": 497,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.1"
+   ],
+   "Question": "Du willst eine fremde Bibliothek einbauen. Was prüfst du vorher?",
+   "Back": "<ul><li>Wird sie noch <b>gepflegt</b>?</li><li>Gibt es bekannte <b>Sicherheitslücken</b>?</li><li>Passt die <b>Lizenz</b> zum Produkt?</li><li>Ist sie gut <b>dokumentiert</b>?</li><li>Welche <b>Abhängigkeiten</b> bringt sie mit?</li></ul>Mehr: [[wiki:Programmbibliothek]], [[wiki:Paketverwaltung]]"
+  },
+  {
+   "id": "v2-4-7-versionsverwaltung",
+   "nr": 498,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.1"
+   ],
+   "Question": "Welche drei Vorteile hat eine Versionsverwaltung wie Git?",
+   "Back": "<ul><li>zeigt, <b>wer wann was</b> geändert hat</li><li><b>alte Stände</b> lassen sich wiederherstellen</li><li>mehrere arbeiten <b>gleichzeitig</b> in eigenen Zweigen</li></ul>Bei Git hat jeder ein <b>eigenes Repository</b> und kann auch offline arbeiten.<br>Mehr: [[wiki:Versionsverwaltung]], [[wiki:Git]]"
+  },
+  {
+   "id": "v2-4-7-git-begriffe",
+   "nr": 499,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.1"
+   ],
+   "Question": "Was bedeuten Repository, Commit, Branch und Merge?",
+   "Back": "[[svg:git-branch]]<ul><li><b>Repository:</b> Speicher aller Versionen</li><li><b>Commit:</b> gespeicherter Stand</li><li><b>Branch:</b> eigener Zweig</li><li><b>Merge:</b> Zweige <b>zusammenführen</b></li></ul>Mehr: [[wiki:Git]]"
+  },
+  {
+   "id": "v2-4-7-git-ablauf",
+   "nr": 500,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.1"
+   ],
+   "Question": "In welcher Reihenfolge nutzt du <code>git push</code>, <code>git commit</code>, <code>git clone</code>, <code>git add</code> und <code>git switch -c</code>?",
+   "Back": "[[svg:git-ablauf]]Mehr: [[wiki:Git]]"
+  },
+  {
+   "id": "v2-4-7-merge-konflikt",
+   "nr": 501,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.1"
+   ],
+   "Question": "Wann entsteht ein Merge-Konflikt, und wie löst du ihn?",
+   "Back": "Wenn in zwei Zweigen <b>dieselbe Stelle</b> unterschiedlich geändert wurde.<br>Lösung: Stelle öffnen, <b>richtige Fassung</b> wählen oder zusammenführen, testen, neu committen. Kleine, häufige Merges verhindern große Konflikte.<br>Mehr: [[wiki:Merge]]"
+  },
+  {
+   "id": "v2-4-7-compiler-linker",
+   "nr": 502,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.2"
+   ],
+   "Question": "Wie entsteht aus C-Quellcode ein ausführbares Programm? Was machen Compiler und Linker?",
+   "Back": "[[svg:compiler-linker]]Mehr: [[wiki:Compiler]], [[wiki:Linker (Computerprogramm)|Linker]]"
+  },
+  {
+   "id": "v2-4-7-compiler-interpreter",
+   "nr": 503,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.2"
+   ],
+   "Question": "Vergleiche Compiler und Interpreter.",
+   "Back": "[[svg:compiler-interpreter]]Mehr: [[wiki:Compiler]], [[wiki:Interpreter]]"
+  },
+  {
+   "id": "v2-4-7-linken-statisch",
+   "nr": 504,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.2"
+   ],
+   "Question": "Was unterscheidet statisches und dynamisches Linken?",
+   "Back": "<ul><li><b>Statisch:</b> Bibliothek wird <b>eingebaut</b>. Läuft ohne weitere Dateien, aber größer.</li><li><b>Dynamisch:</b> Bibliothek wird <b>zur Laufzeit geladen</b> (<code>.dll</code>, <code>.so</code>). Kleiner und gemeinsam nutzbar, sie muss aber vorhanden sein.</li></ul>Fehler „DLL nicht gefunden“ → dynamische Bibliothek fehlt. Mehr: [[wiki:Programmbibliothek]]"
+  },
+  {
+   "id": "v2-4-7-java-jvm",
+   "nr": 505,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.2"
+   ],
+   "Question": "Warum läuft dasselbe Java-Programm unter Windows und Linux?",
+   "Back": "[[svg:java-jvm]]„Write once, run anywhere“. Mehr: [[wiki:Java Virtual Machine]], [[wiki:Bytecode]], [[wiki:Just-in-time-Kompilierung|JIT-Compiler]]"
+  },
+  {
+   "id": "v2-4-7-compiler-phase",
+   "nr": 506,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.2",
+    "Zuordnung"
+   ],
+   "Question": "In welcher Compilerphase fällt der Fehler auf?",
+   "Front": "1) eine Klammer fehlt<br>2) einer Zahl wird ein Text zugewiesen<br>3) ein unerlaubtes Zeichen steht im Code",
+   "Back": "1) <b>Syntaxanalyse</b> (Grammatik)<br>2) <b>Semantische Analyse</b> (Bedeutung, Typen)<br>3) <b>Lexikalische Analyse</b> (Zerlegen in Symbole)<br>Danach folgen Optimierung und Codeerzeugung. Mehr: [[wiki:Compiler]]"
+  },
+  {
+   "id": "v2-4-7-fehlerarten",
+   "nr": 507,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.3",
+    "Zuordnung"
+   ],
+   "Question": "Syntaxfehler, Laufzeitfehler oder logischer Fehler?",
+   "Front": "1) Semikolon vergessen<br>2) Division durch null<br>3) <code>&gt;</code> statt <code>&gt;=</code>, Rabatt gilt erst ab 1.001 €<br>4) Zugriff auf ein Array-Element, das es nicht gibt",
+   "Back": "1) <b>Syntaxfehler</b> – der Compiler meldet ihn<br>2) <b>Laufzeitfehler</b> – Absturz beim Ausführen<br>3) <b>Logischer Fehler</b> – läuft, aber das Ergebnis ist falsch<br>4) <b>Laufzeitfehler</b><br>Mehr: [[wiki:Programmfehler]]"
+  },
+  {
+   "id": "v2-4-7-testen-debuggen",
+   "nr": 508,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.3"
+   ],
+   "Question": "Was ist der Unterschied zwischen Testen und Debugging?",
+   "Back": "<ul><li><b>Testen</b> zeigt, <b>dass</b> ein Fehler existiert.</li><li><b>Debugging</b> findet heraus, <b>warum</b>, und behebt ihn.</li></ul>Mehr: [[wiki:Softwaretest]], [[wiki:Debuggen]]"
+  },
+  {
+   "id": "v2-4-7-debugger-funktionen",
+   "nr": 509,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.3",
+    "Zuordnung"
+   ],
+   "Question": "Welche Debugger-Funktion brauchst du?",
+   "Front": "1) Programm an einer Zeile anhalten<br>2) nur im 99. Durchlauf anhalten<br>3) in die aufgerufene Funktion hineingehen<br>4) Zeile ausführen, ohne hineinzugehen<br>5) sehen, wer diese Funktion aufgerufen hat",
+   "Back": "1) <b>Haltepunkt</b> (Breakpoint)<br>2) <b>bedingter Haltepunkt</b> (<code>i == 99</code>)<br>3) <b>Step Into</b><br>4) <b>Step Over</b><br>5) <b>Aufrufliste</b> (Call Stack)<br>Mehr: [[wiki:Debugger]], [[wiki:Haltepunkt]]"
+  },
+  {
+   "id": "v2-4-7-debugging-ablauf",
+   "nr": 510,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.3"
+   ],
+   "Question": "Wie gehst du bei der Fehlersuche in einem Programm systematisch vor?",
+   "Back": "[[svg:debugging]]Auch andere Fälle neu testen (<b>Regressionstest</b>). Mehr: [[wiki:Debuggen]], [[wiki:Regressionstest]]"
+  },
+  {
+   "id": "v2-4-7-durchschnitt-fehler",
+   "nr": 511,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.3",
+    "FehlerFinden"
+   ],
+   "Question": "Die Funktion soll den Durchschnitt berechnen. Für {2, 3, 1, 4} kommt 2 statt 2,5 heraus. Finde beide Fehler.",
+   "Front": "<code>int summe = 0;</code><br><code>for (int i = 1; i &lt; noten.length; i++)</code><br><code>&nbsp;&nbsp;summe = summe + noten[i];</code><br><code>return summe / noten.length;</code>",
+   "Back": "1) Die Schleife beginnt bei 1, die <b>erste Note fehlt</b> → <code>int i = 0</code><br>2) <b>Ganzzahldivision</b> schneidet ab → <code>(double) summe / noten.length</code><br>Außerdem: Bei einem <b>leeren Array</b> würde durch null geteilt. Mehr: [[wiki:Debuggen]]"
+  },
+  {
+   "id": "v2-4-7-stacktrace-logging",
+   "nr": 512,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.3",
+    "Zuordnung"
+   ],
+   "Question": "Welches Hilfsmittel passt?",
+   "Front": "1) Fehler auf dem Server ohne Debugger verfolgen<br>2) sehen, in welcher Datei und Zeile es abgestürzt ist<br>3) Auffälligkeiten im Code finden, ohne ihn auszuführen<br>4) Kollegin prüft den Code vor dem Merge",
+   "Back": "1) <b>Logging</b><br>2) <b>Stacktrace</b><br>3) <b>Linter</b> (statische Codeanalyse)<br>4) <b>Code-Review</b><br>Mehr: [[wiki:Statische Code-Analyse]], [[wiki:Stacktrace]], [[wiki:Review (Softwaretest)|Review]]"
+  },
+  {
+   "id": "v2-4-7-schreibtischtest-vorgehen",
+   "nr": 513,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.4"
+   ],
+   "Question": "Wie führst du einen Schreibtischtest durch?",
+   "Back": "<ol><li><b>Spalte</b> für jede Variable und Bedingung anlegen</li><li><b>Startwerte</b> eintragen</li><li>Code <b>Zeile für Zeile</b> ausführen, so wie er dasteht</li><li>jeden <b>neuen Wert</b> eintragen</li><li>Ergebnis mit dem <b>erwarteten</b> Wert vergleichen</li></ol>Mehr: [[wiki:Schreibtischtest]]"
+  },
+  {
+   "id": "v2-4-7-trace-gerade",
+   "nr": 514,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.7.4",
+    "Rechnen"
+   ],
+   "Question": "Schreibtischtest mit FÜR-Schleife und MOD: Welche Zahl wird ausgegeben?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<code>summe = 0</code><br><code>FÜR i = 1 BIS 5</code><br><code>&nbsp;&nbsp;WENN i MOD 2 = 0 DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;summe = summe + i</code><br><code>&nbsp;&nbsp;ENDE WENN</code><br><code>ENDE FÜR</code><br><code>AUSGABE summe</code>",
+   "Answer": "6",
+   "Example": "Er addiert die <b>geraden</b> Zahlen: 2 + 4 = <b>6</b>",
+   "Back": "[[svg:trace-gerade]]Mehr: [[wiki:Schreibtischtest]]",
+   "Tipp": "Tabelle mit <code>i</code> und <code>summe</code> anlegen. MOD 2 = 0 trifft nur auf bestimmte Zahlen zu."
+  },
+  {
+   "id": "v2-4-7-trace-max",
+   "nr": 515,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.7.4",
+    "Rechnen"
+   ],
+   "Question": "Schreibtischtest mit einem Array: Welche Zahl wird ausgegeben?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<code>werte = [4, 9, 2, 7]</code><br><code>max = werte[0]</code><br><code>FÜR i = 1 BIS 3</code><br><code>&nbsp;&nbsp;WENN werte[i] &gt; max DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;max = werte[i]</code><br><code>&nbsp;&nbsp;ENDE WENN</code><br><code>ENDE FÜR</code><br><code>AUSGABE max</code>",
+   "Answer": "9",
+   "Example": "Er sucht den <b>größten</b> Wert: <b>9</b>",
+   "Back": "[[svg:trace-max]]Mehr: [[wiki:Schreibtischtest]]",
+   "Tipp": "Notiere nach jedem Durchlauf <code>max</code>. Wann ändert sich der Wert?"
+  },
+  {
+   "id": "v2-4-7-trace-rabatt",
+   "nr": 516,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.7.4",
+    "Rechnen"
+   ],
+   "Question": "Schreibtischtest mit Rabatt nach der Schleife: Welche Zahl wird ausgegeben?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<code>mengen = [3, 10, 4]</code><br><code>summe = 0</code><br><code>FÜR i = 0 BIS 2</code><br><code>&nbsp;&nbsp;summe = summe + mengen[i] * 20</code><br><code>ENDE FÜR</code><br><code>WENN summe &gt; 300 DANN</code><br><code>&nbsp;&nbsp;summe = summe * 0,9</code><br><code>ENDE WENN</code><br><code>AUSGABE summe</code>",
+   "Answer": "306",
+   "Example": "60 → 260 → 340<br>340 &gt; 300 ist wahr<br>340 · 0,9 = <b>306</b>",
+   "Back": "Der Rabatt steht <b>nach</b> der Schleife und gilt deshalb nur <b>einmal</b>. Mehr: [[wiki:Schreibtischtest]]",
+   "Tipp": "Rechne zuerst die Schleife ganz durch. Was passiert erst <b>danach</b>?"
+  },
+  {
+   "id": "v2-4-7-trace-grenzwert",
+   "nr": 517,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.4",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Was liefert die Funktion bei <code>versand(50, falsch)</code>, <code>versand(49, wahr)</code> und <code>versand(80, wahr)</code>?",
+   "Front": "<code>FUNKTION versand(betrag, express)</code><br><code>&nbsp;&nbsp;WENN betrag &gt;= 50 DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;preis = 0</code><br><code>&nbsp;&nbsp;SONST</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;preis = 5</code><br><code>&nbsp;&nbsp;ENDE WENN</code><br><code>&nbsp;&nbsp;WENN express = wahr DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;preis = preis + 8</code><br><code>&nbsp;&nbsp;ENDE WENN</code><br><code>&nbsp;&nbsp;RÜCKGABE preis</code>",
+   "Back": "<ul><li><b>0:</b> 50 &gt;= 50 ist <b>wahr</b>, kein Express</li><li><b>13:</b> 5 + 8, weil 49 unter 50 liegt</li><li><b>8:</b> 0 + 8</li></ul>Aufgaben prüfen gern den <b>Grenzwert:</b> Bei <code>&gt;</code> statt <code>&gt;=</code> wäre das erste Ergebnis 5. Mehr: [[wiki:Schreibtischtest]]",
+   "Tipp": "Achte auf den Vergleich: Gilt <code>&gt;=</code> auch bei genau 50? Der Express-Zuschlag kommt am Ende dazu."
+  },
+  {
+   "id": "v2-4-7-trace-2d",
+   "nr": 518,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.7.4",
+    "Rechnen"
+   ],
+   "Question": "Suche im zweidimensionalen Array: Welche Zahl gibt die Funktion für <code>wert = 5</code> zurück?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<code>plan = &#91;&#91;4, 7, 2],</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[9, 5, 8]]</code><br><code>FÜR z = 0 BIS 1</code><br><code>&nbsp;&nbsp;FÜR s = 0 BIS 2</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;WENN plan[z][s] = wert DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RÜCKGABE z * 10 + s</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ENDE WENN</code><br><code>&nbsp;&nbsp;ENDE FÜR</code><br><code>ENDE FÜR</code><br><code>RÜCKGABE -1</code>",
+   "Answer": "11",
+   "Example": "5 steht in Zeile 1, Spalte 1<br>1 · 10 + 1 = <b>11</b>",
+   "Back": "Der <b>erste</b> Index ist die Zeile, der zweite die Spalte. Beide zählen ab <b>0</b>. Wird nichts gefunden, kommt −1 zurück. Mehr: [[wiki:Schreibtischtest]], [[wiki:Feld (Datentyp)|Feld]]",
+   "Tipp": "Erster Index = Zeile, zweiter = Spalte. Beide zählen ab <b>0</b>."
+  },
+  {
+   "id": "v2-4-7-max-null",
+   "nr": 519,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.4",
+    "FehlerFinden"
+   ],
+   "Question": "Jemand startet die Suche nach dem größten Wert mit <code>max = 0</code>. Wann ist das Ergebnis falsch?",
+   "Back": "Bei <b>nur negativen</b> Werten: Für [−3, −1] käme <b>0</b> heraus, richtig ist −1.<br>Besser: mit dem <b>ersten Element</b> starten, <code>max = werte[0]</code>.<br>Teste deshalb immer auch <b>Sonderfälle</b>: ein Element, negative Werte, leeres Array. Mehr: [[wiki:Schreibtischtest]]"
+  },
+  {
+   "id": "v2-4-7-trace-ggt",
+   "nr": 520,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.7.4",
+    "Rechnen"
+   ],
+   "Question": "Schreibtischtest mit SOLANGE-Schleife: Welche Zahl wird ausgegeben?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<code>a = 20</code><br><code>b = 12</code><br><code>SOLANGE b &lt;&gt; 0</code><br><code>&nbsp;&nbsp;rest = a MOD b</code><br><code>&nbsp;&nbsp;a = b</code><br><code>&nbsp;&nbsp;b = rest</code><br><code>ENDE SOLANGE</code><br><code>AUSGABE a</code>",
+   "Answer": "4",
+   "Example": "Das ist der <b>größte gemeinsame Teiler</b> von 20 und 12: <b>4</b>",
+   "Back": "[[svg:trace-ggt]]Mehr: [[wiki:Euklidischer Algorithmus]]",
+   "Tipp": "Tabelle mit <code>a</code>, <code>b</code> und <code>rest</code> anlegen. Die Schleife endet, wenn <code>b</code> 0 ist."
+  },
+  {
+   "id": "v2-4-7-git-luecke",
+   "nr": 877,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.1",
+    "Lückenbild"
+   ],
+   "Question": "Welche drei Git-Befehle fehlen?",
+   "Front": "[[svg:git-ablauf?git add;git commit;git push]]",
+   "Back": "<code>commit</code> speichert nur <b>lokal</b>, erst <code>push</code> überträgt zum Server.<br>Mehr: [[wiki:Git]]"
+  },
+  {
+   "id": "v2-4-7-compiler-luecke",
+   "nr": 878,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.2",
+    "Lückenbild"
+   ],
+   "Question": "Vom C-Quellcode zum Programm: Welche zwei Werkzeuge fehlen?",
+   "Front": "[[svg:compiler-linker?Compiler;Linker]]",
+   "Back": "Erst wird übersetzt, dann verbunden.<br>Mehr: [[wiki:Compiler]], [[wiki:Linker (Computerprogramm)|Linker]]"
+  },
+  {
+   "id": "v2-4-7-java-luecke",
+   "nr": 879,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.7.2",
+    "Lückenbild"
+   ],
+   "Question": "Java: Was fehlt zwischen Compiler und Maschinencode?",
+   "Front": "[[svg:java-jvm?Bytecode .class;JVM mit JIT-Compiler]]",
+   "Back": "Der Bytecode ist überall gleich, die JVM gibt es für jedes Betriebssystem.<br>Mehr: [[wiki:Java Virtual Machine]], [[wiki:Bytecode]], [[wiki:Just-in-time-Kompilierung|JIT-Compiler]]"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="906" height="265" viewBox="0 0 906 265" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Umrechnung zwischen Bit, Byte, Dezimalpräfixen und Binärpräfixen</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M97 116L169 116" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M169 134L97 134" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="133" y="108" font-size="13" fill="#9370db" font-weight="bold">÷ 8</text>
+<text x="133" y="152" font-size="13" fill="#9370db" font-weight="bold">× 8</text>
+<path d="M257 47L329 47" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M329 65L257 65" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="293" y="39" font-size="13" fill="#9370db" font-weight="bold">÷ 1.000</text>
+<text x="293" y="83" font-size="13" fill="#9370db" font-weight="bold">× 1.000</text>
+<path d="M417 47L489 47" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M489 65L417 65" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="453" y="39" font-size="13" fill="#9370db" font-weight="bold">÷ 1.000</text>
+<text x="453" y="83" font-size="13" fill="#9370db" font-weight="bold">× 1.000</text>
+<path d="M577 47L649 47" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M649 65L577 65" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="613" y="39" font-size="13" fill="#9370db" font-weight="bold">÷ 1.000</text>
+<text x="613" y="83" font-size="13" fill="#9370db" font-weight="bold">× 1.000</text>
+<path d="M737 47L809 47" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M809 65L737 65" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="773" y="39" font-size="13" fill="#9370db" font-weight="bold">÷ 1.000</text>
+<text x="773" y="83" font-size="13" fill="#9370db" font-weight="bold">× 1.000</text>
+<rect x="332" y="34" width="82" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="373" y="62" font-size="17" fill="#333333" font-weight="bold">KB</text>
+<rect x="492" y="34" width="82" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="533" y="62" font-size="17" fill="#333333" font-weight="bold">MB</text>
+<rect x="652" y="34" width="82" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="693" y="62" font-size="17" fill="#333333" font-weight="bold">GB</text>
+<rect x="812" y="34" width="82" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="853" y="62" font-size="17" fill="#333333" font-weight="bold">TB</text>
+<path d="M257 185L329 185" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M329 203L257 203" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="293" y="177" font-size="13" fill="#9370db" font-weight="bold">÷ 1.024</text>
+<text x="293" y="221" font-size="13" fill="#9370db" font-weight="bold">× 1.024</text>
+<path d="M417 185L489 185" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M489 203L417 203" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="453" y="177" font-size="13" fill="#9370db" font-weight="bold">÷ 1.024</text>
+<text x="453" y="221" font-size="13" fill="#9370db" font-weight="bold">× 1.024</text>
+<path d="M577 185L649 185" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M649 203L577 203" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="613" y="177" font-size="13" fill="#9370db" font-weight="bold">÷ 1.024</text>
+<text x="613" y="221" font-size="13" fill="#9370db" font-weight="bold">× 1.024</text>
+<path d="M737 185L809 185" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M809 203L737 203" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="773" y="177" font-size="13" fill="#9370db" font-weight="bold">÷ 1.024</text>
+<text x="773" y="221" font-size="13" fill="#9370db" font-weight="bold">× 1.024</text>
+<rect x="332" y="172" width="82" height="44" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="373" y="200" font-size="17" fill="#333333" font-weight="bold">KiB</text>
+<rect x="492" y="172" width="82" height="44" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="533" y="200" font-size="17" fill="#333333" font-weight="bold">MiB</text>
+<rect x="652" y="172" width="82" height="44" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="693" y="200" font-size="17" fill="#333333" font-weight="bold">GiB</text>
+<rect x="812" y="172" width="82" height="44" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="853" y="200" font-size="17" fill="#333333" font-weight="bold">TiB</text>
+<rect x="12" y="103" width="82" height="44" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="53" y="131" font-size="17" fill="#333333" font-weight="bold">Bit</text>
+<rect x="172" y="34" width="82" height="182" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="213" y="131" font-size="18" fill="#333333" font-weight="bold">Byte</text>
+<text x="613" y="121" font-size="14" fill="#9370db">Kein direkter Weg zwischen den Reihen:</text>
+<text x="613" y="141" font-size="15" fill="#9370db" font-weight="bold">immer über Byte umrechnen</text>
+<text x="613" y="20" font-size="14" fill="#9370db" font-weight="bold">Dezimalpräfixe (Faktor 1.000)</text>
+<text x="613" y="250" font-size="14" fill="#9370db" font-weight="bold">Binärpräfixe (Faktor 1.024)</text>
+</svg>

@@ -1,0 +1,240 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::6 Sicherheit::6.3 Konzept",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Sicherheitskonzept"
+ ],
+ "cards": [
+  {
+   "id": "v2-6-3-grundschutz",
+   "nr": 624,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.1"
+   ],
+   "Question": "Was ist der IT-Grundschutz des BSI, und woraus besteht er?",
+   "Back": "Eine frei verfügbare <b>Vorgehensweise</b>, um Informationssicherheit im ganzen Unternehmen aufzubauen:<ul><li><b>BSI-Standards</b> = die Methode (Wie gehe ich vor?)</li><li><b>IT-Grundschutz-Kompendium</b> = der Inhalt (Welche Anforderungen gelten?)</li></ul>Mehr: [[wiki:IT-Grundschutz]], [[wiki:Bundesamt für Sicherheit in der Informationstechnik|BSI]]"
+  },
+  {
+   "id": "v2-6-3-bsi-standards",
+   "nr": 625,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.1"
+   ],
+   "Question": "Welche Themen haben die BSI-Standards 200-1 bis 200-4?",
+   "Back": "[[svg:bsi-standards]]Mehr: [[wiki:IT-Grundschutz]]"
+  },
+  {
+   "id": "v2-6-3-baustein",
+   "nr": 626,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.1"
+   ],
+   "Question": "Was ist ein IT-Grundschutz-Baustein, und wie ist er aufgebaut?",
+   "Back": "Er beschreibt ein <b>Thema</b>, zum Beispiel „Allgemeiner Client“ oder „WLAN-Nutzung“:<ol><li>Beschreibung und Abgrenzung</li><li><b>Gefährdungen</b></li><li><b>Anforderungen</b>: Basis, Standard, erhöhter Schutzbedarf</li></ol>Mehr: [[wiki:IT-Grundschutz]]"
+  },
+  {
+   "id": "v2-6-3-muss-sollte",
+   "nr": 627,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.1"
+   ],
+   "Question": "Im Baustein steht einmal MUSS und einmal SOLLTE. Was ist der Unterschied?",
+   "Back": "<ul><li><b>MUSS:</b> keine Ausnahme</li><li><b>SOLLTE:</b> Abweichung möglich, aber nur mit <b>dokumentierter Begründung</b></li></ul>Mehr: [[wiki:IT-Grundschutz]], [[wiki:Request for Comments|RFC 2119]]"
+  },
+  {
+   "id": "v2-6-3-absicherung",
+   "nr": 628,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.1"
+   ],
+   "Question": "Was unterscheidet Basis-, Kern- und Standard-Absicherung?",
+   "Back": "[[svg:absicherung]]Mehr: [[wiki:IT-Grundschutz]]"
+  },
+  {
+   "id": "v2-6-3-grundschutz-ablauf",
+   "nr": 629,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.1"
+   ],
+   "Question": "In welchen Schritten läuft die Standard-Absicherung nach IT-Grundschutz ab?",
+   "Back": "[[svg:grundschutz-ablauf]]Mehr: [[wiki:IT-Grundschutz]]"
+  },
+  {
+   "id": "v2-6-3-grundschutz-schichten",
+   "nr": 630,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.1",
+    "Zuordnung"
+   ],
+   "Question": "Zu welcher Schicht des Kompendiums gehört das Thema: ORP, APP, SYS, NET oder INF?",
+   "Front": "1) Laptop<br>2) WLAN<br>3) Schulung der Mitarbeitenden<br>4) Webbrowser<br>5) Büroraum",
+   "Back": "1) <b>SYS</b> – IT-Systeme<br>2) <b>NET</b> – Netze<br>3) <b>ORP</b> – Organisation und Personal<br>4) <b>APP</b> – Anwendungen<br>5) <b>INF</b> – Infrastruktur<br>Mehr: [[wiki:IT-Grundschutz]]"
+  },
+  {
+   "id": "v2-6-3-isms",
+   "nr": 631,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.2"
+   ],
+   "Question": "Was ist ein ISMS? Kann man es kaufen?",
+   "Back": "<b>Information Security Management System:</b> Regeln, Rollen und Abläufe, mit denen die Leitung Informationssicherheit <b>dauerhaft steuert</b>.<div class=\"result\">Nein, es ist kein Produkt</div>Sicherheit ist kein Projekt mit Ende, sondern ein <b>ständiger Prozess</b>.<br>Mehr: [[wiki:Information Security Management System|ISMS]]"
+  },
+  {
+   "id": "v2-6-3-isms-pdca",
+   "nr": 632,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.2"
+   ],
+   "Question": "Wie läuft der Sicherheitsprozess in einem ISMS nach PDCA ab?",
+   "Back": "[[svg:isms-pdca]]Mehr: [[wiki:Information Security Management System|ISMS]], [[wiki:Demingkreis]]"
+  },
+  {
+   "id": "v2-6-3-verantwortung-sicherheit",
+   "nr": 633,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.2",
+    "Prüfungsfalle"
+   ],
+   "Question": "Nach einem Hackerangriff sagt der Geschäftsführer: „Dafür ist der ISB verantwortlich.“ Stimmt das?",
+   "Back": "<div class=\"result\">Nein</div>Der ISB <b>steuert und berät</b>. Die <b>Gesamtverantwortung</b> bleibt bei der <b>Leitung</b>. Sie muss auch Geld, Personal und Zeit bereitstellen.<br>Zusätzlich ist jeder an seinem <b>Arbeitsplatz</b> verantwortlich. Mehr: [[wiki:Information Security Management System|ISMS]]"
+  },
+  {
+   "id": "v2-6-3-iso27001-grundschutz",
+   "nr": 634,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.2"
+   ],
+   "Question": "Was unterscheidet ISO/IEC 27001 und IT-Grundschutz?",
+   "Back": "<ul><li><b>ISO/IEC 27001:</b> internationale Norm, sagt, <b>was</b> ein ISMS leisten muss</li><li><b>IT-Grundschutz:</b> deutsch, sagt mit Bausteinen konkret, <b>wie</b> es geht</li></ul>Nach beiden ist ein <b>ISO-27001-Zertifikat</b> möglich. Mehr: [[wiki:ISO/IEC 27001]], [[wiki:IT-Grundschutz]]"
+  },
+  {
+   "id": "v2-6-3-sicherheitskonzept",
+   "nr": 635,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.2"
+   ],
+   "Question": "Welche Themen gehören in ein Sicherheitskonzept? Nenne sechs.",
+   "Back": "<ul><li>Zuständigkeiten und <b>Vertretung</b></li><li><b>Berechtigungen</b></li><li><b>Datensicherung</b></li><li>Schutz vor <b>Schadprogrammen</b></li><li><b>Verschlüsselung</b></li><li><b>Schulung</b></li><li>Verhalten bei <b>Vorfällen</b> und Notfällen</li></ul>Mehr: [[wiki:Sicherheitskonzept]]"
+  },
+  {
+   "id": "v2-6-3-by-design-default",
+   "nr": 636,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.3"
+   ],
+   "Question": "Was unterscheidet Security by Design und Security by Default?",
+   "Back": "[[svg:by-design-default]]Mehr: [[wiki:Cyberresilienz-Verordnung]]"
+  },
+  {
+   "id": "v2-6-3-default-unsicher",
+   "nr": 637,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.3",
+    "FehlerFinden"
+   ],
+   "Question": "Ein neues Programm wird ausgeliefert. Was widerspricht Security by Default?",
+   "Front": "1) Konto „admin“ mit Passwort „admin“ ist aktiv.<br>2) Updates laufen automatisch.<br>3) Fehlerseiten zeigen Datenbankdetails.<br>4) Alle Profile sind öffentlich sichtbar.",
+   "Back": "<b>Unsicher:</b> 1, 3 und 4<br><b>Gut:</b> 2<br>Faustregel: Wer <b>nichts einstellt</b>, muss trotzdem sicher sein. Mehr: [[wiki:Cyberresilienz-Verordnung]]"
+  },
+  {
+   "id": "v2-6-3-defense-in-depth",
+   "nr": 638,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.3"
+   ],
+   "Question": "Was bedeutet Defense in Depth?",
+   "Back": "<b>Gestaffelte Verteidigung:</b> mehrere Schutzschichten hintereinander.[[svg:defense-in-depth]]Mehr: [[wiki:Informationssicherheit]]"
+  },
+  {
+   "id": "v2-6-3-sql-injection",
+   "nr": 639,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.3",
+    "FehlerFinden"
+   ],
+   "Question": "Warum ist dieser Code gefährlich, und wie machst du ihn sicher?",
+   "Front": "<code>sql = \"SELECT name FROM kunden WHERE email = '\" + email + \"'\"</code>",
+   "Back": "Eine Eingabe wie <code>' OR '1'='1</code> wird <b>Teil des Befehls</b> (<b>SQL-Injection</b>). Angreifer können alle Daten lesen.<br>Sicher mit <b>Prepared Statement</b>:<br><code>execute(\"SELECT name FROM kunden WHERE email = ?\", (email,))</code><br>Mehr: [[wiki:SQL-Injection]], [[wiki:Prepared Statement]]"
+  },
+  {
+   "id": "v2-6-3-sichere-entwicklung",
+   "nr": 640,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.3"
+   ],
+   "Question": "Nenne fünf Regeln für sichere Softwareentwicklung.",
+   "Back": "<ul><li><b>Eingaben prüfen</b>, immer auch auf dem <b>Server</b></li><li>Passwörter nur <b>gehasht</b> speichern</li><li>Fehlermeldungen <b>ohne</b> interne Details</li><li>Bibliotheken nur aus <b>vertrauenswürdigen</b> Quellen</li><li>Test- und Produktivsystem <b>trennen</b></li></ul>Mehr: [[wiki:Security Development Lifecycle|Sichere Softwareentwicklung]], [[wiki:OWASP]]"
+  },
+  {
+   "id": "v2-6-3-need-least",
+   "nr": 641,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.4"
+   ],
+   "Question": "Was unterscheidet Need-to-know und Least Privilege?",
+   "Back": "[[svg:need-least]]Mehr: [[wiki:Need-to-know-Prinzip]], [[wiki:Zugriffsrecht]]"
+  },
+  {
+   "id": "v2-6-3-funktionstrennung",
+   "nr": 642,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.4",
+    "Zuordnung"
+   ],
+   "Question": "Funktionstrennung oder Vier-Augen-Prinzip?",
+   "Front": "1) Wer Rechnungen freigibt, darf keine Überweisungen ausführen.<br>2) Ein Code-Merge braucht die Zustimmung einer zweiten Person.",
+   "Back": "1) <b>Funktionstrennung</b> – unvereinbare Aufgaben auf verschiedene Personen verteilen<br>2) <b>Vier-Augen-Prinzip</b> – zwei Personen prüfen <b>dieselbe</b> Aufgabe<br>Mehr: [[wiki:Funktionstrennung]], [[wiki:Vier-Augen-Prinzip]]"
+  },
+  {
+   "id": "v2-6-3-on-offboarding",
+   "nr": 643,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.4"
+   ],
+   "Question": "Was musst du für die Sicherheit tun, wenn jemand eintritt, die Abteilung wechselt oder ausscheidet?",
+   "Back": "[[svg:on-offboarding]]Häufiger Fehler: Nach einem Wechsel <b>bleiben alte Rechte</b> bestehen. Mehr: [[wiki:Identitätsmanagement]]"
+  },
+  {
+   "id": "v2-6-3-azubi-rechte",
+   "nr": 644,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.4",
+    "FehlerFinden"
+   ],
+   "Question": "Ein Azubi war in fünf Abteilungen und hat nun mehr Rechte als seine Chefin. Was lief schief?",
+   "Back": "Bei jedem Wechsel kamen Rechte <b>dazu</b>, aber keine wurden <b>entzogen</b>.<br>Lösung: Rechte über <b>Rollen/Gruppen</b> vergeben, bei jedem Wechsel anpassen und <b>regelmäßig prüfen</b>.<br>Mehr: [[wiki:Role Based Access Control|RBAC]]"
+  },
+  {
+   "id": "v2-6-3-schulung-themen",
+   "nr": 645,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.3.4"
+   ],
+   "Question": "Welche Themen gehören in eine Sicherheitsschulung für alle Mitarbeitenden?",
+   "Back": "<ul><li><b>Phishing</b> und Social Engineering erkennen</li><li>sichere <b>Passwörter</b>, MFA</li><li>Bildschirm <b>sperren</b>, aufgeräumter Schreibtisch</li><li><b>Meldewege:</b> Wen informiere ich bei einem Vorfall?</li></ul>Wichtig: <b>regelmäßig</b> wiederholen. Mehr: [[wiki:Security Awareness]]"
+  }
+ ]
+}

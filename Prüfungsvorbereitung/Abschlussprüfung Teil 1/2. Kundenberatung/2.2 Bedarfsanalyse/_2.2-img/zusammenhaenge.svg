@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="905" height="104" viewBox="0 0 905 104" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Von der Zielgruppe über Befragung und Bedarf zum Angebot</title>
+  <defs>
+    <marker id="pfeil" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <rect x="16" y="16" width="136" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="84" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.2.1 Zielgruppe</text>
+  <text x="84" y="56" font-size="12" text-anchor="middle" fill="#333333">Wer ist der Kunde?</text>
+  <rect x="196" y="16" width="134" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="263" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.2.2 Befragung</text>
+  <text x="263" y="56" font-size="12" text-anchor="middle" fill="#333333">Wie frage ich nach?</text>
+  <rect x="374" y="16" width="161" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="455" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.2.3 Bedarf</text>
+  <text x="455" y="56" font-size="12" text-anchor="middle" fill="#333333">Was braucht der Kunde?</text>
+  <rect x="579" y="16" width="121" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="640" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.2.3 Angebot</text>
+  <text x="640" y="56" font-size="12" text-anchor="middle" fill="#333333">verbindlich</text>
+  <rect x="744" y="16" width="144" height="52" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="817" y="39" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">2.3</text>
+  <text x="817" y="56" font-size="12" text-anchor="middle" fill="#333333">Angebote vergleichen</text>
+  <path d="M154 42 H193" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M332 42 H371" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M537 42 H576" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M702 42 H742" fill="none" stroke="#9e9e9e" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#pfeil)"/>
+  <text x="16" y="92" font-size="12" text-anchor="start" fill="#9370db">Blau mit gestricheltem Rand: gehört zu einem anderen Kapitel</text>
+</svg>

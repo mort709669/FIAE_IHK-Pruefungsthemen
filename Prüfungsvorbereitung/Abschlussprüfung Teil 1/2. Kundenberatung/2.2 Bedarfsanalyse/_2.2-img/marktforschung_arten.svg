@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="822" height="306" viewBox="0 0 822 306" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Primär- und Sekundärforschung mit ihren Methoden und Quellen</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M394.5 55L394.5 76L225 76L225 97" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M394.5 55L394.5 76L652.7 76L652.7 97" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M225 175L225 196L70 196L70 217" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M225 175L225 217" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M225 175L225 196L394.5 196L394.5 217" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M652.7 175L652.7 196L567.3 196L567.3 217" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M652.7 175L652.7 196L738 196L738 217" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="320" y="10" width="149" height="44" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="394.5" y="37" font-size="15" fill="#333333" font-weight="bold">Marktforschung</text>
+<rect x="150" y="98" width="150" height="76" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="225" y="123" font-size="15" fill="#333333" font-weight="bold">Primärforschung</text>
+<text x="225" y="141" font-size="14" fill="#333333">(Field Research)</text>
+<text x="225" y="159" font-size="14" fill="#333333">neue Daten erheben</text>
+<rect x="549.9" y="98" width="205.4" height="76" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="652.7" y="123" font-size="15" fill="#333333" font-weight="bold">Sekundärforschung</text>
+<text x="652.7" y="141" font-size="14" fill="#333333">(Desk Research)</text>
+<text x="652.7" y="159" font-size="14" fill="#333333">vorhandene Daten auswerten</text>
+<rect x="10" y="218" width="120" height="76" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="70" y="261" font-size="15" fill="#333333" font-weight="bold">Befragung</text>
+<rect x="150" y="218" width="150" height="76" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="225" y="261" font-size="15" fill="#333333" font-weight="bold">Beobachtung</text>
+<rect x="320" y="218" width="149" height="76" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="394.5" y="252" font-size="15" fill="#333333" font-weight="bold">Test / Experiment</text>
+<text x="394.5" y="270" font-size="14" fill="#333333">z. B. A/B-Test</text>
+<rect x="488.9" y="218" width="156.7" height="76" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="567.3" y="243" font-size="15" fill="#333333" font-weight="bold">interne Quellen</text>
+<text x="567.3" y="261" font-size="14" fill="#333333">CRM, Verkaufszahlen,</text>
+<text x="567.3" y="279" font-size="14" fill="#333333">Support-Tickets</text>
+<rect x="665.7" y="218" width="144.6" height="76" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="738" y="243" font-size="15" fill="#333333" font-weight="bold">externe Quellen</text>
+<text x="738" y="261" font-size="14" fill="#333333">Statistiken, Studien,</text>
+<text x="738" y="279" font-size="14" fill="#333333">Branchenberichte</text>
+</svg>

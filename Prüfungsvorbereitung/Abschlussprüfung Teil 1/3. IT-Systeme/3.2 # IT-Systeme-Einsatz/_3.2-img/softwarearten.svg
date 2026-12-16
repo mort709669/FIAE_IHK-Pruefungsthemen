@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="659" height="270" viewBox="0 0 659 270" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Einteilung der Software in System-, Anwendungssoftware und Entwicklungstools</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M329.6 55L329.6 76L99.4 76L99.4 97" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M329.6 55L329.6 97" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M329.6 55L329.6 76L558.9 76L558.9 97" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M329.6 157L329.6 178L99.4 178L99.4 199" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M329.6 157L329.6 199" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M329.6 157L329.6 178L558.9 178L558.9 199" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="234.8" y="10" width="189.6" height="44" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="329.6" y="37" font-size="15" fill="#333333" font-weight="bold">Software</text>
+<rect x="10" y="98" width="178.8" height="58" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="99.4" y="123" font-size="15" fill="#333333" font-weight="bold">Systemsoftware</text>
+<text x="99.4" y="141" font-size="14" fill="#333333">Betriebssystem, Treiber</text>
+<rect x="234.8" y="98" width="189.6" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="329.6" y="132" font-size="15" fill="#333333" font-weight="bold">Anwendungssoftware</text>
+<rect x="470.4" y="98" width="177" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="558.9" y="123" font-size="15" fill="#333333" font-weight="bold">Entwicklungstools</text>
+<text x="558.9" y="141" font-size="14" fill="#333333">Compiler, Debugger</text>
+<rect x="10" y="200" width="178.8" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="99.4" y="225" font-size="15" fill="#333333" font-weight="bold">Standardsoftware</text>
+<text x="99.4" y="243" font-size="14" fill="#333333">z. B. Office, Browser</text>
+<rect x="234.8" y="200" width="189.6" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="329.6" y="225" font-size="15" fill="#333333" font-weight="bold">Branchensoftware</text>
+<text x="329.6" y="243" font-size="14" fill="#333333">z. B. für Arztpraxen</text>
+<rect x="470.4" y="200" width="177" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="558.9" y="225" font-size="15" fill="#333333" font-weight="bold">Individualsoftware</text>
+<text x="558.9" y="243" font-size="14" fill="#333333">für einen Auftraggeber</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Passwort mit Salt und Hash speichern und bei der Anmeldung prüfen</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<text x="150" y="28" font-size="17" fill="#9370db" font-weight="bold">Benutzer</text>
+<text x="460" y="28" font-size="17" fill="#9370db" font-weight="bold">Server</text>
+<text x="765" y="28" font-size="17" fill="#9370db" font-weight="bold">Datenbank</text>
+<rect x="15" y="42" width="870" height="130" rx="8" fill="none" stroke="#9370db" stroke-width="2"/>
+<text x="30" y="64" font-size="14" fill="#9370db" font-weight="bold" text-anchor="start">Registrierung</text>
+<rect x="15" y="190" width="870" height="276" rx="8" fill="none" stroke="#9370db" stroke-width="2"/>
+<text x="30" y="212" font-size="14" fill="#9370db" font-weight="bold" text-anchor="start">Anmeldung</text>
+<path d="M260 117H318" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M600 117H658" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<rect x="40" y="78" width="220" height="78" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="150" y="104.5" font-size="15" fill="#333333" font-weight="bold">Konto anlegen</text>
+<text x="150" y="122.5" font-size="13" fill="#333333">Benutzername</text>
+<text x="150" y="139.5" font-size="13" fill="#333333">und Passwort</text>
+<rect x="320" y="78" width="280" height="78" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="460" y="104.5" font-size="15" fill="#333333" font-weight="bold">Salt erzeugen, Hash berechnen</text>
+<text x="460" y="122.5" font-size="13" fill="#333333">zum Beispiel mit Argon2id:</text>
+<text x="460" y="139.5" font-size="13" fill="#333333">Passwort + Salt</text>
+<rect x="660" y="78" width="210" height="78" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="765" y="104.5" font-size="15" fill="#333333" font-weight="bold">Speichern</text>
+<text x="765" y="122.5" font-size="13" fill="#333333">Benutzername, Salt, Hash</text>
+<text x="765" y="139.5" font-size="13" fill="#333333">(kein Klartext)</text>
+<path d="M260 265H318" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M660 265H602" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M460 304V338" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M320 390H262" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M600 390H658" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="40" y="226" width="220" height="78" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="150" y="252.5" font-size="15" fill="#333333" font-weight="bold">Anmelden</text>
+<text x="150" y="270.5" font-size="13" fill="#333333">Benutzername</text>
+<text x="150" y="287.5" font-size="13" fill="#333333">und Passwort</text>
+<rect x="320" y="226" width="280" height="78" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="460" y="252.5" font-size="15" fill="#333333" font-weight="bold">Hash neu berechnen</text>
+<text x="460" y="270.5" font-size="13" fill="#333333">eingegebenes Passwort</text>
+<text x="460" y="287.5" font-size="13" fill="#333333">+ gespeichertes Salt</text>
+<rect x="660" y="226" width="210" height="78" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="765" y="252.5" font-size="15" fill="#333333" font-weight="bold">Salt und Hash</text>
+<text x="765" y="270.5" font-size="13" fill="#333333">passend zum</text>
+<text x="765" y="287.5" font-size="13" fill="#333333">Benutzernamen</text>
+<path d="M460 340L600 390L460 440L320 390Z" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="460" y="385" font-size="14" fill="#333333" font-weight="bold">Neuer Hash =</text>
+<text x="460" y="403" font-size="14" fill="#333333" font-weight="bold">gespeicherter Hash?</text>
+<rect x="40" y="360" width="220" height="60" rx="8" fill="#ececff" stroke="#9e9e9e" stroke-width="2"/>
+<text x="150" y="394.5" font-size="15" fill="#333333" font-weight="bold">Abgelehnt</text>
+<rect x="660" y="360" width="210" height="60" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="765" y="394.5" font-size="15" fill="#333333" font-weight="bold">Erfolgreich</text>
+<rect x="270" y="377" width="44" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="292" y="394.5" font-size="13" fill="#333333">nein</text>
+<rect x="613" y="377" width="32" height="26" rx="13" fill="#a5d6a7" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="629" y="394.5" font-size="13" fill="#333333">ja</text>
+</svg>

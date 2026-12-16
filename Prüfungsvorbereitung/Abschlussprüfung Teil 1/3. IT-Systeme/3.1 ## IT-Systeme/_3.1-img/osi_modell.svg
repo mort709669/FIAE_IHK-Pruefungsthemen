@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="919" height="936" viewBox="0 0 919 936" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>OSI-Modell als Stapel aus sieben Schichten mit Protokollen und Beispielen</title>
+<polygon points="16,810 246,880 676,846 446,776" fill="#b0bec5" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="16,810 246,880 246,924 16,854" fill="#cfd8dc" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="246,880 676,846 676,890 246,924" fill="#9aabb4" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<text transform="translate(16 810) skewY(16.93)" x="16" y="29" font-size="18" font-weight="bold" fill="#333333" text-anchor="start">1  Bitübertragung</text>
+<text transform="translate(246 880) skewY(-4.52)" x="18" y="28" font-size="16" fill="#333333" text-anchor="start">Kabel, Glasfaser, Funk, Stecker</text>
+<g transform="translate(206 828)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 10C40 -14 60 26 104 6" stroke-width="5"/><path d="M104 -4H122V16H104Z" fill="#ffffff"/><path d="M122 0H142V12H122Z" fill="#ffffff"/><path d="M127 0V6M132 0V6M137 0V6"/></g>
+<g transform="translate(372 816)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 16H34M34 10H56V22H34ZM56 13H66V19H56" fill="#ffffff"/><path d="M74 16H84M72 10L80 4M72 22L80 28" stroke="#e6a700"/></g>
+<polygon points="16,686 246,756 676,722 446,652" fill="#90caf9" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="16,686 246,756 246,800 16,730" fill="#bbdefb" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="246,756 676,722 676,766 246,800" fill="#73b7f0" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<text transform="translate(16 686) skewY(16.93)" x="16" y="29" font-size="18" font-weight="bold" fill="#333333" text-anchor="start">2  Sicherung</text>
+<text transform="translate(246 756) skewY(-4.52)" x="18" y="28" font-size="16" fill="#333333" text-anchor="start">Ethernet, WLAN (802.11), ARP, PPP</text>
+<g transform="translate(220 692)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12L14 0H174L160 12Z" fill="#ffffff"/><rect y="12" width="160" height="26" rx="2" fill="#ffffff"/><rect x="8" y="20" width="12" height="11" rx="1"/><rect x="26" y="20" width="12" height="11" rx="1"/><rect x="44" y="20" width="12" height="11" rx="1"/><rect x="62" y="20" width="12" height="11" rx="1"/><rect x="80" y="20" width="12" height="11" rx="1"/><rect x="98" y="20" width="12" height="11" rx="1"/><rect x="116" y="20" width="12" height="11" rx="1"/><rect x="134" y="20" width="12" height="11" rx="1"/><path d="M160 38L174 25V0"/></g>
+<g transform="translate(424 682)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect y="22" width="62" height="14" rx="3" fill="#ffffff"/><path d="M10 22V4M52 22V4"/><circle cx="12" cy="29" r="1"/><circle cx="20" cy="29" r="1"/><path d="M22 10A13 13 0 0 1 40 10M26 15A7 7 0 0 1 36 15"/></g>
+<polygon points="16,562 246,632 676,598 446,528" fill="#ffcc80" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="16,562 246,632 246,676 16,606" fill="#ffe0b2" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="246,632 676,598 676,642 246,676" fill="#ffb74d" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<text transform="translate(16 562) skewY(16.93)" x="16" y="29" font-size="18" font-weight="bold" fill="#333333" text-anchor="start">3  Vermittlung</text>
+<text transform="translate(246 632) skewY(-4.52)" x="18" y="28" font-size="16" fill="#333333" text-anchor="start">IP, ICMP, IPsec</text>
+<g transform="translate(226 584)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="26" cy="10" rx="26" ry="12" fill="#ffffff"/><path d="M0 10V20A26 12 0 0 0 52 20V10" fill="#ffffff"/><path d="M12 10H22M18 7L22 10L18 13M40 10H30M34 7L30 10L34 13M26 1V6M26 19V14"/></g>
+<g transform="translate(330 574)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="26" cy="10" rx="26" ry="12" fill="#ffffff"/><path d="M0 10V20A26 12 0 0 0 52 20V10" fill="#ffffff"/><path d="M12 10H22M18 7L22 10L18 13M40 10H30M34 7L30 10L34 13M26 1V6M26 19V14"/></g>
+<g transform="translate(434 568)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="26" cy="10" rx="26" ry="12" fill="#ffffff"/><path d="M0 10V20A26 12 0 0 0 52 20V10" fill="#ffffff"/><path d="M12 10H22M18 7L22 10L18 13M40 10H30M34 7L30 10L34 13M26 1V6M26 19V14"/></g>
+<g transform="translate(278 586)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 6L46 0M104 -4L152 -8" stroke-dasharray="4 5"/></g>
+<polygon points="16,438 246,508 676,474 446,404" fill="#80deea" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="16,438 246,508 246,552 16,482" fill="#b2ebf2" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="246,508 676,474 676,518 246,552" fill="#5ccfdd" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<text transform="translate(16 438) skewY(16.93)" x="16" y="29" font-size="18" font-weight="bold" fill="#333333" text-anchor="start">4  Transport</text>
+<text transform="translate(246 508) skewY(-4.52)" x="18" y="28" font-size="16" fill="#333333" text-anchor="start">TCP, UDP</text>
+<g transform="translate(206 438)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="36" height="26" rx="3" fill="#ffffff"/><path d="M18 26V33M9 34H27"/></g>
+<g transform="translate(302 438)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="22" height="40" rx="3" fill="#ffffff"/><path d="M5 8H17M5 15H17"/><circle cx="11" cy="31" r="2"/></g>
+<g transform="translate(248 440)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 4H46M41 0L46 4L41 8M48 18H2M7 14L2 18L7 22M0 32H46M41 28L46 32L41 36"/></g>
+<g transform="translate(360 438)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="36" height="26" rx="3" fill="#ffffff"/><path d="M18 26V33M9 34H27"/></g>
+<g transform="translate(456 438)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="22" height="40" rx="3" fill="#ffffff"/><path d="M5 8H17M5 15H17"/><circle cx="11" cy="31" r="2"/></g>
+<g transform="translate(402 440)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 6H46M41 2L46 6L41 10M0 18H46M41 14L46 18L41 22M0 30H46M41 26L46 30L41 34"/></g>
+<polygon points="16,314 246,384 676,350 446,280" fill="#b39ddb" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="16,314 246,384 246,428 16,358" fill="#d1c4e9" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="246,384 676,350 676,394 246,428" fill="#a68cd4" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<text transform="translate(16 314) skewY(16.93)" x="16" y="29" font-size="18" font-weight="bold" fill="#333333" text-anchor="start">5  Sitzung</text>
+<text transform="translate(246 384) skewY(-4.52)" x="18" y="28" font-size="16" fill="#333333" text-anchor="start">NetBIOS, RPC, SMB</text>
+<g transform="translate(196 316)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="24" height="40" rx="3" fill="#ffffff"/><path d="M6 8H18M6 15H18M6 22H18"/><circle cx="12" cy="32" r="2"/></g>
+<g transform="translate(440 318)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" width="44" height="28" rx="3" fill="#ffffff"/><path d="M0 34H56L50 28H6Z" fill="#ffffff"/></g>
+<g transform="translate(228 322)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M204 6H8M15 0L8 6L15 12M0 24H196M189 18L196 24L189 30"/></g>
+<text x="336" y="323" font-size="12" fill="#333333" font-weight="bold">Anfrage</text>
+<text x="336" y="341" font-size="12" fill="#333333" font-weight="bold">Antwort</text>
+<polygon points="16,190 246,260 676,226 446,156" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="16,190 246,260 246,304 16,234" fill="#c8e6c9" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="246,260 676,226 676,270 246,304" fill="#8bc98e" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<text transform="translate(16 190) skewY(16.93)" x="16" y="29" font-size="18" font-weight="bold" fill="#333333" text-anchor="start">6  Darstellung</text>
+<text transform="translate(246 260) skewY(-4.52)" x="18" y="28" font-size="16" fill="#333333" text-anchor="start">TLS/SSL, ASCII, Unicode, JPEG, MPEG</text>
+<g transform="translate(230 191)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect y="13" width="32" height="25" rx="4" fill="#ffffff"/><path d="M6 13V8A10 10 0 0 1 26 8V13M16 23V29"/></g>
+<g transform="translate(290 210)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="9" fill="#ffffff"/><circle cx="10" cy="10" r="2.5"/><path d="M19 10H48M48 10V18M40 10V16"/></g>
+<g transform="translate(368 194)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="70" height="34" rx="4" fill="#ffffff"/><path d="M35 0V34"/><text x="17" y="23" font-size="16" font-weight="bold" fill="#37474f" stroke="none">Aa</text><text x="52" y="23" font-size="14" font-weight="bold" fill="#37474f" stroke="none">010</text></g>
+<polygon points="16,66 246,136 676,102 446,32" fill="#ef9a9a" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="16,66 246,136 246,180 16,110" fill="#f5bcbc" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="246,136 676,102 676,146 246,180" fill="#e57373" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<text transform="translate(16 66) skewY(16.93)" x="16" y="29" font-size="18" font-weight="bold" fill="#333333" text-anchor="start">7  Anwendung</text>
+<text transform="translate(246 136) skewY(-4.52)" x="18" y="28" font-size="16" fill="#333333" text-anchor="start">HTTP, HTTPS, DNS, DHCP, SMTP, FTP, SSH</text>
+<g transform="translate(190 22)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="104" height="70" rx="5" fill="#ffffff"/><path d="M0 16H104"/><circle cx="9" cy="8" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="27" cy="8" r="2"/><rect x="18" y="30" width="68" height="14" rx="7"/><circle cx="28" cy="36" r="3"/><path d="M30 38L33 41M38 56H66"/></g>
+<g transform="translate(316 30)" fill="none" stroke="#37474f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="92" height="62" rx="5" fill="#ffffff"/><path d="M2 4L46 36L90 4M2 59L34 28M90 59L58 28"/></g>
+<path d="M690 108Q706 108 706 124V234Q706 248 720 248Q706 248 706 262V372Q706 388 690 388" fill="none" stroke="#9370db" stroke-width="3"/>
+<text x="730" y="246" font-size="17" fill="#9370db" font-weight="bold" text-anchor="start">anwendungsorientiert</text>
+<text x="730" y="266" font-size="14" fill="#9370db" text-anchor="start">Schichten 5 bis 7</text>
+<g transform="translate(768 156)" fill="#ececff" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round"><path d="M18 56A18 18 0 0 1 17 20A24 24 0 0 1 62 14A20 20 0 0 1 82 56Z"/><path d="M34 30L26 37L34 44M62 30L70 37L62 44M52 26L44 48" fill="none" stroke-linecap="round"/></g>
+<path d="M690 480Q706 480 706 496V668Q706 682 720 682Q706 682 706 696V868Q706 884 690 884" fill="none" stroke="#9370db" stroke-width="3"/>
+<text x="730" y="680" font-size="17" fill="#9370db" font-weight="bold" text-anchor="start">transportorientiert</text>
+<text x="730" y="700" font-size="14" fill="#9370db" text-anchor="start">Schichten 1 bis 4</text>
+<g transform="translate(774 584)" fill="#ececff" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect y="0" width="78" height="19" rx="3"/><path d="M10 9.5H42M54 9.5H57M66 9.5H69" fill="none"/><rect y="23" width="78" height="19" rx="3"/><path d="M10 32.5H42M54 32.5H57M66 32.5H69" fill="none"/><rect y="46" width="78" height="19" rx="3"/><path d="M10 55.5H42M54 55.5H57M66 55.5H69" fill="none"/></g>
+</svg>

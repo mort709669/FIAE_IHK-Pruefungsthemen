@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>NIS-2: Erstmeldung nach 24 Stunden, Meldung nach 72 Stunden, Abschlussmeldung einen Monat danach</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<path d="M30 110H780" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<circle cx="60" cy="110" r="13" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="60" y="115" font-size="14" fill="#333333" font-weight="bold">0</text>
+<text x="60" y="82" font-size="14" fill="#9370db" font-weight="bold">Kenntnis</text>
+<rect x="5" y="142" width="110" height="58" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="60" y="167" font-size="13" fill="#333333">erheblicher</text>
+<text x="60" y="184" font-size="13" fill="#333333">Vorfall</text>
+<circle cx="240" cy="110" r="13" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="240" y="115" font-size="14" fill="#333333" font-weight="bold">1</text>
+<text x="240" y="82" font-size="14" fill="#9370db" font-weight="bold">24 Stunden</text>
+<rect x="170" y="142" width="140" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="240" y="167" font-size="13" fill="#333333">frühe</text>
+<text x="240" y="184" font-size="13" fill="#333333">Erstmeldung</text>
+<circle cx="440" cy="110" r="13" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="440" y="115" font-size="14" fill="#333333" font-weight="bold">2</text>
+<text x="440" y="82" font-size="14" fill="#9370db" font-weight="bold">72 Stunden</text>
+<rect x="370" y="142" width="140" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="440" y="167" font-size="13" fill="#333333">Meldung mit</text>
+<text x="440" y="184" font-size="13" fill="#333333">erster Bewertung</text>
+<circle cx="710" cy="110" r="13" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="710" y="115" font-size="14" fill="#333333" font-weight="bold">3</text>
+<text x="710" y="82" font-size="14" fill="#9370db" font-weight="bold">+ 1 Monat</text>
+<rect x="640" y="142" width="140" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="710" y="167" font-size="13" fill="#333333">Abschluss-</text>
+<text x="710" y="184" font-size="13" fill="#333333">meldung</text>
+<path d="M60 62V52H438V62" fill="none" stroke="#9e9e9e" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="250" y="42" font-size="13" fill="#9370db">gerechnet ab Kenntnis</text>
+<path d="M442 62V52H710V62" fill="none" stroke="#9e9e9e" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="576" y="42" font-size="13" fill="#9370db">ab der 72-Stunden-Meldung</text>
+<text x="400" y="222" font-size="12" fill="#9370db">jeweils spätestens; Abstände nicht maßstäblich</text>
+</svg>

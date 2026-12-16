@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="297" viewBox="0 0 810 297" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Marketingprozess von der Marktforschung bis zur Erfolgskontrolle</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<path d="M240 92H278" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M500 92H538" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M650 137V167H130V195" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M240 242H278" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M500 242H538" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M760 242H792V22H390V45" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#g)"/>
+<rect x="550.4" y="9" width="79.2" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="590" y="26.5" font-size="13" fill="#333333">anpassen</text>
+<rect x="20" y="47" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="130" y="80" font-size="16" fill="#333333" font-weight="bold">1. Marktforschung</text>
+<text x="130" y="98" font-size="13" fill="#333333">Markt und Kunden</text>
+<text x="130" y="115" font-size="13" fill="#333333">analysieren</text>
+<rect x="280" y="47" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="390" y="88.5" font-size="16" fill="#333333" font-weight="bold">2. Marketingziele</text>
+<text x="390" y="106.5" font-size="13" fill="#333333">festlegen</text>
+<rect x="540" y="47" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="650" y="88.5" font-size="16" fill="#333333" font-weight="bold">3. Zielgruppe</text>
+<text x="650" y="106.5" font-size="13" fill="#333333">bestimmen</text>
+<rect x="20" y="197" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="130" y="238.5" font-size="16" fill="#333333" font-weight="bold">4. Marketing-Mix</text>
+<text x="130" y="256.5" font-size="13" fill="#333333">planen (4 P)</text>
+<rect x="280" y="197" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="390" y="238.5" font-size="16" fill="#333333" font-weight="bold">5. Maßnahmen</text>
+<text x="390" y="256.5" font-size="13" fill="#333333">umsetzen</text>
+<rect x="540" y="197" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="650" y="230" font-size="16" fill="#333333" font-weight="bold">6. Erfolgskontrolle</text>
+<text x="650" y="248" font-size="13" fill="#333333">z. B. Webanalyse,</text>
+<text x="650" y="265" font-size="13" fill="#333333">Umsatz</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="335" viewBox="0 0 760 335" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Von-Neumann-Architektur: CPU, Speicherwerk und Ein-/Ausgabewerk am gemeinsamen Bussystem</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<rect x="20" y="20" width="330" height="140" rx="8" fill="none" stroke="#9370db" stroke-width="2"/>
+<text x="185" y="45" font-size="16" fill="#9370db" font-weight="bold">CPU (Prozessor)</text>
+<rect x="38" y="62" width="140" height="80" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="108" y="98.5" font-size="16" fill="#333333" font-weight="bold">Steuerwerk</text>
+<text x="108" y="116.5" font-size="13" fill="#333333">regelt die Reihenfolge</text>
+<rect x="192" y="62" width="140" height="80" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="262" y="98.5" font-size="16" fill="#333333" font-weight="bold">Rechenwerk</text>
+<text x="262" y="116.5" font-size="13" fill="#333333">rechnet, vergleicht</text>
+<rect x="385" y="20" width="165" height="140" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="467.5" y="86.5" font-size="16" fill="#333333" font-weight="bold">Speicherwerk</text>
+<text x="467.5" y="104.5" font-size="13" fill="#333333">Programme und Daten</text>
+<rect x="575" y="20" width="165" height="140" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="657.5" y="76.5" font-size="16" fill="#333333" font-weight="bold">Ein-/Ausgabe-</text>
+<text x="657.5" y="96.5" font-size="16" fill="#333333" font-weight="bold">werk</text>
+<text x="657.5" y="114.5" font-size="13" fill="#333333">Tastatur, Bildschirm</text>
+<path d="M185 162V216" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)" marker-start="url(#vs)"/>
+<path d="M467 162V216" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)" marker-start="url(#vs)"/>
+<path d="M657 162V216" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)" marker-start="url(#vs)"/>
+<rect x="20" y="218" width="720" height="28" rx="4" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="380" y="237" font-size="14" fill="#333333" font-weight="bold">Adressbus: wo?</text>
+<rect x="20" y="250" width="720" height="28" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="380" y="269" font-size="14" fill="#333333" font-weight="bold">Datenbus: was?</text>
+<rect x="20" y="282" width="720" height="28" rx="4" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="380" y="301" font-size="14" fill="#333333" font-weight="bold">Steuerbus: lesen oder schreiben?</text>
+</svg>

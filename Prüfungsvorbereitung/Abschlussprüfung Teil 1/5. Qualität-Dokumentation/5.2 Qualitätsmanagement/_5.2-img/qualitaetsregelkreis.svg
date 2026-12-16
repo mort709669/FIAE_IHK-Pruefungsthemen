@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="208" viewBox="0 0 804 208" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Regelkreis aus Qualitätsplanung, Umsetzung, Prüfung und Lenkung</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M168.5 39L222.5 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M374.5 39L428.5 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M508 69L508 111" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M432 154L374.5 154" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M298.5 124L298.5 69" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M584 154L641.5 154" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="157.5" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="88.8" y="35" font-size="15" fill="#333333" font-weight="bold">Qualitätsplanung</text>
+<text x="88.8" y="53" font-size="14" fill="#333333">Soll festlegen</text>
+<rect x="223.5" y="10" width="150" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="298.5" y="35" font-size="15" fill="#333333" font-weight="bold">Umsetzung</text>
+<text x="298.5" y="53" font-size="14" fill="#333333">Arbeit ausführen</text>
+<rect x="429.5" y="10" width="156.9" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="508" y="35" font-size="15" fill="#333333" font-weight="bold">Qualitätsprüfung</text>
+<text x="508" y="53" font-size="14" fill="#333333">Ist feststellen</text>
+<polygon points="508,112 583,154 508,196 433,154" fill="#ffe082" stroke="#9370db" stroke-width="2" stroke-linejoin="round"/>
+<text x="508" y="150" font-size="15" fill="#333333" font-weight="bold">Lenkung</text>
+<text x="508" y="168" font-size="14" fill="#333333">Soll = Ist?</text>
+<rect x="223.5" y="125" width="150" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="298.5" y="150" font-size="15" fill="#333333" font-weight="bold">Maßnahmen</text>
+<text x="298.5" y="168" font-size="14" fill="#333333">Ursache beheben</text>
+<rect x="642.5" y="125" width="150" height="58" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="717.5" y="159" font-size="15" fill="#333333" font-weight="bold">Freigabe</text>
+<text x="407.3" y="146" font-size="13" fill="#9370db" font-weight="bold">nein</text>
+<text x="608.7" y="146" font-size="13" fill="#9370db" font-weight="bold">ja</text>
+</svg>

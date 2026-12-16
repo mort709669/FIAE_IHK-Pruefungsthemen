@@ -1,0 +1,314 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::7 Abschluss::7.1 Verträge ◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::2",
+  "Verträge"
+ ],
+ "cards": [
+  {
+   "id": "v2-7-1-vertragsarten",
+   "nr": 745,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.1"
+   ],
+   "Question": "Welche Vertragsarten sind in der IT wichtig? Was ist jeweils geschuldet?",
+   "Back": "[[svg:vertragsarten]]Dazu kommt der <b>Servicevertrag</b> für laufende Wartung und Support. Mehr: [[wiki:Vertrag]]"
+  },
+  {
+   "id": "v2-7-1-dienst-werk",
+   "nr": 746,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.1"
+   ],
+   "Question": "Was unterscheidet Dienstvertrag und Werkvertrag?",
+   "Back": "[[svg:dienst-werk]]Prüffrage: Gibt es ein Ergebnis, das man <b>abnehmen</b> kann? Mehr: [[wiki:Dienstvertrag (Deutschland)|Dienstvertrag]], [[wiki:Werkvertrag (Deutschland)|Werkvertrag]]"
+  },
+  {
+   "id": "v2-7-1-vertrag-zuordnen",
+   "nr": 747,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.1",
+    "Zuordnung"
+   ],
+   "Question": "Welche Vertragsart ist das?",
+   "Front": "1) Eine Firma programmiert einen Webshop nach Pflichtenheft.<br>2) Ein Berater unterstützt 20 Stunden bei der Planung.<br>3) Zehn Notebooks gehen in das Eigentum des Kunden über.<br>4) Ein Server wird für sechs Monate überlassen.<br>5) Ein Techniker wartet jeden Monat die Server.",
+   "Back": "1) <b>Werkvertrag</b> – fertiges Ergebnis<br>2) <b>Dienstvertrag</b> – Tätigkeit nach Zeit<br>3) <b>Kaufvertrag</b> – Eigentum<br>4) <b>Mietvertrag</b> – Nutzung auf Zeit<br>5) <b>Servicevertrag</b> – laufende Leistung<br>Mehr: [[wiki:Vertrag]]"
+  },
+  {
+   "id": "v2-7-1-vertragsfreiheit",
+   "nr": 748,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.1"
+   ],
+   "Question": "Was bedeutet Vertragsfreiheit? Müssen Verträge schriftlich sein?",
+   "Back": "Jeder entscheidet selbst, <b>ob</b>, <b>mit wem</b> und mit <b>welchem Inhalt</b> er einen Vertrag schließt.<br>Die Form ist meist <b>frei</b>, auch mündlich gilt. Ausnahme zum Beispiel Grundstückskauf: <b>Notar</b>.<br>Trotzdem schriftlich festhalten, sonst fehlt der <b>Beweis</b>. Mehr: [[wiki:Vertragsfreiheit]], [[wiki:Formfreiheit]]"
+  },
+  {
+   "id": "v2-7-1-agb",
+   "nr": 749,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.1"
+   ],
+   "Question": "Was sind AGB, und wann gelten sie gegenüber Verbrauchern?",
+   "Back": "<b>Vorformulierte</b> Vertragsbedingungen für viele Verträge.<br>Sie gelten nur, wenn der Kunde <b>vor</b> dem Abschluss auf sie hingewiesen wird, sie <b>lesen kann</b> und <b>einverstanden</b> ist.<br><b>Überraschende</b> Klauseln gelten nicht. Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__305.html|§ 305 BGB]], [[wiki:Allgemeine Geschäftsbedingungen|AGB]]"
+  },
+  {
+   "id": "v2-7-1-vertragsinhalt",
+   "nr": 750,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.1"
+   ],
+   "Question": "Welche Punkte gehören in einen IT-Vertrag? Nenne acht.",
+   "Back": "<ul><li><b>Parteien</b> und <b>Leistung</b></li><li><b>Preis</b> und Zahlung</li><li><b>Termine</b></li><li><b>Laufzeit</b> und Kündigung</li><li><b>Abnahme</b></li><li><b>Mitwirkung</b> des Kunden</li><li><b>Haftung</b> und Gewährleistung</li><li><b>Datenschutz</b> und Geheimhaltung</li></ul>Mehr: [[wiki:Vertrag]]"
+  },
+  {
+   "id": "v2-7-1-quellcode-rechte",
+   "nr": 751,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.1",
+    "Prüfungsfalle"
+   ],
+   "Question": "Ein Kunde bezahlt eine individuell programmierte Software. Bekommt er automatisch den Quellcode und alle Rechte?",
+   "Back": "<div class=\"result\">Nein</div>Das muss im <b>Lizenzvertrag</b> stehen:<ul><li><b>einfaches</b> oder <b>ausschließliches</b> Nutzungsrecht</li><li>Herausgabe des <b>Quellcodes</b></li><li>Recht, die Software zu <b>ändern</b></li></ul>Mehr: [[link:https://www.gesetze-im-internet.de/urhg/__31.html|§ 31 UrhG]], [[wiki:Lizenzvertrag]]"
+  },
+  {
+   "id": "v2-7-1-leistungsbeschreibung",
+   "nr": 752,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.2"
+   ],
+   "Question": "Wozu dient die Leistungsbeschreibung, und was gehört hinein?",
+   "Back": "Sie legt <b>verbindlich</b> fest, was geliefert wird. An ihr werden <b>Abnahme</b> und <b>Mängel</b> gemessen.<ul><li>Leistung und <b>Umfang</b></li><li>was <b>nicht</b> enthalten ist</li><li>Qualität und <b>Abnahmekriterien</b></li><li>Termine</li><li><b>Mitwirkung</b> des Kunden</li></ul>Mehr: [[wiki:Leistungsbeschreibung]]"
+  },
+  {
+   "id": "v2-7-1-leistung-unklar",
+   "nr": 753,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.2",
+    "FehlerFinden"
+   ],
+   "Question": "„Der Anbieter richtet ein schnelles Netzwerk ein und schult die Mitarbeiter.“ Was ist daran schlecht?",
+   "Back": "<ul><li><b>„schnell“</b> ist nicht messbar → „mindestens 1 Gbit/s an jedem Arbeitsplatz“</li><li><b>Umfang</b> fehlt → Wie viele Räume, wie viele Personen?</li><li><b>Termin</b> und <b>Abnahme</b> fehlen</li></ul>Folge: <b>Streit</b>, ob die Leistung erbracht ist. Mehr: [[wiki:Leistungsbeschreibung]]"
+  },
+  {
+   "id": "v2-7-1-sla-kennzahlen",
+   "nr": 754,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.2"
+   ],
+   "Question": "Was ist ein SLA, und welche Werte stehen darin?",
+   "Back": "<b>Service Level Agreement:</b> Vereinbarung über die <b>Qualität</b> einer laufenden Leistung.<ul><li><b>Verfügbarkeit</b>, zum Beispiel 99,9 %</li><li><b>Reaktions-</b> und <b>Wiederherstellungszeit</b></li><li><b>Servicezeiten</b>, zum Beispiel Mo–Fr 8–18 Uhr</li><li><b>Vertragsstrafe</b>, wenn die Werte verfehlt werden</li></ul>Mehr: [[wiki:Service-Level-Agreement]]"
+  },
+  {
+   "id": "v2-7-1-sla-zeiten",
+   "nr": 755,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.2"
+   ],
+   "Question": "Was unterscheidet Reaktionszeit und Wiederherstellungszeit?",
+   "Back": "[[svg:sla-zeiten]]Eine schnelle Antwort heißt <b>nicht</b>, dass das Problem schnell gelöst ist. Mehr: [[wiki:Service-Level-Agreement]]"
+  },
+  {
+   "id": "v2-7-1-sla-ausfall",
+   "nr": 756,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::7.1.2",
+    "Rechnen"
+   ],
+   "Question": "Das SLA verspricht 99,5 % Verfügbarkeit im Monat (30 Tage, rund um die Uhr). Wie viele Stunden Ausfall sind erlaubt?",
+   "Note": "Zahl mit Komma",
+   "Answer": "3,6",
+   "Example": "30 · 24 = 720 h<br>0,5 % von 720 = <b>3,6 h</b>",
+   "Back": "Fällt der Dienst 5 Stunden aus, ist das SLA <b>verletzt</b>. Mehr: [[wiki:Verfügbarkeit]]",
+   "Tipp": "Monat in Stunden umrechnen. Erlaubter Ausfall = Stunden × (100 % − Verfügbarkeit)"
+  },
+  {
+   "id": "v2-7-1-vertragsstoerungen",
+   "nr": 757,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.3"
+   ],
+   "Question": "Welche Vertragsstörungen gibt es beim Kaufvertrag? Wer verursacht sie?",
+   "Back": "[[svg:vertragsstoerungen]]Mehr: [[wiki:Leistungsstörung]]"
+  },
+  {
+   "id": "v2-7-1-stoerung-zuordnen",
+   "nr": 758,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.3",
+    "Zuordnung"
+   ],
+   "Question": "Welche Vertragsstörung liegt vor?",
+   "Front": "1) Bestellt waren 10 Monitore, geliefert wurden 8.<br>2) Der Server kommt zwei Wochen nach dem vereinbarten Datum.<br>3) Der Kunde lässt den Lieferwagen wieder wegfahren.<br>4) Die Rechnung ist seit 40 Tagen offen.",
+   "Back": "1) <b>Mangelhafte Lieferung</b> (Minderlieferung)<br>2) <b>Lieferverzug</b><br>3) <b>Annahmeverzug</b><br>4) <b>Zahlungsverzug</b><br>Mehr: [[wiki:Leistungsstörung]]"
+  },
+  {
+   "id": "v2-7-1-lieferverzug",
+   "nr": 759,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.3"
+   ],
+   "Question": "Wann ist ein Verkäufer im Lieferverzug?",
+   "Back": "Wenn alle drei Punkte erfüllt sind:<ol><li>Die Lieferung ist <b>fällig</b></li><li>Der Käufer hat <b>gemahnt</b> – nicht nötig bei festem Termin wie „bis 15.03.“</li><li>Der Verkäufer ist <b>schuld</b> an der Verspätung</li></ol>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__286.html|§ 286 BGB]], [[wiki:Schuldnerverzug (Deutschland)|Schuldnerverzug]]"
+  },
+  {
+   "id": "v2-7-1-lieferverzug-rechte",
+   "nr": 760,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.3"
+   ],
+   "Question": "Der Lieferant ist im Verzug. Welche Rechte hast du als Käufer?",
+   "Back": "[[svg:lieferverzug-rechte]]<b>Fixgeschäft</b> („genau am 1. Juni zur Messe“): Rücktritt <b>ohne</b> Nachfrist. Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__323.html|§ 323 BGB]]"
+  },
+  {
+   "id": "v2-7-1-zahlungsverzug",
+   "nr": 761,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.3"
+   ],
+   "Question": "Wann ist ein Kunde im Zahlungsverzug?",
+   "Back": "<ul><li>nach einem <b>festen Termin</b> („zahlbar bis 31.03.“)</li><li>nach einer <b>Mahnung</b></li><li>spätestens <b>30 Tage</b> nach Fälligkeit und Zugang der Rechnung. <b>Verbraucher</b> nur, wenn die Rechnung darauf hinweist</li></ul>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__286.html|§ 286 BGB]]"
+  },
+  {
+   "id": "v2-7-1-verzugszinsen",
+   "nr": 762,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::7.1.3",
+    "Rechnen"
+   ],
+   "Question": "Eine GmbH zahlt 2.000 € 90 Tage zu spät an ein Systemhaus. Annahme: Basiszins 2 %, 360 Tage pro Jahr. Wie viel Euro Verzugszinsen fallen an?",
+   "Answer": "55",
+   "Example": "B2B: 9 Prozentpunkte über Basiszins<br>9 % + 2 % = 11 %<br>2.000 · 0,11 · 90 / 360 = <b>55 €</b>",
+   "Back": "Bei <b>Verbrauchern</b> sind es 5 Prozentpunkte über dem Basiszins. Zwischen Unternehmen kommen pauschal <b>40 €</b> dazu. Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__288.html|§ 288 BGB]]",
+   "Tipp": "Zwischen Unternehmen: Basiszins + 9 Prozentpunkte<br>Zinsen = Betrag × Zinssatz × Tage : 360"
+  },
+  {
+   "id": "v2-7-1-mahnverfahren",
+   "nr": 763,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.3"
+   ],
+   "Question": "Ein Kunde zahlt nicht. Welche Schritte gehst du von der Erinnerung bis zur Vollstreckung?",
+   "Back": "[[svg:mahnverfahren]]Mehr: [[wiki:Mahnverfahren]]"
+  },
+  {
+   "id": "v2-7-1-annahmeverzug",
+   "nr": 764,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.3"
+   ],
+   "Question": "Der Kunde nimmt die Server zum vereinbarten Termin nicht an. Welche Folgen hat das?",
+   "Back": "<b>Annahmeverzug:</b><ul><li>Geht die Ware nun <b>zufällig kaputt</b>, trägt der <b>Kunde</b> das Risiko</li><li>Er zahlt <b>Lagerkosten</b> und die zweite Anfahrt</li><li>Unter Kaufleuten darf der Verkäufer die Ware einlagern oder nach Androhung <b>verkaufen</b> lassen</li></ul>Mehr: [[wiki:Annahmeverzug]], [[link:https://www.gesetze-im-internet.de/hgb/__373.html|§ 373 HGB]]"
+  },
+  {
+   "id": "v2-7-1-stoerung-vorbeugen",
+   "nr": 765,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.3"
+   ],
+   "Question": "Wie beugst du Vertragsstörungen vor? Nenne fünf Maßnahmen.",
+   "Back": "<ul><li><b>klare</b> Leistungsbeschreibung</li><li>realistische Termine mit <b>Puffer</b></li><li>Änderungen nur per <b>Change Request</b></li><li><b>Bonität</b> neuer Kunden prüfen</li><li><b>zweiten Lieferanten</b> bereithalten</li></ul>Mehr: [[wiki:Leistungsstörung]], [[wiki:Bonität]]"
+  },
+  {
+   "id": "v2-7-1-widerruf",
+   "nr": 766,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.4"
+   ],
+   "Question": "Eine Privatperson kauft ein Headset im Onlineshop. Wie läuft der Widerruf ab?",
+   "Back": "[[svg:widerruf]]Fehlt die <b>Belehrung</b>, verlängert sich die Frist um <b>12 Monate</b>. Im Onlineshop muss es für den Widerruf einen Knopf <b>„Vertrag widerrufen“</b> geben. Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__355.html|§ 355 BGB]], [[link:https://www.gesetze-im-internet.de/bgb/__356a.html|§ 356a BGB]], [[wiki:Widerrufsrecht]]"
+  },
+  {
+   "id": "v2-7-1-widerruf-zuordnen",
+   "nr": 767,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.4",
+    "Zuordnung"
+   ],
+   "Question": "Darf der Käufer innerhalb von 14 Tagen widerrufen?",
+   "Front": "1) Privatperson kauft eine Maus im Onlineshop.<br>2) Privatperson kauft eine Maus im Laden.<br>3) GmbH kauft zehn Mäuse im Onlineshop.<br>4) Privatperson bestellt online ein Notebook mit persönlicher Gravur.",
+   "Back": "✔ 1) <b>Fernabsatz</b> und Verbraucher<br>✘ 2) im Laden gibt es <b>kein gesetzliches</b> Widerrufsrecht<br>✘ 3) nur für <b>Verbraucher</b>, nicht B2B<br>✘ 4) <b>nach Kundenwunsch</b> angefertigt<br>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__312g.html|§ 312g BGB]]"
+  },
+  {
+   "id": "v2-7-1-widerruf-download",
+   "nr": 768,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.4",
+    "Prüfungsfalle"
+   ],
+   "Question": "Wann erlischt das Widerrufsrecht bei einem bezahlten Download?",
+   "Back": "Sobald der Download <b>beginnt</b>, wenn der Kunde vorher<ul><li><b>ausdrücklich zugestimmt</b> hat und</li><li><b>bestätigt</b> hat, dass er sein Widerrufsrecht verliert.</li></ul>Ohne diesen Schritt kann er <b>weiter widerrufen</b>. Als Entwickler brauchst du dafür ein eigenes <b>Häkchen</b> im Bestellvorgang.<br>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__356.html|§ 356 BGB]]"
+  },
+  {
+   "id": "v2-7-1-digitale-produkte",
+   "nr": 769,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.4"
+   ],
+   "Question": "Welche besondere Pflicht hat ein Anbieter beim Verkauf einer App an Verbraucher?",
+   "Back": "Er muss <b>Updates</b> bereitstellen, auch <b>Sicherheitsupdates</b>, und darüber <b>informieren</b>, solange Verbraucher es erwarten dürfen.<br>Das gilt auch, wenn der Kunde mit seinen <b>Daten</b> statt mit Geld bezahlt.<br>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__327f.html|§ 327f BGB]]"
+  },
+  {
+   "id": "v2-7-1-beweislast",
+   "nr": 770,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.4",
+    "Quelle::7.6.2",
+    "Prüfungsfalle"
+   ],
+   "Question": "Ein privat gekauftes Notebook startet nach 8 Monaten nicht mehr. Wer muss beweisen, woher der Fehler kommt?",
+   "Back": "<div class=\"result\">Der Händler</div>Zeigt sich ein Mangel in den ersten <b>12 Monaten</b>, wird vermutet, dass er <b>von Anfang an</b> da war (<b>Beweislastumkehr</b>). Danach muss der <b>Kunde</b> es beweisen.<br>Alte Prüfungen nennen noch <b>6 Monate</b>. Das galt bis Ende 2021.<br>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__477.html|§ 477 BGB]]"
+  },
+  {
+   "id": "v2-7-1-vertrag-luecke",
+   "nr": 895,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.1",
+    "Lückenbild"
+   ],
+   "Question": "Welche drei Vertragsarten fehlen?",
+   "Front": "[[svg:vertragsarten?Miete;Dienst;Werk]]",
+   "Back": "<b>Dienst</b> = Tätigkeit, <b>Werk</b> = Ergebnis.<br>Mehr: [[wiki:Vertrag]]"
+  },
+  {
+   "id": "v2-7-1-mahn-luecke",
+   "nr": 896,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.1.3",
+    "Lückenbild"
+   ],
+   "Question": "Mahnverfahren: Welche zwei Schritte fehlen?",
+   "Front": "[[svg:mahnverfahren?Mahnbescheid;Vollstreckungsbescheid]]",
+   "Back": "Ab dem Mahnbescheid läuft es über das <b>Gericht</b>.<br>Mehr: [[wiki:Mahnverfahren]]"
+  }
+ ]
+}

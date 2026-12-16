@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Direkter Vertrieb vom Hersteller zum Kunden und indirekter Vertrieb über Händler</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<rect x="10" y="15" width="860" height="100" rx="8" fill="none" stroke="#9370db" stroke-width="2"/>
+<text x="75" y="61" font-size="16" fill="#9370db" font-weight="bold">Direkter</text>
+<text x="75" y="81" font-size="16" fill="#9370db" font-weight="bold">Vertrieb</text>
+<rect x="10" y="135" width="860" height="100" rx="8" fill="none" stroke="#9370db" stroke-width="2"/>
+<text x="75" y="181" font-size="16" fill="#9370db" font-weight="bold">Indirekter</text>
+<text x="75" y="201" font-size="16" fill="#9370db" font-weight="bold">Vertrieb</text>
+<path d="M275 65H728" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="319" y="52" width="366" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="502" y="69.5" font-size="13" fill="#333333">eigener Shop, Außendienst, Handelsvertreter vermittelt</text>
+<rect x="145" y="38" width="130" height="54" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="210" y="70" font-size="16" fill="#333333" font-weight="bold">Hersteller</text>
+<rect x="730" y="38" width="130" height="54" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="795" y="70" font-size="16" fill="#333333" font-weight="bold">Kunde</text>
+<rect x="145" y="158" width="130" height="54" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="210" y="190" font-size="16" fill="#333333" font-weight="bold">Hersteller</text>
+<rect x="730" y="158" width="130" height="54" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="795" y="190" font-size="16" fill="#333333" font-weight="bold">Kunde</text>
+<rect x="335" y="158" width="150" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="410" y="181.5" font-size="16" fill="#333333" font-weight="bold">Großhandel</text>
+<text x="410" y="199.5" font-size="13" fill="#333333">Distributor</text>
+<rect x="535" y="158" width="145" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="607.5" y="181.5" font-size="16" fill="#333333" font-weight="bold">Einzelhandel</text>
+<text x="607.5" y="199.5" font-size="13" fill="#333333">Systemhaus</text>
+<path d="M275 185H333" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M485 185H533" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M680 185H728" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+</svg>

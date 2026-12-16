@@ -1,0 +1,233 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::4 IT-Lösungen::4.6 Programmieren",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Programmierung"
+ ],
+ "cards": [
+  {
+   "id": "v2-4-6-prozedural-oop",
+   "nr": 474,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.1"
+   ],
+   "Question": "Was unterscheidet prozedurale und objektorientierte Programmierung?",
+   "Back": "[[svg:prozedural-oop]]Viele Sprachen (zum Beispiel Python) können beides. Mehr: [[wiki:Prozedurale Programmierung]], [[wiki:Objektorientierte Programmierung|OOP]]"
+  },
+  {
+   "id": "v2-4-6-oop-prinzipien",
+   "nr": 475,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.1"
+   ],
+   "Question": "Erkläre Kapselung, Vererbung und Polymorphie mit je einem Beispiel.",
+   "Back": "<ul><li><b>Kapselung:</b> Daten sind geschützt. Der Kontostand ändert sich nur über <code>einzahlen()</code>.</li><li><b>Vererbung:</b> <code>Girokonto</code> übernimmt alles von <code>Konto</code> („ist ein“).</li><li><b>Polymorphie:</b> Gleicher Aufruf, anderes Verhalten: <code>berechneZins()</code> rechnet je nach Kontoart anders.</li></ul>Mehr: [[wiki:Datenkapselung (Programmierung)|Datenkapselung]], [[wiki:Vererbung (Programmierung)|Vererbung]], [[wiki:Polymorphie (Programmierung)|Polymorphie]]"
+  },
+  {
+   "id": "v2-4-6-prozedur-funktion",
+   "nr": 476,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.1",
+    "Zuordnung"
+   ],
+   "Question": "Prozedur, Funktion oder Methode?",
+   "Front": "1) liefert einen Wert zurück<br>2) hat keinen Rückgabewert (<code>void</code>)<br>3) gehört zu einer Klasse",
+   "Back": "1) <b>Funktion</b><br>2) <b>Prozedur</b><br>3) <b>Methode</b><br>Mehr: [[wiki:Funktion (Programmierung)|Funktion]], [[wiki:Prozedur (Programmierung)|Prozedur]]"
+  },
+  {
+   "id": "v2-4-6-parameter-argument",
+   "nr": 477,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.1"
+   ],
+   "Question": "Was ist der Unterschied zwischen Parameter und Argument?",
+   "Front": "<code>double netto(double brutto) { … }</code> und <code>netto(119.0)</code>",
+   "Back": "<ul><li><b>Parameter:</b> Platzhalter in der <b>Definition</b> (<code>brutto</code>)</li><li><b>Argument:</b> konkreter Wert beim <b>Aufruf</b> (<code>119.0</code>)</li></ul>Mehr: [[wiki:Parameter (Informatik)|Parameter]]"
+  },
+  {
+   "id": "v2-4-6-imperativ-deklarativ",
+   "nr": 478,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.1"
+   ],
+   "Question": "Was unterscheidet imperative und deklarative Programmierung?",
+   "Back": "[[svg:paradigmen]]<code>SELECT … WHERE preis &gt; 100</code> sagt nur, <b>was</b> du willst, nicht <b>wie</b> die Datenbank sucht.<br>Mehr: [[wiki:Programmierparadigma]]"
+  },
+  {
+   "id": "v2-4-6-klasse-objekt",
+   "nr": 479,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.2"
+   ],
+   "Question": "Was unterscheidet Klasse und Objekt?",
+   "Back": "[[svg:klasse-objekt]]Merkhilfe: Klasse = Backform, Objekt = Kuchen. Mehr: [[wiki:Klasse (Objektorientierung)|Klasse]], [[wiki:Objekt (Programmierung)|Objekt]]"
+  },
+  {
+   "id": "v2-4-6-oop-begriffe",
+   "nr": 480,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.2",
+    "Zuordnung"
+   ],
+   "Question": "Benenne die Teile: <code>Artikel maus = new Artikel(\"Maus\", 20.0); maus.preisErhoehen(10);</code>",
+   "Front": "1) <code>Artikel</code><br>2) <code>maus</code><br>3) <code>new Artikel(…)</code><br>4) <code>preisErhoehen</code><br>5) <code>10</code>",
+   "Back": "1) <b>Klasse</b> (Datentyp)<br>2) <b>Objekt</b> (Referenzvariable)<br>3) Aufruf des <b>Konstruktors</b><br>4) <b>Methode</b><br>5) <b>Argument</b><br>Mehr: [[wiki:Konstruktoren und Destruktoren|Konstruktor]]"
+  },
+  {
+   "id": "v2-4-6-referenz",
+   "nr": 481,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.2",
+    "Prüfungsfalle"
+   ],
+   "Question": "Welchen Preis hat <code>a</code> am Ende?",
+   "Front": "<code>Artikel a = new Artikel(\"Maus\", 20.0);</code><br><code>Artikel b = a;</code><br><code>b.preisErhoehen(10);</code>",
+   "Back": "<div class=\"result\">rund 22 €</div><code>b = a</code> kopiert nur die <b>Adresse</b>. Beide Variablen zeigen auf <b>dasselbe Objekt</b>:[[svg:referenz]]Mehr: [[wiki:Referenz (Programmierung)|Referenz]]"
+  },
+  {
+   "id": "v2-4-6-deklaration-initialisierung",
+   "nr": 482,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.2",
+    "Zuordnung"
+   ],
+   "Question": "Deklaration, Initialisierung, Zuweisung oder Konstante?",
+   "Front": "1) <code>int anzahl;</code><br>2) <code>anzahl = 0;</code> (zum ersten Mal)<br>3) <code>anzahl = anzahl + 1;</code><br>4) <code>final double MWST = 0.19;</code>",
+   "Back": "1) <b>Deklaration</b> (Name und Typ)<br>2) <b>Initialisierung</b> (erster Wert)<br>3) <b>Zuweisung</b><br>4) <b>Konstante</b>, Wert kann nicht mehr geändert werden<br>Mehr: [[wiki:Variable (Programmierung)|Variable]]"
+  },
+  {
+   "id": "v2-4-6-scope",
+   "nr": 483,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.2"
+   ],
+   "Question": "Was ist der Gültigkeitsbereich (Scope) einer Variablen? Warum vermeidet man globale Variablen?",
+   "Back": "Der Bereich, in dem sie <b>bekannt</b> ist: Block, Methode oder Klasse. Eine <b>lokale</b> Variable gibt es nur in ihrer Funktion.<br><b>Globale</b> Variablen kann jede Stelle ändern. Fehler sind dann schwer zu finden.<br>Mehr: [[wiki:Variable (Programmierung)|Sichtbarkeit]]"
+  },
+  {
+   "id": "v2-4-6-gute-namen",
+   "nr": 484,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.2",
+    "FehlerFinden"
+   ],
+   "Question": "Verbessere diese Namen nach Java-Konvention.",
+   "Front": "1) Klasse <code>artikel</code><br>2) Variable <code>x</code> für die Kundenzahl<br>3) Konstante <code>mwst</code>",
+   "Back": "1) <code>Artikel</code> – Klassen beginnen <b>groß</b><br>2) <code>anzahlKunden</code> – Name sagt, <b>was</b> gespeichert ist (camelCase)<br>3) <code>MWST</code> – Konstanten in <b>Großbuchstaben</b><br>Mehr: [[wiki:Namenskonvention (Datenverarbeitung)|Namenskonvention]], [[wiki:Binnenmajuskel|camelCase]]"
+  },
+  {
+   "id": "v2-4-6-override-overload",
+   "nr": 485,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.2"
+   ],
+   "Question": "Was unterscheidet Überschreiben (Overriding) und Überladen (Overloading)?",
+   "Back": "<ul><li><b>Überschreiben:</b> Die <b>Unterklasse</b> ersetzt eine geerbte Methode. Name und Parameter sind <b>gleich</b>.</li><li><b>Überladen:</b> <b>Gleicher Name, andere Parameter</b>, meist in derselben Klasse: <code>drucke(text)</code> und <code>drucke(text, kopien)</code>.</li></ul>Mehr: [[wiki:Überschreiben (OOP)|Überschreiben]], [[wiki:Überladen]]"
+  },
+  {
+   "id": "v2-4-6-abstrakte-klasse",
+   "nr": 486,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.2",
+    "FehlerFinden"
+   ],
+   "Question": "Warum meldet der Compiler einen Fehler? <code>abstract class Geraet { … }</code> und <code>Geraet g = new Geraet();</code>",
+   "Back": "Von einer <b>abstrakten Klasse</b> kann man <b>keine Objekte</b> erzeugen. Sie ist nur eine gemeinsame Vorlage.<br>Richtig: eine Unterklasse nutzen, zum Beispiel <code>class Server extends Geraet</code>, dann <code>new Server()</code>. Sie muss die abstrakten Methoden <b>ausfüllen</b>.<br>Mehr: [[wiki:Klasse (Objektorientierung)|Abstrakte Klasse]]"
+  },
+  {
+   "id": "v2-4-6-datentypen",
+   "nr": 487,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.3",
+    "Zuordnung"
+   ],
+   "Question": "Welcher Datentyp passt (Java)?",
+   "Front": "1) Anzahl der Mitarbeitenden<br>2) Postleitzahl<br>3) volljährig ja/nein<br>4) Raumtemperatur<br>5) Geldbetrag",
+   "Back": "1) <code>int</code><br>2) <code>String</code> – wegen der <b>führenden Null</b> (01067)<br>3) <code>boolean</code><br>4) <code>double</code><br>5) <code>BigDecimal</code> – <b>exakte</b> Nachkommastellen<br>Mehr: [[wiki:Datentyp]]"
+  },
+  {
+   "id": "v2-4-6-gleitkomma",
+   "nr": 488,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.3",
+    "Prüfungsfalle"
+   ],
+   "Question": "Warum ergibt <code>0.1 + 0.2</code> in vielen Sprachen nicht genau 0.3? Was folgt daraus für Geldbeträge?",
+   "Back": "Gleitkommazahlen werden <b>binär</b> gespeichert. 0,1 lässt sich binär nur <b>ungefähr</b> darstellen.<br>Für Geld nimmst du einen <b>Dezimaltyp</b> (<code>BigDecimal</code>) oder rechnest in ganzen <b>Cent</b>.<br>Mehr: [[wiki:Gleitkommazahl]]"
+  },
+  {
+   "id": "v2-4-6-ganzzahldivision",
+   "nr": 489,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.6.3",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Welchen Wert hat <code>x</code> in Java? <code>double x = 7 / 2;</code>",
+   "Note": "Zahl mit Punkt eingeben, eine Nachkommastelle",
+   "Answer": "3.0",
+   "Example": "Beide Zahlen sind <code>int</code>: 7 / 2 = <b>3</b> (Nachkommastellen fallen weg). Erst danach wird daraus 3.0.",
+   "Back": "Richtig rechnet <code>7.0 / 2</code> oder <code>(double) 7 / 2</code>, das ergibt 3.5. Mehr: [[wiki:Division mit Rest]]",
+   "Tipp": "Welchen Datentyp haben 7 und 2? Das Ergebnis der Division hat denselben."
+  },
+  {
+   "id": "v2-4-6-typumwandlung",
+   "nr": 490,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.3"
+   ],
+   "Question": "Wann droht bei einer Typumwandlung Datenverlust?",
+   "Back": "<ul><li><b>klein → groß</b> (<code>int</code> → <code>double</code>): kein Problem, geht automatisch</li><li><b>groß → klein</b> (<code>double</code> → <code>int</code>): <b>Nachkommastellen fallen weg</b>, <code>(int) 3.9</code> ergibt <b>3</b></li><li><b>Text → Zahl:</b> Fehler, wenn der Text keine Zahl ist</li></ul>Mehr: [[wiki:Typumwandlung]]"
+  },
+  {
+   "id": "v2-4-6-array",
+   "nr": 491,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.3"
+   ],
+   "Question": "Wie greifst du auf das erste und letzte Element von <code>umsatz = {120, 80, 200, 100}</code> zu?",
+   "Back": "[[svg:array]]Der Index beginnt bei <b>0</b>. <code>umsatz[4]</code> gibt es nicht und führt zu einem <b>Laufzeitfehler</b>.<br>Mehr: [[wiki:Feld (Datentyp)|Array]]"
+  },
+  {
+   "id": "v2-4-6-stack-queue",
+   "nr": 492,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.3"
+   ],
+   "Question": "Was unterscheidet Stapel (Stack) und Warteschlange (Queue)?",
+   "Back": "[[svg:stack-queue]]Mehr: [[wiki:Stapelspeicher]], [[wiki:Warteschlange (Datenstruktur)|Warteschlange]]"
+  },
+  {
+   "id": "v2-4-6-datenstruktur-wahl",
+   "nr": 493,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.6.3",
+    "Zuordnung"
+   ],
+   "Question": "Welche Datenstruktur passt?",
+   "Front": "1) Umsätze der zwölf Monate<br>2) Artikelnummer → Artikel nachschlagen<br>3) Warenkorb mit wechselnder Länge<br>4) Adresse aus Straße, Hausnummer und Ort",
+   "Back": "1) <b>Array</b> (feste Anzahl, gleicher Typ)<br>2) <b>Map</b> / Dictionary (Schlüssel → Wert)<br>3) <b>Liste</b> (dynamisch)<br>4) <b>Record</b> / Struct (verschiedene Typen zusammen)<br>Mehr: [[wiki:Datenstruktur]], [[wiki:Assoziatives Datenfeld]]"
+  }
+ ]
+}

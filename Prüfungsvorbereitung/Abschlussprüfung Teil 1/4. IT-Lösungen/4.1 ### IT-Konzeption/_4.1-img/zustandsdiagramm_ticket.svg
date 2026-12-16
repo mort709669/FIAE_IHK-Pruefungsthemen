@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="290" viewBox="0 0 910 290" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>UML-Zustandsdiagramm eines Support-Tickets</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<circle cx="30" cy="85" r="11" fill="#9370db"/><circle cx="880" cy="85" r="14" fill="#ececff" stroke="#9370db" stroke-width="2"/><circle cx="880" cy="85" r="7" fill="#9370db"/>
+<path d="M42 85H88" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M190 85H308" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M460 66H608" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M610 104H462" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M730 85H863" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M342 120V208" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M428 210V122" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="90" y="50" width="100" height="70" rx="20" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="140" y="90" font-size="16" fill="#333333" font-weight="bold">Neu</text>
+<rect x="310" y="50" width="150" height="70" rx="20" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="385" y="90" font-size="16" fill="#333333" font-weight="bold">In Arbeit</text>
+<rect x="610" y="50" width="120" height="70" rx="20" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="670" y="90" font-size="16" fill="#333333" font-weight="bold">Gelöst</text>
+<rect x="310" y="210" width="150" height="60" rx="20" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="385" y="245" font-size="16" fill="#333333" font-weight="bold">Wartet</text>
+<rect x="208" y="72" width="76" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="246" y="89.5" font-size="13" fill="#333333">zuweisen</text>
+<rect x="504" y="53" width="56" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="532" y="70.5" font-size="13" fill="#333333">lösen</text>
+<rect x="488" y="91" width="96" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="536" y="108.5" font-size="13" fill="#333333">Fehler bleibt</text>
+<rect x="750" y="72" width="84" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="792" y="89.5" font-size="13" fill="#333333">bestätigen</text>
+<rect x="300" y="151" width="80" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="340" y="168.5" font-size="13" fill="#333333">Rückfrage</text>
+<rect x="393" y="151" width="70" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="428" y="168.5" font-size="13" fill="#333333">Antwort</text>
+<text x="30" y="118" font-size="13" fill="#9370db">Start</text>
+<text x="880" y="121" font-size="13" fill="#9370db">Ende</text>
+</svg>

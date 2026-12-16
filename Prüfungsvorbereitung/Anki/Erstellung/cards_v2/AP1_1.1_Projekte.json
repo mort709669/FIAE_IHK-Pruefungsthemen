@@ -1,0 +1,534 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::1 Planung::1.1 Projekte ◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::2",
+  "Projektmanagement"
+ ],
+ "cards": [
+  {
+   "id": "v2-1-1-projekt-merkmale",
+   "nr": 1,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.1"
+   ],
+   "Question": "Welche vier Merkmale hat ein Projekt?",
+   "Back": "<ul><li><b>Einmaligkeit</b> der Bedingungen</li><li><b>klares Ziel</b></li><li><b>zeitliche Begrenzung</b> (Anfang und Ende)</li><li><b>begrenzte Ressourcen</b> (Geld, Personal) und Abgrenzung zu anderen Vorhaben</li></ul>So beschreibt es die [[wiki:DIN 69901]]. Mehr: [[wiki:Projekt]]"
+  },
+  {
+   "id": "v2-1-1-projekt-oder-dauer",
+   "nr": 2,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.1",
+    "Zuordnung"
+   ],
+   "Question": "Projekt oder Daueraufgabe?",
+   "Front": "1) neue Website erstellen<br>2) Website pflegen<br>3) tägliche Datensicherung<br>4) Server in die Cloud umziehen",
+   "Back": "<b>Projekt:</b> 1 und 4 – einmalig, mit festem Ende<br><b>Daueraufgabe:</b> 2 und 3 – wiederkehrend, ohne Ende<br>Mehr: [[wiki:Projekt]]"
+  },
+  {
+   "id": "v2-1-1-smart-bedeutung",
+   "nr": 3,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.1"
+   ],
+   "Question": "Wofür stehen die Buchstaben in SMART?",
+   "Back": "<table><tr><th></th><th>Bedeutung</th><th>Frage</th></tr><tr><td><b>S</b></td><td>spezifisch</td><td>Was genau?</td></tr><tr><td><b>M</b></td><td>messbar</td><td>Woran erkennt man es?</td></tr><tr><td><b>A</b></td><td>erreichbar (attraktiv, akzeptiert)</td><td>Machen alle mit?</td></tr><tr><td><b>R</b></td><td>realistisch</td><td>Reichen Zeit und Geld?</td></tr><tr><td><b>T</b></td><td>terminiert</td><td>Bis wann?</td></tr></table>Mehr: [[wiki:SMART (Projektmanagement)|SMART]]"
+  },
+  {
+   "id": "v2-1-1-smart-umformulieren",
+   "nr": 4,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.1",
+    "FehlerFinden"
+   ],
+   "Question": "„Der Support soll schneller werden.“ Welche SMART-Kriterien fehlen? Formuliere das Ziel um.",
+   "Back": "Es fehlen vor allem <b>spezifisch</b>, <b>messbar</b> und <b>terminiert</b>.<br><b>Besser:</b> „Bis zum 30.06. beantwortet das Support-Team mindestens 90 % aller Tickets innerhalb von 4 Stunden.“<br>Mehr: [[wiki:SMART (Projektmanagement)|SMART]]"
+  },
+  {
+   "id": "v2-1-1-magisches-dreieck",
+   "nr": 5,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.1"
+   ],
+   "Question": "Welche drei Größen stehen im magischen Dreieck, und was bedeutet das Spannungsfeld?",
+   "Back": "[[svg:dreieck]]Ändert sich eine Größe, leidet mindestens eine andere. Beispiel: schnell und billig kostet Qualität.<br>Mehr: [[wiki:Magisches Dreieck (Projektmanagement)|Magisches Dreieck]]"
+  },
+  {
+   "id": "v2-1-1-dreieck-fall",
+   "nr": 6,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.1"
+   ],
+   "Question": "Der Kunde will das Projekt vier Wochen früher, bei gleicher Qualität. Was folgt nach dem magischen Dreieck?",
+   "Back": "Das Projekt wird <b>teurer</b>, zum Beispiel durch Überstunden oder zusätzliches Personal.<br>Alternative: Der Kunde verzichtet auf einen Teil des <b>Leistungsumfangs</b>.<br>Mehr: [[wiki:Magisches Dreieck (Projektmanagement)|Magisches Dreieck]]"
+  },
+  {
+   "id": "v2-1-1-psp-was",
+   "nr": 7,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.1"
+   ],
+   "Question": "Was zeigt ein Projektstrukturplan (PSP), und was zeigt er nicht?",
+   "Back": "[[svg:psp-allgemein]]Er gliedert das Projekt <b>hierarchisch</b> bis zu den <b>Arbeitspaketen</b> (unterste Ebene, blau).<br>Er zeigt <b>keine Reihenfolge</b> und keine Termine.<br>Mehr: [[wiki:Projektstrukturplan]]"
+  },
+  {
+   "id": "v2-1-1-psp-arten",
+   "nr": 8,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.1"
+   ],
+   "Question": "Nach welchen drei Arten kann man einen PSP gliedern? Nenne je ein Beispiel.",
+   "Back": "<ul><li><b>objektorientiert</b> – nach Bauteilen: Fundament, Wände, Dach</li><li><b>funktionsorientiert</b> – nach Tätigkeiten: packen, transportieren, einräumen</li><li><b>gemischt</b> – oben Objekte, darunter Tätigkeiten</li></ul>Mehr: [[wiki:Projektstrukturplan]]"
+  },
+  {
+   "id": "v2-1-1-planung-reihenfolge",
+   "nr": 9,
+   "type": "cloze",
+   "tags": [
+    "Quelle::1.1.2.1",
+    "Quelle::1.1.2.2",
+    "Quelle::1.1.2.3"
+   ],
+   "Question": "In welcher Reihenfolge entstehen die drei Planungsinstrumente?",
+   "Text": "{{c1::PSP}} (was?) → {{c1::Netzplan}} (Abhängigkeiten, Puffer) → {{c1::Gantt-Diagramm}} (wann?)",
+   "Back Extra": "[[svg:planung]]Mehr: [[wiki:Projektplanung]]"
+  },
+  {
+   "id": "v2-1-1-netz-kuerzel",
+   "nr": 10,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.2"
+   ],
+   "Question": "Was bedeuten D, FAZ, FEZ, SAZ, SEZ, GP und FP im Netzplan?",
+   "Back": "[[svg:knoten]]<ul><li><b>FAZ / FEZ:</b> frühester Anfang / frühestes Ende</li><li><b>SAZ / SEZ:</b> spätester Anfang / spätestes Ende</li><li><b>D:</b> Dauer, <b>GP / FP:</b> Gesamtpuffer / freier Puffer</li></ul>Mehr: [[wiki:Netzplantechnik]]"
+  },
+  {
+   "id": "v2-1-1-netz-vorwaerts",
+   "nr": 11,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.2"
+   ],
+   "Question": "Wie rechnet man im Netzplan vorwärts?",
+   "Back": "<ul><li>Start: <b>FAZ = 0</b></li><li><b>FEZ = FAZ + D</b></li><li>FAZ eines Nachfolgers = <b>größter</b> FEZ aller Vorgänger</li></ul>Grund: Er darf erst beginnen, wenn <b>alle</b> Vorgänger fertig sind.<br>Mehr: [[wiki:Netzplantechnik]]"
+  },
+  {
+   "id": "v2-1-1-netz-rueckwaerts",
+   "nr": 12,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.2"
+   ],
+   "Question": "Wie rechnet man im Netzplan rückwärts?",
+   "Back": "<ul><li>Letzter Vorgang: <b>SEZ = FEZ</b></li><li><b>SAZ = SEZ − D</b></li><li>SEZ eines Vorgängers = <b>kleinster</b> SAZ aller Nachfolger</li></ul>Mehr: [[wiki:Netzplantechnik]]"
+  },
+  {
+   "id": "v2-1-1-netz-puffer",
+   "nr": 13,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.2"
+   ],
+   "Question": "Wie berechnet man Gesamtpuffer und freien Puffer? Was sagen sie aus?",
+   "Back": "<ul><li><b>GP = SAZ − FAZ</b> → so viel Verzug verträgt der Vorgang, ohne dass sich das <b>Projektende</b> verschiebt</li><li><b>FP = kleinster FAZ der Nachfolger − FEZ</b> → so viel Verzug stört nicht einmal den <b>Nachfolger</b></li></ul>Es gilt immer FP ≤ GP.<br>Mehr: [[wiki:Pufferzeit]]"
+  },
+  {
+   "id": "v2-1-1-netz-kritischer-pfad",
+   "nr": 14,
+   "type": "cloze",
+   "tags": [
+    "Quelle::1.1.2.2"
+   ],
+   "Text": "Auf dem <b>kritischen Pfad</b> liegen alle Vorgänge mit {{c1::GP = 0}}. Jede Verzögerung dort verschiebt das {{c1::Projektende}}.",
+   "Back Extra": "[[svg:netz-voll]]Rot: kritischer Pfad 1 → 2 → 4 → 5.<br>Mehr: [[wiki:Methode des kritischen Pfades]]"
+  },
+  {
+   "id": "v2-1-1-netz-fez",
+   "nr": 15,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.1.2.2",
+    "Rechnen"
+   ],
+   "Question": "Vorgang D (Dauer 6) hat zwei Vorgänger: B mit FEZ 9 und C mit FEZ 12. Wie groß ist der FEZ von D?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "18",
+   "Example": "FAZ = größter FEZ = 12<br>FEZ = 12 + 6 = <b>18</b>",
+   "Back": "Beim Vorwärtsrechnen zählt der <b>größte</b> FEZ der Vorgänger. Mehr: [[wiki:Netzplantechnik]]",
+   "Tipp": "FAZ = <b>größter</b> FEZ der Vorgänger<br>FEZ = FAZ + Dauer"
+  },
+  {
+   "id": "v2-1-1-netz-saz",
+   "nr": 16,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.1.2.2",
+    "Rechnen"
+   ],
+   "Question": "Vorgang B (Dauer 4) hat zwei Nachfolger: C mit SAZ 15 und D mit SAZ 11. Wie groß ist der SAZ von B?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "7",
+   "Example": "SEZ = kleinster SAZ = 11<br>SAZ = 11 − 4 = <b>7</b>",
+   "Back": "Beim Rückwärtsrechnen zählt der <b>kleinste</b> SAZ der Nachfolger. Mehr: [[wiki:Netzplantechnik]]",
+   "Tipp": "SEZ = <b>kleinster</b> SAZ der Nachfolger<br>SAZ = SEZ − Dauer"
+  },
+  {
+   "id": "v2-1-1-netz-fehler",
+   "nr": 17,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.2",
+    "FehlerFinden"
+   ],
+   "Question": "D folgt auf B und C. Welche zwei Zahlen im Netzplan sind falsch?",
+   "Front": "<table><tr><th></th><th>Dauer</th><th>FAZ</th><th>FEZ</th></tr><tr><td>A</td><td>4</td><td>0</td><td>4</td></tr><tr><td>B</td><td>5</td><td>4</td><td>9</td></tr><tr><td>C</td><td>2</td><td>4</td><td>6</td></tr><tr><td>D</td><td>3</td><td>6</td><td>9</td></tr></table>",
+   "Back": "Bei <b>D</b> wurde nur C beachtet. Es zählt der <b>größte</b> FEZ der Vorgänger:<ul><li>FAZ von D = <b>9</b> (von B)</li><li>FEZ von D = 9 + 3 = <b>12</b></li></ul>Tipp: Rechne in jedem Knoten <b>FAZ + D = FEZ</b> nach und vergleiche dann mit <b>allen</b> Vorgängern. Mehr: [[wiki:Netzplantechnik]]"
+  },
+  {
+   "id": "v2-1-1-netz-verzug",
+   "nr": 18,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.1.2.2",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Ein Vorgang hat 3 Tage Gesamtpuffer und dauert 5 Tage länger. Um wie viele Tage verschiebt sich das Projektende?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "2",
+   "Example": "5 − 3 = <b>2 Tage</b>",
+   "Back": "<ul><li>Verzug ≤ FP: keine Auswirkung</li><li>Verzug &gt; FP, aber ≤ GP: nur Nachfolger verschieben sich</li><li>Verzug &gt; GP: Projektende verschiebt sich um die Differenz</li></ul>Mehr: [[wiki:Pufferzeit]]",
+   "Tipp": "Der Gesamtpuffer fängt einen Teil ab.<br>Verschiebung = Verzug − Gesamtpuffer"
+  },
+  {
+   "id": "v2-1-1-netz-beschleunigen",
+   "nr": 19,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.2"
+   ],
+   "Question": "Ein Projekt droht zu spät fertig zu werden. Nenne vier Maßnahmen mit je einem Nachteil.",
+   "Warning": "<b>Achtung:</b> Beschleunigen hilft nur auf dem <b>kritischen Pfad</b>. Danach neu rechnen.",
+   "Back": "<table><tr><th>Maßnahme</th><th>Nachteil</th></tr><tr><td>mehr Personal</td><td>Kosten, Einarbeitung</td></tr><tr><td>Überstunden</td><td>Kosten, Belastung</td></tr><tr><td>Vorgänge parallel</td><td>mehr Risiko</td></tr><tr><td>Umfang kürzen</td><td>Kunde muss zustimmen</td></tr></table>Mehr: [[wiki:Methode des kritischen Pfades]]"
+  },
+  {
+   "id": "v2-1-1-gantt-lesen",
+   "nr": 20,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.3"
+   ],
+   "Question": "Was zeigt ein Gantt-Diagramm, und was zeigt es meist nicht?",
+   "Back": "[[svg:gantt]]Vorgänge als <b>Balken auf einer Zeitachse</b>, Balkenlänge = Dauer. <b>Puffer</b> zeigt es in der Regel nicht.<br>Mehr: [[wiki:Gantt-Diagramm]]"
+  },
+  {
+   "id": "v2-1-1-gantt-netzplan",
+   "nr": 21,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.2.3"
+   ],
+   "Question": "Gantt-Diagramm oder Netzplan: Wann nimmst du was?",
+   "Back": "<table><tr><th>Gantt</th><th>Netzplan</th></tr><tr><td>Dauer sofort sichtbar</td><td>Abhängigkeiten ausführlich</td></tr><tr><td>wenig Aufwand</td><td>Puffer wird berechnet</td></tr><tr><td>kleine bis mittlere Projekte, Kundengespräch</td><td>komplexe Projekte, Terminrechnung</td></tr></table>Mehr: [[wiki:Gantt-Diagramm]], [[wiki:Netzplantechnik]]"
+  },
+  {
+   "id": "v2-1-1-gantt-ende",
+   "nr": 22,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.1.2.3",
+    "Rechnen"
+   ],
+   "Question": "A dauert 2 Wochen. Danach starten B (4 Wochen) und C (1 Woche) gleichzeitig. D (2 Wochen) beginnt, wenn B und C fertig sind. Nach wie vielen Wochen endet das Projekt?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "8",
+   "Example": "A 2 + B 4 + D 2 = <b>8 Wochen</b>",
+   "Back": "[[svg:gantt]]C ist nicht kritisch, weil B länger dauert. Mehr: [[wiki:Gantt-Diagramm]]",
+   "Tipp": "Zeichne die Balken auf. Laufen zwei Vorgänge gleichzeitig, zählt der <b>längere</b>."
+  },
+  {
+   "id": "v2-1-1-wasserfall-phasen",
+   "nr": 23,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3"
+   ],
+   "Question": "Nenne die sechs Phasen des Wasserfallmodells mit je einem Ergebnis.",
+   "Back": "[[svg:wasserfall]]Jede Phase ist abgeschlossen, bevor die nächste beginnt. Mehr: [[wiki:Wasserfallmodell]]"
+  },
+  {
+   "id": "v2-1-1-wasserfall-vor-nach",
+   "nr": 24,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3"
+   ],
+   "Question": "Nenne je zwei Vor- und Nachteile des Wasserfallmodells.",
+   "Back": "+ klare Phasen, einfache Planung und Kontrolle<br>+ Kosten gut schätzbar, wenn die Anforderungen stabil sind<br>− Änderungen sind spät und teuer<br>− Kunde sieht das Ergebnis erst am Ende<br>Mehr: [[wiki:Wasserfallmodell]]"
+  },
+  {
+   "id": "v2-1-1-scrum-rollen",
+   "nr": 25,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3"
+   ],
+   "Question": "Welche drei Rollen gibt es in Scrum, und wofür sind sie verantwortlich?",
+   "Back": "<ul><li><b>Product Owner:</b> Wert des Produkts, ordnet das Product Backlog</li><li><b>Scrum Master:</b> sorgt dafür, dass Scrum verstanden und gelebt wird</li><li><b>Developers:</b> erstellen in jedem Sprint ein nutzbares Increment</li></ul>Es gibt keine Hierarchie im Team. Mehr: [[wiki:Scrum]], [[link:https://scrumguides.org/|Scrum Guide]]"
+  },
+  {
+   "id": "v2-1-1-scrum-ablauf",
+   "nr": 26,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3"
+   ],
+   "Question": "Beschreibe den Ablauf eines Sprints vom Product Backlog bis zur Retrospektive.",
+   "Back": "[[svg:scrum]]Danach beginnt sofort der nächste Sprint. Mehr: [[wiki:Scrum]]"
+  },
+  {
+   "id": "v2-1-1-scrum-artefakte",
+   "nr": 27,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3",
+    "Zuordnung"
+   ],
+   "Question": "Welche drei Artefakte gibt es in Scrum?",
+   "Back": "<ul><li><b>Product Backlog:</b> geordnete Liste aller Anforderungen</li><li><b>Sprint Backlog:</b> Plan für den aktuellen Sprint</li><li><b>Increment:</b> nutzbares Teilergebnis</li></ul>Mehr: [[wiki:Scrum|Scrum-Artefakte]]"
+  },
+  {
+   "id": "v2-1-1-review-retro",
+   "nr": 28,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3",
+    "Prüfungsfalle"
+   ],
+   "Question": "Was ist der Unterschied zwischen Sprint Review und Sprint Retrospective?",
+   "Back": "<ul><li><b>Review:</b> Es geht um das <b>Produkt</b>. Das Team zeigt den Stakeholdern das Ergebnis.</li><li><b>Retrospective:</b> Es geht um die <b>Zusammenarbeit</b>. Das Team sucht Verbesserungen für sich.</li></ul>Mehr: [[wiki:Scrum]]"
+  },
+  {
+   "id": "v2-1-1-scrum-daily",
+   "nr": 29,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.1.3"
+   ],
+   "Question": "Wie viele Minuten dauert das Daily Scrum höchstens?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "15",
+   "Back": "Täglich <b>15 Minuten</b>: Fortschritt zum Sprintziel prüfen und den Plan anpassen. Mehr: [[wiki:Scrum]]"
+  },
+  {
+   "id": "v2-1-1-wasserfall-scrum",
+   "nr": 30,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3"
+   ],
+   "Question": "Vergleiche Wasserfall und Scrum nach Vorgehen, Anforderungen, Änderungen und Kundeneinbindung.",
+   "Back": "<table><tr><th></th><th>Wasserfall</th><th>Scrum</th></tr><tr><td>Vorgehen</td><td>linear</td><td>iterativ in Sprints</td></tr><tr><td>Anforde&shy;rungen</td><td>am Anfang fest</td><td>entwickeln sich</td></tr><tr><td>Änderungen</td><td>teuer</td><td>erwünscht</td></tr><tr><td>Kunde</td><td>Anfang und Abnahme</td><td>jedes Review</td></tr></table>Mehr: [[wiki:Wasserfallmodell]], [[wiki:Scrum]]"
+  },
+  {
+   "id": "v2-1-1-modell-waehlen",
+   "nr": 31,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3",
+    "Zuordnung"
+   ],
+   "Question": "Welches Vorgehensmodell passt?",
+   "Front": "1) Anforderungen ändern sich ständig<br>2) viele kleine, unplanbare Aufgaben im Support<br>3) Medizintechnik: Anforderungen fest, Tests sehr wichtig<br>4) großes Projekt mit hohem Risiko<br>5) alles steht fest, kaum Änderungen",
+   "Back": "1) <b>Scrum</b><br>2) <b>Kanban</b><br>3) <b>V-Modell</b><br>4) <b>Spiralmodell</b><br>5) <b>Wasserfall</b><br>Mehr: [[wiki:Vorgehensmodell zur Softwareentwicklung|Vorgehensmodell]]"
+  },
+  {
+   "id": "v2-1-1-v-modell",
+   "nr": 32,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3"
+   ],
+   "Question": "Was ist die Grundidee des V-Modells? Ordne den Entwicklungsphasen die Tests zu.",
+   "Back": "[[svg:v-modell]]Zu <b>jeder Entwicklungsphase</b> gehört eine <b>Testphase</b>. So steht früh fest, womit geprüft wird.<br>Mehr: [[wiki:V-Modell]]"
+  },
+  {
+   "id": "v2-1-1-kanban",
+   "nr": 33,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3"
+   ],
+   "Question": "Wie funktioniert Kanban? Erkläre Board, WIP-Limit und Pull-Prinzip.",
+   "Back": "[[svg:kanban]]<ul><li><b>WIP-Limit:</b> Obergrenze für begonnene Aufgaben</li><li><b>Pull-Prinzip:</b> Neue Arbeit wird erst geholt, wenn ein Platz frei ist</li></ul>Mehr: [[wiki:Kanban (Entwicklung)|Kanban]]"
+  },
+  {
+   "id": "v2-1-1-tuckman-phasen",
+   "nr": 34,
+   "type": "cloze",
+   "tags": [
+    "Quelle::1.1.4"
+   ],
+   "Question": "Nenne die Teamphasen nach Tuckman in der richtigen Reihenfolge.",
+   "Text": "{{c1::Forming}} → {{c1::Storming}} → {{c1::Norming}} → {{c1::Performing}} → Adjourning",
+   "Back Extra": "[[svg:tuckman]]Mehr: [[wiki:Teambildung]]"
+  },
+  {
+   "id": "v2-1-1-tuckman-fall",
+   "nr": 35,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.4",
+    "Zuordnung"
+   ],
+   "Question": "Welche Teamphase ist das, und was kann die Projektleitung tun?",
+   "Front": "Zwei Mitglieder streiten um die Führung, Absprachen werden ignoriert, die Leistung ist gering.",
+   "Back": "<b>Storming</b> (Konfliktphase)<br>Maßnahmen: Konflikt offen ansprechen, moderieren, Rollen und Regeln gemeinsam festlegen.<br>Mehr: [[wiki:Teambildung]]"
+  },
+  {
+   "id": "v2-1-1-reflexion",
+   "nr": 36,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.4"
+   ],
+   "Question": "Was ist der Unterschied zwischen einer Retrospektive und Lessons Learned?",
+   "Back": "<ul><li><b>Retrospektive:</b> nach <b>jedem Sprint</b>, das Team verbessert sich laufend</li><li><b>Lessons Learned:</b> am <b>Projektende</b>, Erfahrungen für spätere Projekte festhalten</li></ul>Mehr: [[wiki:Lessons Learned]]"
+  },
+  {
+   "id": "v2-1-1-stakeholder-def",
+   "nr": 37,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.5"
+   ],
+   "Question": "Was ist ein Stakeholder? Nenne je drei interne und externe.",
+   "Back": "[[svg:stakeholder]]Person oder Gruppe, die ein Projekt <b>beeinflusst</b> oder davon <b>betroffen</b> ist.<br>Mehr: [[wiki:Stakeholder]]"
+  },
+  {
+   "id": "v2-1-1-stakeholder-analyse",
+   "nr": 38,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.5"
+   ],
+   "Question": "In welchen vier Schritten läuft eine Stakeholderanalyse ab?",
+   "Back": "<ol><li>Stakeholder <b>sammeln</b></li><li>ihre <b>Interessen</b> beschreiben</li><li><b>Einfluss</b> und <b>Einstellung</b> bewerten</li><li><b>Maßnahmen</b> ableiten, zum Beispiel regelmäßig informieren</li></ol>Mehr: [[wiki:Stakeholder]]"
+  },
+  {
+   "id": "v2-1-1-kunde-aenderung",
+   "nr": 39,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.5"
+   ],
+   "Question": "Der Kunde wünscht am Telefon eine zusätzliche Funktion. Was machst du?",
+   "Back": "<ul><li>Wunsch <b>aufnehmen</b>, nichts sofort zusagen</li><li>Folgen für <b>Zeit, Kosten und Umfang</b> prüfen</li><li>Änderung <b>schriftlich</b> festhalten und bestätigen lassen</li></ul>Grund: So gibt es bei der Abnahme keinen Streit. Mehr: [[wiki:Change Management (ITIL)|Änderungsmanagement]]"
+  },
+  {
+   "id": "v2-1-1-alpen",
+   "nr": 40,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.6"
+   ],
+   "Question": "Wofür steht ALPEN beim Zeitmanagement?",
+   "Back": "<ul><li><b>A</b>ufgaben notieren</li><li><b>L</b>änge schätzen</li><li><b>P</b>ufferzeiten einplanen</li><li><b>E</b>ntscheidungen treffen (Prioritäten)</li><li><b>N</b>achkontrolle</li></ul>Mehr: [[wiki:ALPEN-Methode]]"
+  },
+  {
+   "id": "v2-1-1-eisenhower",
+   "nr": 41,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.6"
+   ],
+   "Question": "Wie teilt das Eisenhower-Prinzip Aufgaben ein, und was machst du jeweils?",
+   "Back": "[[svg:eisenhower]]Mehr: [[wiki:Eisenhower-Prinzip]]"
+  },
+  {
+   "id": "v2-1-1-eisenhower-fall",
+   "nr": 42,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.6",
+    "Zuordnung"
+   ],
+   "Question": "Ordne nach Eisenhower zu (A, B, C oder D):",
+   "Front": "1) Mailserver ausgefallen, 80 Personen betroffen<br>2) Konzept für das Update in drei Monaten<br>3) Toner im Nachbarbüro muss heute getauscht werden<br>4) Werbe-E-Mail lesen",
+   "Back": "1) <b>A</b> – wichtig und dringend<br>2) <b>B</b> – wichtig, nicht dringend<br>3) <b>C</b> – dringend, nicht wichtig → delegieren<br>4) <b>D</b> – weder noch<br>Begründe immer: Wie viele sind betroffen? Welcher Schaden droht? Mehr: [[wiki:Eisenhower-Prinzip]]"
+  },
+  {
+   "id": "v2-1-1-zeit-60-40",
+   "nr": 43,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::1.1.6",
+    "Rechnen"
+   ],
+   "Question": "60:40-Regel: Wie viele Minuten eines 8-Stunden-Tages darfst du höchstens fest verplanen?",
+   "Note": "Nur die Zahl eingeben (Minuten)",
+   "Answer": "288",
+   "Example": "8 h = 480 min<br>480 × 0,60 = <b>288 min</b> (4 h 48 min)",
+   "Back": "Die übrigen 40 % sind <b>Puffer</b> für Störungen und Rückfragen. Mehr: [[wiki:ALPEN-Methode]]",
+   "Tipp": "Rechne zuerst die Stunden in Minuten um. Fest verplanen darfst du <b>60 %</b>."
+  },
+  {
+   "id": "v2-1-1-wasserfall-luecke",
+   "nr": 858,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3",
+    "Lückenbild"
+   ],
+   "Question": "Welche drei Phasen fehlen im Wasserfallmodell?",
+   "Front": "[[svg:wasserfall?Definition;Implementierung;Einsatz und Wartung]]",
+   "Back": "Jede Phase ist abgeschlossen, bevor die nächste beginnt.<br>Mehr: [[wiki:Wasserfallmodell]]"
+  },
+  {
+   "id": "v2-1-1-scrum-luecke",
+   "nr": 859,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.3",
+    "Lückenbild"
+   ],
+   "Question": "Welche drei Begriffe fehlen im Scrum-Ablauf?",
+   "Front": "[[svg:scrum?Sprint Planning;Increment;Sprint Retrospective]]",
+   "Back": "<b>Review</b> = Produkt, <b>Retrospective</b> = Zusammenarbeit.<br>Mehr: [[wiki:Scrum]]"
+  },
+  {
+   "id": "v2-1-1-tuckman-luecke",
+   "nr": 860,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.4",
+    "Lückenbild"
+   ],
+   "Question": "Welche zwei Teamphasen nach Tuckman fehlen?",
+   "Front": "[[svg:tuckman?Storming;Performing]]",
+   "Back": "Nach dem Streit kommen die Regeln, erst dann die hohe Leistung.<br>Mehr: [[wiki:Teambildung]]"
+  },
+  {
+   "id": "v2-1-1-eisenhower-luecke",
+   "nr": 861,
+   "type": "basic",
+   "tags": [
+    "Quelle::1.1.6",
+    "Lückenbild"
+   ],
+   "Question": "Eisenhower-Prinzip: Was machst du mit Aufgaben in Feld B und C?",
+   "Front": "[[svg:eisenhower?Termin festlegen;delegieren]]",
+   "Back": "B ist wichtig, hat aber Zeit. C ist eilig, muss aber nicht von dir kommen.<br>Mehr: [[wiki:Eisenhower-Prinzip]]"
+  }
+ ]
+}

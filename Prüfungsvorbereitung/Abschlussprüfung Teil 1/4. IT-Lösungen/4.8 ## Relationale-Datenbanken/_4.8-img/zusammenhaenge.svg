@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="833" height="80" viewBox="0 0 833 80" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Vom ER-Modell über Tabellen und Abfragen zum sicheren Betrieb</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M182.3 39L252.3 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M431.8 39L465.8 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M638 39L672 39" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="171.3" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="95.6" y="35" font-size="15" fill="#333333" font-weight="bold">4.8.2 ER-Modell</text>
+<text x="95.6" y="53" font-size="14" fill="#333333">Entitäten, Kardinalitäten</text>
+<rect x="253.3" y="10" width="177.5" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="342" y="35" font-size="15" fill="#333333" font-weight="bold">4.8.1 Tabellen</text>
+<text x="342" y="53" font-size="14" fill="#333333">Schlüssel, Normalformen</text>
+<rect x="466.8" y="10" width="170.2" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="551.9" y="35" font-size="15" fill="#333333" font-weight="bold">4.8.4 SQL</text>
+<text x="551.9" y="53" font-size="14" fill="#333333">Daten abfragen, ändern</text>
+<rect x="673" y="10" width="148.9" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="747.5" y="35" font-size="15" fill="#333333" font-weight="bold">4.8.3 Betrieb</text>
+<text x="747.5" y="53" font-size="14" fill="#333333">Transaktionen, ACID</text>
+<text x="213.3" y="31" font-size="13" fill="#9370db" font-weight="bold">ableiten</text>
+</svg>

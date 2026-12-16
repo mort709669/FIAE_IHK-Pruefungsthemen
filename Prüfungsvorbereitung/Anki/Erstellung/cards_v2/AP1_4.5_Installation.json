@@ -1,0 +1,343 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::4 IT-Lösungen::4.5 Installation ◆",
+ "tags": [
+  "AP1",
+  "Relevanz::1",
+  "Installation und Konfiguration"
+ ],
+ "cards": [
+  {
+   "id": "v2-4-5-installation-ablauf",
+   "nr": 443,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1"
+   ],
+   "Question": "In welchen Schritten richtest du einen neuen Arbeitsplatz-PC ein?",
+   "Back": "[[svg:installation]]Mehr: [[wiki:Installation (Computer)|Installation]], [[wiki:Konfiguration (Computer)|Konfiguration]]"
+  },
+  {
+   "id": "v2-4-5-installation-vorbereitung",
+   "nr": 444,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1"
+   ],
+   "Question": "Was bereitest du vor einer Installation vor?",
+   "Back": "<ul><li><b>Systemanforderungen</b> prüfen</li><li><b>Datensicherung</b> erstellen und testen</li><li>Medium aus <b>vertrauenswürdiger Quelle</b>, <b>Prüfsumme</b> vergleichen</li><li><b>Lizenzschlüssel</b>, Treiber, Zugangsdaten</li><li><b>Wartungsfenster</b> festlegen, Benutzer informieren</li></ul>Mehr: [[wiki:Prüfsumme]], [[wiki:Datensicherung]]"
+  },
+  {
+   "id": "v2-4-5-secure-boot",
+   "nr": 445,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1"
+   ],
+   "Question": "Was bewirkt Secure Boot, und wo stellst du es ein?",
+   "Back": "Es startet nur Software mit <b>gültiger Signatur</b>. So kommen Schädlinge nicht schon <b>vor dem Betriebssystem</b> zum Zug.<br>Einstellung in der <b>UEFI-Firmware</b>, ebenso die <b>Bootreihenfolge</b>.<br>Mehr: [[wiki:Unified Extensible Firmware Interface|Secure Boot]], [[wiki:Unified Extensible Firmware Interface|UEFI]]"
+  },
+  {
+   "id": "v2-4-5-mbr-gpt",
+   "nr": 446,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1"
+   ],
+   "Question": "MBR oder GPT: Was nimmst du für eine SSD mit 4 TB?",
+   "Back": "<div class=\"result\">GPT</div>[[svg:mbr-gpt]]Mehr: [[wiki:GUID Partition Table]], [[wiki:Master Boot Record]]"
+  },
+  {
+   "id": "v2-4-5-dateisysteme",
+   "nr": 447,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1"
+   ],
+   "Question": "Welches Dateisystem passt wozu: FAT32, exFAT, NTFS, ext4, APFS?",
+   "Back": "[[svg:dateisysteme]]<b>Journaling</b> = Protokoll, mit dem sich das Dateisystem nach einem Absturz schnell reparieren lässt.<br>Mehr: [[wiki:Dateisystem]], [[wiki:Journaling-Dateisystem|Journaling]]"
+  },
+  {
+   "id": "v2-4-5-fat32-grenze",
+   "nr": 448,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1",
+    "FehlerFinden"
+   ],
+   "Question": "Eine Datei mit 6 GB lässt sich nicht auf einen USB-Stick kopieren, obwohl 20 GB frei sind. Warum? Was tust du?",
+   "Back": "Der Stick ist mit <b>FAT32</b> formatiert. Eine Datei darf dort höchstens <b>4 GiB</b> groß sein.<br>Lösung: Daten sichern, dann mit <b>exFAT</b> oder NTFS neu formatieren (löscht alles!).<br>Mehr: [[wiki:File Allocation Table|FAT32]], [[wiki:exFAT]]"
+  },
+  {
+   "id": "v2-4-5-installationsarten",
+   "nr": 449,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1",
+    "Zuordnung"
+   ],
+   "Question": "Welche Installationsart passt?",
+   "Front": "1) ein einzelner PC<br>2) 30 baugleiche PCs für einen Schulungsraum<br>3) ein Programm auf 400 Firmen-PCs, inklusive Updates",
+   "Back": "1) <b>manuell</b><br>2) <b>Image</b> (fertiges System klonen)<br>3) <b>Softwareverteilung</b><br>Eine <b>unbeaufsichtigte</b> Installation (Silent) läuft ohne Eingaben, gesteuert durch ein Skript.<br>Mehr: [[wiki:Softwareverteilung]], [[wiki:Image-Datei|Image]]"
+  },
+  {
+   "id": "v2-4-5-image-rechnen",
+   "nr": 450,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.5.1",
+    "Rechnen"
+   ],
+   "Question": "20 PCs einrichten: von Hand 90 Minuten je PC, mit Image einmalig 240 Minuten und dann 15 Minuten je PC. Wie viele Stunden spart das Image?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "21",
+   "Example": "Von Hand: 20 × 90 = 1.800 min = 30 h<br>Mit Image: 240 + 20 × 15 = 540 min = 9 h<br>30 − 9 = <b>21 Stunden</b>",
+   "Back": "[[svg:image-rechnung]]Mehr: [[wiki:Image-Datei|Image]]",
+   "Tipp": "Beide Wege in Minuten ausrechnen, Differenz bilden, dann durch 60 teilen."
+  },
+  {
+   "id": "v2-4-5-grundkonfiguration",
+   "nr": 451,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1"
+   ],
+   "Question": "Das Betriebssystem ist installiert. Was konfigurierst du noch? Nenne sechs Punkte.",
+   "Back": "<ol><li><b>Computername</b> und Netzwerk</li><li><b>Domäne</b> beitreten</li><li><b>Updates</b> und Treiber</li><li><b>Firewall, Virenschutz, Verschlüsselung</b> aktivieren</li><li>Drucker und Netzlaufwerke</li><li>unnötige Programme <b>entfernen</b></li></ol>Gearbeitet wird mit einem <b>Standardkonto</b>, nicht als Administrator. Mehr: [[wiki:Härten (Computer)|Härten]]"
+  },
+  {
+   "id": "v2-4-5-domaene",
+   "nr": 452,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1"
+   ],
+   "Question": "Was unterscheidet eine Domäne von einer Arbeitsgruppe?",
+   "Back": "[[svg:domaene]]Mehr: [[wiki:Windows-Domäne|Domäne]], [[wiki:Active Directory]]"
+  },
+  {
+   "id": "v2-4-5-domaene-fehler",
+   "nr": 453,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1",
+    "FehlerFinden"
+   ],
+   "Question": "Ein PC soll der Domäne beitreten, aber „Die Domäne wurde nicht gefunden“. Was prüfst du?",
+   "Back": "<ol><li><b>DNS-Server:</b> Ist der DNS der Domäne eingetragen? (häufigste Ursache)</li><li><b>Netzwerk</b> zum Domain Controller, unterwegs per VPN</li><li><b>Windows-Edition:</b> Home kann keiner lokalen Domäne beitreten</li><li><b>Uhrzeit</b> richtig?</li></ol>Mehr: [[wiki:Domain Controller]], [[wiki:Active Directory]]"
+  },
+  {
+   "id": "v2-4-5-rdp",
+   "nr": 454,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1"
+   ],
+   "Question": "Was ist RDP, welchen Standardport nutzt es, und wie sicherst du es ab?",
+   "Back": "<b>Remote Desktop Protocol:</b> einen entfernten Windows-PC mit Oberfläche bedienen. Port <b>3389</b>.<br>Absichern:<ul><li><b>nie direkt</b> aus dem Internet erreichbar, nur über <b>VPN</b></li><li><b>MFA</b> und Kontosperre</li><li>nur nötige Benutzer freischalten</li></ul>Mehr: [[wiki:Remote Desktop Protocol]]"
+  },
+  {
+   "id": "v2-4-5-fernwartung",
+   "nr": 455,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1",
+    "Zuordnung"
+   ],
+   "Question": "RDP, SSH oder Fernwartungssoftware?",
+   "Front": "1) einer Kundin am Bildschirm helfen, sie schaut zu<br>2) einen Linux-Server in der Konsole verwalten<br>3) einen Windows-Server mit Oberfläche verwalten",
+   "Back": "1) <b>Fernwartungssoftware</b>, mit <b>Zustimmung</b> der Kundin<br>2) <b>SSH</b><br>3) <b>RDP</b><br>Mehr: [[wiki:Fernwartung]], [[wiki:Secure Shell]]"
+  },
+  {
+   "id": "v2-4-5-test-uebergabe-pc",
+   "nr": 456,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.1"
+   ],
+   "Question": "Wie testest du einen fertig eingerichteten Arbeitsplatz, bevor du ihn übergibst?",
+   "Back": "Mit dem <b>Standardkonto</b> des Benutzers:<ul><li>Anmeldung klappt, <b>keine</b> Adminrechte</li><li>Netzwerk, Internet, <b>Netzlaufwerk</b></li><li>Drucker-Testseite</li><li>Fachanwendung startet und speichert</li><li>nach einem <b>Neustart</b> ist alles noch da</li></ul>Danach dokumentieren. Mehr: [[wiki:Abnahme]]"
+  },
+  {
+   "id": "v2-4-5-unc-pfad",
+   "nr": 457,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.2"
+   ],
+   "Question": "Wie ist ein UNC-Pfad aufgebaut? Was ist ein Netzlaufwerk?",
+   "Back": "<code>\\\\servername\\freigabe\\datei</code><br>Beispiel: <code>\\\\srv-file01\\vertrieb\\angebot.pdf</code><br>Ein <b>Netzlaufwerk</b> gibt der Freigabe einen Buchstaben, zum Beispiel <code>V:</code>. Windows nutzt dafür das Protokoll <b>SMB</b>.<br>Mehr: [[wiki:Uniform Naming Convention|UNC]], [[wiki:Server Message Block|SMB]]"
+  },
+  {
+   "id": "v2-4-5-freigabe-ntfs",
+   "nr": 458,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.2"
+   ],
+   "Question": "Freigabe erlaubt „Lesen“, NTFS erlaubt „Vollzugriff“. Was darf der Benutzer über das Netzwerk, was direkt am Server?",
+   "Back": "<div class=\"result\">Netzwerk: Lesen, lokal: Vollzugriff</div>Über das Netzwerk gilt die <b>strengere</b> der beiden Berechtigungen:[[svg:freigabe-ntfs]]<b>Lokal</b> zählt nur NTFS. Mehr: [[wiki:NTFS]], [[wiki:Netzwerkfreigabe]]"
+  },
+  {
+   "id": "v2-4-5-ntfs-gruppen",
+   "nr": 459,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.2",
+    "Prüfungsfalle"
+   ],
+   "Question": "Ben ist in Gruppe A (NTFS: Lesen) und Gruppe B (NTFS: Ändern). Was darf er? Und was, wenn Gruppe A „Schreiben verweigern“ bekommt?",
+   "Back": "<ul><li>NTFS-Rechte mehrerer Gruppen <b>addieren</b> sich: Er darf <b>ändern</b>.</li><li>Eine ausdrückliche <b>Verweigerung</b> hat in der Regel <b>Vorrang</b>: Er darf dann nicht mehr schreiben.</li></ul>Mehr: [[wiki:Access Control List|Zugriffssteuerungsliste]]"
+  },
+  {
+   "id": "v2-4-5-chmod",
+   "nr": 460,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.2"
+   ],
+   "Question": "Was bedeutet <code>chmod 750 skript.sh</code>?",
+   "Back": "r = 4, w = 2, x = 1 – die Summe ergibt je eine Ziffer:[[svg:chmod]]Mehr: [[wiki:chmod]], [[wiki:Unix-Dateirechte]]"
+  },
+  {
+   "id": "v2-4-5-chmod-rechnen",
+   "nr": 461,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.5.2",
+    "Rechnen"
+   ],
+   "Question": "Der Eigentümer soll lesen und schreiben, Gruppe und andere nur lesen. Welche Zahl gibst du bei <code>chmod</code> an?",
+   "Note": "Drei Ziffern eingeben",
+   "Answer": "644",
+   "Example": "Eigentümer: 4 + 2 = 6, Gruppe: 4, andere: 4 → <b>644</b> (<code>rw-r--r--</code>)",
+   "Back": "Zum <b>Ausführen</b> käme jeweils + 1 dazu, zum Beispiel <code>755</code>. Mehr: [[wiki:Unix-Dateirechte]]",
+   "Tipp": "lesen = 4, schreiben = 2, ausführen = 1<br>Reihenfolge: Eigentümer, Gruppe, andere"
+  },
+  {
+   "id": "v2-4-5-berechtigungskonzept",
+   "nr": 462,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.2"
+   ],
+   "Question": "Warum vergibst du Rechte an Gruppen und nicht an einzelne Benutzer?",
+   "Back": "Einzelrechte werden schnell <b>unübersichtlich</b>. Wechselt jemand die Abteilung, reicht es, die <b>Gruppe zu tauschen</b>.<br>Dazu gilt <b>Need-to-know</b>: Jeder bekommt nur die Rechte, die er für seine Aufgabe braucht.<br>Mehr: [[wiki:Role Based Access Control|RBAC]], [[wiki:Need-to-know-Prinzip]]"
+  },
+  {
+   "id": "v2-4-5-dateinamen",
+   "nr": 463,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.2",
+    "FehlerFinden"
+   ],
+   "Question": "Was ist an diesem Dateinamen schlecht? Wie machst du es besser? <code>Angebot final NEU(2) 5.3.docx</code>",
+   "Back": "Das Datum ist <b>nicht sortierbar</b>, die Version unklar, der Kunde fehlt.<br>Besser: <code>2026-03-05_angebot_kunde-mueller_v02.docx</code><br>Das Datum am <b>Anfang</b> (Jahr-Monat-Tag) sortiert die Dateien zeitlich. Verboten sind unter Windows <code>\\ / : * ? \" &lt; &gt;</code> und der senkrechte Strich.<br>Mehr: [[wiki:Dateiname]], [[wiki:ISO 8601]]"
+  },
+  {
+   "id": "v2-4-5-statisch-dynamisch-ip",
+   "nr": 464,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.3",
+    "Zuordnung"
+   ],
+   "Question": "Statische oder dynamische IP-Adresse?",
+   "Front": "1) Server<br>2) Notebook im Außendienst<br>3) Router<br>4) Netzwerkdrucker",
+   "Back": "<b>Statisch:</b> 1 und 3<br><b>Dynamisch (DHCP):</b> 2<br>4) am besten eine <b>DHCP-Reservierung:</b> Der Server gibt derselben MAC-Adresse immer dieselbe IP.<br>Mehr: [[wiki:Dynamic Host Configuration Protocol|DHCP]]"
+  },
+  {
+   "id": "v2-4-5-dual-stack",
+   "nr": 465,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.3"
+   ],
+   "Question": "Wie kann ein Netz von IPv4 auf IPv6 umsteigen? Was bedeutet Dual Stack?",
+   "Back": "<b>Dual Stack:</b> Geräte haben <b>beide</b> Adressen gleichzeitig. Das ist die einfachste Lösung.<br>Andere Wege: <b>Tunnel</b> (IPv6 in IPv4 verpackt), <b>Übersetzung</b> (NAT64).<br>Achtung: Die Firewall muss dann <b>beide</b> Protokolle absichern. Mehr: [[wiki:IPv6|Dual Stack]]"
+  },
+  {
+   "id": "v2-4-5-vpn-arten",
+   "nr": 466,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.3"
+   ],
+   "Question": "Welche drei VPN-Arten gibt es?",
+   "Back": "[[svg:vpn-arten]]Ein VPN verbindet Teilnehmer <b>verschlüsselt</b> über ein fremdes Netz. Mehr: [[wiki:Virtual Private Network]]"
+  },
+  {
+   "id": "v2-4-5-kabel-fehlersuche",
+   "nr": 467,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.3"
+   ],
+   "Question": "An einer Netzwerkkarte leuchtet keine LED. Wie grenzt du den Fehler ein?",
+   "Back": "[[svg:kabel-suche]]Regel: von <b>unten nach oben</b> im OSI-Modell prüfen. Mehr: [[wiki:OSI-Modell]]"
+  },
+  {
+   "id": "v2-4-5-befehle-netzwerk",
+   "nr": 468,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.4",
+    "Zuordnung"
+   ],
+   "Question": "Welcher Befehl hilft?",
+   "Front": "1) MAC-Adresse und DNS-Server des eigenen PCs anzeigen (Windows)<br>2) Weg zum Ziel mit allen Routern anzeigen<br>3) prüfen, ob DNS den Namen auflöst<br>4) bekannte IP-MAC-Zuordnungen anzeigen",
+   "Back": "1) <code>ipconfig /all</code><br>2) <code>tracert</code> (Linux: <code>traceroute</code>)<br>3) <code>nslookup</code><br>4) <code>arp -a</code><br>Mehr: [[wiki:ipconfig]], [[wiki:Traceroute]], [[wiki:nslookup]]"
+  },
+  {
+   "id": "v2-4-5-ipconfig-optionen",
+   "nr": 469,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.4"
+   ],
+   "Question": "Was machen <code>ipconfig /release</code>, <code>/renew</code> und <code>/flushdns</code>?",
+   "Back": "<ul><li><code>/release</code> – DHCP-Adresse <b>freigeben</b></li><li><code>/renew</code> – <b>neue</b> Adresse vom DHCP-Server holen</li><li><code>/flushdns</code> – <b>DNS-Cache leeren</b>, zum Beispiel nach einem Serverumzug</li></ul>Unter Linux zeigt <code>ip a</code> die Adressen und <code>ip route</code> das Gateway. Mehr: [[wiki:ipconfig]]"
+  },
+  {
+   "id": "v2-4-5-ping-keine-antwort",
+   "nr": 470,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.4",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „Antwortet ein Gerät nicht auf ping, ist es ausgeschaltet.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>Eine <b>Firewall</b> kann ping (ICMP) blockieren. Teste dann den Dienst selbst, zum Beispiel die Webseite.<br>Mehr: [[wiki:Ping (Datenübertragung)|Ping]]"
+  },
+  {
+   "id": "v2-4-5-befehle-dateien",
+   "nr": 471,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.4"
+   ],
+   "Question": "Wie heißen die Befehle unter Windows und Linux: Inhalt anzeigen, kopieren, löschen, Ordner anlegen, Ordner wechseln?",
+   "Back": "<table><tr><th></th><th>Windows</th><th>Linux</th></tr><tr><td>anzeigen</td><td><code>dir</code></td><td><code>ls</code></td></tr><tr><td>kopieren</td><td><code>copy</code></td><td><code>cp</code></td></tr><tr><td>löschen</td><td><code>del</code></td><td><code>rm</code></td></tr><tr><td>Ordner anlegen</td><td><code>mkdir</code></td><td><code>mkdir</code></td></tr><tr><td>wechseln</td><td><code>cd</code></td><td><code>cd</code></td></tr></table>Gelöschtes landet dabei <b>nicht im Papierkorb</b>. Mehr: [[wiki:Kommandozeile]]"
+  },
+  {
+   "id": "v2-4-5-ls-l",
+   "nr": 472,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.4"
+   ],
+   "Question": "Was verrät dir diese Ausgabe von <code>ls -l</code>? <code>drwxr-x--- 2 anna vertrieb 4096 angebote</code>",
+   "Back": "[[svg:ls-l]]Es ist das <b>Verzeichnis</b> „angebote“. Andere Benutzer haben keinen Zugriff.<br>Mehr: [[wiki:ls (Unix)|ls]], [[wiki:Unix-Dateirechte]]"
+  },
+  {
+   "id": "v2-4-5-befehl-hilfe",
+   "nr": 473,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.5.4"
+   ],
+   "Question": "Du kennst die Optionen eines Befehls nicht. Wie bekommst du Hilfe in Windows und Linux?",
+   "Back": "<ul><li><b>Windows:</b> <code>befehl /?</code></li><li><b>Linux:</b> <code>man befehl</code> oder <code>befehl --help</code></li></ul>Eigene Kurzbefehle legst du unter Linux mit <code>alias ll='ls -l'</code> an, dauerhaft in der Datei <code>~/.bashrc</code>.<br>Mehr: [[wiki:Manpage|man]], [[wiki:Alias (Unix)|alias]]"
+  }
+ ]
+}

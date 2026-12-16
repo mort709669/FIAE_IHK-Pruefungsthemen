@@ -1,0 +1,593 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::4 IT-Lösungen::4.1 Konzeption ◆◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::3",
+  "Konzeption"
+ ],
+ "cards": [
+  {
+   "id": "v2-4-1-lasten-pflichten",
+   "nr": 357,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.1"
+   ],
+   "Question": "Was unterscheidet Lastenheft und Pflichtenheft?",
+   "Back": "[[svg:lasten-pflichten]]Reihenfolge: erst Lasten-, dann Pflichtenheft. Der Auftraggeber <b>bestätigt</b> das Pflichtenheft. Mehr: [[wiki:Lastenheft]], [[wiki:Pflichtenheft]]"
+  },
+  {
+   "id": "v2-4-1-lasten-pflichten-zuordnung",
+   "nr": 358,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.1",
+    "Zuordnung"
+   ],
+   "Question": "Lastenheft oder Pflichtenheft?",
+   "Front": "1) „Bei einem Plattenausfall dürfen keine Daten verloren gehen.“<br>2) „Server mit RAID 6 und täglicher Sicherung auf ein zweites System.“<br>3) „Die Anwendung läuft auf PostgreSQL 16.“<br>4) „Außendienstler sollen Kundendaten unterwegs sehen.“",
+   "Back": "<b>Lastenheft</b> (was?): 1 und 4<br><b>Pflichtenheft</b> (womit?): 2 und 3<br>Mehr: [[wiki:Lastenheft]]"
+  },
+  {
+   "id": "v2-4-1-bedarfsanalyse",
+   "nr": 359,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.1"
+   ],
+   "Question": "Du kennst den Ist- und den Soll-Zustand beim Kunden. Welche drei Schritte fehlen noch bis zum Lastenheft?",
+   "Back": "<ol><li><b>Abweichung</b> ermitteln: Was fehlt, was muss ersetzt werden?</li><li>Anforderungen <b>formulieren und ordnen</b> (Muss, Soll, Kann)</li><li><b>Rahmen</b> klären: Budget, Termin, Recht, Schnittstellen</li></ol>Mehr: [[wiki:Anforderungserhebung]]"
+  },
+  {
+   "id": "v2-4-1-funktional",
+   "nr": 360,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.1",
+    "Zuordnung"
+   ],
+   "Question": "Funktionale oder nichtfunktionale Anforderung?",
+   "Front": "1) Rechnung als PDF erzeugen<br>2) Antwortzeit unter 2 Sekunden<br>3) Kunden anlegen<br>4) Verfügbarkeit von 99,5 %",
+   "Back": "<b>Funktional</b> – *was* das System tut: 1 und 3<br><b>Nichtfunktional</b> – *wie gut* es das tut: 2 und 4<br>Mehr: [[wiki:Anforderung (Informatik)|Anforderung]]"
+  },
+  {
+   "id": "v2-4-1-anforderung-schlecht",
+   "nr": 361,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.1",
+    "FehlerFinden"
+   ],
+   "Question": "„Das System soll schnell sein.“ Was ist an dieser Anforderung schlecht? Formuliere sie besser.",
+   "Back": "„Schnell“ ist <b>nicht prüfbar</b>.<br>Besser: „Die Suche liefert bei <b>10.000 Kunden</b> in <b>höchstens 2 Sekunden</b> ein Ergebnis.“<br>Gute Anforderungen sind eindeutig, vollständig, widerspruchsfrei, realistisch und <b>prüfbar</b>.<br>Mehr: [[wiki:Anforderung (Informatik)|Anforderung]]"
+  },
+  {
+   "id": "v2-4-1-ist-aufnahme",
+   "nr": 362,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2"
+   ],
+   "Question": "Was untersuchst du bei der Ist-Aufnahme einer IT-Umgebung? Nenne fünf Bereiche.",
+   "Back": "<ul><li><b>Hardware:</b> Alter, Leistung, freie Steckplätze</li><li><b>Software:</b> Versionen, Lizenzen, Support-Ende</li><li><b>Netzwerk:</b> Bandbreite, freie Ports, WLAN</li><li><b>Benutzer:</b> Anzahl, Aufgaben, Vorkenntnisse</li><li><b>Sicherheit:</b> Rechte, Backup, Datenschutz</li></ul>Mehr: [[wiki:Ist-Analyse]]"
+  },
+  {
+   "id": "v2-4-1-qualitaetsmerkmale",
+   "nr": 363,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2",
+    "Zuordnung"
+   ],
+   "Question": "Welches Qualitätsmerkmal von Software ist gemeint?",
+   "Front": "1) Läuft sie auch unter Linux?<br>2) Wie viel RAM braucht sie?<br>3) Wie schnell lernt man sie?<br>4) Wie leicht lässt sie sich ändern?<br>5) Läuft sie monatelang ohne Absturz?",
+   "Back": "1) <b>Übertragbarkeit</b><br>2) <b>Effizienz</b><br>3) <b>Benutzbarkeit</b><br>4) <b>Wartbarkeit</b><br>5) <b>Zuverlässigkeit</b><br>Dazu kommt die <b>Funktionalität</b>. Mehr: [[wiki:ISO/IEC 9126]]"
+  },
+  {
+   "id": "v2-4-1-wartbarkeit",
+   "nr": 364,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2"
+   ],
+   "Question": "Woran erkennst du gut wartbare Software?",
+   "Back": "<ul><li><b>dokumentiert</b>, vor allem die Schnittstellen</li><li><b>modular</b>: Teile sind einzeln testbar</li><li><b>lose Kopplung</b>, hohe Kohäsion</li><li>keine Duplikate (<b>DRY</b>: Don't repeat yourself)</li></ul>Je länger Software genutzt wird, desto wichtiger. Mehr: [[wiki:Wartbarkeit]], [[wiki:Don’t repeat yourself|DRY]]"
+  },
+  {
+   "id": "v2-4-1-kopplung-kohaesion",
+   "nr": 365,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2"
+   ],
+   "Question": "Was bedeuten lose Kopplung und hohe Kohäsion?",
+   "Back": "<ul><li><b>Lose Kopplung:</b> Module hängen <b>wenig voneinander</b> ab. Eine Änderung wirkt nicht überall.</li><li><b>Hohe Kohäsion:</b> Ein Modul hat <b>genau eine</b> klare Aufgabe.</li></ul>Mehr: [[wiki:Kopplung (Softwareentwicklung)|Kopplung]], [[wiki:Kohäsion (Informatik)|Kohäsion]]"
+  },
+  {
+   "id": "v2-4-1-api",
+   "nr": 366,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2"
+   ],
+   "Question": "Was ist eine API?",
+   "Back": "<b>Application Programming Interface:</b> eine Schnittstelle, über die <b>andere Programme</b> Funktionen nutzen können.<br>Beispiel: Ein Webshop fragt über die API des Paketdienstes den Lieferstatus ab.<br>Mehr: [[wiki:Programmierschnittstelle]]"
+  },
+  {
+   "id": "v2-4-1-datenformate",
+   "nr": 367,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2",
+    "Zuordnung"
+   ],
+   "Question": "CSV, JSON oder XML?",
+   "Front": "1) <code>{\"nr\": 4711, \"ort\": \"Köln\"}</code><br>2) <code>4711;Muster GmbH;Köln</code><br>3) <code>&lt;kunde nr=\"4711\"&gt;&lt;ort&gt;Köln&lt;/ort&gt;&lt;/kunde&gt;</code>",
+   "Back": "1) <b>JSON</b> – kompakt, typisch für Web-APIs<br>2) <b>CSV</b> – einfache Tabelle ohne Datentypen<br>3) <b>XML</b> – mit Tags, gegen ein Schema prüfbar<br>Mehr: [[wiki:JSON]], [[wiki:CSV (Dateiformat)|CSV]], [[wiki:Extensible Markup Language|XML]]"
+  },
+  {
+   "id": "v2-4-1-schnittstelle-klaeren",
+   "nr": 368,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2"
+   ],
+   "Question": "Zwei Systeme sollen Daten austauschen. Was klärst du vorher?",
+   "Back": "<ul><li><b>Format</b> (CSV, JSON, XML) und <b>Zeichensatz</b> (UTF-8)</li><li><b>Übertragungsweg</b> und Häufigkeit</li><li><b>Zugriffsschutz</b></li><li><b>Fehlerbehandlung:</b> Was passiert bei falschen Daten?</li></ul>Mehr: [[wiki:Schnittstelle]], [[wiki:UTF-8]]"
+  },
+  {
+   "id": "v2-4-1-teststufen",
+   "nr": 369,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2"
+   ],
+   "Question": "Nenne die vier Teststufen von unten nach oben. Was prüft jede?",
+   "Back": "[[svg:testpyramide]]<ul><li><b>Komponente:</b> einzelne Funktion oder Klasse</li><li><b>Integration:</b> Zusammenspiel</li><li><b>System:</b> Ganzes gegen die Anforderungen</li><li><b>Abnahme:</b> durch den <b>Auftraggeber</b></li></ul>Mehr: [[wiki:Softwaretest]]"
+  },
+  {
+   "id": "v2-4-1-blackbox",
+   "nr": 370,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2"
+   ],
+   "Question": "Was unterscheidet Blackbox- und Whitebox-Test?",
+   "Back": "[[svg:blackbox-whitebox]]Mehr: [[wiki:Black-Box-Test]], [[wiki:White-Box-Test]]"
+  },
+  {
+   "id": "v2-4-1-grenzwerte",
+   "nr": 371,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2"
+   ],
+   "Question": "Ein Eingabefeld erlaubt ein Alter von 18 bis 65. Mit welchen Werten führst du einen Grenzwerttest durch?",
+   "Back": "<b>17, 18, 65 und 66</b><br>Fehler sitzen oft <b>an der Grenze</b>, zum Beispiel <code>&gt;</code> statt <code>&gt;=</code>.<br>Mehr: [[wiki:Äquivalenzklassentest|Grenzwertanalyse]]"
+  },
+  {
+   "id": "v2-4-1-barrierefrei",
+   "nr": 372,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.3"
+   ],
+   "Question": "Wann ist ein IT-System barrierefrei?",
+   "Back": "Wenn Menschen mit Behinderungen es<ul><li>in der <b>üblichen Weise</b>,</li><li><b>ohne besondere Erschwernis</b> und</li><li>grundsätzlich <b>ohne fremde Hilfe</b></li></ul>finden, erreichen und nutzen können. Hilfsmittel sind erlaubt.<br>Mehr: [[link:https://www.gesetze-im-internet.de/bgg/__4.html|§ 4 BGG]]"
+  },
+  {
+   "id": "v2-4-1-wcag-prinzipien",
+   "nr": 373,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.3"
+   ],
+   "Question": "Welche vier Prinzipien gelten für barrierefreie IT-Angebote?",
+   "Back": "[[svg:wcag]]Stufen der WCAG: A, <b>AA</b>, AAA (höchste). Mehr: [[wiki:Web Content Accessibility Guidelines|WCAG]]"
+  },
+  {
+   "id": "v2-4-1-barrieren-massnahmen",
+   "nr": 374,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.3",
+    "Zuordnung"
+   ],
+   "Question": "Welche Maßnahme hilft bei welcher Einschränkung?",
+   "Front": "1) Blindheit<br>2) Farbfehlsichtigkeit<br>3) Gehörlosigkeit<br>4) motorische Einschränkung",
+   "Back": "1) <b>Alternativtexte</b>, Struktur für Screenreader<br>2) zur Farbe immer <b>Text oder Symbol</b><br>3) <b>Untertitel</b>, Gebärdensprache<br>4) <b>Tastaturbedienung</b>, große Schaltflächen<br>Mehr: [[wiki:Barrierefreies Internet]]"
+  },
+  {
+   "id": "v2-4-1-kontrast",
+   "nr": 375,
+   "type": "typecloze",
+   "tags": [
+    "Quelle::4.1.3"
+   ],
+   "Question": "Welches Kontrastverhältnis verlangt die WCAG auf Stufe AA mindestens für normalen Text?",
+   "Text": "Mindestens {{c1::4,5}} : 1",
+   "Warning": "<b>Achtung:</b> Kriterium für normalen Text. Bei großer Schrift reicht 3 : 1.",
+   "Back Extra": "Mehr: [[wiki:Kontrast|Farbkontrast]], [[wiki:Web Content Accessibility Guidelines|WCAG]]"
+  },
+  {
+   "id": "v2-4-1-bfsg",
+   "nr": 376,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.3"
+   ],
+   "Question": "Was regelt das BFSG, und für wen gilt es?",
+   "Back": "Das <b>Barrierefreiheitsstärkungsgesetz</b> verpflichtet auch die <b>Privatwirtschaft</b>, zum Beispiel Onlineshops, Geldautomaten und E-Book-Reader.<ul><li>gilt seit dem <b>28. Juni 2025</b></li><li>für Angebote an <b>Verbraucher</b></li><li>Ausnahme: <b>Kleinstunternehmen</b>, die Dienstleistungen anbieten</li></ul>Mehr: [[link:https://www.gesetze-im-internet.de/bfsg/|BFSG]]"
+  },
+  {
+   "id": "v2-4-1-html-barriere",
+   "nr": 377,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.3",
+    "FehlerFinden"
+   ],
+   "Question": "Welche zwei Barrieren stecken in diesem HTML-Code?",
+   "Front": "<code>&lt;img src=\"chart.png\"&gt;</code><br><code>&lt;input type=\"text\" placeholder=\"Name\"&gt;</code>",
+   "Back": "1) Das Bild hat <b>keinen Alternativtext</b>: <code>alt=\"Umsatz 2025: …\"</code> ergänzen.<br>2) Das Feld hat <b>kein Label</b>. Der Platzhalter verschwindet beim Tippen: <code>&lt;label for=\"name\"&gt;Name&lt;/label&gt;</code> ergänzen.<br>Mehr: [[wiki:Alternativtext]]"
+  },
+  {
+   "id": "v2-4-1-pseudocode",
+   "nr": 378,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.4"
+   ],
+   "Question": "Was ist Pseudocode, und was unterscheidet ihn von PAP und Struktogramm?",
+   "Back": "Pseudocode beschreibt einen Algorithmus <b>als Text</b>, unabhängig von der Programmiersprache.<ul><li><b>PAP:</b> Symbole und Pfeile, anschaulich, aber schnell unübersichtlich</li><li><b>Struktogramm:</b> geschachtelte Blöcke, keine Sprünge möglich</li></ul>Mehr: [[wiki:Pseudocode]], [[wiki:Programmablaufplan]], [[wiki:Nassi-Shneiderman-Diagramm|Struktogramm]]"
+  },
+  {
+   "id": "v2-4-1-pseudocode-fehler",
+   "nr": 379,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.4",
+    "FehlerFinden"
+   ],
+   "Question": "Das Array <code>werte</code> hat fünf Einträge (Index 0 bis 4). Der Code soll zählen, wie viele über 100 liegen. In welcher Zeile ist der Fehler?",
+   "Front": "<code>1&nbsp;&nbsp;anzahl = 0</code><br><code>2&nbsp;&nbsp;FÜR i = 0 BIS 4</code><br><code>3&nbsp;&nbsp;&nbsp;&nbsp;WENN werte[i] &gt; 100 DANN</code><br><code>4&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;anzahl = 1</code><br><code>5&nbsp;&nbsp;&nbsp;&nbsp;ENDE WENN</code><br><code>6&nbsp;&nbsp;ENDE FÜR</code><br><code>7&nbsp;&nbsp;AUSGABE anzahl</code>",
+   "Back": "<b>Zeile 4</b> überschreibt den Zähler, statt ihn zu erhöhen. Das Ergebnis ist immer 0 oder 1.<br>Richtig: <code>anzahl = anzahl + 1</code><br>Prüfe bei solchen Aufgaben: <b>Startwert</b>, <b>Schleifengrenzen</b>, <b>Zuweisung</b>, <b>Vergleich</b>. Mehr: [[wiki:Pseudocode]]"
+  },
+  {
+   "id": "v2-4-1-pap-rabatt",
+   "nr": 380,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.4"
+   ],
+   "Question": "Zeichne einen Programmablaufplan: Summe einlesen, ab 1.000 € 10 % Rabatt abziehen, Summe ausgeben.",
+   "Back": "[[svg:pap-rabatt]]Abgerundet = Start/Ende, Rechteck = Operation, <b>Raute</b> = Verzweigung. Mehr: [[wiki:Programmablaufplan]]"
+  },
+  {
+   "id": "v2-4-1-struktogramm-rabatt",
+   "nr": 381,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.4"
+   ],
+   "Question": "Zeichne ein Struktogramm: alle Preise addieren, ab 1.000 € 10 % Rabatt abziehen, Summe ausgeben.",
+   "Back": "[[svg:struktogramm-rabatt]]Die Schleife umschließt ihren Block, die Verzweigung hat <b>zwei Spalten</b>. Mehr: [[wiki:Nassi-Shneiderman-Diagramm|Struktogramm]]"
+  },
+  {
+   "id": "v2-4-1-schleifen",
+   "nr": 382,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.4"
+   ],
+   "Question": "Was unterscheidet eine kopfgesteuerte von einer fußgesteuerten Schleife?",
+   "Back": "[[svg:schleifen]]Ist die Anzahl <b>bekannt</b>, nimmst du eine <b>Zählschleife</b> (FÜR). Mehr: [[wiki:Schleife (Programmierung)|Schleife]]"
+  },
+  {
+   "id": "v2-4-1-schreibtischtest",
+   "nr": 383,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.1.4",
+    "Rechnen"
+   ],
+   "Question": "Führe einen Schreibtischtest durch. Was wird ausgegeben?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<code>summe = 0</code><br><code>FÜR i = 1 BIS 5</code><br><code>&nbsp;&nbsp;WENN i % 2 == 1 DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;summe = summe + i</code><br><code>&nbsp;&nbsp;ENDE WENN</code><br><code>ENDE FÜR</code><br><code>AUSGABE summe</code>",
+   "Answer": "9",
+   "Example": "Nur ungerade Zahlen werden addiert: 1 + 3 + 5 = <b>9</b>",
+   "Back": "<code>i % 2 == 1</code> heißt: Der Rest bei Division durch 2 ist 1, also <b>ungerade</b>. Mehr: [[wiki:Schreibtischtest]]",
+   "Tipp": "Lege eine Tabelle mit <code>i</code> und <code>summe</code> an. <code>%</code> liefert den Rest der Division."
+  },
+  {
+   "id": "v2-4-1-schleife-fuss",
+   "nr": 384,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.1.4",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "Wie oft wird die Anweisung in der Schleife ausgeführt?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<code>x = 10</code><br><code>WIEDERHOLE</code><br><code>&nbsp;&nbsp;x = x + 1</code><br><code>BIS x &gt; 5</code>",
+   "Answer": "1",
+   "Example": "Fußgesteuert: erst ausführen (x = 11), <b>dann</b> prüfen. 11 &gt; 5 ist wahr → Ende.",
+   "Back": "Eine fußgesteuerte Schleife läuft <b>mindestens einmal</b>. Mehr: [[wiki:Schleife (Programmierung)|Schleife]]",
+   "Tipp": "Wann wird die Bedingung geprüft: <b>vor</b> oder <b>nach</b> dem ersten Durchlauf?"
+  },
+  {
+   "id": "v2-4-1-modulo",
+   "nr": 385,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.1.4",
+    "Rechnen"
+   ],
+   "Question": "Welches Ergebnis liefert <code>17 % 5</code>?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "2",
+   "Example": "17 : 5 = 3 Rest <b>2</b>, denn 3 × 5 = 15",
+   "Back": "Typisch für Modulo: <b>gerade Zahlen</b> erkennen (<code>zahl % 2 == 0</code>) oder Restminuten berechnen (<code>135 % 60 = 15</code>). Mehr: [[wiki:Division mit Rest|Modulo]]",
+   "Tipp": "Modulo liefert den <b>Rest</b> der Division. Wie oft passt die 5 ganz hinein?"
+  },
+  {
+   "id": "v2-4-1-switch-break",
+   "nr": 386,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.4",
+    "FehlerFinden"
+   ],
+   "Question": "<code>prioritaet</code> ist 1. Welchen Wert hat <code>frist</code> am Ende, und warum?",
+   "Front": "<code>switch (prioritaet) {</code><br><code>&nbsp;&nbsp;case 1: frist = 4;</code><br><code>&nbsp;&nbsp;case 2: frist = 8; break;</code><br><code>&nbsp;&nbsp;default: frist = 24;</code><br><code>}</code>",
+   "Back": "<div class=\"result\">8</div>Nach <code>case 1</code> fehlt <code>break</code>. Das Programm läuft in den nächsten Fall <b>weiter</b> und überschreibt den Wert.<br>Mehr: [[wiki:Bedingte Anweisung und Verzweigung|Verzweigung]]"
+  },
+  {
+   "id": "v2-4-1-bubblesort",
+   "nr": 387,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.4"
+   ],
+   "Question": "Sortiere die Liste 5, 3, 8, 1 mit Bubblesort. Wie sieht sie nach jedem Durchlauf aus?",
+   "Back": "Immer zwei <b>Nachbarn</b> vergleichen und bei falscher Reihenfolge tauschen (↔):[[svg:bubblesort]]Nach jedem Durchlauf steht der <b>nächstgrößte</b> Wert hinten. Mehr: [[wiki:Bubblesort]]"
+  },
+  {
+   "id": "v2-4-1-tauschen",
+   "nr": 388,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.4",
+    "FehlerFinden"
+   ],
+   "Question": "Zwei Werte sollen getauscht werden. Was ist hier falsch?",
+   "Front": "<code>a = b</code><br><code>b = a</code>",
+   "Back": "Der alte Wert von <code>a</code> ist nach der ersten Zeile <b>überschrieben</b>, beide Variablen sind gleich.<br>Richtig mit <b>Hilfsvariable</b>:<br><code>hilf = a</code><br><code>a = b</code><br><code>b = hilf</code><br>Mehr: [[wiki:Dreieckstausch]]"
+  },
+  {
+   "id": "v2-4-1-uml-klasse",
+   "nr": 389,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5"
+   ],
+   "Question": "Wie ist eine Klasse im UML-Klassendiagramm aufgebaut?",
+   "Back": "[[svg:uml-klasse]]Schreibweise: <code>name : Typ</code>, bei Methoden <code>name(parameter) : Rückgabetyp</code>. Mehr: [[wiki:Klassendiagramm]]"
+  },
+  {
+   "id": "v2-4-1-uml-sichtbarkeit",
+   "nr": 390,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5",
+    "Zuordnung"
+   ],
+   "Question": "Was bedeuten die Zeichen <code>+</code>, <code>-</code> und <code>#</code> im Klassendiagramm?",
+   "Back": "<ul><li><code>+</code> <b>public:</b> Zugriff von überall</li><li><code>-</code> <b>private:</b> nur die Klasse selbst</li><li><code>#</code> <b>protected:</b> Klasse und Unterklassen</li></ul>Attribute sind meist <b>private</b>. Zugriff gibt es über Methoden. Mehr: [[wiki:Klassendiagramm]], [[wiki:Datenkapselung (Programmierung)|Datenkapselung]]"
+  },
+  {
+   "id": "v2-4-1-uml-beziehungen",
+   "nr": 391,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5"
+   ],
+   "Question": "Wie zeichnest du Assoziation, Aggregation, Komposition und Vererbung?",
+   "Back": "[[svg:uml-beziehungen]]Die Raute sitzt am <b>Ganzen</b>, das Dreieck an der <b>Oberklasse</b>. Mehr: [[wiki:Assoziation (UML)|Aggregation und Komposition]]"
+  },
+  {
+   "id": "v2-4-1-aggregation-komposition",
+   "nr": 392,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5",
+    "Zuordnung"
+   ],
+   "Question": "Aggregation oder Komposition?",
+   "Front": "1) Rechnung – Rechnungsposition<br>2) Team – Mitarbeiter<br>3) Gebäude – Raum",
+   "Back": "<b>Komposition</b> (Teil existiert nicht ohne das Ganze): 1 und 3<br><b>Aggregation</b> (Teil existiert auch allein): 2<br>Mehr: [[wiki:Assoziation (UML)|Assoziation in der UML]]"
+  },
+  {
+   "id": "v2-4-1-multiplizitaet",
+   "nr": 393,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5"
+   ],
+   "Question": "Wie liest du: Kunde <code>1</code> —— <code>0..*</code> Ticket? Was bedeutet <code>1..*</code>?",
+   "Back": "Ein Kunde hat <b>beliebig viele</b> Tickets (auch keines). Ein Ticket gehört zu <b>genau einem</b> Kunden.<br><code>1..*</code> heißt <b>mindestens eins</b>.<br>Die Zahl steht immer am <b>anderen Ende</b> der Linie. Mehr: [[wiki:Multiplizität (UML)|Multiplizität]]"
+  },
+  {
+   "id": "v2-4-1-use-case",
+   "nr": 394,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5"
+   ],
+   "Question": "Woran erkennst du «include» und «extend» im Anwendungsfalldiagramm?",
+   "Back": "[[svg:use-case]]<ul><li><b>include:</b> wird <b>immer</b> mit ausgeführt</li><li><b>extend:</b> nur <b>bei Bedarf</b>, Pfeil zum Basisfall</li></ul>Mehr: [[wiki:Anwendungsfalldiagramm]]"
+  },
+  {
+   "id": "v2-4-1-aktivitaet-symbole",
+   "nr": 395,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5"
+   ],
+   "Question": "Welche Symbole hat ein Aktivitätsdiagramm?",
+   "Back": "[[svg:aktivitaet-symbole]]Vorteil gegenüber dem PAP: Es zeigt auch <b>parallele</b> Abläufe. Mehr: [[wiki:Aktivitätsdiagramm]]"
+  },
+  {
+   "id": "v2-4-1-uml-diagrammwahl",
+   "nr": 396,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5",
+    "Zuordnung"
+   ],
+   "Question": "Welches UML-Diagramm passt?",
+   "Front": "1) Welche Rollen nutzen welche Funktionen?<br>2) In welcher Reihenfolge tauschen Browser und Server Nachrichten aus?<br>3) Welche Klassen und Attribute gibt es?<br>4) Welche Status kann ein Ticket haben?<br>5) Wie läuft die Bestellung Schritt für Schritt ab?",
+   "Back": "1) <b>Anwendungsfalldiagramm</b><br>2) <b>Sequenzdiagramm</b><br>3) <b>Klassendiagramm</b><br>4) <b>Zustandsdiagramm</b><br>5) <b>Aktivitätsdiagramm</b><br>Mehr: [[wiki:Unified Modeling Language|UML]]"
+  },
+  {
+   "id": "v2-4-1-zustandsdiagramm",
+   "nr": 397,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5"
+   ],
+   "Question": "Was zeigt ein Zustandsdiagramm? Skizziere es für ein Support-Ticket.",
+   "Back": "Es zeigt, welche <b>Zustände</b> ein Objekt hat und welche <b>Ereignisse</b> es wechseln lassen.[[svg:zustand-ticket]]Mehr: [[wiki:Zustandsdiagramm (UML)|Zustandsdiagramm]]"
+  },
+  {
+   "id": "v2-4-1-sequenzdiagramm",
+   "nr": 398,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5"
+   ],
+   "Question": "Wie liest du ein Sequenzdiagramm?",
+   "Back": "Die Zeit läuft von <b>oben nach unten</b>. Durchgezogener Pfeil = Nachricht, <b>gestrichelt</b> = Antwort.[[svg:sequenz-login]]Mehr: [[wiki:Sequenzdiagramm]]"
+  },
+  {
+   "id": "v2-4-1-objekt-klasse-diagramm",
+   "nr": 399,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.5"
+   ],
+   "Question": "Was unterscheidet ein Objektdiagramm vom Klassendiagramm?",
+   "Back": "<ul><li><b>Klassendiagramm:</b> Bauplan mit Attributen, <b>Datentypen</b> und Methoden</li><li><b>Objektdiagramm:</b> Momentaufnahme konkreter Objekte mit <b>Werten</b>, ohne Methoden</li></ul>Schreibweise: <code>kunde1 : Kunde</code> (unterstrichen), <code>ort = \"Köln\"</code>. Mehr: [[wiki:Objektdiagramm]]"
+  },
+  {
+   "id": "v2-4-1-usability-ux",
+   "nr": 400,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.6"
+   ],
+   "Question": "Was unterscheidet Usability und User Experience?",
+   "Back": "<ul><li><b>Usability:</b> Gebrauchstauglichkeit – Ziele <b>effektiv, effizient und zufriedenstellend</b> erreichen</li><li><b>User Experience (UX):</b> das <b>gesamte Erlebnis</b> vor, während und nach der Nutzung, auch Gefühle</li></ul>Usability ist ein Teil der UX. Mehr: [[wiki:Gebrauchstauglichkeit (Produkt)|Gebrauchstauglichkeit]], [[wiki:User Experience]]"
+  },
+  {
+   "id": "v2-4-1-iso9241",
+   "nr": 401,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.6",
+    "Zuordnung"
+   ],
+   "Question": "Welches Interaktionsprinzip der ISO 9241-110 ist umgesetzt?",
+   "Front": "1) Rückfrage vor dem Löschen<br>2) Fortschrittsanzeige „Schritt 2 von 4“<br>3) „Speichern“ ist immer an derselben Stelle<br>4) Der Ort wird aus der PLZ ergänzt<br>5) Es gibt „Zurück“ und „Abbrechen“",
+   "Back": "1) <b>Robustheit gegen Benutzungsfehler</b><br>2) <b>Selbstbeschreibungsfähigkeit</b><br>3) <b>Erwartungskonformität</b><br>4) <b>Aufgabenangemessenheit</b><br>5) <b>Steuerbarkeit</b><br>Außerdem: Erlernbarkeit, Benutzerbindung. Mehr: [[wiki:ISO 9241]]"
+  },
+  {
+   "id": "v2-4-1-entwurfsstufen",
+   "nr": 402,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.6"
+   ],
+   "Question": "Was unterscheidet Scribble, Wireframe, Mock-up und Prototyp?",
+   "Back": "[[svg:entwurfsstufen]]Je früher ein Fehler auffällt, desto <b>billiger</b> ist die Korrektur. Mehr: [[wiki:Papierprototyp]], [[wiki:Mock-up]]"
+  },
+  {
+   "id": "v2-4-1-steuerelemente",
+   "nr": 403,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.6"
+   ],
+   "Question": "Wann nimmst du Optionsfelder, Kontrollkästchen oder eine Auswahlliste?",
+   "Back": "[[svg:steuerelemente]]Mehr: [[wiki:Steuerelement]], [[wiki:Radiobutton]], [[wiki:Checkbox]]"
+  },
+  {
+   "id": "v2-4-1-fehlermeldung",
+   "nr": 404,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.6",
+    "FehlerFinden"
+   ],
+   "Question": "Beim Absenden eines Formulars erscheint „Fehler 42“, und alle Eingaben sind weg. Was machst du besser?",
+   "Back": "<ul><li>Meldung <b>konkret</b> und <b>direkt am Feld</b>: „Bitte eine PLZ mit 5 Ziffern eingeben.“</li><li>Eingaben <b>erhalten</b></li><li><b>Pflichtfelder</b> vorher kennzeichnen</li></ul>Mehr: [[wiki:Fehlermeldung]], [[wiki:Gebrauchstauglichkeit (Produkt)|Gebrauchstauglichkeit]]"
+  },
+  {
+   "id": "v2-4-1-corporate-identity",
+   "nr": 405,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.6"
+   ],
+   "Question": "Woraus besteht die Corporate Identity?",
+   "Back": "[[svg:corporate-identity]]Falle: Corporate <b>Design</b> ist nur <b>ein Teil</b> der Identity. Mehr: [[wiki:Corporate Identity]], [[wiki:Corporate Design]]"
+  },
+  {
+   "id": "v2-4-1-responsive",
+   "nr": 406,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.6"
+   ],
+   "Question": "Was bedeutet Responsive Design?",
+   "Back": "Das Layout <b>passt sich der Bildschirmgröße an</b>: Am PC stehen Spalten nebeneinander, am Smartphone untereinander.<br>Umsetzung im Web: flexible Breiten und <b>Media Queries</b> in CSS.<br>Mehr: [[wiki:Responsive Webdesign]]"
+  },
+  {
+   "id": "v2-4-1-testpyramide-luecke",
+   "nr": 874,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.2",
+    "Lückenbild"
+   ],
+   "Question": "Welche zwei Teststufen fehlen in der Pyramide?",
+   "Front": "[[svg:testpyramide?Systemtest;Integrationstest]]",
+   "Back": "Von unten nach oben: erst einzelne Teile, dann ihr Zusammenspiel, dann das ganze System.<br>Mehr: [[wiki:Softwaretest]]"
+  },
+  {
+   "id": "v2-4-1-wcag-luecke",
+   "nr": 875,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.3",
+    "Lückenbild"
+   ],
+   "Question": "Welche zwei Prinzipien der Barrierefreiheit fehlen?",
+   "Front": "[[svg:wcag?Bedienbar;Robust]]",
+   "Back": "Alle vier: wahrnehmbar, bedienbar, verständlich, robust.<br>Mehr: [[wiki:Web Content Accessibility Guidelines|WCAG]]"
+  },
+  {
+   "id": "v2-4-1-entwurf-luecke",
+   "nr": 876,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.1.6",
+    "Lückenbild"
+   ],
+   "Question": "Vom Entwurf zum Prototyp: Welche zwei Stufen fehlen?",
+   "Front": "[[svg:entwurfsstufen?Wireframe;Mock-up]]",
+   "Back": "Jede Stufe zeigt mehr: erst Anordnung, dann Aussehen, dann Bedienung.<br>Mehr: [[wiki:Papierprototyp]], [[wiki:Mock-up]]"
+  }
+ ]
+}

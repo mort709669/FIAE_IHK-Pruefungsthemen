@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="310" viewBox="0 0 780 310" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Wer verwaltet was bei On-Premises, IaaS, PaaS und SaaS</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<text x="285" y="24" font-size="15" fill="#9370db" font-weight="bold">On-Premises</text>
+<text x="420" y="24" font-size="15" fill="#9370db" font-weight="bold">IaaS</text>
+<text x="555" y="24" font-size="15" fill="#9370db" font-weight="bold">PaaS</text>
+<text x="690" y="24" font-size="15" fill="#9370db" font-weight="bold">SaaS</text>
+<text x="205" y="65" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Daten, Benutzerrechte</text>
+<rect x="220" y="40" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="285" y="65" font-size="14" fill="#333333">Kunde</text>
+<rect x="355" y="40" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="420" y="65" font-size="14" fill="#333333">Kunde</text>
+<rect x="490" y="40" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="555" y="65" font-size="14" fill="#333333">Kunde</text>
+<rect x="625" y="40" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="690" y="65" font-size="14" fill="#333333">Kunde</text>
+<text x="205" y="111" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Anwendung</text>
+<rect x="220" y="86" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="285" y="111" font-size="14" fill="#333333">Kunde</text>
+<rect x="355" y="86" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="420" y="111" font-size="14" fill="#333333">Kunde</text>
+<rect x="490" y="86" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="555" y="111" font-size="14" fill="#333333">Kunde</text>
+<rect x="625" y="86" width="130" height="40" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="690" y="111" font-size="14" fill="#333333">Anbieter</text>
+<text x="205" y="157" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Laufzeitumgebung</text>
+<rect x="220" y="132" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="285" y="157" font-size="14" fill="#333333">Kunde</text>
+<rect x="355" y="132" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="420" y="157" font-size="14" fill="#333333">Kunde</text>
+<rect x="490" y="132" width="130" height="40" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="555" y="157" font-size="14" fill="#333333">Anbieter</text>
+<rect x="625" y="132" width="130" height="40" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="690" y="157" font-size="14" fill="#333333">Anbieter</text>
+<text x="205" y="203" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Betriebssystem</text>
+<rect x="220" y="178" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="285" y="203" font-size="14" fill="#333333">Kunde</text>
+<rect x="355" y="178" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="420" y="203" font-size="14" fill="#333333">Kunde</text>
+<rect x="490" y="178" width="130" height="40" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="555" y="203" font-size="14" fill="#333333">Anbieter</text>
+<rect x="625" y="178" width="130" height="40" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="690" y="203" font-size="14" fill="#333333">Anbieter</text>
+<text x="205" y="249" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">Virtualisierung, Hardware, Netz</text>
+<rect x="220" y="224" width="130" height="40" rx="6" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="285" y="249" font-size="14" fill="#333333">Kunde</text>
+<rect x="355" y="224" width="130" height="40" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="420" y="249" font-size="14" fill="#333333">Anbieter</text>
+<rect x="490" y="224" width="130" height="40" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="555" y="249" font-size="14" fill="#333333">Anbieter</text>
+<rect x="625" y="224" width="130" height="40" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="690" y="249" font-size="14" fill="#333333">Anbieter</text>
+<rect x="220" y="280" width="22" height="16" rx="3" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="250" y="293" font-size="13" fill="#9370db" text-anchor="start">Kunde verwaltet</text>
+<rect x="420" y="280" width="22" height="16" rx="3" fill="#a5d6a7" stroke="#9370db" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="450" y="293" font-size="13" fill="#9370db" text-anchor="start">Anbieter verwaltet (gestrichelt)</text>
+</svg>

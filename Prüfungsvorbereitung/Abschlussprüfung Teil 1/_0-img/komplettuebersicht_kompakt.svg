@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="705" viewBox="0 0 1140 705" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Alle 33 Unterthemen der AP1 entlang eines Kundenauftrags in sechs Phasen, darunter Technik, IT-Sicherheit, Qualität und Organisation als Grundlage für alle Phasen</title>
+  <defs>
+    <marker id="pfeil" markerWidth="10" markerHeight="9" refX="9" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L10 4.5 L0 9 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <path d="M1037 40 V22 H103 V41" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#pfeil)"/>
+  <text x="570" y="15" font-size="12" text-anchor="middle" fill="#9370db">Folgeauftrag: Erfahrungen fließen in die nächste Beratung und Kalkulation ein</text>
+  <polygon points="14,44 181,44 197,75 181,106 14,106" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="32" y="83" font-size="24" font-weight="bold" fill="#333333">1</text>
+  <text x="54" y="71" font-size="14" font-weight="bold" fill="#333333">Kunden</text>
+  <text x="54" y="89" font-size="14" font-weight="bold" fill="#333333">verstehen</text>
+  <text x="103" y="128" font-size="12" text-anchor="middle" fill="#9370db">Was braucht der Kunde?</text>
+  <rect x="14" y="142" width="179" height="46" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="23" y="161" font-size="13" font-weight="bold" fill="#333333">2.1  ◆</text>
+  <text x="23" y="178" font-size="12" fill="#333333">Märkte</text>
+  <rect x="14" y="195" width="179" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="23" y="214" font-size="13" font-weight="bold" fill="#333333">2.2</text>
+  <text x="23" y="231" font-size="12" fill="#333333">Bedarfsanalyse</text>
+  <rect x="14" y="248" width="179" height="46" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="23" y="267" font-size="13" font-weight="bold" fill="#333333">2.3  ◆</text>
+  <text x="23" y="284" font-size="12" fill="#333333">Kundenberatung</text>
+  <rect x="14" y="301" width="179" height="46" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="23" y="320" font-size="13" font-weight="bold" fill="#333333">2.4  ◆</text>
+  <text x="23" y="337" font-size="12" fill="#333333">Präsentation</text>
+  <rect x="14" y="354" width="179" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="23" y="373" font-size="13" font-weight="bold" fill="#333333">2.5</text>
+  <text x="23" y="390" font-size="12" fill="#333333">Marketing</text>
+  <path d="M103 407 V417" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="103" y="433" font-size="12" font-weight="bold" text-anchor="middle" fill="#9370db">Bedarf ist geklärt</text>
+  <polygon points="201,44 367,44 383,75 367,106 201,106 213,75" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="219" y="83" font-size="24" font-weight="bold" fill="#333333">2</text>
+  <text x="241" y="71" font-size="14" font-weight="bold" fill="#333333">Vereinbaren</text>
+  <text x="241" y="89" font-size="14" font-weight="bold" fill="#333333">und planen</text>
+  <text x="290" y="121" font-size="12" text-anchor="middle" fill="#9370db">Lohnt es sich?</text>
+  <text x="290" y="135" font-size="12" text-anchor="middle" fill="#9370db">Wie gehen wir vor?</text>
+  <rect x="201" y="142" width="179" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="210" y="161" font-size="13" font-weight="bold" fill="#333333">1.2</text>
+  <text x="210" y="178" font-size="12" fill="#333333">Machbarkeit, Kalkulation</text>
+  <rect x="201" y="195" width="179" height="46" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="210" y="214" font-size="13" font-weight="bold" fill="#333333">7.3  ◆</text>
+  <text x="210" y="231" font-size="12" fill="#333333">Leistungserbringung</text>
+  <rect x="201" y="248" width="179" height="46" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="210" y="267" font-size="13" font-weight="bold" fill="#333333">7.1  ◆◆</text>
+  <text x="210" y="284" font-size="12" fill="#333333">Verträge</text>
+  <rect x="201" y="301" width="179" height="46" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="210" y="320" font-size="13" font-weight="bold" fill="#333333">1.1  ◆◆</text>
+  <text x="210" y="337" font-size="12" fill="#333333">Projektmanagement</text>
+  <path d="M290 354 V417" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="290" y="433" font-size="12" font-weight="bold" text-anchor="middle" fill="#9370db">Vertrag und Projektplan</text>
+  <polygon points="387,44 554,44 570,75 554,106 387,106 399,75" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="405" y="83" font-size="24" font-weight="bold" fill="#333333">3</text>
+  <text x="427" y="71" font-size="14" font-weight="bold" fill="#333333">Entwerfen und</text>
+  <text x="427" y="89" font-size="14" font-weight="bold" fill="#333333">auswählen</text>
+  <text x="477" y="128" font-size="12" text-anchor="middle" fill="#9370db">Welche Lösung passt?</text>
+  <rect x="387" y="142" width="179" height="46" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="396" y="161" font-size="13" font-weight="bold" fill="#333333">4.1  ◆◆◆</text>
+  <text x="396" y="178" font-size="12" fill="#333333">IT-Konzeption</text>
+  <rect x="387" y="195" width="179" height="46" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="396" y="214" font-size="13" font-weight="bold" fill="#333333">4.2  ◆</text>
+  <text x="396" y="231" font-size="12" fill="#333333">Hardware-Auswahl</text>
+  <rect x="387" y="248" width="179" height="46" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="396" y="267" font-size="13" font-weight="bold" fill="#333333">4.3  ◆</text>
+  <text x="396" y="284" font-size="12" fill="#333333">Software-Auswahl</text>
+  <rect x="387" y="301" width="179" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="396" y="320" font-size="13" font-weight="bold" fill="#333333">4.4</text>
+  <text x="396" y="337" font-size="12" fill="#333333">Recht und Lizenzen</text>
+  <rect x="387" y="354" width="179" height="46" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="396" y="373" font-size="13" font-weight="bold" fill="#333333">3.4  ◆◆</text>
+  <text x="396" y="390" font-size="12" fill="#333333">Wirtschaftlichkeit</text>
+  <path d="M477 407 V417" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="477" y="433" font-size="12" font-weight="bold" text-anchor="middle" fill="#9370db">Konzept und Auswahl</text>
+  <polygon points="574,44 741,44 757,75 741,106 574,106 586,75" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="592" y="83" font-size="24" font-weight="bold" fill="#333333">4</text>
+  <text x="614" y="80" font-size="14" font-weight="bold" fill="#333333">Umsetzen</text>
+  <text x="663" y="128" font-size="12" text-anchor="middle" fill="#9370db">Wie bauen wir es?</text>
+  <rect x="574" y="142" width="179" height="46" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="583" y="161" font-size="13" font-weight="bold" fill="#333333">4.5  ◆</text>
+  <text x="583" y="178" font-size="12" fill="#333333">Installation</text>
+  <rect x="574" y="195" width="179" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="583" y="214" font-size="13" font-weight="bold" fill="#333333">4.6</text>
+  <text x="583" y="231" font-size="12" fill="#333333">Programmieren</text>
+  <rect x="574" y="248" width="179" height="46" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="583" y="267" font-size="13" font-weight="bold" fill="#333333">4.7  ◆◆◆</text>
+  <text x="583" y="284" font-size="12" fill="#333333">Werkzeuge, Tests</text>
+  <rect x="574" y="301" width="179" height="46" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="583" y="320" font-size="13" font-weight="bold" fill="#333333">4.8  ◆◆</text>
+  <text x="583" y="337" font-size="12" fill="#333333">Datenbanken</text>
+  <path d="M663 354 V417" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="663" y="433" font-size="12" font-weight="bold" text-anchor="middle" fill="#9370db">Fertiges System</text>
+  <polygon points="761,44 927,44 943,75 927,106 761,106 773,75" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="779" y="83" font-size="24" font-weight="bold" fill="#333333">5</text>
+  <text x="801" y="71" font-size="14" font-weight="bold" fill="#333333">Prüfen und</text>
+  <text x="801" y="89" font-size="14" font-weight="bold" fill="#333333">übergeben</text>
+  <text x="850" y="128" font-size="12" text-anchor="middle" fill="#9370db">Erfüllt es die Anforderungen?</text>
+  <rect x="761" y="142" width="179" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="770" y="161" font-size="13" font-weight="bold" fill="#333333">5.2</text>
+  <text x="770" y="178" font-size="12" fill="#333333">Qualität prüfen</text>
+  <rect x="761" y="195" width="179" height="46" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="770" y="214" font-size="13" font-weight="bold" fill="#333333">7.5  ◆</text>
+  <text x="770" y="231" font-size="12" fill="#333333">Veränderungen</text>
+  <rect x="761" y="248" width="179" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="770" y="267" font-size="13" font-weight="bold" fill="#333333">7.6</text>
+  <text x="770" y="284" font-size="12" fill="#333333">Übergabe, Abnahme</text>
+  <path d="M850 301 V417" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="850" y="433" font-size="12" font-weight="bold" text-anchor="middle" fill="#9370db">Abnahme und Rechnung</text>
+  <polygon points="947,44 1114,44 1130,75 1114,106 947,106 959,75" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="965" y="83" font-size="24" font-weight="bold" fill="#333333">6</text>
+  <text x="987" y="71" font-size="14" font-weight="bold" fill="#333333">Betreiben und</text>
+  <text x="987" y="89" font-size="14" font-weight="bold" fill="#333333">auswerten</text>
+  <text x="1037" y="121" font-size="12" text-anchor="middle" fill="#9370db">Läuft es?</text>
+  <text x="1037" y="135" font-size="12" text-anchor="middle" fill="#9370db">Was lernen wir?</text>
+  <rect x="947" y="142" width="179" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="956" y="161" font-size="13" font-weight="bold" fill="#333333">1.3</text>
+  <text x="956" y="178" font-size="12" fill="#333333">Störungen und Support</text>
+  <rect x="947" y="195" width="179" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="956" y="214" font-size="13" font-weight="bold" fill="#333333">7.7</text>
+  <text x="956" y="231" font-size="12" fill="#333333">Auswertung</text>
+  <path d="M1037 248 V417" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <text x="1037" y="433" font-size="12" font-weight="bold" text-anchor="middle" fill="#9370db">Erfahrung und Folgeauftrag</text>
+  <text x="14" y="457" font-size="14" font-weight="bold" fill="#9370db">In allen Phasen wichtig</text>
+  <rect x="14" y="467" width="1112" height="60" rx="8" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="26" y="492" font-size="14" font-weight="bold" fill="#9370db">Technisches Wissen</text>
+  <text x="26" y="510" font-size="12" fill="#9370db">braucht man vor allem beim Beraten, Auswählen und Umsetzen</text>
+  <rect x="406" y="474" width="231" height="46" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="415" y="493" font-size="13" font-weight="bold" fill="#333333">3.1  ◆◆</text>
+  <text x="415" y="510" font-size="12" fill="#333333">IT-Systeme und Netze</text>
+  <rect x="647" y="474" width="231" height="46" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="656" y="493" font-size="13" font-weight="bold" fill="#333333">3.3  ◆◆◆</text>
+  <text x="656" y="510" font-size="12" fill="#333333">Hardware und Rechnen</text>
+  <rect x="887" y="474" width="231" height="46" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="896" y="493" font-size="13" font-weight="bold" fill="#333333">3.2  ◆</text>
+  <text x="896" y="510" font-size="12" fill="#333333">Software und VMs</text>
+  <rect x="14" y="535" width="1112" height="60" rx="8" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="26" y="560" font-size="14" font-weight="bold" fill="#9370db">IT-Sicherheit</text>
+  <text x="26" y="578" font-size="12" fill="#9370db">von Anfang an mitdenken, nicht erst am Ende</text>
+  <rect x="406" y="542" width="162" height="46" rx="6" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="415" y="561" font-size="13" font-weight="bold" fill="#333333">6.1  ◆◆</text>
+  <text x="415" y="578" font-size="12" fill="#333333">Schutzziele und Recht</text>
+  <path d="M570 565 H588" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <rect x="590" y="542" width="162" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="598" y="561" font-size="13" font-weight="bold" fill="#333333">6.2</text>
+  <text x="598" y="578" font-size="12" fill="#333333">Schutzbedarf, Risiko</text>
+  <path d="M753 565 H771" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <rect x="773" y="542" width="162" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="782" y="561" font-size="13" font-weight="bold" fill="#333333">6.3</text>
+  <text x="782" y="578" font-size="12" fill="#333333">Sicherheitskonzept</text>
+  <path d="M936 565 H954" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#pfeil)"/>
+  <rect x="956" y="542" width="162" height="46" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="966" y="561" font-size="13" font-weight="bold" fill="#333333">6.4  ◆◆◆</text>
+  <text x="966" y="578" font-size="12" fill="#333333">Schutzmaßnahmen</text>
+  <rect x="14" y="603" width="1112" height="60" rx="8" fill="none" stroke="#9370db" stroke-width="1.2"/>
+  <text x="26" y="628" font-size="14" font-weight="bold" fill="#9370db">Qualität und Unternehmen</text>
+  <text x="26" y="646" font-size="12" fill="#9370db">der Rahmen, in dem jeder Auftrag abläuft</text>
+  <rect x="406" y="610" width="231" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="415" y="629" font-size="13" font-weight="bold" fill="#333333">5.1</text>
+  <text x="415" y="646" font-size="12" fill="#333333">Qualitätsbegriffe</text>
+  <rect x="647" y="610" width="231" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="656" y="629" font-size="13" font-weight="bold" fill="#333333">7.2</text>
+  <text x="656" y="646" font-size="12" fill="#333333">Unternehmensziele</text>
+  <rect x="887" y="610" width="231" height="46" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="896" y="629" font-size="13" font-weight="bold" fill="#333333">7.4</text>
+  <text x="896" y="646" font-size="12" fill="#333333">Organisation</text>
+  <text x="14" y="689" font-size="12" font-weight="bold" fill="#9370db">Prüfungsrelevanz:</text>
+  <rect x="138" y="677" width="22" height="15" rx="3" fill="#ffe082" stroke="#9370db" stroke-width="1.4"/>
+  <text x="167" y="689" font-size="12" fill="#9370db">◆◆◆ sehr wichtig</text>
+  <rect x="296" y="677" width="22" height="15" rx="3" fill="#90caf9" stroke="#9370db" stroke-width="1.4"/>
+  <text x="325" y="689" font-size="12" fill="#9370db">◆◆ wichtig</text>
+  <rect x="414" y="677" width="22" height="15" rx="3" fill="#a5d6a7" stroke="#9370db" stroke-width="1.4"/>
+  <text x="444" y="689" font-size="12" fill="#9370db">◆ weniger wichtig</text>
+  <rect x="567" y="677" width="22" height="15" rx="3" fill="#ececff" stroke="#9370db" stroke-width="1.4"/>
+  <text x="596" y="689" font-size="12" fill="#9370db">ohne ◆: nicht gesondert hervorgehoben</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="265" viewBox="0 0 780 265" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Ablauf eines Beratungsgesprächs in sechs Phasen</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<path d="M240 60H278" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M500 60H538" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M650 105V135H130V163" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M240 210H278" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M500 210H538" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="20" y="15" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="130" y="48" font-size="16" fill="#333333" font-weight="bold">1. Kontakt</text>
+<text x="130" y="66" font-size="13" fill="#333333">Begrüßung,</text>
+<text x="130" y="83" font-size="13" fill="#333333">Vertrauen aufbauen</text>
+<rect x="280" y="15" width="220" height="90" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="390" y="48" font-size="16" fill="#333333" font-weight="bold">2. Bedarfsermittlung</text>
+<text x="390" y="66" font-size="13" fill="#333333">fragen, zuhören,</text>
+<text x="390" y="83" font-size="13" fill="#333333">zusammenfassen</text>
+<rect x="540" y="15" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="650" y="48" font-size="16" fill="#333333" font-weight="bold">3. Lösung präsentieren</text>
+<text x="650" y="66" font-size="13" fill="#333333">Nutzen für den</text>
+<text x="650" y="83" font-size="13" fill="#333333">Kunden zeigen</text>
+<rect x="20" y="165" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="130" y="206.5" font-size="16" fill="#333333" font-weight="bold">4. Einwände behandeln</text>
+<text x="130" y="224.5" font-size="13" fill="#333333">Bedenken klären</text>
+<rect x="280" y="165" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="390" y="198" font-size="16" fill="#333333" font-weight="bold">5. Abschluss</text>
+<text x="390" y="216" font-size="13" fill="#333333">Vereinbarung,</text>
+<text x="390" y="233" font-size="13" fill="#333333">nächste Schritte</text>
+<rect x="540" y="165" width="220" height="90" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="650" y="198" font-size="16" fill="#333333" font-weight="bold">6. Nachbetreuung</text>
+<text x="650" y="216" font-size="13" fill="#333333">Rückfrage,</text>
+<text x="650" y="233" font-size="13" fill="#333333">Zufriedenheit</text>
+</svg>

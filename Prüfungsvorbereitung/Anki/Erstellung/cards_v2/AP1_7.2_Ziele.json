@@ -1,0 +1,72 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::7 Abschluss::7.2 Ziele",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Unternehmensziele"
+ ],
+ "cards": [
+  {
+   "id": "v2-7-2-leitbild",
+   "nr": 771,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.2.1"
+   ],
+   "Question": "Was ist ein Leitbild? Was unterscheidet Vision, Mission und Werte?",
+   "Back": "Es beschreibt, wofür ein Unternehmen <b>steht</b>. Daraus entstehen die Ziele:[[svg:leitbild]]Mehr: [[wiki:Unternehmensleitbild]]"
+  },
+  {
+   "id": "v2-7-2-zielarten",
+   "nr": 772,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.2.1"
+   ],
+   "Question": "In welche drei Gruppen teilt man Unternehmensziele ein? Nenne je zwei Beispiele.",
+   "Back": "[[svg:zielarten]]Zusammen: <b>Nachhaltigkeitsdreieck</b>. Mehr: [[wiki:Drei-Säulen-Modell (Nachhaltigkeit)|Drei-Säulen-Modell]], [[wiki:Unternehmensziel]]"
+  },
+  {
+   "id": "v2-7-2-ziel-zuordnen",
+   "nr": 773,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.2.1",
+    "Zuordnung"
+   ],
+   "Question": "Ökonomisches, soziales oder ökologisches Ziel?",
+   "Front": "1) Alle Server laufen mit Ökostrom.<br>2) Jede Person bekommt fünf Fortbildungstage im Jahr.<br>3) Der Marktanteil steigt auf 15 %.<br>4) Altgeräte werden aufbereitet statt weggeworfen.<br>5) Rechnungen können immer pünktlich bezahlt werden.",
+   "Back": "1) <b>ökologisch</b><br>2) <b>sozial</b><br>3) <b>ökonomisch</b><br>4) <b>ökologisch</b><br>5) <b>ökonomisch</b> (Liquidität)<br>Mehr: [[wiki:Unternehmensziel]], [[wiki:Green IT]]"
+  },
+  {
+   "id": "v2-7-2-zielbeziehungen",
+   "nr": 774,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.2.1"
+   ],
+   "Question": "Was unterscheidet Zielharmonie, Zielneutralität und Zielkonflikt?",
+   "Back": "[[svg:zielbeziehungen]]Mehr: [[wiki:Zielkonflikt]]"
+  },
+  {
+   "id": "v2-7-2-zielkonflikt-fall",
+   "nr": 775,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.2.1"
+   ],
+   "Question": "Ein Kunde will die billigsten PCs, dein Leitbild nennt Nachhaltigkeit. Wie gehst du mit dem Zielkonflikt um?",
+   "Back": "<ol><li><b>Beide Seiten</b> zeigen: billig, aber mehr Strom und kürzere Nutzung</li><li>Über die <b>gesamte Laufzeit</b> rechnen (TCO)</li><li><b>Kompromiss</b> anbieten, zum Beispiel aufbereitete Business-Geräte</li><li>Der <b>Kunde entscheidet</b></li></ol>Mehr: [[wiki:Zielkonflikt]], [[wiki:Total Cost of Ownership|TCO]]"
+  },
+  {
+   "id": "v2-7-2-kennzahlen-ziele",
+   "nr": 776,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.2.1"
+   ],
+   "Question": "Was unterscheidet Produktivität, Wirtschaftlichkeit und Rentabilität?",
+   "Back": "<ul><li><b>Produktivität</b> = Menge / Einsatz, zum Beispiel 12 Tickets pro Tag</li><li><b>Wirtschaftlichkeit</b> = Ertrag / Aufwand in Euro</li><li><b>Rentabilität</b> = Gewinn / eingesetztes Kapital in %</li></ul>Mehr: [[wiki:Produktivität]], [[wiki:Wirtschaftlichkeit]], [[wiki:Rentabilität]]"
+  }
+ ]
+}

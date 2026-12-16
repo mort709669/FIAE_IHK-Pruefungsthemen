@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="650" viewBox="0 0 720 650" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Fehlersuche im Netzwerk in fünf Schritten von Kabel bis Anwendung</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<path d="M320 60H418" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 106V129" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 14L320 60L170 106L20 60Z" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="170" y="55" font-size="14" fill="#333333" font-weight="bold">Kabel oder WLAN</text>
+<text x="170" y="73" font-size="14" fill="#333333" font-weight="bold">verbunden?</text>
+<rect x="420" y="31" width="280" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="560" y="64" font-size="14" fill="#333333" font-weight="bold">Verbindung herstellen</text>
+<rect x="342" y="47" width="48" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="366" y="64.5" font-size="13" fill="#333333">nein</text>
+<rect x="187" y="104" width="36" height="26" rx="13" fill="#a5d6a7" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="205" y="121.5" font-size="13" fill="#333333">ja</text>
+<path d="M320 176H418" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 222V245" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 130L320 176L170 222L20 176Z" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="170" y="171.5" font-size="14" fill="#333333" font-weight="bold">Gültige IP-Adresse?</text>
+<text x="170" y="189.5" font-size="13" fill="#333333">ipconfig /all</text>
+<rect x="420" y="147" width="280" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="560" y="171.5" font-size="14" fill="#333333" font-weight="bold">DHCP prüfen</text>
+<text x="560" y="189.5" font-size="13" fill="#333333">ipconfig /renew</text>
+<rect x="342" y="163" width="48" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="366" y="180.5" font-size="13" fill="#333333">nein</text>
+<rect x="187" y="220" width="36" height="26" rx="13" fill="#a5d6a7" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="205" y="237.5" font-size="13" fill="#333333">ja</text>
+<path d="M320 292H418" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 338V361" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 246L320 292L170 338L20 292Z" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="170" y="287.5" font-size="14" fill="#333333" font-weight="bold">Gateway erreichbar?</text>
+<text x="170" y="305.5" font-size="13" fill="#333333">ping 192.168.10.1</text>
+<rect x="420" y="263" width="280" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="560" y="296" font-size="14" fill="#333333" font-weight="bold">Subnetz, Switch und Router prüfen</text>
+<rect x="342" y="279" width="48" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="366" y="296.5" font-size="13" fill="#333333">nein</text>
+<rect x="187" y="336" width="36" height="26" rx="13" fill="#a5d6a7" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="205" y="353.5" font-size="13" fill="#333333">ja</text>
+<path d="M320 408H418" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 454V477" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 362L320 408L170 454L20 408Z" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="170" y="403.5" font-size="14" fill="#333333" font-weight="bold">Internet per IP?</text>
+<text x="170" y="421.5" font-size="13" fill="#333333">ping öffentliche IP</text>
+<rect x="420" y="379" width="280" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="560" y="412" font-size="14" fill="#333333" font-weight="bold">Router und Provider prüfen</text>
+<rect x="342" y="395" width="48" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="366" y="412.5" font-size="13" fill="#333333">nein</text>
+<rect x="187" y="452" width="36" height="26" rx="13" fill="#a5d6a7" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="205" y="469.5" font-size="13" fill="#333333">ja</text>
+<path d="M320 524H418" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 570V602" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M170 478L320 524L170 570L20 524Z" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="170" y="519.5" font-size="14" fill="#333333" font-weight="bold">Name auflösbar?</text>
+<text x="170" y="537.5" font-size="13" fill="#333333">nslookup</text>
+<rect x="420" y="495" width="280" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="560" y="528" font-size="14" fill="#333333" font-weight="bold">DNS-Server prüfen</text>
+<rect x="342" y="511" width="48" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="366" y="528.5" font-size="13" fill="#333333">nein</text>
+<rect x="187" y="568" width="36" height="26" rx="13" fill="#a5d6a7" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="205" y="585.5" font-size="13" fill="#333333">ja</text>
+<rect x="20" y="604" width="300" height="40" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="170" y="628" font-size="14" fill="#333333" font-weight="bold">Anwendung, Proxy und Firewall prüfen</text>
+</svg>

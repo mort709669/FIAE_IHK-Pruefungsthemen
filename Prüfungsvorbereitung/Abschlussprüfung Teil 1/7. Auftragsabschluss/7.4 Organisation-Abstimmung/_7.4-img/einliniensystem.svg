@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="400" viewBox="0 0 700 400" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Einliniensystem: jede Stelle hat genau einen Vorgesetzten</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<path d="M350 70V95H530V118" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M180 174V199H90V222" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M530 174V222" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M90 278V316" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M530 278V316" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M350 70V95H180V118" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M180 174V199H270V222" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M270 278V316" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<rect x="255" y="16" width="190" height="54" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="350" y="48" font-size="16" fill="#333333" font-weight="bold">Geschäftsführung</text>
+<rect x="90" y="120" width="180" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="180" y="143.5" font-size="16" fill="#333333" font-weight="bold">Abteilungsleitung</text>
+<text x="180" y="161.5" font-size="13" fill="#333333">IT</text>
+<rect x="440" y="120" width="180" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="530" y="143.5" font-size="16" fill="#333333" font-weight="bold">Abteilungsleitung</text>
+<text x="530" y="161.5" font-size="13" fill="#333333">Vertrieb</text>
+<rect x="15" y="224" width="150" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="90" y="247.5" font-size="16" fill="#333333" font-weight="bold">Teamleitung</text>
+<text x="90" y="265.5" font-size="13" fill="#333333">Support</text>
+<rect x="195" y="224" width="150" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="270" y="247.5" font-size="16" fill="#333333" font-weight="bold">Teamleitung</text>
+<text x="270" y="265.5" font-size="13" fill="#333333">Netzwerk</text>
+<rect x="455" y="224" width="150" height="54" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="530" y="247.5" font-size="16" fill="#333333" font-weight="bold">Teamleitung</text>
+<text x="530" y="265.5" font-size="13" fill="#333333">Verkauf</text>
+<rect x="25" y="318" width="130" height="40" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="90" y="343" font-size="16" fill="#333333" font-weight="bold">Techniker</text>
+<rect x="205" y="318" width="130" height="40" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="270" y="343" font-size="16" fill="#333333" font-weight="bold">Techniker</text>
+<rect x="465" y="318" width="130" height="40" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="530" y="343" font-size="16" fill="#333333" font-weight="bold">Verkäufer</text>
+<path d="M20 382H64" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<text x="74" y="387" font-size="13" fill="#9370db" text-anchor="start">Beispiel für einen Dienstweg</text>
+<path d="M304 382H348" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="358" y="387" font-size="13" fill="#9370db" text-anchor="start">Weisung</text>
+</svg>

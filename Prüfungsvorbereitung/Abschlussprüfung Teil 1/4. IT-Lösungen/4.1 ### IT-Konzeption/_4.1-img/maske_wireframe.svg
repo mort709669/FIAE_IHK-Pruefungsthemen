@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Wireframe: Maske für ein Supportticket</title>
+  <rect x="10" y="10" width="540" height="460" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="10,46 550,46" fill="none" stroke="#9370db" stroke-width="1.5"/>
+  <text x="26" y="34" text-anchor="start" fill="#333333" font-size="16" font-weight="bold">Neues Supportticket</text>
+  <text x="30" y="84" text-anchor="start" fill="#333333" font-size="14">Name *</text>
+  <rect x="170" y="64" width="350" height="30" rx="3" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="180" y="84" text-anchor="start" fill="#6b6b6b" font-size="13">Vor- und Nachname</text>
+  <text x="30" y="126" text-anchor="start" fill="#333333" font-size="14">E-Mail *</text>
+  <rect x="170" y="106" width="350" height="30" rx="3" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="180" y="126" text-anchor="start" fill="#6b6b6b" font-size="13">name@example.com</text>
+  <text x="30" y="168" text-anchor="start" fill="#333333" font-size="14">Betreff *</text>
+  <rect x="170" y="148" width="350" height="30" rx="3" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="180" y="168" text-anchor="start" fill="#6b6b6b" font-size="13">Kurzbeschreibung</text>
+  <text x="30" y="210" text-anchor="start" fill="#333333" font-size="14">Kategorie *</text>
+  <rect x="170" y="190" width="350" height="30" rx="3" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="180" y="210" text-anchor="start" fill="#6b6b6b" font-size="13">Bitte auswählen</text>
+  <polygon points="497,201 511,201 504,210" fill="#9370db" stroke="#9370db" stroke-width="1.5"/>
+  <text x="30" y="252" text-anchor="start" fill="#333333" font-size="14">Priorität</text>
+  <circle cx="180" cy="247" r="8" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="195" y="252" text-anchor="start" fill="#333333" font-size="14">niedrig</text>
+  <circle cx="285" cy="247" r="8" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <circle cx="285" cy="247" r="4" fill="#9370db"/>
+  <text x="300" y="252" text-anchor="start" fill="#333333" font-size="14">normal</text>
+  <circle cx="390" cy="247" r="8" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="405" y="252" text-anchor="start" fill="#333333" font-size="14">hoch</text>
+  <text x="30" y="294" text-anchor="start" fill="#333333" font-size="14">Beschreibung *</text>
+  <rect x="170" y="274" width="350" height="80" rx="3" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="180" y="294" text-anchor="start" fill="#6b6b6b" font-size="13">Was ist passiert? Seit wann?</text>
+  <rect x="172" y="371" width="16" height="16" rx="2" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <polyline points="175,379 179,384 186,374" fill="none" stroke="#9370db" stroke-width="2"/>
+  <text x="197" y="384" text-anchor="start" fill="#333333" font-size="14">Rückruf erwünscht</text>
+  <text x="30" y="439" text-anchor="start" fill="#333333" font-size="13">* Pflichtfeld</text>
+  <rect x="250" y="418" width="120" height="34" rx="4" fill="#ffffff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="310" y="440" text-anchor="middle" fill="#333333" font-size="14">Abbrechen</text>
+  <rect x="384" y="418" width="136" height="34" rx="4" fill="#d4c8f5" stroke="#9370db" stroke-width="1.5"/>
+  <text x="452" y="440" text-anchor="middle" fill="#333333" font-size="14" font-weight="bold">Ticket senden</text>
+</svg>

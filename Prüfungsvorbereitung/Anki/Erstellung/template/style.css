@@ -1,0 +1,966 @@
+/* Farben: Blau = Frage und Links, Orange = Begriffe am Anfang von Zeilen und
+   Stichpunkten, Lila = Hervorhebungen im Text, Grün/Rot = Plus/Minus, Gelb = Ergebnis.
+   Kästen: Türkis = Merken, Orange = Achtung, Grau = Beispiel. */
+
+/* ==========================================
+   THEME
+   ========================================== */
+
+:root {
+    --bg: #ffffff;
+    --text: #1c1c1e;
+
+    --muted: #66666b;
+    --border: #e5e5ea;
+
+    --blue-bg: #e8f2ff;
+    --blue-text: #0056b3;
+    --blue-border: #0a84ff;
+
+    --yellow-bg: #fff8db;
+    --yellow-text: #7a5900;
+    --yellow-border: #ffcc00;
+
+    --grey-bg: #cfcfd5;
+    --grey-text: #1c1c1e;
+    --grey-border: #6c6c70;
+
+    --red-bg: #ffe5e5;
+    --red-text: #b80000;
+    --red-border: #ff3b30;
+
+    --green-bg: #e3f6e8;
+    --green-text: #0b752a;
+    --green-border: #34c759;
+
+    --orange-bg: #fff0dc;
+    --orange-text: #964a00;
+    --orange-border: #ff9500;
+
+    --purple-bg: #f1e8ff;
+    --purple-text: #7d1fd1;
+    --purple-border: #af52de;
+
+    --teal-bg: #def5f6;
+    --teal-text: #00666f;
+    --teal-border: #1fa9b8;
+
+    --strong: #6a33b8;
+    --term: #b34a00;
+}
+
+/* ==========================================
+   DARK MODE
+   ========================================== */
+
+.nightMode,
+body.night_mode,
+html.nightMode {
+    --bg: #1c1c1e;
+    --text: #f2f2f7;
+
+    --muted: #a8a8ad;
+    --border: #3a3a3c;
+
+    --blue-bg: #13293d;
+    --blue-text: #7dc9ff;
+    --blue-border: #0a84ff;
+
+    --yellow-bg: #3a3200;
+    --yellow-text: #ffe27a;
+    --yellow-border: #ffcc00;
+
+    --grey-bg: #353538;
+    --grey-text: #e5e5ea;
+    --grey-border: #6c6c70;
+
+    --red-bg: #3d1515;
+    --red-text: #ff7d7d;
+    --red-border: #ff453a;
+
+    --green-bg: #12301b;
+    --green-text: #5fdc82;
+    --green-border: #30d158;
+
+    --orange-bg: #3d2600;
+    --orange-text: #ffb655;
+    --orange-border: #ff9f0a;
+
+    --purple-bg: #2b1a40;
+    --purple-text: #c48dff;
+    --purple-border: #bf5af2;
+
+    --teal-bg: #0f3338;
+    --teal-text: #6fe0ec;
+    --teal-border: #2a9dab;
+
+    --strong: #cba6ff;
+    --term: #ffa04d;
+}
+
+/* ==========================================
+   CARD
+   ========================================== */
+
+.card {
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "SF Pro Text",
+        "Segoe UI",
+        sans-serif;
+
+    font-size: 24px;
+    line-height: 1.4;
+
+    background: var(--bg);
+    color: var(--text);
+
+    /* Am PC höchstens 900px Inhalt, mittig */
+    padding: 24px max(24px, calc((100% - 900px) / 2));
+    text-align: left;
+}
+
+/* ==========================================
+   KOPFZEILE (Thema, Unterthema, Relevanz, Nummer)
+   ========================================== */
+
+.kopf {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    font-size: 14px;
+    line-height: 1.3;
+    color: var(--muted);
+
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.3);
+}
+
+/* Beruf und Prüfung über dem Pfad: der Text kommt aus dem Tag AP1 */
+.pruefung {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--blue-text);
+}
+
+.kopf[data-tags~="AP1" i] .pruefung::before {
+    content: "FIAE – AP1";
+}
+
+/* Version des Kartensets, build_apkg.py setzt sie aus VERSION ein */
+.pruefung::after {
+    content: "v%%VERSION%%";
+    margin-left: 8px;
+    font-weight: 400;
+    letter-spacing: normal;
+    color: var(--muted);
+}
+
+.thema::after {
+    content: "›";
+    margin-left: 4px;
+}
+
+.unterthema {
+    font-weight: 700;
+    color: var(--text);
+}
+
+.relevanz {
+    color: var(--orange-border);
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+}
+
+/* Etiketten: der Text kommt aus den Tags der Karte */
+.etiketten {
+    white-space: nowrap;
+}
+
+.etikett::after {
+    display: inline-block;
+    margin: 2px 6px 2px 0;
+    padding: 1px 9px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.kopf[data-tags~="Rechnen" i] .art::after {
+    content: "Rechnen";
+    background: var(--yellow-bg);
+    color: var(--yellow-text);
+}
+
+.kopf[data-tags~="FehlerFinden" i] .art::after {
+    content: "Fehler finden";
+    background: var(--red-bg);
+    color: var(--red-text);
+}
+
+.kopf[data-tags~="Prüfungsfalle" i] .falle::after {
+    content: "Prüfungsfalle";
+    background: var(--orange-bg);
+    color: var(--orange-text);
+}
+
+.nr {
+    flex: none;
+    font-size: 12px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: rgba(127, 127, 127, 0.18);
+}
+
+/* ==========================================
+   QUESTION (Blue)
+   ========================================== */
+
+.question {
+    background: var(--blue-bg);
+    color: var(--blue-text);
+
+    border-left: 4px solid var(--blue-border);
+
+    border-radius: 12px;
+
+    padding: 12px 16px;
+    margin-bottom: 20px;
+
+    line-height: 1.7;
+    font-weight: 600;
+}
+
+/* ==========================================
+   NOTE
+   ========================================== */
+
+.note {
+    color: var(--muted);
+
+    border-left: 4px solid var(--border);
+
+    padding-left: 14px;
+
+    font-style: italic;
+    font-size: 0.8em;
+    margin: 14px 0;
+}
+
+/* ==========================================
+   FRONT
+   ========================================== */
+
+.front {
+    font-size: 0.9em;
+
+    margin: 16px 0;
+}
+
+.front p {
+    margin: 0 0 8px 0;
+}
+
+.front code {
+    font-size: 0.85em;
+}
+
+/* ==========================================
+   DEFINITION (Yellow)
+   ========================================== */
+
+.definition {
+    background: var(--purple-bg);
+    color: var(--purple-text);
+
+    border-left: 4px solid var(--purple-border);
+
+    border-radius: 12px;
+
+    line-height: 1.45;
+
+    padding: 14px 18px;
+    margin: 12px 0;
+}
+
+/* ==========================================
+   EXAMPLE (Grey)
+   ========================================== */
+
+.example {
+    background: var(--grey-bg);
+    color: var(--grey-text);
+
+    border-left: 4px solid var(--grey-border);
+
+    border-radius: 12px;
+
+    line-height: 1.4;
+
+    padding: 14px 18px;
+    margin: 12px 0;
+}
+
+/* ==========================================
+   WARNING (Red)
+   ========================================== */
+
+.warning {
+    background: var(--orange-bg);
+    color: var(--orange-text);
+
+    border-left: 4px solid var(--orange-border);
+
+    border-radius: 12px;
+
+    font-weight: 550;
+    line-height: 1.45;
+
+    padding: 14px 18px;
+    margin: 12px 0;
+}
+
+
+/* ==========================================
+   ANSWER SEPARATOR
+   ========================================== */
+
+#answer {
+    border: none;
+
+    height: 3px;
+
+    background: var(--blue-border);
+
+    border-radius: 999px;
+
+    margin: 36px 0 12px 0;
+}
+
+/* ==========================================
+   ANSWER SECTION
+   ========================================== */
+
+.answer {
+    margin-top: 12px;
+
+    padding: 18px;
+
+    border-radius: 12px;
+
+    background: rgba(127, 127, 127, 0.08);
+}
+
+/* ==========================================
+   ANSWER TITLE
+   ========================================== */
+
+h2 {
+    font-size: 0.65em;
+
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+
+    color: var(--muted);
+
+    margin: 0 0 18px 0;
+}
+
+/* ==========================================
+   ANTWORT-FORMATIERUNG
+   ========================================== */
+
+.answer p {
+    margin: 0 0 10px 0;
+}
+
+.card .answer > :first-child,
+.card .answer > :first-child > :first-child {
+    margin-top: 0;
+}
+
+/* Hervorhebungen im Text; farbige Felder und der Fuß behalten ihre eigene Farbe */
+.answer b,
+.front b,
+.example b,
+.lueckentext b {
+    color: var(--strong);
+}
+
+.card .result b,
+.card .richtig b,
+.card .falsch b,
+.card .plusminus b:not([class]),
+.card .plusminus b.begriff,
+.card .kasten b,
+.card .tipp b,
+.card .abk b,
+.card .fuss b {
+    color: inherit;
+}
+
+/* Begriffe und Signalwörter am Zeilenanfang (setzt build_apkg.py) */
+.card b.begriff {
+    color: var(--term);
+}
+
+.card b.gut {
+    color: var(--green-text);
+}
+
+.card b.schlecht {
+    color: var(--red-text);
+}
+
+.card b.achtung {
+    padding: 1px 8px;
+    border-radius: 6px;
+    background: var(--orange-bg);
+    color: var(--orange-text);
+}
+
+.answer ul,
+.answer ol {
+    margin: 8px 0;
+    padding-left: 1.2em;
+}
+
+.answer li {
+    margin: 0 0 8px 0;
+    line-height: 1.4;
+}
+
+.answer li::marker {
+    color: var(--muted);
+}
+
+/* Kästen in der Antwort: Merke, Achtung, Beispiel (setzt build_apkg.py) */
+.kasten {
+    margin: 14px 0;
+    padding: 10px 14px 12px 14px;
+    border: 1.5px solid;
+    border-radius: 12px;
+}
+
+.kasten .titel {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 0.8em;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.kasten .titel::before {
+    margin-right: 6px;
+}
+
+.kasten.merken {
+    background: var(--teal-bg);
+    border-color: var(--teal-border);
+}
+
+.kasten.merken .titel {
+    color: var(--teal-text);
+}
+
+.kasten.merken .titel::before {
+    content: "💡";
+}
+
+.kasten.achtung {
+    background: var(--orange-bg);
+    border-color: var(--orange-border);
+}
+
+.kasten.achtung .titel {
+    color: var(--orange-text);
+}
+
+.kasten.achtung .titel::before {
+    content: "⚠️";
+}
+
+.kasten.beispiel {
+    background: rgba(127, 127, 127, 0.14);
+    border-color: rgba(127, 127, 127, 0.5);
+}
+
+.kasten.beispiel .titel {
+    color: var(--muted);
+}
+
+.kasten.beispiel .titel::before {
+    content: "✏️";
+}
+
+/* Vor- und Nachteile, Ja und Nein */
+.card .plusminus,
+.card .nummern {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+}
+
+.plusminus li {
+    position: relative;
+    margin: 7px 0;
+    padding: 8px 14px 8px calc(1.1em + 22px);
+    border: 1px solid;
+    border-radius: 12px;
+}
+
+/* Symbol: gezeichnet statt Schriftzeichen, mittig auf der ersten Zeile */
+.plusminus li::before {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: calc(8px + 0.15em);
+    width: 1.1em;
+    height: 1.1em;
+    border-radius: 0.36em;
+    background: center / 78% no-repeat;
+}
+
+.plus,
+.ja,
+.answer th.plus {
+    background: var(--green-bg);
+}
+
+.minus,
+.nein,
+.answer th.minus {
+    background: var(--red-bg);
+}
+
+li.plus,
+li.ja {
+    border-color: rgba(52, 199, 89, 0.35);
+}
+
+li.minus,
+li.nein {
+    border-color: rgba(255, 69, 58, 0.35);
+}
+
+li.plus::before,
+li.ja::before {
+    background-color: #27a148;
+}
+
+li.minus::before,
+li.nein::before {
+    background-color: #e0403a;
+}
+
+li.plus::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5.5v13M5.5 12h13'/%3E%3C/svg%3E");
+}
+
+li.minus::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.5 12h13'/%3E%3C/svg%3E");
+}
+
+li.ja::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5.5 12.5l4.5 4.5 8.5-9.5'/%3E%3C/svg%3E");
+}
+
+li.nein::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E");
+}
+
+/* Nummerierte Zeilen: 1) 2) 3) oder A) B) C) */
+.nummern li {
+    display: flex;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+.nummern .n {
+    flex: none;
+    box-sizing: border-box;
+    min-width: 1.6em;
+    height: 1.6em;
+    margin-top: 0.1em;
+
+    border-radius: 0.5em;
+    background: rgba(127, 127, 127, 0.2);
+    font-size: 0.85em;
+    font-weight: 700;
+    line-height: 1.6em;
+    text-align: center;
+}
+
+.nummern li > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.code {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.answer table,
+.front table,
+.example table,
+.note table,
+.lueckentext table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 0.85em;
+    margin: 8px 0;
+}
+
+.answer th,
+.front th,
+.example th,
+.note th,
+.lueckentext th,
+.answer td,
+.front td,
+.example td,
+.note td,
+.lueckentext td {
+    border: 1px solid rgba(127, 127, 127, 0.4);
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.answer th,
+.front th,
+.example th,
+.note th,
+.lueckentext th {
+    background: rgba(127, 127, 127, 0.15);
+}
+
+/* Endergebnis einer Rechnung oder Kernaussage */
+.result {
+    background: var(--yellow-bg);
+    color: var(--yellow-text);
+    border-left: 4px solid var(--yellow-border);
+    border-radius: 12px;
+    padding: 10px 14px;
+    margin: 12px 0;
+    font-weight: 700;
+    font-size: 1.1em;
+}
+
+/* Richtig / Falsch: Balken über dem Antwortblock, steht im Feld "Definition" */
+.card .definition:has(> .richtig, > .falsch) {
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.richtig,
+.falsch {
+    border-left: 4px solid;
+    border-radius: 10px;
+    padding: 6px 14px;
+    margin: 0;
+    font-weight: 700;
+    font-size: 0.9em;
+    letter-spacing: 0.04em;
+}
+
+.richtig {
+    background: var(--green-bg);
+    color: var(--green-text);
+    border-color: var(--green-border);
+}
+
+.falsch {
+    background: var(--red-bg);
+    color: var(--red-text);
+    border-color: var(--red-border);
+}
+
+/* Lückentext */
+.lueckentext {
+    background: rgba(127, 127, 127, 0.08);
+    border-left: 4px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+.cloze {
+    font-weight: 800;
+    color: var(--purple-text);
+}
+
+/* Eingabefeld und Vergleich (type:...) */
+.card #typeans {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 12px 0;
+    padding: 12px 16px;
+
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    background: rgba(127, 127, 127, 0.08);
+    color: var(--text);
+
+    font-family: inherit !important;
+    font-size: 1.1em !important;
+    font-weight: 700;
+    line-height: 1.6;
+    letter-spacing: 0.06em;
+    overflow-wrap: anywhere;
+}
+
+.card input#typeans:focus {
+    border-color: var(--blue-border);
+    outline: none;
+}
+
+.card .typeGood,
+.card .typeBad,
+.card .typeMissed {
+    padding: 2px 3px;
+    border-radius: 5px;
+}
+
+.card .typeGood {
+    background: var(--green-bg);
+    color: var(--green-text);
+}
+
+.card .typeBad {
+    background: var(--red-bg);
+    color: var(--red-text);
+    text-decoration: underline;
+}
+
+/* Fehlende Zeichen */
+.card .typeMissed {
+    background: var(--orange-bg);
+    color: var(--orange-text);
+}
+
+/* Pfeil zwischen Eingabe und Lösung als Beschriftung */
+#typearrow {
+    font-size: 0;
+}
+
+#typearrow::after {
+    content: "Richtig ist:";
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: var(--muted);
+}
+
+img,
+svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================================
+   FELDER PASSEN SICH DEM INHALT AN
+   ========================================== */
+
+/* Mindestens volle Breite; bei breiterem Inhalt (z. B. Tabelle) wächst das Feld mit */
+.question,
+.note,
+.front,
+.definition,
+.example,
+.warning,
+.lueckentext,
+.answer {
+    box-sizing: border-box;
+    width: fit-content;
+    min-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+/* In Tabellen nur an Leerzeichen und Trennstellen (&shy;) umbrechen */
+.card th,
+.card td {
+    overflow-wrap: normal;
+    hyphens: manual;
+}
+
+/* ==========================================
+   LINKS UND QUELLE
+   ========================================== */
+
+.card a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--blue-border);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+.answer a {
+    color: var(--blue-text);
+}
+
+/* Fuß der Antwort: Abkürzungen, Links, Hefteintrag */
+.abk {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 4px 12px;
+
+    margin-top: 18px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: rgba(127, 127, 127, 0.1);
+    font-size: 0.8em;
+    line-height: 1.35;
+}
+
+.abk > div {
+    display: contents;
+}
+
+.abk b {
+    white-space: nowrap;
+}
+
+.abk span {
+    color: var(--muted);
+}
+
+/* Tipp zum Aufklappen auf der Vorderseite */
+.tipp {
+    margin: 14px 0;
+    border: 1.5px solid var(--teal-border);
+    border-radius: 12px;
+    background: var(--teal-bg);
+}
+
+.tipp summary {
+    padding: 10px 14px;
+    color: var(--teal-text);
+    font-size: 0.9em;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.tipp summary::after {
+    content: " 💡";
+}
+
+.tipp > div {
+    padding: 0 14px 12px 14px;
+}
+
+/* Nach dem Umdrehen: Tipp und Diagramm mit Lücken ausblenden, die Antwort zeigt beides vollständig */
+.card:has(#answer) .tipp,
+.card:has(#answer) .luecke,
+.card:has(#answer) .front:has(> .tipp:only-child),
+.card:has(#answer) .front:has(> .luecke:only-child) {
+    display: none;
+}
+
+/* Abkürzungen zum Aufklappen */
+.answer summary {
+    margin-top: 18px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: rgba(127, 127, 127, 0.1);
+    color: var(--muted);
+    font-size: 0.8em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Abkürzungen, Tipp und Links: leichte Tönung statt des weißen Fokus-Rands vom Browser */
+.card summary:focus,
+.card a:focus {
+    outline: none;
+}
+
+.card summary:focus-visible,
+.card a:focus-visible {
+    border-radius: 10px;
+    background: rgba(127, 127, 127, 0.2);
+}
+
+.card a:focus-visible {
+    border-radius: 4px;
+}
+
+.card .tipp summary:focus-visible {
+    background: rgba(0, 170, 190, 0.15);
+}
+
+details .abk {
+    margin-top: 6px;
+}
+
+.fuss {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 14px;
+
+    margin-top: 28px;
+    padding-top: 12px;
+    border-top: 3px solid rgba(127, 127, 127, 0.4);
+
+    font-size: 0.75em;
+    line-height: 1.5;
+    color: var(--muted);
+}
+
+.mehr {
+    font-style: italic;
+}
+
+/* Dünne Linie zwischen Mehr und Heft (height und background überschreiben die Vorgabe von Anki) */
+.fuss hr {
+    grid-column: 1 / -1;
+    width: 100%;
+    height: 1px;
+    margin: 2px 0;
+    border: none;
+    background: rgba(127, 127, 127, 0.3);
+}
+
+/* ==========================================
+   HANDY
+   ========================================== */
+
+@media (max-width: 600px) {
+    .card {
+        font-size: 19px;
+        padding: 14px;
+    }
+
+    .question,
+    .definition,
+    .example,
+    .warning,
+    .lueckentext,
+    .answer {
+        padding: 12px 14px;
+    }
+
+    .kopf {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    #answer {
+        margin: 28px 0 10px 0;
+    }
+}

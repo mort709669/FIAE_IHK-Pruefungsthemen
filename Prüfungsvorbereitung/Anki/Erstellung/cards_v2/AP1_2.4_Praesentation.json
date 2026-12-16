@@ -1,0 +1,94 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::2 Beratung::2.4 Präsentation ◆",
+ "tags": [
+  "AP1",
+  "Relevanz::1",
+  "Praesentation"
+ ],
+ "cards": [
+  {
+   "id": "v2-2-4-quellenarten",
+   "nr": 131,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.4.1",
+    "Zuordnung"
+   ],
+   "Question": "Primär-, Sekundär- oder Tertiärquelle?",
+   "Front": "1) Datenblatt des Herstellers<br>2) Testbericht in einer Fachzeitschrift<br>3) Wikipedia<br>4) RFC oder Gesetzestext",
+   "Back": "1) <b>Primär</b> (Original)<br>2) <b>Sekundär</b> (wertet Originale aus)<br>3) <b>Tertiär</b> (Überblick)<br>4) <b>Primär</b><br>Am verlässlichsten ist meist die Primärquelle. Mehr: [[wiki:Primärquelle]], [[wiki:Sekundärliteratur]]"
+  },
+  {
+   "id": "v2-2-4-quelle-pruefen",
+   "nr": 132,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.4.1"
+   ],
+   "Question": "Woran prüfst du, ob eine Internetquelle vertrauenswürdig ist?",
+   "Back": "<ul><li><b>Wer</b> schreibt? Impressum, Fachwissen</li><li><b>Wie aktuell?</b> Datum, Version</li><li><b>Belege</b> vorhanden?</li><li><b>Interesse:</b> Information oder Werbung?</li><li>durch eine <b>zweite Quelle</b> bestätigt?</li></ul>Mehr: [[wiki:Quellenkritik]]"
+  },
+  {
+   "id": "v2-2-4-recherche-ablauf",
+   "nr": 133,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.4.1"
+   ],
+   "Question": "Du suchst die Lösung für eine Fehlermeldung. Wie gehst du vor?",
+   "Back": "<ol><li><b>Frage</b> klären: genaue Meldung, Version</li><li><b>Suchbegriffe</b> wählen, auch auf Englisch</li><li><b>Quellen</b> suchen: zuerst Hersteller, dann Foren</li><li><b>prüfen</b> und vergleichen</li><li>Lösung <b>testen</b> und <b>dokumentieren</b></li></ol>Mehr: [[wiki:Recherche]]"
+  },
+  {
+   "id": "v2-2-4-praesentation-planen",
+   "nr": 134,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.4.2"
+   ],
+   "Question": "Was klärst du, bevor du eine Präsentation erstellst?",
+   "Back": "<ul><li><b>Ziel:</b> informieren oder überzeugen?</li><li><b>Zielgruppe:</b> Vorwissen, Fachsprache</li><li><b>Zeit:</b> Dauer, Puffer für Fragen</li><li><b>Ort und Technik:</b> Raum, Beamer, Plan B</li><li><b>Inhalt:</b> Kernbotschaften</li></ul>Mehr: [[wiki:Referat (Vortrag)|Vortrag]]"
+  },
+  {
+   "id": "v2-2-4-praesentation-aufbau",
+   "nr": 135,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.4.2"
+   ],
+   "Question": "Was gehört in Einleitung, Hauptteil und Schluss einer Präsentation?",
+   "Back": "<ul><li><b>Einleitung:</b> Begrüßung, Thema, Ziel, Agenda</li><li><b>Hauptteil:</b> Inhalte mit rotem Faden, Beispiele</li><li><b>Schluss:</b> Zusammenfassung, Empfehlung, nächste Schritte</li></ul>Danach: Fragen und Diskussion. Mehr: [[wiki:Referat (Vortrag)|Vortrag]]"
+  },
+  {
+   "id": "v2-2-4-folien-fehler",
+   "nr": 136,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.4.2",
+    "FehlerFinden"
+   ],
+   "Question": "Was ist an dieser Folie schlecht?",
+   "Front": "15 Zeilen Fließtext in 14 pt, hellgrau auf weiß, vier Schriftarten, ein Bild ohne Quelle",
+   "Back": "<ul><li>zu viel Text → <b>eine Kernaussage</b>, höchstens etwa 6 Zeilen</li><li>zu klein → mindestens etwa <b>24 pt</b></li><li>zu wenig <b>Kontrast</b></li><li>zu viele Schriftarten → einheitliches Layout</li><li><b>Quellenangabe</b> fehlt</li></ul>Mehr: [[wiki:Präsentationsprogramm]]"
+  },
+  {
+   "id": "v2-2-4-diagrammwahl",
+   "nr": 137,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.4.2"
+   ],
+   "Question": "Welches Diagramm nimmst du für Anteile, Vergleiche, zeitliche Verläufe und Abläufe?",
+   "Back": "[[svg:diagrammwahl]]Für genaue Einzelwerte passt eine <b>Tabelle</b>. Mehr: [[wiki:Diagramm]]"
+  },
+  {
+   "id": "v2-2-4-medien-recht",
+   "nr": 138,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.4.2"
+   ],
+   "Question": "Du baust einen Screenshot und ein Foto aus dem Internet in deine Präsentation ein. Worauf achtest du?",
+   "Back": "<ul><li><b>Datenschutz:</b> Namen und Kundendaten im Screenshot unkenntlich machen</li><li><b>Urheberrecht:</b> Foto nur mit Lizenz, zum Beispiel Creative Commons, und Quelle nennen</li><li><b>Vertraulichkeit:</b> keine Passwörter oder internen Daten zeigen</li></ul>Mehr: [[wiki:Creative Commons]], [[wiki:Urheberrecht]]"
+  }
+ ]
+}

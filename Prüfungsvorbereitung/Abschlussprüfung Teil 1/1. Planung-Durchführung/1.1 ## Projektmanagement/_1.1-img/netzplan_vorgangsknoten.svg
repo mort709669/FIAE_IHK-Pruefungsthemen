@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="786" height="234" viewBox="0 0 786 234" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Aufbau eines Vorgangsknotens im Netzplan</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<rect x="210" y="34" width="360" height="42" rx="0" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<rect x="210" y="76" width="360" height="42" rx="0" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<rect x="210" y="118" width="360" height="42" rx="0" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<rect x="210" y="160" width="360" height="42" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<path d="M300 76V118M300 118V160M435 118V160" stroke="#9370db" stroke-width="2" fill="none"/>
+<text x="224" y="61" font-size="17" fill="#333333" font-weight="bold" text-anchor="start">FAZ</text>
+<text x="556" y="61" font-size="17" fill="#333333" font-weight="bold" text-anchor="end">FEZ</text>
+<text x="224" y="187" font-size="17" fill="#333333" font-weight="bold" text-anchor="start">SAZ</text>
+<text x="556" y="187" font-size="17" fill="#333333" font-weight="bold" text-anchor="end">SEZ</text>
+<text x="255" y="102" font-size="16" fill="#333333" font-weight="bold">Nr.</text>
+<text x="435" y="102" font-size="16" fill="#333333" font-weight="bold">Vorgangsbezeichnung</text>
+<text x="255" y="137" font-size="15" fill="#333333" font-weight="bold">D</text>
+<text x="255" y="152" font-size="12" fill="#333333">Dauer</text>
+<text x="367" y="137" font-size="15" fill="#333333" font-weight="bold">GP</text>
+<text x="367" y="152" font-size="12" fill="#333333">Gesamtpuffer</text>
+<text x="502" y="137" font-size="15" fill="#333333" font-weight="bold">FP</text>
+<text x="502" y="152" font-size="12" fill="#333333">Freier Puffer</text>
+<text x="170" y="52" font-size="15" fill="#9370db" font-style="italic" text-anchor="end">Frühester</text>
+<text x="170" y="71" font-size="15" fill="#9370db" font-style="italic" text-anchor="end">Anfangszeitpunkt</text>
+<path d="M176 55L207 55" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="610" y="52" font-size="15" fill="#9370db" font-style="italic" text-anchor="start">Frühester</text>
+<text x="610" y="71" font-size="15" fill="#9370db" font-style="italic" text-anchor="start">Endzeitpunkt</text>
+<path d="M604 55L573 55" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="170" y="178" font-size="15" fill="#9370db" font-style="italic" text-anchor="end">Spätester</text>
+<text x="170" y="197" font-size="15" fill="#9370db" font-style="italic" text-anchor="end">Anfangszeitpunkt</text>
+<path d="M176 181L207 181" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+<text x="610" y="178" font-size="15" fill="#9370db" font-style="italic" text-anchor="start">Spätester</text>
+<text x="610" y="197" font-size="15" fill="#9370db" font-style="italic" text-anchor="start">Endzeitpunkt</text>
+<path d="M604 181L573 181" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
+</svg>

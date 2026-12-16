@@ -1,0 +1,238 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::7 Abschluss::7.6 Übergabe",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Übergabe, Mängel und Rechnung"
+ ],
+ "cards": [
+  {
+   "id": "v2-7-6-uebergabe",
+   "nr": 823,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.1"
+   ],
+   "Question": "In welchen Schritten übergibst du ein fertiges System an den Kunden?",
+   "Back": "[[svg:uebergabe]]Mehr: [[wiki:Abnahme]]"
+  },
+  {
+   "id": "v2-7-6-uebergabe-dokumente",
+   "nr": 824,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.1"
+   ],
+   "Question": "Welche Unterlagen übergibst du mit einem neuen Server?",
+   "Back": "<ul><li><b>Administrationshandbuch:</b> Konfiguration, Backup, Wiederherstellung</li><li><b>Netzplan</b> und IP-Adressen</li><li><b>Testprotokolle</b></li><li><b>Lizenzen</b> und Garantieunterlagen</li><li><b>Support-Kontakt</b> und SLA</li><li><b>Abnahmeprotokoll</b></li></ul>Zugangsdaten <b>nie</b> per unverschlüsselter Mail. Mehr: [[wiki:Technische Dokumentation]]"
+  },
+  {
+   "id": "v2-7-6-abnahme-folgen",
+   "nr": 825,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.1"
+   ],
+   "Question": "Was ist eine Abnahme, und welche Folgen hat sie?",
+   "Back": "Der Kunde erklärt: Die Leistung ist <b>im Wesentlichen vertragsgemäß</b>.[[svg:abnahme-folgen]]Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__640.html|§ 640 BGB]], [[wiki:Abnahme]]"
+  },
+  {
+   "id": "v2-7-6-abnahme-formen",
+   "nr": 826,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.1",
+    "Zuordnung"
+   ],
+   "Question": "Förmliche, stillschweigende oder fiktive Abnahme?",
+   "Front": "1) Der Kunde nutzt die Software seit Wochen ohne Beschwerde und zahlt.<br>2) Beide unterschreiben ein Protokoll.<br>3) Du setzt 14 Tage Frist, der Kunde meldet sich nicht.",
+   "Back": "1) <b>stillschweigend</b> (konkludent), durch sein Verhalten<br>2) <b>förmlich</b>, am sichersten<br>3) <b>fiktiv:</b> gilt nach Ablauf der Frist als abgenommen. Verbraucher musst du vorher darauf <b>hinweisen</b><br>Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__640.html|§ 640 BGB]]"
+  },
+  {
+   "id": "v2-7-6-abnahme-verweigern",
+   "nr": 827,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.1",
+    "Prüfungsfalle"
+   ],
+   "Question": "Im neuen Webshop ist ein Icon verschoben. Darf der Kunde die Abnahme verweigern? Und wenn der Bezahlvorgang nicht geht?",
+   "Back": "<ul><li><b>Icon verschoben:</b> <b>nein</b>, unwesentlicher Mangel. Abnahme <b>mit Vorbehalt</b>, Mangel ins Protokoll, Frist setzen.</li><li><b>Bezahlen geht nicht:</b> <b>ja</b>, wesentlicher Mangel</li></ul>Ohne <b>Vorbehalt</b> verliert der Kunde bei bekannten Mängeln Rechte. Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__640.html|§ 640 BGB]]"
+  },
+  {
+   "id": "v2-7-6-abnahmeprotokoll",
+   "nr": 828,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.1"
+   ],
+   "Question": "Was gehört in ein Abnahmeprotokoll?",
+   "Back": "<ul><li><b>Auftrag</b>, Datum, Teilnehmende</li><li><b>Was</b> wird abgenommen (System, Version)?</li><li><b>Testergebnis</b></li><li><b>Mängel</b> mit Frist</li><li><b>Erklärung:</b> ohne Mängel, mit Vorbehalt oder verweigert</li><li><b>Unterschriften</b> beider Seiten</li></ul>Mehr: [[wiki:Abnahme]]"
+  },
+  {
+   "id": "v2-7-6-einweisung",
+   "nr": 829,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.1"
+   ],
+   "Question": "Du weist Anwender in ein neues Programm ein. Worauf achtest du?",
+   "Back": "<ul><li><b>Vorher:</b> Zielgruppe und Vorkenntnisse klären, Testdaten vorbereiten</li><li><b>Dabei:</b> vormachen, <b>selbst üben lassen</b>, wenig Fachsprache</li><li><b>Danach:</b> Kurzanleitung und Kontakt geben, <b>Teilnehmerliste</b> unterschreiben lassen</li></ul>Mehr: [[wiki:Schulung]], [[wiki:Vier-Stufen-Methode]]"
+  },
+  {
+   "id": "v2-7-6-maengelarten",
+   "nr": 830,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.2"
+   ],
+   "Question": "Welche drei Arten von Sachmängeln gibt es bei einer Lieferung?",
+   "Back": "[[svg:maengelarten]]Alle drei geben dir <b>dieselben Rechte</b>. Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__434.html|§ 434 BGB]], [[wiki:Mangel (Recht)|Mangel]]"
+  },
+  {
+   "id": "v2-7-6-mangel-erkennbar",
+   "nr": 831,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.2",
+    "Zuordnung"
+   ],
+   "Question": "Offener, versteckter oder arglistig verschwiegener Mangel?",
+   "Front": "1) Das Display ist beim Auspacken gesprungen.<br>2) Der Arbeitsspeicher macht nach drei Wochen Fehler.<br>3) Der Verkäufer weiß vom defekten Akku und sagt nichts.",
+   "Back": "1) <b>offen</b> – sofort rügen<br>2) <b>versteckt</b> – sofort nach der <b>Entdeckung</b> rügen<br>3) <b>arglistig verschwiegen</b> – du behältst deine Rechte auch ohne rechtzeitige Rüge<br>Mehr: [[wiki:Mängelrüge]]"
+  },
+  {
+   "id": "v2-7-6-maengelrechte",
+   "nr": 832,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.2"
+   ],
+   "Question": "Das gelieferte Gerät ist defekt. Welche Rechte hast du in welcher Reihenfolge?",
+   "Back": "[[svg:maengelrechte]]Beim <b>Kauf</b> wählst du zwischen Reparatur und Ersatz, beim <b>Werkvertrag</b> der Anbieter. Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__437.html|§ 437 BGB]], [[link:https://www.gesetze-im-internet.de/bgb/__439.html|§ 439 BGB]]"
+  },
+  {
+   "id": "v2-7-6-ruegepflicht",
+   "nr": 833,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.2",
+    "Prüfungsfalle"
+   ],
+   "Question": "Eine GmbH bekommt 50 Monitore, prüft sie aber erst nach drei Monaten. Fünf sind zerkratzt. Was ist das Problem?",
+   "Back": "Beim Kauf zwischen <b>Kaufleuten</b> gilt die <b>Rügepflicht:</b> Ware <b>unverzüglich</b> prüfen und Mängel sofort melden.<br>Wer zu spät rügt, hat die Ware <b>genehmigt</b> und verliert seine Rechte. <b>Verbraucher</b> haben diese Pflicht nicht.<br>Mehr: [[link:https://www.gesetze-im-internet.de/hgb/__377.html|§ 377 HGB]]"
+  },
+  {
+   "id": "v2-7-6-maengelruege",
+   "nr": 834,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.2"
+   ],
+   "Question": "Was gehört in eine Mängelrüge?",
+   "Back": "<ul><li><b>Bestell-</b> und Lieferscheinnummer</li><li><b>genauer Mangel:</b> Was, wo, seit wann? Mit <b>Fotos</b></li><li><b>Forderung</b>, zum Beispiel Ersatzlieferung</li><li>angemessene <b>Frist</b> mit Datum</li></ul>Schriftlich schicken, damit du es <b>beweisen</b> kannst. Mehr: [[wiki:Mängelrüge]]"
+  },
+  {
+   "id": "v2-7-6-gewaehrleistung-garantie",
+   "nr": 835,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.2",
+    "Quelle::7.1.4"
+   ],
+   "Question": "Was unterscheidet Gewährleistung und Garantie?",
+   "Back": "<table><tr><th></th><th>Gewähr&shy;leistung</th><th>Garantie</th></tr><tr><td>Grundlage</td><td>Gesetz</td><td>freiwillig</td></tr><tr><td>Wer?</td><td>Verkäufer</td><td>oft Hersteller</td></tr><tr><td>Dauer</td><td>2 Jahre</td><td>frei wählbar</td></tr></table>Die Garantie kommt <b>zusätzlich</b>, sie ersetzt die Gewährleistung <b>nicht</b>. Kauft ein Verbraucher, verlängert eine <b>Reparatur</b> die Gewährleistung einmalig um <b>12 Monate</b> (Kaufverträge ab 31.07.2026). Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__475e.html|§ 475e BGB]], [[wiki:Gewährleistung]], [[wiki:Garantie]]"
+  },
+  {
+   "id": "v2-7-6-rechnungspruefung",
+   "nr": 836,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.3"
+   ],
+   "Question": "Welche drei Prüfungen machst du, bevor eine Rechnung bezahlt wird?",
+   "Back": "[[svg:rechnungspruefung]]Mehr: [[wiki:Rechnungsprüfung]]"
+  },
+  {
+   "id": "v2-7-6-rechnung-pflichtangaben",
+   "nr": 837,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.3"
+   ],
+   "Question": "Welche Pflichtangaben hat eine Rechnung? Nenne sieben.",
+   "Back": "<ul><li>Name und Anschrift <b>beider</b> Seiten</li><li><b>Steuernummer</b> oder USt-IdNr.</li><li><b>Datum</b> und fortlaufende <b>Rechnungsnummer</b></li><li><b>Menge und Art</b> der Leistung</li><li><b>Zeitpunkt</b> der Leistung</li><li><b>Netto</b>betrag</li><li><b>Steuersatz</b> und Steuerbetrag</li></ul>Fehlt etwas, ist der <b>Vorsteuerabzug</b> in Gefahr. Mehr: [[link:https://www.gesetze-im-internet.de/ustg_1980/__14.html|§ 14 UStG]]"
+  },
+  {
+   "id": "v2-7-6-rechnung-pruefen",
+   "nr": 838,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::7.6.3",
+    "Rechnen"
+   ],
+   "Question": "Bestellt: 10 Monitore zu je 189 € netto, 5 % Rabatt, 19 % USt. Wie hoch muss der Bruttobetrag sein?",
+   "Note": "in Euro, ohne Tausenderpunkt, zwei Nachkommastellen",
+   "Answer": "2136,65",
+   "Example": "10 · 189 = 1.890,00<br>− 5 % = 1.795,50 netto<br>· 1,19 = <b>2.136,65 €</b>",
+   "Back": "Steht auf der Rechnung 2.238,39 €, wurde mit <b>198 €</b> statt 189 € gerechnet: ein <b>Zahlendreher</b>. Mehr: [[wiki:Rechnungsprüfung]]",
+   "Tipp": "Menge × Einzelpreis, dann Rabatt abziehen, zuletzt 19 % Umsatzsteuer dazu."
+  },
+  {
+   "id": "v2-7-6-rechnung-skonto",
+   "nr": 839,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::7.6.3",
+    "Rechnen"
+   ],
+   "Question": "Die Rechnung lautet über 2.136,65 € brutto. Du zahlst rechtzeitig mit 2 % Skonto. Wie viel überweist du?",
+   "Note": "in Euro, ohne Tausenderpunkt, zwei Nachkommastellen",
+   "Answer": "2093,92",
+   "Example": "2 % von 2.136,65 = 42,73<br>2.136,65 − 42,73 = <b>2.093,92 €</b>",
+   "Back": "Schneller geht es mit 2.136,65 · 0,98. Mehr: [[wiki:Skonto]]",
+   "Tipp": "Nach 2 % Skonto bleiben 98 % vom Bruttobetrag."
+  },
+  {
+   "id": "v2-7-6-rechnung-falsch",
+   "nr": 840,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.3"
+   ],
+   "Question": "Auf der Rechnung steht ein zu hoher Preis. Was tust du?",
+   "Back": "<ol><li><b>Nicht</b> bezahlen</li><li>Lieferanten <b>informieren</b>, mit Bestellung als Beleg</li><li><b>Korrigierte</b> Rechnung anfordern</li><li>Vorgang <b>dokumentieren</b></li></ol>Ändere die Rechnung <b>nie selbst</b>. Mehr: [[wiki:Rechnungsprüfung]]"
+  },
+  {
+   "id": "v2-7-6-e-rechnung",
+   "nr": 841,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.3"
+   ],
+   "Question": "Was ist eine E-Rechnung? Zählt eine PDF-Datei dazu?",
+   "Back": "Eine Rechnung in einem <b>strukturierten Format</b> (XML), das eine Software automatisch einlesen kann.[[svg:e-rechnung]]Mehr: [[wiki:XRechnung]], [[wiki:ZUGFeRD]]"
+  },
+  {
+   "id": "v2-7-6-e-rechnung-fristen",
+   "nr": 842,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.3"
+   ],
+   "Question": "Ab wann müssen Unternehmen in Deutschland E-Rechnungen empfangen und ausstellen (B2B)?",
+   "Back": "<ul><li><b>Empfangen:</b> seit <b>01.01.2025</b> alle</li><li><b>Ausstellen:</b> ab <b>2027</b> Pflicht bei mehr als 800.000 € Vorjahresumsatz, ab <b>2028</b> für alle</li></ul>Ausnahme: zum Beispiel Rechnungen bis <b>250 €</b>. Mehr: [[link:https://www.gesetze-im-internet.de/ustg_1980/__27.html|§ 27 UStG]], [[wiki:Elektronische Rechnung]]"
+  },
+  {
+   "id": "v2-7-6-rechnung-betrug",
+   "nr": 843,
+   "type": "basic",
+   "tags": [
+    "Quelle::7.6.3",
+    "Prüfungsfalle"
+   ],
+   "Question": "Ein bekannter Lieferant schickt per Mail eine Rechnung mit neuer Bankverbindung. Was tust du?",
+   "Back": "<b>Nicht</b> sofort überweisen. Das ist ein häufiger <b>Betrugsversuch</b>.<br>Ruf den Lieferanten unter der Nummer an, die du <b>schon kennst</b>, nicht unter der aus der Mail.<br>Mehr: [[wiki:Phishing]], [[wiki:Social Engineering (Sicherheit)|Social Engineering]]"
+  }
+ ]
+}

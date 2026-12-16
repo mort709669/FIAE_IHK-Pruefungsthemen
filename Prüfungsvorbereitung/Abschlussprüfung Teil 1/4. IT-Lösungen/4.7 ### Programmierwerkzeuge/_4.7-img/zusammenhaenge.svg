@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="645" height="120" viewBox="0 0 645 120" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Code schreiben, übersetzen, Fehler finden und korrigieren als Kreislauf</title>
+  <defs>
+    <marker id="pfeil" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L9 4 L0 8 Z" fill="#9e9e9e"/>
+    </marker>
+  </defs>
+  <rect x="16" y="52" width="131" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="81" y="75" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">4.7.1 Schreiben</text>
+  <text x="81" y="92" font-size="12" text-anchor="middle" fill="#333333">IDE, Bibliotheken</text>
+  <rect x="191" y="52" width="178" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="280" y="75" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">4.7.2 Übersetzen</text>
+  <text x="280" y="92" font-size="12" text-anchor="middle" fill="#333333">Compiler, Linker, Interpreter</text>
+  <rect x="412" y="52" width="216" height="52" rx="6" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="521" y="75" font-size="14" font-weight="bold" text-anchor="middle" fill="#333333">4.7.3 und 4.7.4 Fehler finden</text>
+  <text x="521" y="92" font-size="12" text-anchor="middle" fill="#333333">Debugger, Schreibtischtest</text>
+  <path d="M149 78 H188" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M370 78 H410" fill="none" stroke="#9e9e9e" stroke-width="1.8" marker-end="url(#pfeil)"/>
+  <path d="M521 50 V36 H81 V49" fill="none" stroke="#9e9e9e" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#pfeil)"/>
+  <text x="301" y="30" font-size="12" text-anchor="middle" fill="#9370db">Fehler korrigieren</text>
+</svg>

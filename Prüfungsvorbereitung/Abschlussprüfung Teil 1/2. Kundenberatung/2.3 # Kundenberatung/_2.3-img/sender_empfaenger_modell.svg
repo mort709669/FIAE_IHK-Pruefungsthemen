@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="285" viewBox="0 0 820 285" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Sender-Empfänger-Modell mit Kodierung, Dekodierung, Störung und Feedback</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<path d="M180 145H298" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M520 145H638" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M410 70V108" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#g)"/>
+<path d="M725 180V255H95V182" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#g)"/>
+<rect x="20" y="110" width="160" height="70" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="100" y="141.5" font-size="16" fill="#333333" font-weight="bold">Sender</text>
+<text x="100" y="159.5" font-size="13" fill="#333333">Berater</text>
+<rect x="300" y="110" width="220" height="70" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="410" y="141.5" font-size="16" fill="#333333" font-weight="bold">Nachricht</text>
+<text x="410" y="159.5" font-size="13" fill="#333333">über Kanal / Medium</text>
+<rect x="640" y="110" width="160" height="70" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="720" y="141.5" font-size="16" fill="#333333" font-weight="bold">Empfänger</text>
+<text x="720" y="159.5" font-size="13" fill="#333333">Kunde</text>
+<rect x="250" y="12" width="320" height="58" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="410" y="37.5" font-size="16" fill="#333333" font-weight="bold">Störung / Rauschen</text>
+<text x="410" y="55.5" font-size="13" fill="#333333">Lärm, Fachbegriffe, schlechte Verbindung</text>
+<rect x="200" y="132" width="68" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="234" y="149.5" font-size="13" fill="#333333">kodiert</text>
+<rect x="532" y="132" width="80" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="572" y="149.5" font-size="13" fill="#333333">dekodiert</text>
+<rect x="322" y="242" width="176" height="26" rx="13" fill="#ececff" stroke="#9e9e9e" stroke-width="1.2"/>
+<text x="410" y="259.5" font-size="13" fill="#333333">Feedback (Rückmeldung)</text>
+</svg>

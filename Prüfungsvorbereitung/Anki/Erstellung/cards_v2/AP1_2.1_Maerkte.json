@@ -1,0 +1,169 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::2 Beratung::2.1 Märkte ◆",
+ "tags": [
+  "AP1",
+  "Relevanz::1",
+  "Markt"
+ ],
+ "cards": [
+  {
+   "id": "v2-2-1-marktformen",
+   "nr": 76,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.1"
+   ],
+   "Question": "Wodurch unterscheiden sich Monopol, Oligopol und Polypol? Wer bestimmt den Preis?",
+   "Back": "<table><tr><th></th><th>Anbieter</th><th>Preis</th></tr><tr><td><b>Monopol</b></td><td>einer</td><td>Anbieter legt fest</td></tr><tr><td><b>Oligopol</b></td><td>wenige</td><td>beobachten sich, Preisführer</td></tr><tr><td><b>Polypol</b></td><td>viele</td><td>Angebot und Nachfrage</td></tr></table>Nachfrager gibt es jeweils <b>viele</b>. Mehr: [[wiki:Marktform]]"
+  },
+  {
+   "id": "v2-2-1-marktformen-matrix",
+   "nr": 77,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.1"
+   ],
+   "Question": "Wie heißen die neun Marktformen im Marktformenschema?",
+   "Front": "Zeilen: Anbieter, Spalten: Nachfrager – jeweils einer, wenige, viele",
+   "Back": "[[svg:marktformen]]Am wichtigsten ist die rechte Spalte. Mehr: [[wiki:Marktform]]"
+  },
+  {
+   "id": "v2-2-1-marktform-fall",
+   "nr": 78,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.1",
+    "Zuordnung"
+   ],
+   "Question": "Welche Marktform liegt vor?",
+   "Front": "1) Schienennetz in Deutschland<br>2) Mobilfunknetze<br>3) freiberufliche Webentwickler<br>4) Smartphone-Betriebssysteme",
+   "Back": "1) <b>Monopol</b><br>2) <b>Oligopol</b><br>3) <b>Polypol</b><br>4) <b>Oligopol</b> (zwei Anbieter = Duopol)<br>Mehr: [[wiki:Oligopol]], [[wiki:Polypol]]"
+  },
+  {
+   "id": "v2-2-1-kartell",
+   "nr": 79,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.1"
+   ],
+   "Question": "Was ist ein Kartell, und bei welcher Marktform ist die Gefahr besonders groß?",
+   "Back": "Eine <b>Absprache</b> zwischen Wettbewerbern, zum Beispiel über Preise. Das ist <b>verboten</b>.<br>Gefahr vor allem im <b>Oligopol</b>, weil sich wenige Anbieter leicht absprechen können.<br>Mehr: [[wiki:Kartell]], [[wiki:Bundeskartellamt]]"
+  },
+  {
+   "id": "v2-2-1-preisbildung",
+   "nr": 80,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.1"
+   ],
+   "Question": "Wie entsteht der Preis im Polypol? Was passiert bei einem zu hohen oder zu niedrigen Preis?",
+   "Back": "[[svg:marktpreis]]Am Schnittpunkt liegt der <b>Gleichgewichtspreis</b> (p).<br>Mehr: [[wiki:Marktgleichgewicht]]"
+  },
+  {
+   "id": "v2-2-1-vollkommener-markt",
+   "nr": 81,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.1"
+   ],
+   "Question": "Nenne drei Merkmale eines vollkommenen Marktes.",
+   "Back": "<ul><li><b>gleichartige Güter</b> (homogen)</li><li>vollständige <b>Markttransparenz</b></li><li><b>keine Vorlieben</b> (nur der Preis zählt)</li></ul>Das ist ein Modell. Nahe dran ist die Börse. Mehr: [[wiki:Vollkommener Markt]]"
+  },
+  {
+   "id": "v2-2-1-kaeufer-verkaeufer",
+   "nr": 82,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.2"
+   ],
+   "Question": "Was ist der Unterschied zwischen Käufermarkt und Verkäufermarkt?",
+   "Back": "<table><tr><th></th><th>Käufer&shy;markt</th><th>Verkäufer&shy;markt</th></tr><tr><td>Menge</td><td>Angebot größer</td><td>Nachfrage größer</td></tr><tr><td>stärker</td><td>Käufer</td><td>Verkäufer</td></tr><tr><td>Preise</td><td>sinken</td><td>steigen</td></tr><tr><td>Marketing</td><td>sehr wichtig</td><td>kaum nötig</td></tr></table>Mehr: [[wiki:Käufermarkt]]"
+  },
+  {
+   "id": "v2-2-1-kaeufermarkt-fall",
+   "nr": 83,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.2",
+    "Zuordnung"
+   ],
+   "Question": "Grafikkarten sind knapp, viele Kunden warten. Welcher Markt ist das, und was bedeutet das für deinen Einkauf?",
+   "Back": "<b>Verkäufermarkt</b> (Nachfrageüberhang).<br>Folgen: höhere Preise, lange Lieferzeit, kaum Rabatt. Also <b>früh bestellen</b> und Alternativen prüfen.<br>Mehr: [[wiki:Verkäufermarkt]]"
+  },
+  {
+   "id": "v2-2-1-beduerfnis-bedarf",
+   "nr": 84,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.3",
+    "Quelle::2.2.3"
+   ],
+   "Question": "Grenze ab: Bedürfnis, Bedarf, Nachfrage.",
+   "Back": "<ul><li><b>Bedürfnis:</b> empfundener Mangel – „Ich möchte schneller arbeiten.“</li><li><b>Bedarf:</b> Bedürfnis <b>mit Kaufkraft</b> – 1.200 € sind da</li><li><b>Nachfrage:</b> Bedarf wird <b>am Markt</b> wirksam – Notebook wird angefragt</li></ul>Mehr: [[wiki:Bedürfnis]], [[wiki:Bedarf]]"
+  },
+  {
+   "id": "v2-2-1-gueterarten",
+   "nr": 85,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.3",
+    "Zuordnung"
+   ],
+   "Question": "Ordne passende Güterarten zu:",
+   "Front": "1) Server im Betrieb<br>2) Softwarelizenz<br>3) Druckerpapier<br>4) Drucker und Toner<br>5) SSD statt HDD",
+   "Back": "1) <b>Investitionsgut</b><br>2) <b>immaterielles Gut</b><br>3) <b>Verbrauchsgut</b><br>4) <b>Komplementärgüter</b> (ergänzen sich)<br>5) <b>Substitutionsgut</b> (ersetzt)<br>Mehr: [[wiki:Gut (Wirtschaftswissenschaft)|Gut]]"
+  },
+  {
+   "id": "v2-2-1-oekonomisches-prinzip",
+   "nr": 86,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.3",
+    "Prüfungsfalle"
+   ],
+   "Question": "Minimalprinzip und Maximalprinzip: Was steht fest, was wird angestrebt?",
+   "Warning": "<b>Achtung:</b> „Mit möglichst wenig möglichst viel“ ist falsch. <b>Eine Seite</b> muss feststehen.",
+   "Back": "<ul><li><b>Minimalprinzip:</b> Ergebnis fest, Aufwand möglichst klein. Beispiel: 20 gleiche PCs möglichst günstig kaufen</li><li><b>Maximalprinzip:</b> Mittel fest, Ergebnis möglichst groß. Beispiel: für 10.000 € möglichst viel Speicher</li></ul>Mehr: [[wiki:Ökonomisches Prinzip]]"
+  },
+  {
+   "id": "v2-2-1-sektoren",
+   "nr": 87,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.3"
+   ],
+   "Question": "Welche Wirtschaftssektoren gibt es? Wozu gehört die IT-Beratung?",
+   "Back": "<ul><li><b>Primär:</b> Rohstoffe gewinnen</li><li><b>Sekundär:</b> herstellen, zum Beispiel Serverbau</li><li><b>Tertiär:</b> Dienstleistungen, zum Beispiel <b>IT-Beratung</b></li><li><b>Quartär</b> (manchmal eigens genannt): Information und Wissen, zum Beispiel Softwareentwicklung</li></ul>Mehr: [[wiki:Wirtschaftssektor]]"
+  },
+  {
+   "id": "v2-2-1-kreislauf",
+   "nr": 88,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.3"
+   ],
+   "Question": "Beschreibe den einfachen Wirtschaftskreislauf. Wer kommt beim erweiterten dazu?",
+   "Back": "[[svg:kreislauf]]Geld und Güter laufen <b>entgegengesetzt</b>.<br>Erweitert: zusätzlich <b>Banken, Staat und Ausland</b>. Mehr: [[wiki:Wirtschaftskreislauf]]"
+  },
+  {
+   "id": "v2-2-1-unternehmensarten",
+   "nr": 89,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.3"
+   ],
+   "Question": "Welches Hauptziel haben erwerbswirtschaftliche, gemeinwirtschaftliche und gemeinnützige Betriebe?",
+   "Back": "<ul><li><b>erwerbswirtschaftlich:</b> Gewinn – Systemhaus</li><li><b>gemeinwirtschaftlich:</b> Versorgung, Kosten decken – Stadtwerke</li><li><b>gemeinnützig:</b> Nutzen für die Gesellschaft – Verein</li></ul>Mehr: [[wiki:Unternehmensziel]]"
+  },
+  {
+   "id": "v2-2-1-wertkette",
+   "nr": 90,
+   "type": "basic",
+   "tags": [
+    "Quelle::2.1.3"
+   ],
+   "Question": "Was zeigt die Wertkette nach Porter? Nenne je zwei primäre und unterstützende Aktivitäten.",
+   "Back": "Sie zeigt, welche Tätigkeiten <b>Wert schaffen</b>.<br><b>Primär:</b> Produktion, Marketing und Vertrieb, Kundendienst, Logistik<br><b>Unterstützend:</b> Personal, Beschaffung, Infrastruktur, Technologie<br>Mehr: [[wiki:Wertkette]]"
+  }
+ ]
+}

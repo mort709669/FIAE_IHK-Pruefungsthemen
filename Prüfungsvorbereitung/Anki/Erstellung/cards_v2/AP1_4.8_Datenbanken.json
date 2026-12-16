@@ -1,0 +1,614 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::4 IT-Lösungen::4.8 Datenbanken ◆◆",
+ "tags": [
+  "AP1",
+  "Relevanz::2",
+  "Datenbanken"
+ ],
+ "cards": [
+  {
+   "id": "v2-4-8-db-begriffe",
+   "nr": 521,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1",
+    "Zuordnung"
+   ],
+   "Question": "Datenbank, DBMS, Datensatz oder Attribut?",
+   "Front": "1) PostgreSQL<br>2) die Spalte „Ort“<br>3) die Zeile mit Kundin Novak<br>4) alle gespeicherten Tabellen",
+   "Back": "1) <b>DBMS</b> – die Verwaltungssoftware<br>2) <b>Attribut</b> (Spalte)<br>3) <b>Datensatz</b> (Zeile, Tupel)<br>4) <b>Datenbank</b><br>DBMS + Datenbank = <b>Datenbanksystem</b>. Mehr: [[wiki:Datenbank]], [[wiki:Relationale Datenbank]]"
+  },
+  {
+   "id": "v2-4-8-primaer-fremdschluessel",
+   "nr": 522,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Was unterscheidet Primärschlüssel und Fremdschlüssel?",
+   "Back": "[[svg:schluessel]]<ul><li><b>Primärschlüssel (PK):</b> eindeutig, nie leer</li><li><b>Fremdschlüssel (FK):</b> verweist auf einen Schlüssel in einer anderen Tabelle</li></ul>Mehr: [[wiki:Schlüssel (Datenbank)|Schlüssel]]"
+  },
+  {
+   "id": "v2-4-8-primaerschluessel-wahl",
+   "nr": 523,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Warum ist der Nachname ein schlechter Primärschlüssel? Was nimmst du stattdessen?",
+   "Back": "Er ist <b>nicht eindeutig</b> (zwei Kunden heißen Müller) und kann sich <b>ändern</b>.<br>Besser: eine <b>Kundennummer</b>, die das System vergibt.<br>Reicht eine Spalte nicht, nimmst du einen <b>zusammengesetzten</b> Schlüssel: <code>BestellNr</code> + <code>ArtikelNr</code>.<br>Mehr: [[wiki:Schlüssel (Datenbank)|Schlüssel]]"
+  },
+  {
+   "id": "v2-4-8-referentielle-integritaet",
+   "nr": 524,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Was ist referentielle Integrität? Was passiert, wenn du einen Kunden mit Bestellungen löschst?",
+   "Back": "Ein Fremdschlüssel darf nur auf <b>vorhandene</b> Datensätze zeigen.<br>Das Löschen wird <b>abgelehnt</b>, solange Bestellungen existieren. Mit <code>ON DELETE CASCADE</code> werden sie <b>mitgelöscht</b>.<br>Mehr: [[wiki:Referentielle Integrität]]"
+  },
+  {
+   "id": "v2-4-8-anomalien",
+   "nr": 525,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Kunden, Orte und Bestellungen stehen in einer einzigen Tabelle. Welche drei Anomalien drohen?",
+   "Back": "[[svg:anomalien]]Ursache ist <b>Redundanz</b>: Dieselbe Information steht mehrfach da. Mehr: [[wiki:Anomalie (Informatik)|Anomalie]]"
+  },
+  {
+   "id": "v2-4-8-normalformen",
+   "nr": 526,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Was verlangen die ersten drei Normalformen?",
+   "Back": "[[svg:normalformen]]Jede Normalform setzt die <b>vorherige</b> voraus. Mehr: [[wiki:Normalisierung (Datenbank)|Normalisierung]]"
+  },
+  {
+   "id": "v2-4-8-normalform-erkennen",
+   "nr": 527,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1",
+    "Zuordnung"
+   ],
+   "Question": "Welche Normalform ist verletzt?",
+   "Front": "1) Feld Artikel: „11 Maus (2), 12 Monitor (1)“<br>2) Schlüssel BestellNr + ArtikelNr, aber die Bezeichnung hängt nur von ArtikelNr ab<br>3) In der Bestellung steht KundenNr und zusätzlich der Kundenname",
+   "Back": "1) <b>1. NF</b> – mehrere Werte in einem Feld<br>2) <b>2. NF</b> – Teilabhängigkeit<br>3) <b>3. NF</b> – der Name hängt nur <b>über die KundenNr</b> am Schlüssel (transitiv)<br>Mehr: [[wiki:Normalisierung (Datenbank)|Normalisierung]]"
+  },
+  {
+   "id": "v2-4-8-normalisieren",
+   "nr": 528,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Bringe in die 3. Normalform: Bestellung (BestellNr, Datum, KundenNr, Kunde, ArtikelNr, Bezeichnung, Menge).",
+   "Back": "[[svg:normal-tabellen]]Unterstrichen = Primärschlüssel. Die Menge gehört zur <b>Position</b>, weil sie von Bestellung <b>und</b> Artikel abhängt.<br>Mehr: [[wiki:Normalisierung (Datenbank)|Normalisierung]]"
+  },
+  {
+   "id": "v2-4-8-sql-gruppen",
+   "nr": 529,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "In welche vier Gruppen teilt man SQL-Befehle ein?",
+   "Back": "[[svg:sql-gruppen]]Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-select",
+   "nr": 530,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Schreibe die SQL-Abfrage: Name und Ort aller Kunden aus Köln, nach Name sortiert.",
+   "Back": "<code>SELECT Name, Ort</code><br><code>FROM Kunde</code><br><code>WHERE Ort = 'Köln'</code><br><code>ORDER BY Name;</code><br>Absteigend sortiert <code>ORDER BY Name DESC</code>. Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-reihenfolge",
+   "nr": 531,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Bringe in die richtige Reihenfolge: ORDER BY, WHERE, SELECT, GROUP BY, FROM.",
+   "Back": "<ol><li><code>SELECT</code></li><li><code>FROM</code> (mit <code>JOIN</code>)</li><li><code>WHERE</code> – filtert <b>Zeilen</b></li><li><code>GROUP BY</code> – fasst zusammen</li><li><code>ORDER BY</code> – sortiert</li></ol>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-join-count",
+   "nr": 532,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Was liefert diese Abfrage, wenn Demir zwei und Novak eine Bestellung hat?",
+   "Front": "<code>SELECT k.Name, COUNT(*) AS Anzahl</code><br><code>FROM Kunde k</code><br><code>JOIN Bestellung b ON b.KundenNr = k.KundenNr</code><br><code>GROUP BY k.KundenNr, k.Name;</code>",
+   "Back": "<table><tr><th>Name</th><th>Anzahl</th></tr><tr><td>Demir</td><td>2</td></tr><tr><td>Novak</td><td>1</td></tr></table><code>JOIN</code> verbindet die Tabellen über den <b>Schlüssel</b>. Kunden <b>ohne</b> Bestellung fehlen im Ergebnis.<br>Mehr: [[wiki:Join (SQL)|Join]]"
+  },
+  {
+   "id": "v2-4-8-sql-aendern",
+   "nr": 533,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1"
+   ],
+   "Question": "Schreibe die Befehle für Kunde 3: hinzufügen (Yilmaz, Köln), Ort auf Bonn ändern, löschen.",
+   "Back": "<code>INSERT INTO Kunde (KundenNr, Name, Ort) VALUES (3, 'Yilmaz', 'Köln');</code><br><code>UPDATE Kunde SET Ort = 'Bonn' WHERE KundenNr = 3;</code><br><code>DELETE FROM Kunde WHERE KundenNr = 3;</code><br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-delete-where",
+   "nr": 534,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1",
+    "Prüfungsfalle"
+   ],
+   "Question": "Was passiert bei <code>DELETE FROM Kunde;</code>?",
+   "Back": "<div class=\"result\">Alle Datensätze werden gelöscht</div>Es fehlt <code>WHERE</code>. Dasselbe gilt für <code>UPDATE</code>.<br>Die Tabelle selbst bleibt <b>leer erhalten</b>. Ganz entfernt wird sie mit <code>DROP TABLE Kunde;</code>.<br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-create-table",
+   "nr": 535,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1",
+    "FehlerFinden"
+   ],
+   "Question": "Was fehlt in dieser Tabelle, damit jede Bestellung zu einem echten Kunden gehört?",
+   "Front": "<code>CREATE TABLE Bestellung (</code><br><code>&nbsp;&nbsp;BestellNr INT PRIMARY KEY,</code><br><code>&nbsp;&nbsp;Datum DATE NOT NULL,</code><br><code>&nbsp;&nbsp;KundenNr INT NOT NULL</code><br><code>);</code>",
+   "Back": "Der <b>Fremdschlüssel</b>:<br><code>FOREIGN KEY (KundenNr) REFERENCES Kunde(KundenNr)</code><br><code>NOT NULL</code> verlangt nur, dass <b>irgendetwas</b> eingetragen ist.<br>Mehr: [[wiki:Schlüssel (Datenbank)|Schlüssel]]"
+  },
+  {
+   "id": "v2-4-8-sql-auswertung",
+   "nr": 897,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "In welcher Reihenfolge wertet die Datenbank eine SQL-Abfrage aus?",
+   "Back": "[[svg:sql-ablauf]]<code>SELECT</code> steht oben, ist aber erst der <b>fünfte</b> Schritt. Ein Alias aus <code>SELECT</code> gilt deshalb in <code>ORDER BY</code>, aber nicht in <code>WHERE</code>.<br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-formulierung",
+   "nr": 898,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "Zuordnung"
+   ],
+   "Question": "Welcher SQL-Baustein steckt hinter der Formulierung?",
+   "Front": "1) Anzahl der Kunden <b>je</b> Ort<br>2) <b>alle</b> Kunden, auch ohne Bestellung<br>3) nur Orte mit <b>mindestens zwei</b> Kunden<br>4) die <b>drei teuersten</b> Artikel<br>5) jeden Wert <b>nur einmal</b>",
+   "Back": "1) <code>GROUP BY Ort</code><br>2) <code>LEFT JOIN</code><br>3) <code>HAVING COUNT(*) &gt;= 2</code><br>4) <code>ORDER BY Preis DESC LIMIT 3</code><br>5) <code>SELECT DISTINCT</code><br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-alias",
+   "nr": 899,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Schreibe die SQL-Abfrage: Bezeichnung und Bruttopreis (19 % Umsatzsteuer) aller Artikel. Die neue Spalte heißt „Brutto“.",
+   "Note": "Artikel (ArtikelNr, Bezeichnung, Preis)",
+   "Back": "<code>SELECT Bezeichnung,</code><br><code>&nbsp;&nbsp;Preis * 1.19 AS Brutto</code><br><code>FROM Artikel;</code><br><code>AS</code> vergibt einen anderen Namen (<b>Alias</b>). In SQL steht ein <b>Punkt</b> statt des Kommas.<br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-like",
+   "nr": 900,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "Zuordnung"
+   ],
+   "Question": "Welche Artikel findet die Bedingung?",
+   "Note": "Maus, Monitor, Tastatur, Headset",
+   "Front": "1) <code>Bezeichnung LIKE 'M%'</code><br>2) <code>Bezeichnung LIKE 'Mau_'</code><br>3) <code>Bezeichnung LIKE '%at%'</code>",
+   "Back": "1) <b>Maus, Monitor</b><br>2) <b>Maus</b><br>3) <b>Tastatur</b><br><ul><li><b>%</b> steht für beliebig viele Zeichen, auch keines</li><li><b>_</b> steht für genau ein Zeichen</li></ul>Mehr: [[wiki:Wildcard (Informatik)|Wildcard]]"
+  },
+  {
+   "id": "v2-4-8-sql-between",
+   "nr": 901,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.8.4",
+    "Prüfungsfalle"
+   ],
+   "Question": "Wie viele Artikel findet <code>WHERE Preis BETWEEN 20 AND 60</code>?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<table><tr><th>Bezeichnung</th><th>Preis</th></tr><tr><td>Maus</td><td>20.00</td></tr><tr><td>Monitor</td><td>180.00</td></tr><tr><td>Tastatur</td><td>45.00</td></tr><tr><td>Headset</td><td>60.00</td></tr></table>",
+   "Answer": "3",
+   "Example": "Maus (20), Tastatur (45) und Headset (60)",
+   "Warning": "<b>Achtung:</b> Bei <code>BETWEEN</code> gehören <b>beide Grenzen</b> dazu.",
+   "Back": "Dasselbe ausführlich: <code>Preis &gt;= 20 AND Preis &lt;= 60</code><br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-zeitraum",
+   "nr": 902,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Schreibe die Bedingung: alle Bestellungen aus dem März 2026.",
+   "Note": "Bestellung (BestellNr, Datum, KundenNr)",
+   "Back": "<code>WHERE Datum &gt;= '2026-03-01'</code><br><code>&nbsp;&nbsp;AND Datum &lt; '2026-04-01'</code><br>Text und Datum stehen in <b>einfachen Anführungszeichen</b>, Zahlen nicht.<br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-null",
+   "nr": 903,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "FehlerFinden",
+    "Prüfungsfalle"
+   ],
+   "Question": "Bei Kunde Weber fehlt der Ort. Warum findet diese Abfrage ihn trotzdem nicht?",
+   "Front": "<code>SELECT Name</code><br><code>FROM Kunde</code><br><code>WHERE Ort = NULL;</code>",
+   "Back": "<code>NULL</code> bedeutet „kein Wert bekannt“. Ein Vergleich mit <code>=</code> ist nie wahr.<br>Richtig: <code>WHERE Ort IS NULL</code><br>Achtung: Auch bei <code>Ort &lt;&gt; 'Köln'</code> fehlt Weber.<br>Mehr: [[wiki:Nullwert]]"
+  },
+  {
+   "id": "v2-4-8-sql-and-or",
+   "nr": 904,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "FehlerFinden",
+    "Prüfungsfalle"
+   ],
+   "Question": "Gesucht sind Artikel <b>unter 100 €</b>, die Maus oder Monitor heißen. Warum erscheint auch der Monitor für 180 €?",
+   "Front": "<code>SELECT Bezeichnung</code><br><code>FROM Artikel</code><br><code>WHERE Bezeichnung = 'Monitor'</code><br><code>&nbsp;&nbsp;OR Bezeichnung = 'Maus'</code><br><code>&nbsp;&nbsp;AND Preis &lt; 100;</code>",
+   "Back": "<code>AND</code> bindet <b>stärker</b> als <code>OR</code>. Die Preisgrenze gilt hier nur für die Maus.<br>Richtig:<br><code>WHERE (Bezeichnung = 'Monitor'</code><br><code>&nbsp;&nbsp;OR Bezeichnung = 'Maus')</code><br><code>&nbsp;&nbsp;AND Preis &lt; 100;</code><br>Faustregel: Kommen <code>AND</code> und <code>OR</code> zusammen vor, Klammern setzen.<br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-bedingung-fehler",
+   "nr": 905,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "FehlerFinden"
+   ],
+   "Question": "Was ist an diesen Zeilen falsch?",
+   "Front": "1) <code>WHERE Ort = Köln</code><br>2) <code>WHERE Ort = 'Köln' OR 'Bonn'</code><br>3) <code>FROM Kunde, Bestellung;</code>",
+   "Back": "1) Text braucht Anführungszeichen: <code>Ort = 'Köln'</code><br>2) Nach <code>OR</code> fehlt der Vergleich. Kürzer: <code>Ort IN ('Köln', 'Bonn')</code><br>3) Die Bedingung fehlt, es entsteht <b>jede Kombination</b>. Besser mit <code>JOIN … ON</code><br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-top",
+   "nr": 906,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Schreibe die SQL-Abfrage: Bezeichnung und Preis der zwei teuersten Artikel.",
+   "Note": "Artikel (ArtikelNr, Bezeichnung, Preis)",
+   "Back": "<code>SELECT Bezeichnung, Preis</code><br><code>FROM Artikel</code><br><code>ORDER BY Preis DESC</code><br><code>LIMIT 2;</code><br>Achtung: Ohne <code>ORDER BY</code> liefert <code>LIMIT</code> irgendwelche Zeilen.<br>Im Microsoft SQL Server schreibst du <code>SELECT TOP (2) …</code><br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-aggregat",
+   "nr": 907,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "Zuordnung"
+   ],
+   "Question": "Welche Aggregatfunktion brauchst du?",
+   "Front": "1) Durchschnittspreis<br>2) Anzahl der Zeilen<br>3) verkaufte Stück insgesamt<br>4) kleinster Preis<br>5) größter Preis",
+   "Back": "1) <code>AVG(Preis)</code><br>2) <code>COUNT(*)</code><br>3) <code>SUM(Menge)</code><br>4) <code>MIN(Preis)</code><br>5) <code>MAX(Preis)</code><br>Eine Aggregatfunktion macht aus vielen Zeilen <b>einen Wert</b>.<br>Mehr: [[wiki:Aggregatfunktion]]"
+  },
+  {
+   "id": "v2-4-8-sql-count-null",
+   "nr": 908,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.8.4",
+    "Prüfungsfalle"
+   ],
+   "Question": "Was liefert <code>SELECT COUNT(Ort) FROM Kunde;</code>?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<table><tr><th>Name</th><th>Ort</th></tr><tr><td>Demir</td><td>Köln</td></tr><tr><td>Novak</td><td>Bonn</td></tr><tr><td>Yilmaz</td><td>Köln</td></tr><tr><td>Weber</td><td><code>NULL</code></td></tr></table>",
+   "Answer": "3",
+   "Example": "Köln, Bonn, Köln = <b>3</b> Werte. <code>NULL</code> zählt nicht mit.",
+   "Back": "<ul><li><b>COUNT(Spalte)</b> zählt nur vorhandene Werte</li><li><b>COUNT(*)</b> zählt alle Zeilen, hier 4</li></ul>Mehr: [[wiki:Aggregatfunktion]]"
+  },
+  {
+   "id": "v2-4-8-sql-group-by",
+   "nr": 909,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Schreibe die SQL-Abfrage: Wie viele Kunden gibt es je Ort? Die größte Anzahl steht oben.",
+   "Note": "Kunde (KundenNr, Name, Ort)",
+   "Back": "<code>SELECT Ort, COUNT(*) AS Anzahl</code><br><code>FROM Kunde</code><br><code>GROUP BY Ort</code><br><code>ORDER BY Anzahl DESC;</code><br>Merke: Jede Spalte im <code>SELECT</code> steht im <code>GROUP BY</code> oder in einer Aggregatfunktion.<br>Mehr: [[wiki:Aggregatfunktion]]"
+  },
+  {
+   "id": "v2-4-8-sql-where-having",
+   "nr": 910,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Was ist der Unterschied zwischen WHERE und HAVING?",
+   "Back": "<table><tr><th></th><th>WHERE</th><th>HAVING</th></tr><tr><td>filtert</td><td><b>Zeilen</b></td><td><b>Gruppen</b></td></tr><tr><td>Zeitpunkt</td><td>vor dem Gruppieren</td><td>nach dem Gruppieren</td></tr><tr><td><code>COUNT()</code>, <code>SUM()</code> …</td><td>nicht erlaubt</td><td>erlaubt</td></tr></table>Beispiel: <code>HAVING COUNT(*) &gt; 1</code><br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-group-fehler",
+   "nr": 911,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "FehlerFinden"
+   ],
+   "Question": "Gesucht sind Orte mit <b>mindestens zwei</b> Kunden. Finde die zwei Fehler.",
+   "Front": "<code>SELECT Ort, Name, COUNT(*) AS Anzahl</code><br><code>FROM Kunde</code><br><code>WHERE COUNT(*) &gt;= 2</code><br><code>GROUP BY Ort;</code>",
+   "Back": "1) <code>COUNT(*)</code> ist in <code>WHERE</code> nicht erlaubt. Gruppen filtert <code>HAVING</code>.<br>2) <code>Name</code> steht nicht im <code>GROUP BY</code> und muss weg.<br>Richtig:<br><code>SELECT Ort, COUNT(*) AS Anzahl</code><br><code>FROM Kunde</code><br><code>GROUP BY Ort</code><br><code>HAVING COUNT(*) &gt;= 2;</code><br>Mehr: [[wiki:Aggregatfunktion]]"
+  },
+  {
+   "id": "v2-4-8-sql-von-hand",
+   "nr": 912,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Welche Zeilen gibt die Abfrage aus?",
+   "Front": "<table><tr><th>ArtikelNr</th><th>Menge</th></tr><tr><td>11</td><td>2</td></tr><tr><td>12</td><td>1</td></tr><tr><td>13</td><td>1</td></tr><tr><td>11</td><td>1</td></tr><tr><td>12</td><td>2</td></tr><tr><td>13</td><td>1</td></tr></table><code>SELECT ArtikelNr,</code><br><code>&nbsp;&nbsp;SUM(Menge) AS Verkauft</code><br><code>FROM Position</code><br><code>GROUP BY ArtikelNr</code><br><code>HAVING SUM(Menge) &gt;= 3;</code>",
+   "Back": "<table><tr><th>ArtikelNr</th><th>Verkauft</th></tr><tr><td>11</td><td>3</td></tr><tr><td>12</td><td>3</td></tr></table>1) <b>Gruppieren:</b> Summe bei 11 ist 3, bei 12 ist 3, bei 13 ist 2<br>2) <b>Filtern:</b> 2 ist kleiner als 3, Artikel 13 fällt weg<br>Mehr: [[wiki:Aggregatfunktion]]"
+  },
+  {
+   "id": "v2-4-8-sql-inner-left",
+   "nr": 913,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Was ist der Unterschied zwischen INNER JOIN und LEFT JOIN?",
+   "Back": "[[svg:sql-join]]Links steht die Tabelle nach <code>FROM</code>, hier Kunde. <code>JOIN</code> allein bedeutet <code>INNER JOIN</code>.<br>Mehr: [[wiki:Join (SQL)|Join]]"
+  },
+  {
+   "id": "v2-4-8-sql-join-arten",
+   "nr": 914,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "Zuordnung"
+   ],
+   "Question": "Welcher JOIN ist gemeint?",
+   "Front": "1) alle Zeilen beider Tabellen<br>2) nur Zeilen mit Treffer in beiden Tabellen<br>3) jede Zeile mit jeder, ohne Bedingung<br>4) alle Zeilen der zweiten (rechten) Tabelle",
+   "Back": "1) <code>FULL JOIN</code><br>2) <code>INNER JOIN</code><br>3) <code>CROSS JOIN</code><br>4) <code>RIGHT JOIN</code><br>Fehlt der Treffer, wird mit <code>NULL</code> aufgefüllt.<br>Mehr: [[wiki:Join (SQL)|Join]]"
+  },
+  {
+   "id": "v2-4-8-sql-left-count",
+   "nr": 915,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "Prüfungsfalle"
+   ],
+   "Question": "Weber hat <b>keine</b> Bestellung. Welche Anzahl zeigt diese Abfrage bei Weber?",
+   "Front": "<code>SELECT k.Name, COUNT(*) AS Anzahl</code><br><code>FROM Kunde k</code><br><code>LEFT JOIN Bestellung b</code><br><code>&nbsp;&nbsp;ON b.KundenNr = k.KundenNr</code><br><code>GROUP BY k.KundenNr, k.Name;</code>",
+   "Back": "<div class=\"result\">1, richtig wäre 0</div>Der <code>LEFT JOIN</code> füllt eine Zeile mit <code>NULL</code> auf, und <code>COUNT(*)</code> zählt sie mit.<br>Besser: <code>COUNT(b.BestellNr)</code> zählt nur echte Bestellungen.<br>Mehr: [[wiki:Join (SQL)|Join]]"
+  },
+  {
+   "id": "v2-4-8-sql-join-anzahl",
+   "nr": 916,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Du brauchst den <b>Umsatz je Kunde</b>. Wie viele JOINs enthält die Abfrage?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "Kunde (KundenNr, Name)<br>Bestellung (BestellNr, KundenNr)<br>Position (BestellNr, ArtikelNr, Menge)<br>Artikel (ArtikelNr, Preis)",
+   "Answer": "3",
+   "Example": "Kunde → Bestellung → Position → Artikel<br>4 Tabellen, also <b>3</b> Verbindungen",
+   "Back": "Merke: Anzahl der JOINs = Anzahl der Tabellen − 1<br>Der Umsatz ist dann <code>SUM(p.Menge * a.Preis)</code>.<br>Mehr: [[wiki:Join (SQL)|Join]]"
+  },
+  {
+   "id": "v2-4-8-sql-bestellwert",
+   "nr": 917,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Schreibe die SQL-Abfrage: Gesamtwert je Bestellung, aber nur Bestellungen über 100 €.",
+   "Note": "Position (BestellNr, ArtikelNr, Menge)<br>Artikel (ArtikelNr, Bezeichnung, Preis)",
+   "Back": "<code>SELECT p.BestellNr,</code><br><code>&nbsp;&nbsp;SUM(p.Menge * a.Preis)</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;AS Wert</code><br><code>FROM Position p</code><br><code>JOIN Artikel a</code><br><code>&nbsp;&nbsp;ON a.ArtikelNr = p.ArtikelNr</code><br><code>GROUP BY p.BestellNr</code><br><code>HAVING</code><br><code>&nbsp;&nbsp;SUM(p.Menge * a.Preis)</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&gt; 100;</code><br>Der Wert entsteht erst <b>nach</b> dem Gruppieren, deshalb <code>HAVING</code>.<br>Mehr: [[wiki:Join (SQL)|Join]]"
+  },
+  {
+   "id": "v2-4-8-sql-unterabfrage",
+   "nr": 918,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Schreibe die SQL-Abfrage: alle Artikel, die teurer als der Durchschnitt sind.",
+   "Note": "Artikel (ArtikelNr, Bezeichnung, Preis)",
+   "Back": "<code>SELECT Bezeichnung, Preis</code><br><code>FROM Artikel</code><br><code>WHERE Preis &gt; (</code><br><code>&nbsp;&nbsp;SELECT AVG(Preis)</code><br><code>&nbsp;&nbsp;FROM Artikel);</code><br>Die <b>Unterabfrage</b> in Klammern liefert genau <b>einen Wert</b>.<br>Falsch: <code>WHERE Preis &gt; AVG(Preis)</code><br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-sql-ohne-gegenstueck",
+   "nr": 919,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Schreibe die SQL-Abfrage: Welche Kunden haben noch nie bestellt?",
+   "Note": "Kunde (KundenNr, Name, Ort)<br>Bestellung (BestellNr, Datum, KundenNr)",
+   "Back": "<code>SELECT k.Name</code><br><code>FROM Kunde k</code><br><code>LEFT JOIN Bestellung b</code><br><code>&nbsp;&nbsp;ON b.KundenNr = k.KundenNr</code><br><code>WHERE b.BestellNr IS NULL;</code><br>Der <code>LEFT JOIN</code> behält alle Kunden. <code>IS NULL</code> lässt nur die <b>ohne Treffer</b> übrig.<br>Mehr: [[wiki:Join (SQL)|Join]]"
+  },
+  {
+   "id": "v2-4-8-sql-union",
+   "nr": 920,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4"
+   ],
+   "Question": "Was macht UNION, und was ist bei UNION ALL anders?",
+   "Back": "<ul><li><b>UNION:</b> hängt zwei Ergebnisse untereinander und entfernt doppelte Zeilen</li><li><b>UNION ALL:</b> behält doppelte Zeilen</li></ul>Beide Abfragen brauchen <b>gleich viele Spalten</b> mit passenden Datentypen.<br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-er-symbole",
+   "nr": 536,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.2"
+   ],
+   "Question": "Welche Symbole hat ein ER-Modell nach Chen?",
+   "Back": "[[svg:er-chen]]<b>Rechteck</b> = Entitätstyp, Schlüsselattribut <b>unterstrichen</b>. Mehr: [[wiki:Entity-Relationship-Modell|ER-Modell]]"
+  },
+  {
+   "id": "v2-4-8-entitaet-typ",
+   "nr": 537,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.2"
+   ],
+   "Question": "Was ist der Unterschied zwischen Entität und Entitätstyp?",
+   "Back": "<ul><li><b>Entität:</b> ein konkretes Objekt, zum Beispiel Kundin Novak</li><li><b>Entitätstyp:</b> die Gruppe gleichartiger Objekte, zum Beispiel Kunde</li></ul>Vergleich: Objekt und Klasse beim Programmieren. Mehr: [[wiki:Entity-Relationship-Modell|ER-Modell]]"
+  },
+  {
+   "id": "v2-4-8-kardinalitaeten",
+   "nr": 538,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.2"
+   ],
+   "Question": "Welche drei Kardinalitäten gibt es, und wie setzt du sie in Tabellen um?",
+   "Back": "[[svg:kardinalitaeten]]Mehr: [[wiki:Kardinalität (Datenbankmodellierung)|Kardinalität]]"
+  },
+  {
+   "id": "v2-4-8-kardinalitaet-bestimmen",
+   "nr": 539,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.2",
+    "Zuordnung"
+   ],
+   "Question": "1 : 1, 1 : n oder n : m?",
+   "Front": "1) Autor – Buch (Bücher können mehrere Autoren haben)<br>2) Raum – Schreibtisch<br>3) Land – Hauptstadt<br>4) Bestellung – Artikel",
+   "Back": "1) <b>n : m</b><br>2) <b>1 : n</b><br>3) <b>1 : 1</b><br>4) <b>n : m</b><br>Stelle immer <b>zwei Fragen</b>: Wie viele B hat ein A? Wie viele A hat ein B?<br>Mehr: [[wiki:Kardinalität (Datenbankmodellierung)|Kardinalität]]"
+  },
+  {
+   "id": "v2-4-8-nm-menge",
+   "nr": 540,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.2"
+   ],
+   "Question": "Bestellung und Artikel stehen in einer n : m-Beziehung. Wo speicherst du die bestellte Menge?",
+   "Back": "In der <b>Zwischentabelle</b>: Position (BestellNr, ArtikelNr, <b>Menge</b>)<br>Beim Artikel ginge es nicht, weil jede Bestellung eine <b>andere</b> Menge hat.<br>Der Primärschlüssel besteht aus <b>beiden</b> Nummern. Mehr: [[wiki:Entity-Relationship-Modell|ER-Modell]]"
+  },
+  {
+   "id": "v2-4-8-er-vorgehen",
+   "nr": 541,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.2"
+   ],
+   "Question": "Wie gewinnst du aus einem Aufgabentext ein ER-Modell?",
+   "Back": "<ol><li><b>Substantive</b> → Entitätstypen oder Attribute</li><li><b>Verben</b> → Beziehungen</li><li>Attribute zuordnen, <b>Schlüssel</b> festlegen</li><li><b>Kardinalitäten</b> bestimmen</li><li>am Text <b>prüfen</b></li></ol>Mehr: [[wiki:Entity-Relationship-Modell|ER-Modell]]"
+  },
+  {
+   "id": "v2-4-8-db-modelle",
+   "nr": 542,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.3",
+    "Zuordnung"
+   ],
+   "Question": "Welches Datenbankmodell passt?",
+   "Front": "1) Aufträge und Kunden im ERP-System<br>2) „Freunde von Freunden“ in einem sozialen Netz<br>3) Produktkatalog mit ständig wechselnden Feldern",
+   "Back": "1) <b>relational</b> (Tabellen)<br>2) <b>Graphdatenbank</b> (Knoten und Kanten)<br>3) <b>dokumentenorientiert</b> (JSON)<br>2 und 3 zählen zu <b>NoSQL</b> (Not only SQL). Mehr: [[wiki:NoSQL]], [[wiki:Graphdatenbank]]"
+  },
+  {
+   "id": "v2-4-8-drei-ebenen",
+   "nr": 543,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.3"
+   ],
+   "Question": "Welche drei Ebenen hat die ANSI-SPARC-Architektur, und was bringt die Trennung?",
+   "Back": "[[svg:drei-ebenen]]<b>Datenunabhängigkeit:</b> Ein neuer Index ändert nichts an Tabellen und Programmen.<br>Mehr: [[wiki:ANSI-SPARC-Architektur]]"
+  },
+  {
+   "id": "v2-4-8-view",
+   "nr": 544,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.3"
+   ],
+   "Question": "Der Vertrieb soll Kundendaten sehen, aber nicht deren Bankverbindung. Wie löst du das in SQL?",
+   "Back": "Mit einer <b>View</b> (gespeicherte Sicht) und passenden Rechten:<br><code>CREATE VIEW v_vertrieb AS</code><br><code>SELECT KundenNr, Name, Ort FROM Kunde;</code><br>Der Vertrieb bekommt nur Rechte auf die <b>View</b>, nicht auf die Tabelle.<br>Mehr: [[wiki:Sicht (Datenbank)|Sicht]]"
+  },
+  {
+   "id": "v2-4-8-transaktion",
+   "nr": 545,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.3"
+   ],
+   "Question": "Was ist eine Transaktion? Zeige es an einer Überweisung von 100 €.",
+   "Back": "Mehrere Schritte als <b>eine Einheit</b>: alles oder nichts.[[svg:transaktion]]Mehr: [[wiki:Transaktion (Informatik)|Transaktion]]"
+  },
+  {
+   "id": "v2-4-8-acid",
+   "nr": 546,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.3"
+   ],
+   "Question": "Wofür steht ACID?",
+   "Back": "<ul><li><b>A</b>tomarität – ganz oder gar nicht</li><li><b>C</b>onsistency (Konsistenz) – Daten bleiben widerspruchsfrei</li><li><b>I</b>solation – gleichzeitige Transaktionen stören sich nicht</li><li><b>D</b>auerhaftigkeit – gespeichert bleibt gespeichert, auch nach einem Absturz</li></ul>Mehr: [[wiki:ACID]]"
+  },
+  {
+   "id": "v2-4-8-sql-luecke",
+   "nr": 880,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.1",
+    "Lückenbild"
+   ],
+   "Question": "Wie heißen die drei fehlenden SQL-Gruppen?",
+   "Front": "[[svg:sql-gruppen?DDL;DML;DCL]]",
+   "Back": "Achte auf den zweiten Buchstaben: <b>D</b>efinition, <b>M</b>anipulation, <b>C</b>ontrol.<br>Mehr: [[wiki:SQL]]"
+  },
+  {
+   "id": "v2-4-8-kardinal-luecke",
+   "nr": 881,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.2",
+    "Lückenbild"
+   ],
+   "Question": "Wie setzt du 1 : n und n : m in Tabellen um?",
+   "Front": "[[svg:kardinalitaeten?Fremdschlüssel auf der n-Seite;eigene Zwischentabelle]]",
+   "Back": "Bei n : m enthält die Zwischentabelle die Schlüssel <b>beider</b> Tabellen.<br>Mehr: [[wiki:Kardinalität (Datenbankmodellierung)|Kardinalität]]"
+  },
+  {
+   "id": "v2-4-8-ebenen-luecke",
+   "nr": 882,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.3",
+    "Lückenbild"
+   ],
+   "Question": "ANSI-SPARC: Welche zwei Ebenen fehlen?",
+   "Front": "[[svg:drei-ebenen?Konzeptionell;Intern]]",
+   "Back": "Von oben nach unten: Sicht, Tabellen, Speicherung.<br>Mehr: [[wiki:ANSI-SPARC-Architektur]]"
+  },
+  {
+   "id": "v2-4-8-sql-ablauf-luecke",
+   "nr": 934,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.8.4",
+    "Lückenbild"
+   ],
+   "Question": "Auswertung einer SQL-Abfrage: Welche drei Klauseln fehlen?",
+   "Front": "[[svg:sql-ablauf?WHERE;HAVING;SELECT]]",
+   "Back": "<code>WHERE</code> filtert <b>Zeilen</b>, <code>HAVING</code> filtert <b>Gruppen</b>.<br>Mehr: [[wiki:SQL]]"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="726" height="254" viewBox="0 0 726 254" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Ablauf der Risikoanalyse in vier Schritten</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M221.7 57L255.7 57" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M468.5 57L502.5 57" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M608.8 105L608.8 126L115.4 126L115.4 147" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M221.7 195L255.7 195" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M468.5 195L502.5 195" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="10" y="10" width="210.7" height="94" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="115.4" y="44" font-size="15" fill="#333333" font-weight="bold">Zielobjekt mit</text>
+<text x="115.4" y="62" font-size="15" fill="#333333" font-weight="bold">Analysebedarf</text>
+<text x="115.4" y="80" font-size="14" fill="#333333">(z. B. Schutzbedarf hoch)</text>
+<rect x="256.7" y="10" width="210.7" height="94" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="362.1" y="35" font-size="15" fill="#333333" font-weight="bold">1. Gefährdungsübersicht</text>
+<text x="362.1" y="53" font-size="15" fill="#333333" font-weight="bold">erstellen</text>
+<text x="362.1" y="71" font-size="14" fill="#333333">elementare Gefährdungen</text>
+<text x="362.1" y="89" font-size="14" fill="#333333">auswählen, weitere ergänzen</text>
+<rect x="503.5" y="10" width="210.7" height="94" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="608.8" y="35" font-size="15" fill="#333333" font-weight="bold">2. Risiken einstufen</text>
+<text x="608.8" y="53" font-size="14" fill="#333333">Häufigkeit und Auswirkungen</text>
+<text x="608.8" y="71" font-size="14" fill="#333333">schätzen, mit der</text>
+<text x="608.8" y="89" font-size="14" fill="#333333">Risikomatrix bewerten</text>
+<rect x="10" y="148" width="210.7" height="94" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="115.4" y="173" font-size="15" fill="#333333" font-weight="bold">3. Risiken behandeln</text>
+<text x="115.4" y="191" font-size="14" fill="#333333">vermeiden, reduzieren,</text>
+<text x="115.4" y="209" font-size="14" fill="#333333">transferieren oder</text>
+<text x="115.4" y="227" font-size="14" fill="#333333">akzeptieren</text>
+<rect x="256.7" y="148" width="210.7" height="94" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="362.1" y="173" font-size="15" fill="#333333" font-weight="bold">4. Sicherheitskonzept</text>
+<text x="362.1" y="191" font-size="15" fill="#333333" font-weight="bold">konsolidieren</text>
+<text x="362.1" y="209" font-size="14" fill="#333333">zusätzliche Maßnahmen</text>
+<text x="362.1" y="227" font-size="14" fill="#333333">einbauen</text>
+<rect x="503.5" y="148" width="210.7" height="94" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="608.8" y="182" font-size="15" fill="#333333" font-weight="bold">Erneuter</text>
+<text x="608.8" y="200" font-size="15" fill="#333333" font-weight="bold">IT-Grundschutz-Check</text>
+<text x="608.8" y="218" font-size="14" fill="#333333">Umsetzungsstatus prüfen</text>
+</svg>

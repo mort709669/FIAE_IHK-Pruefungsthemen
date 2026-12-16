@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Stack gibt C, B, A aus (LIFO), Queue gibt A, B, C aus (FIFO)</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<text x="140" y="24" font-size="16" fill="#9370db" font-weight="bold">Stack (LIFO)</text>
+<text x="540" y="24" font-size="16" fill="#9370db" font-weight="bold">Queue (FIFO)</text>
+<path d="M60 90V260H220V90" fill="none" stroke="#9e9e9e" stroke-width="3" stroke-linejoin="round"/>
+<rect x="72" y="116" width="136" height="42" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="140" y="142" font-size="16" fill="#333333" font-weight="bold">C</text>
+<rect x="72" y="163" width="136" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="140" y="189" font-size="16" fill="#333333" font-weight="bold">B</text>
+<rect x="72" y="210" width="136" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="140" y="236" font-size="16" fill="#333333" font-weight="bold">A</text>
+<path d="M40 55H100V108" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<text x="36" y="48" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">push</text>
+<path d="M180 112V55H244" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<text x="246" y="48" font-size="13" fill="#9370db" font-weight="bold" text-anchor="end">pop</text>
+<text x="140" y="292" font-size="14" fill="#9370db" font-weight="bold">Ausgabe: C, B, A</text>
+<text x="140" y="312" font-size="13" fill="#9370db">zuletzt rein, zuerst raus</text>
+<path d="M370 128H710" fill="none" stroke="#9e9e9e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M370 188H710" fill="none" stroke="#9e9e9e" stroke-width="3" stroke-linejoin="round"/>
+<rect x="455" y="137" width="56" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="483" y="163" font-size="16" fill="#333333" font-weight="bold">C</text>
+<rect x="517" y="137" width="56" height="42" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="545" y="163" font-size="16" fill="#333333" font-weight="bold">B</text>
+<rect x="579" y="137" width="56" height="42" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="607" y="163" font-size="16" fill="#333333" font-weight="bold">A</text>
+<path d="M340 158H448" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<text x="385" y="112" font-size="13" fill="#9370db" font-weight="bold">enqueue</text>
+<path d="M642 158H745" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<text x="702" y="112" font-size="13" fill="#9370db" font-weight="bold">dequeue</text>
+<text x="540" y="218" font-size="13" fill="#9370db">hinten anstellen     |     vorne entnehmen</text>
+<text x="540" y="292" font-size="14" fill="#9370db" font-weight="bold">Ausgabe: A, B, C</text>
+<text x="540" y="312" font-size="13" fill="#9370db">zuerst rein, zuerst raus</text>
+</svg>

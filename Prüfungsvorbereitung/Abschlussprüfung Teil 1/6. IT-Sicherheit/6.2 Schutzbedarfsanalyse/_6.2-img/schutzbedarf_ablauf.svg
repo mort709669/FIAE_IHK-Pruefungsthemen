@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="673" height="507" viewBox="0 0 673 507" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Vorgehen der Schutzbedarfsfeststellung von der Strukturanalyse bis zur Risikoanalyse</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
+<path d="M196.5 57L251 57" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M459.6 57L507.6 57" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M584.9 105L584.9 139" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M507.6 178L459.6 178" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M251 178L196.5 178" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M106 217L106 251" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M203 308.7L251 308.7" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M106 366.4L106 448.4L251 448.4" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="16.4" y="10" width="179.1" height="94" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="106" y="53" font-size="15" fill="#333333" font-weight="bold">Strukturanalyse</text>
+<text x="106" y="71" font-size="14" fill="#333333">Zielobjekte sind erfasst</text>
+<rect x="252" y="10" width="206.6" height="94" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="355.3" y="53" font-size="15" fill="#333333" font-weight="bold">1. Kategorien definieren</text>
+<text x="355.3" y="71" font-size="14" fill="#333333">normal, hoch, sehr hoch</text>
+<rect x="508.6" y="10" width="152.5" height="94" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="584.9" y="35" font-size="15" fill="#333333" font-weight="bold">2. Prozesse und</text>
+<text x="584.9" y="53" font-size="15" fill="#333333" font-weight="bold">Anwendungen</text>
+<text x="584.9" y="71" font-size="14" fill="#333333">Schadensszenarien</text>
+<text x="584.9" y="89" font-size="14" fill="#333333">je Grundwert</text>
+<rect x="508.6" y="140" width="152.5" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="584.9" y="165" font-size="15" fill="#333333" font-weight="bold">3. IT-Systeme</text>
+<text x="584.9" y="183" font-size="14" fill="#333333">Vererbung aus</text>
+<text x="584.9" y="201" font-size="14" fill="#333333">Anwendungen</text>
+<rect x="252" y="140" width="206.6" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="355.3" y="174" font-size="15" fill="#333333" font-weight="bold">4. Räume</text>
+<text x="355.3" y="192" font-size="14" fill="#333333">Vererbung</text>
+<rect x="16.4" y="140" width="179.1" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="106" y="165" font-size="15" fill="#333333" font-weight="bold">5. Kommunikations-</text>
+<text x="106" y="183" font-size="15" fill="#333333" font-weight="bold">verbindungen</text>
+<text x="106" y="201" font-size="14" fill="#333333">Vererbung</text>
+<polygon points="106,252 202,308.7 106,365.4 10,308.7" fill="#ffe082" stroke="#9370db" stroke-width="2" stroke-linejoin="round"/>
+<text x="106" y="295.7" font-size="15" fill="#333333" font-weight="bold">Schutzbedarf</text>
+<text x="106" y="313.7" font-size="15" fill="#333333" font-weight="bold">hoch oder</text>
+<text x="106" y="331.7" font-size="15" fill="#333333" font-weight="bold">sehr hoch?</text>
+<rect x="252" y="279.7" width="206.6" height="58" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="355.3" y="304.7" font-size="15" fill="#333333" font-weight="bold">Risikoanalyse</text>
+<text x="355.3" y="322.7" font-size="14" fill="#333333">(BSI-Standard 200-3)</text>
+<rect x="252" y="401.4" width="206.6" height="94" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="355.3" y="426.4" font-size="15" fill="#333333" font-weight="bold">Kein Zusatzaufwand</text>
+<text x="355.3" y="444.4" font-size="14" fill="#333333">Basis- und Standard-</text>
+<text x="355.3" y="462.4" font-size="14" fill="#333333">Anforderungen</text>
+<text x="355.3" y="480.4" font-size="14" fill="#333333">reichen aus</text>
+<text x="223" y="300.7" font-size="13" fill="#9370db" font-weight="bold">ja</text>
+<text x="174.5" y="440.4" font-size="13" fill="#9370db" font-weight="bold">nein</text>
+</svg>

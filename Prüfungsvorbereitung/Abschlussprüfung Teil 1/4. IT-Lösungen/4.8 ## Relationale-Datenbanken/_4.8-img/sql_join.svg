@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="612" height="429" viewBox="0 0 612 429" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>INNER JOIN und LEFT JOIN von Kunde und Bestellung im Vergleich</title>
+<path d="M212 76L398 76" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M212 76L398 104" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M212 104L398 132" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M212 132L398 160" fill="none" stroke="#9e9e9e" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="125" y="24" font-size="15" fill="#9370db" font-weight="bold">Kunde</text>
+<rect x="40" y="34" width="80" height="28" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="80" y="53" font-size="13" fill="#333333" font-weight="bold">KundenNr</text>
+<rect x="120" y="34" width="90" height="28" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="165" y="53" font-size="13" fill="#333333" font-weight="bold">Name</text>
+<rect x="40" y="62" width="80" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="80" y="81" font-size="13.5" fill="#333333">1</text>
+<rect x="120" y="62" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="165" y="81" font-size="13.5" fill="#333333">Demir</text>
+<rect x="40" y="90" width="80" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="80" y="109" font-size="13.5" fill="#333333">2</text>
+<rect x="120" y="90" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="165" y="109" font-size="13.5" fill="#333333">Novak</text>
+<rect x="40" y="118" width="80" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="80" y="137" font-size="13.5" fill="#333333">3</text>
+<rect x="120" y="118" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="165" y="137" font-size="13.5" fill="#333333">Yilmaz</text>
+<rect x="40" y="146" width="80" height="28" rx="0" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="80" y="165" font-size="13.5" fill="#333333">4</text>
+<rect x="120" y="146" width="90" height="28" rx="0" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="165" y="165" font-size="13.5" fill="#333333">Weber</text>
+<text x="485" y="24" font-size="15" fill="#9370db" font-weight="bold">Bestellung</text>
+<rect x="400" y="34" width="85" height="28" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="442.5" y="53" font-size="13" fill="#333333" font-weight="bold">BestellNr</text>
+<rect x="485" y="34" width="85" height="28" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="527.5" y="53" font-size="13" fill="#333333" font-weight="bold">KundenNr</text>
+<rect x="400" y="62" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="442.5" y="81" font-size="13.5" fill="#333333">101</text>
+<rect x="485" y="62" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="527.5" y="81" font-size="13.5" fill="#333333">1</text>
+<rect x="400" y="90" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="442.5" y="109" font-size="13.5" fill="#333333">102</text>
+<rect x="485" y="90" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="527.5" y="109" font-size="13.5" fill="#333333">1</text>
+<rect x="400" y="118" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="442.5" y="137" font-size="13.5" fill="#333333">103</text>
+<rect x="485" y="118" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="527.5" y="137" font-size="13.5" fill="#333333">2</text>
+<rect x="400" y="146" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="442.5" y="165" font-size="13.5" fill="#333333">104</text>
+<rect x="485" y="146" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="527.5" y="165" font-size="13.5" fill="#333333">3</text>
+<text x="220" y="165" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">kein Treffer</text>
+<text x="127.5" y="214" font-size="15" fill="#9370db" font-weight="bold">INNER JOIN</text>
+<rect x="40" y="224" width="90" height="28" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="85" y="243" font-size="13" fill="#333333" font-weight="bold">Name</text>
+<rect x="130" y="224" width="85" height="28" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="172.5" y="243" font-size="13" fill="#333333" font-weight="bold">BestellNr</text>
+<rect x="40" y="252" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="85" y="271" font-size="13.5" fill="#333333">Demir</text>
+<rect x="130" y="252" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="172.5" y="271" font-size="13.5" fill="#333333">101</text>
+<rect x="40" y="280" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="85" y="299" font-size="13.5" fill="#333333">Demir</text>
+<rect x="130" y="280" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="172.5" y="299" font-size="13.5" fill="#333333">102</text>
+<rect x="40" y="308" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="85" y="327" font-size="13.5" fill="#333333">Novak</text>
+<rect x="130" y="308" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="172.5" y="327" font-size="13.5" fill="#333333">103</text>
+<rect x="40" y="336" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="85" y="355" font-size="13.5" fill="#333333">Yilmaz</text>
+<rect x="130" y="336" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="172.5" y="355" font-size="13.5" fill="#333333">104</text>
+<text x="487.5" y="214" font-size="15" fill="#9370db" font-weight="bold">LEFT JOIN</text>
+<rect x="400" y="224" width="90" height="28" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="445" y="243" font-size="13" fill="#333333" font-weight="bold">Name</text>
+<rect x="490" y="224" width="85" height="28" rx="0" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="532.5" y="243" font-size="13" fill="#333333" font-weight="bold">BestellNr</text>
+<rect x="400" y="252" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="445" y="271" font-size="13.5" fill="#333333">Demir</text>
+<rect x="490" y="252" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="532.5" y="271" font-size="13.5" fill="#333333">101</text>
+<rect x="400" y="280" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="445" y="299" font-size="13.5" fill="#333333">Demir</text>
+<rect x="490" y="280" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="532.5" y="299" font-size="13.5" fill="#333333">102</text>
+<rect x="400" y="308" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="445" y="327" font-size="13.5" fill="#333333">Novak</text>
+<rect x="490" y="308" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="532.5" y="327" font-size="13.5" fill="#333333">103</text>
+<rect x="400" y="336" width="90" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="445" y="355" font-size="13.5" fill="#333333">Yilmaz</text>
+<rect x="490" y="336" width="85" height="28" rx="0" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="532.5" y="355" font-size="13.5" fill="#333333">104</text>
+<rect x="400" y="364" width="90" height="28" rx="0" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="445" y="383" font-size="13.5" fill="#333333">Weber</text>
+<rect x="490" y="364" width="85" height="28" rx="0" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="532.5" y="383" font-size="13.5" fill="#333333" font-style="italic">NULL</text>
+<text x="40" y="386" font-size="13" fill="#9370db" text-anchor="start">nur Kunden mit Bestellung</text>
+<text x="400" y="414" font-size="13" fill="#9370db" text-anchor="start">alle Kunden, auch Weber</text>
+</svg>

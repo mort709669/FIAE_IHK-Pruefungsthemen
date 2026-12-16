@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="570" viewBox="0 0 930 570" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" fill="#333333">
+<title>Erweiterter Wirtschaftskreislauf: Geldströme zwischen Haushalten, Unternehmen, Staat, Banken und Ausland</title>
+<defs><marker id="m" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="14" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#9e9e9e"/></marker></defs>
+<path d="M70 220V38H348" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<path d="M350 74H130V218" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<path d="M850 220V38H512" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<path d="M510 74H740V218" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<path d="M680 242H182" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<path d="M180 278H678" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<path d="M100 300V465H348" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<path d="M470 430V365H705V302" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<path d="M765 300V428" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<path d="M865 430V302" fill="none" stroke-linejoin="round" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/>
+<rect x="20" y="220" width="160" height="80" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/><text x="100" y="266" font-size="18" font-weight="bold">Haushalte</text>
+<rect x="680" y="220" width="230" height="80" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/><text x="795" y="266" font-size="18" font-weight="bold">Unternehmen</text>
+<rect x="350" y="20" width="160" height="72" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/><text x="430" y="62" font-size="18" font-weight="bold">Staat</text>
+<rect x="350" y="430" width="160" height="70" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/><text x="430" y="471" font-size="18" font-weight="bold">Banken</text>
+<rect x="680" y="430" width="230" height="70" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/><text x="795" y="471" font-size="18" font-weight="bold">Ausland</text>
+<rect x="168" y="24" width="140" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="238" y="43" font-size="14" font-weight="bold">Steuern</text>
+<rect x="168" y="60" width="140" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="238" y="79" font-size="14" font-weight="bold">Sozialleistungen</text>
+<rect x="552" y="24" width="140" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="622" y="43" font-size="14" font-weight="bold">Steuern</text>
+<rect x="552" y="60" width="140" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="622" y="79" font-size="14" font-weight="bold">Subventionen</text>
+<rect x="340" y="228" width="180" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="430" y="247" font-size="14" font-weight="bold">Einkommen</text>
+<rect x="340" y="264" width="180" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="430" y="283" font-size="14" font-weight="bold">Konsumausgaben</text>
+<rect x="152" y="451" width="140" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="222" y="470" font-size="14" font-weight="bold">Ersparnisse</text>
+<rect x="530" y="351" width="120" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="590" y="370" font-size="14" font-weight="bold">Kredite</text>
+<rect x="718" y="351" width="94" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="765" y="370" font-size="14" font-weight="bold">für Importe</text>
+<rect x="818" y="351" width="94" height="28" rx="14" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/><text x="865" y="370" font-size="14" font-weight="bold">für Exporte</text>
+<rect x="20" y="524" width="890" height="34" rx="8" fill="#ececff" stroke="#9e9e9e"/><path d="M40 541H88" fill="none" stroke="#9e9e9e" stroke-width="3" stroke-dasharray="9 5" marker-end="url(#m)"/><text x="102" y="546" font-size="14" text-anchor="start">Geldstrom (vereinfacht, ohne Güterströme)</text>
+<rect x="440" y="533" width="24" height="16" rx="3" fill="#ececff" stroke="#9370db" stroke-width="2"/><text x="474" y="546" font-size="14" text-anchor="start">einfacher Kreislauf</text>
+<rect x="650" y="533" width="24" height="16" rx="3" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/><text x="684" y="546" font-size="14" text-anchor="start">kommt im erweiterten dazu</text>
+</svg>

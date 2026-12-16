@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="822" height="545" viewBox="0 0 822 545" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Magisches Dreieck mit Sachziel, Kostenziel und Terminziel im Spannungsfeld</title>
+<rect x="260" y="10" width="300" height="111" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="276" y="36" font-size="16" fill="#333333" text-anchor="start"><tspan font-weight="bold">Sachziel</tspan> (Qualität, Leistung)</text>
+<text x="278" y="60" font-size="15" fill="#333333" font-weight="bold" text-anchor="start">›</text>
+<text x="292" y="60" font-size="14" fill="#333333" text-anchor="start">Welches Ergebnis soll entstehen?</text>
+<text x="278" y="81" font-size="15" fill="#333333" font-weight="bold" text-anchor="start">›</text>
+<text x="292" y="81" font-size="14" fill="#333333" text-anchor="start">Welche Qualität ist zu erreichen?</text>
+<text x="278" y="102" font-size="15" fill="#333333" font-weight="bold" text-anchor="start">›</text>
+<text x="292" y="102" font-size="14" fill="#333333" text-anchor="start">Was gehört zum Umfang?</text>
+<polygon points="410,173 575,411 245,411" fill="#90caf9" stroke="#9370db" stroke-width="3" stroke-linejoin="round"/>
+<text x="410" y="333" font-size="18" fill="#333333" font-weight="bold">Spannungs-</text>
+<text x="410" y="356" font-size="18" fill="#333333" font-weight="bold">feld</text>
+<polygon points="410,127 426,147 417,147 417,241 426,241 410,261 394,241 403,241 403,147 394,147" fill="#9e9e9e" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="198.8,434.8 209.3,411.4 213.4,419.4 299.9,374.8 295.8,366.8 320.9,371.9 310.4,395.3 306.3,387.3 219.8,431.9 223.9,439.9" fill="#9e9e9e" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="621.2,434.8 596.1,439.9 600.2,431.9 513.7,387.3 509.6,395.3 499.1,371.9 524.2,366.8 520.1,374.8 606.6,419.4 610.7,411.4" fill="#9e9e9e" stroke="#9370db" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="10" y="443" width="300" height="90" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="26" y="469" font-size="16" fill="#333333" text-anchor="start"><tspan font-weight="bold">Kostenziel</tspan> (Budget)</text>
+<text x="28" y="493" font-size="15" fill="#333333" font-weight="bold" text-anchor="start">›</text>
+<text x="42" y="493" font-size="14" fill="#333333" text-anchor="start">Wie hoch ist das Budget?</text>
+<text x="28" y="514" font-size="15" fill="#333333" font-weight="bold" text-anchor="start">›</text>
+<text x="42" y="514" font-size="14" fill="#333333" text-anchor="start">Welche Ressourcen sind verfügbar?</text>
+<rect x="510" y="443" width="300" height="90" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="526" y="469" font-size="16" fill="#333333" text-anchor="start"><tspan font-weight="bold">Terminziel</tspan> (Zeit)</text>
+<text x="528" y="493" font-size="15" fill="#333333" font-weight="bold" text-anchor="start">›</text>
+<text x="542" y="493" font-size="14" fill="#333333" text-anchor="start">Wann soll das Projekt fertig sein?</text>
+<text x="528" y="514" font-size="15" fill="#333333" font-weight="bold" text-anchor="start">›</text>
+<text x="542" y="514" font-size="14" fill="#333333" text-anchor="start">Welche Meilensteine gibt es?</text>
+</svg>

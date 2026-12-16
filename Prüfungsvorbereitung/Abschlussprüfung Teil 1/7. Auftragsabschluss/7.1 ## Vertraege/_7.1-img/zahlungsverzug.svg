@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Zahlungsverzug: drei Wege in den Verzug und die Rechte des Verkäufers</title>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker><marker id="gs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9370db"/></marker><marker id="vs" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="2" refY="6" orient="auto"><path d="M14 0L0 6L14 12Z" fill="#9370db"/></marker></defs>
+<rect x="10" y="15" width="250" height="80" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="135" y="43" font-size="16" fill="#333333" font-weight="bold">Kalendertermin</text>
+<text x="135" y="61" font-size="13" fill="#333333">vereinbarte Frist</text>
+<text x="135" y="78" font-size="13" fill="#333333">ist abgelaufen</text>
+<rect x="10" y="120" width="250" height="80" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="135" y="156.5" font-size="16" fill="#333333" font-weight="bold">Mahnung</text>
+<text x="135" y="174.5" font-size="13" fill="#333333">nach Fälligkeit</text>
+<rect x="10" y="225" width="250" height="80" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="135" y="253" font-size="16" fill="#333333" font-weight="bold">30 Tage</text>
+<text x="135" y="271" font-size="13" fill="#333333">nach Fälligkeit und Rechnung;</text>
+<text x="135" y="288" font-size="13" fill="#333333">Verbraucher: nur mit Hinweis</text>
+<text x="135" y="111" font-size="13" fill="#9370db" font-weight="bold">oder</text>
+<text x="135" y="216" font-size="13" fill="#9370db" font-weight="bold">oder</text>
+<path d="M260 55H310V150H358" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M260 160H358" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<path d="M260 265H310V170H358" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<rect x="360" y="128" width="140" height="64" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="430" y="166" font-size="18" fill="#333333" font-weight="bold">Verzug</text>
+<path d="M500 160H558" fill="none" stroke="#9370db" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#v)"/>
+<rect x="560" y="15" width="250" height="290" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="685" y="42" font-size="15" fill="#333333" font-weight="bold">Rechte des Verkäufers</text>
+<text x="685" y="76" font-size="14" fill="#333333" font-weight="bold">Verzugszinsen</text>
+<text x="685" y="93" font-size="12" fill="#333333">5 bzw. 9 Prozentpunkte über Basiszins</text>
+<text x="685" y="126" font-size="14" fill="#333333" font-weight="bold">Pauschale 40 €</text>
+<text x="685" y="143" font-size="12" fill="#333333">zwischen Unternehmen</text>
+<text x="685" y="176" font-size="14" fill="#333333" font-weight="bold">Mahnkosten</text>
+<text x="685" y="193" font-size="12" fill="#333333"></text>
+<text x="685" y="226" font-size="14" fill="#333333" font-weight="bold">Rücktritt</text>
+<text x="685" y="243" font-size="12" fill="#333333">nach Nachfrist</text>
+<text x="685" y="276" font-size="14" fill="#333333" font-weight="bold">Schadensersatz</text>
+<text x="685" y="293" font-size="12" fill="#333333"></text>
+</svg>

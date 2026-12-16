@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="844" height="426" viewBox="0 0 844 426" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Wasserfallmodell: sechs Phasen mit Ergebnissen, treppenförmig angeordnet</title>
+  <defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#9e9e9e"/></marker><marker id="v" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#9370db"/></marker></defs>
+  <path d="M192,38 H242 V77" fill="none" stroke="#9370db" stroke-width="3" marker-end="url(#v)"/>
+  <path d="M140,108 H82 V69" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#g)"/>
+  <rect x="12" y="12" width="180" height="52" rx="5" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="102" y="34" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">1. Planung</text>
+  <text x="102" y="54" font-size="13" text-anchor="middle" fill="#333333">Lastenheft</text>
+  <path d="M320,108 H370 V147" fill="none" stroke="#9370db" stroke-width="3" marker-end="url(#v)"/>
+  <path d="M268,178 H210 V139" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#g)"/>
+  <rect x="140" y="82" width="180" height="52" rx="5" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="230" y="104" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">2. Definition</text>
+  <text x="230" y="124" font-size="13" text-anchor="middle" fill="#333333">Pflichtenheft</text>
+  <path d="M448,178 H498 V217" fill="none" stroke="#9370db" stroke-width="3" marker-end="url(#v)"/>
+  <path d="M396,248 H338 V209" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#g)"/>
+  <rect x="268" y="152" width="180" height="52" rx="5" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="358" y="174" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">3. Entwurf</text>
+  <text x="358" y="194" font-size="13" text-anchor="middle" fill="#333333">Architektur, UML</text>
+  <path d="M576,248 H626 V287" fill="none" stroke="#9370db" stroke-width="3" marker-end="url(#v)"/>
+  <path d="M524,318 H466 V279" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#g)"/>
+  <rect x="396" y="222" width="180" height="52" rx="5" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="486" y="244" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">4. Implementierung</text>
+  <text x="486" y="264" font-size="13" text-anchor="middle" fill="#333333">Programmcode</text>
+  <path d="M704,318 H754 V357" fill="none" stroke="#9370db" stroke-width="3" marker-end="url(#v)"/>
+  <path d="M652,388 H594 V349" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#g)"/>
+  <rect x="524" y="292" width="180" height="52" rx="5" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="614" y="314" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">5. Test</text>
+  <text x="614" y="334" font-size="13" text-anchor="middle" fill="#333333">Testprotokoll</text>
+  <rect x="652" y="362" width="180" height="52" rx="5" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="742" y="384" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">6. Einsatz und Wartung</text>
+  <text x="742" y="404" font-size="13" text-anchor="middle" fill="#333333">laufendes System</text>
+  <text x="440" y="32" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">Eine Phase ist fertig, dann beginnt die nächste.</text>
+  <text x="440" y="54" font-size="13" text-anchor="start" fill="#9370db">Das Ergebnis ist die Vorgabe für die nächste Phase.</text>
+  <path d="M12,352 H52" fill="none" stroke="#9370db" stroke-width="3" marker-end="url(#v)"/>
+  <text x="64" y="357" font-size="13" text-anchor="start" fill="#9370db">nächste Phase</text>
+  <path d="M12,380 H52" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#g)"/>
+  <text x="64" y="385" font-size="13" text-anchor="start" fill="#9370db">Rücksprung (nur erweiterte Variante)</text>
+</svg>

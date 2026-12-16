@@ -1,0 +1,152 @@
+{
+ "deck": "Fachinformatik Abschlussprüfung::AP1::4 IT-Lösungen::4.4 Lizenzen",
+ "tags": [
+  "AP1",
+  "Relevanz::0",
+  "Urheberrecht und Lizenzen"
+ ],
+ "cards": [
+  {
+   "id": "v2-4-4-urheber",
+   "nr": 430,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.1"
+   ],
+   "Question": "Wann entsteht das Urheberrecht an einem Programm, und wie lange gilt es?",
+   "Back": "<b>Automatisch</b> mit der Schöpfung, ohne Anmeldung. Auch Minderjährige können Urheber sein.<br>Es erlischt <b>70 Jahre nach dem Tod</b> des Urhebers.<br>Mehr: [[link:https://www.gesetze-im-internet.de/urhg/__64.html|§ 64 UrhG]], [[wiki:Urheberrecht]]"
+  },
+  {
+   "id": "v2-4-4-idee-geschuetzt",
+   "nr": 431,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.1",
+    "RichtigFalsch"
+   ],
+   "Question": "Richtig oder falsch? „Wer die Idee einer App nachbaut und den Code selbst schreibt, verletzt immer das Urheberrecht.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>Geschützt sind <b>Quellcode, Maschinencode und Entwurfsmaterial</b>, nicht die <b>Idee</b> dahinter.<br>Wer <b>Code kopiert</b>, verletzt das Urheberrecht.<br>Mehr: [[link:https://www.gesetze-im-internet.de/urhg/__69a.html|§ 69a UrhG]]"
+  },
+  {
+   "id": "v2-4-4-nutzungsrechte",
+   "nr": 432,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.1"
+   ],
+   "Question": "Was unterscheidet ein einfaches von einem ausschließlichen Nutzungsrecht?",
+   "Back": "Das Urheberrecht selbst kann man nicht verkaufen, wohl aber <b>Nutzungsrechte</b> (die Lizenz):[[svg:nutzungsrecht]]Mehr: [[wiki:Nutzungsrecht]], [[link:https://www.gesetze-im-internet.de/urhg/__31.html|§ 31 UrhG]]"
+  },
+  {
+   "id": "v2-4-4-software-arbeitnehmer",
+   "nr": 433,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.1"
+   ],
+   "Question": "Eine angestellte Entwicklerin schreibt im Auftrag der Firma ein Programm. Wem gehört es?",
+   "Back": "Sie bleibt <b>Urheberin</b>. Die Firma hat aber <b>alle wirtschaftlichen Rechte</b> und darf es verkaufen, wenn nichts anderes vereinbart ist.<br>Achtung: Für <b>externe</b> Auftragnehmer gilt das nicht. Da muss der Vertrag die Rechte regeln.<br>Mehr: [[link:https://www.gesetze-im-internet.de/urhg/__69b.html|§ 69b UrhG]]"
+  },
+  {
+   "id": "v2-4-4-sicherungskopie",
+   "nr": 434,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.1",
+    "Zuordnung"
+   ],
+   "Question": "Darfst du das ohne Zustimmung des Rechteinhabers?",
+   "Front": "1) eine nötige Sicherungskopie erstellen<br>2) das Programm an Kollegen weiterkopieren<br>3) gekaufte Standardsoftware gebraucht weiterverkaufen<br>4) das Programm vermieten",
+   "Back": "<b>Erlaubt:</b> 1, und 3 (mit dem Verkauf ist das Recht <b>erschöpft</b>, die eigene Kopie muss aber gelöscht werden)<br><b>Verboten:</b> 2 und 4<br>Mehr: [[link:https://www.gesetze-im-internet.de/urhg/__69d.html|§ 69d UrhG]], [[wiki:Erschöpfungsgrundsatz]]"
+  },
+  {
+   "id": "v2-4-4-raubkopie-folgen",
+   "nr": 435,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.1"
+   ],
+   "Question": "Im Betrieb wird Software ohne Lizenz installiert. Welche Folgen drohen, und wie beugst du vor?",
+   "Back": "Folgen: <b>Schadensersatz</b>, Unterlassung, sogar <b>Freiheitsstrafe bis 3 Jahre</b> oder Geldstrafe.<br>Vorbeugen:<ul><li>Lizenzen <b>inventarisieren</b></li><li><b>Installationsrechte</b> einschränken</li><li>Mitarbeitende <b>schulen</b></li></ul>Mehr: [[link:https://www.gesetze-im-internet.de/urhg/__106.html|§ 106 UrhG]]"
+  },
+  {
+   "id": "v2-4-4-lizenzmodelle",
+   "nr": 436,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.2",
+    "Zuordnung"
+   ],
+   "Question": "Welches Lizenzmodell passt?",
+   "Front": "1) Software, die mit einem neuen PC ausgeliefert wird<br>2) Schichtbetrieb: 60 Mitarbeitende, höchstens 35 gleichzeitig<br>3) stark schwankender Bedarf in der Cloud<br>4) 500 gleiche Arbeitsplätze",
+   "Back": "1) <b>OEM-Lizenz</b><br>2) <b>Concurrent-User-Lizenz</b><br>3) <b>Pay-per-Use</b><br>4) <b>Volumenlizenz</b><br>Mehr: [[wiki:Lizenz|Softwarelizenz]], [[wiki:OEM-Version]]"
+  },
+  {
+   "id": "v2-4-4-freeware-shareware",
+   "nr": 437,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.2"
+   ],
+   "Question": "Was unterscheidet Freeware, Shareware und Open Source?",
+   "Back": "<ul><li><b>Freeware:</b> kostenlos, Code meist <b>nicht</b> offen</li><li><b>Shareware:</b> erst <b>testen</b>, dann bezahlen</li><li><b>Open Source:</b> Code offen, darf <b>geändert und weitergegeben</b> werden</li></ul>Mehr: [[wiki:Freeware]], [[wiki:Shareware]], [[wiki:Open Source]]"
+  },
+  {
+   "id": "v2-4-4-copyleft",
+   "nr": 438,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.2"
+   ],
+   "Question": "Was ist Copyleft? Vergleiche GPL, LGPL und MIT.",
+   "Back": "Copyleft heißt: Bearbeitungen dürfen nur unter <b>derselben Lizenz</b> weitergegeben werden.[[svg:copyleft]]Mehr: [[wiki:Copyleft]], [[wiki:GNU General Public License|GPL]]"
+  },
+  {
+   "id": "v2-4-4-gpl-falle",
+   "nr": 439,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.2",
+    "Prüfungsfalle"
+   ],
+   "Question": "Dein Unternehmen verkauft ein Programm mit geheimem Quellcode. Darfst du eine GPL-Bibliothek einbauen? Und eine mit MIT-Lizenz?",
+   "Back": "<ul><li><b>GPL: nein.</b> Das eigene Programm müsste ebenfalls unter die GPL, also mit offenem Code.</li><li><b>MIT: ja.</b> Du musst nur den <b>Lizenztext und Urhebervermerk</b> mitliefern.</li></ul>Mehr: [[wiki:GNU General Public License|GPL]], [[wiki:MIT-Lizenz]]"
+  },
+  {
+   "id": "v2-4-4-eula",
+   "nr": 440,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.2"
+   ],
+   "Question": "Was ist eine EULA, und wann gilt sie in Deutschland bei gekaufter Standardsoftware?",
+   "Back": "<b>End User License Agreement:</b> regelt, wie du die Software nutzen darfst (Geräte, privat/geschäftlich, Weitergabe).<br>Sie gilt nur, wenn sie <b>schon beim Kauf</b> vereinbart wurde. Ein Klick auf „Akzeptieren“ erst bei der Installation reicht dafür <b>nicht</b>.<br>Mehr: [[wiki:Endbenutzer-Lizenzvertrag|EULA]]"
+  },
+  {
+   "id": "v2-4-4-lizenzbedarf",
+   "nr": 441,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::4.4.2",
+    "Rechnen"
+   ],
+   "Question": "60 Mitarbeitende, höchstens 35 arbeiten gleichzeitig. Wie viel Euro pro Jahr spart das günstigere Modell?",
+   "Note": "Nur die Zahl eingeben",
+   "Front": "<b>A:</b> 120 € je Benutzer<br><b>B:</b> 180 € je gleichzeitigem Nutzer",
+   "Answer": "900",
+   "Example": "Modell A: 60 × 120 = 7.200 €<br>Modell B: 35 × 180 = 6.300 €<br>Differenz: <b>900 €</b> für Modell B",
+   "Back": "Der höhere Einzelpreis kann insgesamt <b>günstiger</b> sein. Mehr: [[wiki:Lizenz|Softwarelizenz]]",
+   "Tipp": "Modell A zählt <b>alle</b> Mitarbeitenden, Modell B nur die <b>gleichzeitigen</b> Nutzer."
+  },
+  {
+   "id": "v2-4-4-lizenzmanagement",
+   "nr": 442,
+   "type": "basic",
+   "tags": [
+    "Quelle::4.4.2"
+   ],
+   "Question": "Wie läuft Lizenzmanagement ab, und warum machst du es?",
+   "Back": "[[svg:lizenz-management]]<b>Unterlizenzierung</b> = rechtliches Risiko. <b>Überlizenzierung</b> = unnötige Kosten. Mehr: [[wiki:Lizenzmanagement]]"
+  }
+ ]
+}

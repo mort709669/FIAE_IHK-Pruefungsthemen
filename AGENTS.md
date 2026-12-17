@@ -11,3 +11,11 @@ The rules are in `instructions/`. **Before you create, change, rename or delete 
 | `Prüfungsvorbereitung/Anki/` | [instructions/anki-karten.md](instructions/anki-karten.md) and [instructions/versioning.md](instructions/versioning.md) |
 | `CHANGELOG.md` | [instructions/versioning.md](instructions/versioning.md) |
 | `instructions/`, `AGENTS.md`, `CLAUDE.md` | [instructions/authoring.md](instructions/authoring.md) |
+
+## Chat commands
+
+- `/commit-msg` (also without the slash): suggest one short English commit message in a code block. Don't commit.
+  - Base it on the uncommitted changes; if something is staged, only on that.
+  - One line, imperative, about 70 characters at most.
+  - If the changes raise the overall version in `CHANGELOG.md`, start with it: `v1.2.2: Restyle topic menu, serve PNG diagrams on phones`. Otherwise use no version.
+  - Also suggest it unasked at the end of your reply after a larger finished task (several files, or a new or reworked feature), not after small fixes or questions.

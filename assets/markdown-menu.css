@@ -1,16 +1,16 @@
-/* Menü-Optik für die AP1-Themenübersicht, für jeden Markdown-Reader mit HTML- und CSS-Unterstützung.
+/* Extras für das Menü der AP1-Themenübersicht: Schalter "Alles aufklappen", Hover, Pfeil und Einzüge.
+   Die Karten selbst sind Grafiken (_0-img/menue_*) und brauchen dieses CSS nicht.
    Eingebunden über <link rel="stylesheet"> in der Markdown-Datei,
    in VS Code zusätzlich über "markdown.styles" in .vscode/settings.json.
    Die Farben kommen in VS Code aus dem Theme, sonst gelten die Ersatzwerte hinter dem Komma.
-   Wirkt nur innerhalb von <div class="ap1-menu">. Ohne dieses CSS (zum Beispiel auf GitHub)
-   bleibt eine normale Liste zum Aufklappen übrig. */
+   Wirkt nur innerhalb von <div class="ap1-menu">. */
 
 .ap1-menu {
   margin-bottom: 24px;
   --rand: var(--vscode-panel-border, rgba(128, 128, 128, 0.35));
   --hover: var(--vscode-list-hoverBackground, rgba(128, 128, 128, 0.18));
   --akzent: var(--vscode-textLink-foreground, #9370db);
-  --leise: var(--vscode-descriptionForeground, color-mix(in srgb, currentColor 70%, transparent));
+  --leise: var(--vscode-descriptionForeground, color-mix(in srgb, currentColor 65%, transparent));
 }
 
 /* Leiste oben: Komplettübersicht und Schalter */
@@ -22,21 +22,17 @@
   margin: 0 0 12px;
 }
 
-.ap1-menu .leiste a,
+.ap1-menu .leiste a { line-height: 0; }
+
 .ap1-menu .leiste label {
-  padding: 5px 14px;
-  border: 1px solid var(--rand);
+  padding: 4px 10px;
   border-radius: 6px;
-  color: inherit;
-  text-decoration: none;
+  color: var(--leise);
+  font-size: 0.88em;
   cursor: pointer;
 }
 
-.ap1-menu .leiste a:hover,
-.ap1-menu .leiste label:hover {
-  background: var(--hover);
-  border-color: var(--akzent);
-}
+.ap1-menu .leiste label:hover { background: var(--hover); color: inherit; }
 
 .ap1-menu .leiste label {
   margin-left: auto;
@@ -46,8 +42,9 @@
 .ap1-menu .leiste label::after { content: "▾ Alles aufklappen"; }
 .ap1-menu #alle-auf:checked + label::after { content: "▴ Alles zuklappen"; }
 
-/* unsichtbar, aber mit der Tastatur erreichbar */
+/* Ohne CSS ausgeblendet (hidden). Hier unsichtbar, aber mit der Tastatur erreichbar */
 .ap1-menu #alle-auf {
+  display: inline-block;
   position: absolute;
   opacity: 0;
   pointer-events: none;
@@ -56,26 +53,26 @@
 .ap1-menu #alle-auf:focus-visible + label { outline: 2px solid var(--akzent); }
 
 /* Menüzeilen */
-.ap1-menu details {
-  margin: 6px 0;
-  border: 1px solid var(--rand);
-  border-radius: 8px;
-  overflow: hidden;
-}
+.ap1-menu details { margin: 6px 0; }
 
 .ap1-menu summary {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 9px 14px;
+  gap: 6px;
   cursor: pointer;
   list-style: none;
   user-select: none;
 }
 
+.ap1-menu summary a { flex: 1; max-width: 660px; line-height: 0; }
+.ap1-menu summary img { width: 100%; }
+.ap1-menu .leiste img { max-width: 100%; height: auto; }
+
 .ap1-menu summary::-webkit-details-marker { display: none; }
-.ap1-menu summary:hover { background: var(--hover); }
-.ap1-menu summary:focus-visible { outline: 2px solid var(--akzent); outline-offset: -2px; }
+.ap1-menu summary:hover img,
+.ap1-menu .leiste a:hover img { filter: brightness(1.12); }
+.vscode-light .ap1-menu summary:hover img { filter: brightness(0.96); }
+.ap1-menu summary:focus-visible { outline: 2px solid var(--akzent); outline-offset: 2px; }
 
 .ap1-menu summary::before {
   content: "▸";
@@ -83,28 +80,12 @@
   font-size: 1.4em;
   line-height: 1;
   text-align: center;
-  color: var(--akzent);
+  color: var(--leise);
   transition: transform 0.15s;
 }
 
 .ap1-menu details[open] > summary::before,
 .ap1-menu:has(#alle-auf:checked) summary::before { transform: rotate(90deg); }
-
-.ap1-menu details[open] > summary,
-.ap1-menu:has(#alle-auf:checked) summary { border-bottom: 1px solid var(--rand); }
-
-.ap1-menu .trenner { display: none; }
-.ap1-menu .anzahl { margin-left: auto; color: var(--leise); white-space: nowrap; font-style: italic; }
-
-.ap1-menu .wichtig {
-  order: 1;
-  padding: 1px 9px;
-  border: 1px solid var(--akzent);
-  border-radius: 10px;
-  font-size: 0.88em;
-  white-space: nowrap;
-  font-style: italic;
-}
 
 /* Schalter "Alles aufklappen" */
 .ap1-menu:has(#alle-auf:checked) details::details-content {
@@ -122,8 +103,9 @@
 }
 
 /* Inhalt eines Themas */
-.ap1-menu details > p { margin: 12px 16px 4px 34px; }
-.ap1-menu details > ul { margin: 0 16px 10px 34px; padding: 0; }
+.ap1-menu blockquote { margin: 0 0 10px 34px; padding: 0; border: 0; background: none; color: inherit; }
+.ap1-menu blockquote > p { margin: 12px 0 4px; }
+.ap1-menu blockquote > ul { margin: 0 0 10px; padding: 0; }
 .ap1-menu details ul ul { margin: 0 0 0 10px; padding: 0; }
 .ap1-menu details li { margin: 0; padding: 0 0 0 10px; border-left: 2px solid var(--rand); list-style: none; }
 .ap1-menu details > br { display: none; }

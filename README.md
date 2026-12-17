@@ -74,15 +74,15 @@
 
 Diese Einträge enthalten Aufgaben zum Selbstrechnen:
 
-- [1.1.2.2 Netzplantechnik](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.1%20%23%23%20Projektmanagement/1.1.2%20Pl%C3%A4ne-Diagramme/1.1.2.2%20Netzplantechnik.md)
-- [3.1.3.5 Routing und Subnetting](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.1%20%23%23%20IT-Systeme/3.1.3%20Netzwerkprotokolle/3.1.3.5%20Routing%20und%20Subnetting.md)
-- [3.1.3.6 IPv6-Adressen im Detail](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.1%20%23%23%20IT-Systeme/3.1.3%20Netzwerkprotokolle/3.1.3.6%20IPv6-Adressen%20im%20Detail.md)
-- [3.3.4 Datenmengen und Übertragungsraten berechnen](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20%23%23%23%20Leistung-Energie/3.3.4%20Datenmengen%20und%20%C3%9Cbertragungsraten%20berechnen.md)
-- [3.3.5 Strom, Spannung und Leistung](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20%23%23%23%20Leistung-Energie/3.3.5%20Strom%2C%20Spannung%20und%20Leistung.md)
-- [3.3.7 Zahlensysteme umrechnen](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20%23%23%23%20Leistung-Energie/3.3.7%20Zahlensysteme%20umrechnen.md)
-- [4.1.4 Pseudocode und Struktogramm](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.1%20%23%23%23%20IT-Konzeption/4.1.4%20Pseudocode%20und%20Struktogramm.md)
-- [4.7.4 Schreibtischtest](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.7%20%23%23%23%20Programmierwerkzeuge/4.7.4%20Schreibtischtest.md)
-- [4.8.4 SQL-Abfragen](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.8%20%23%23%20Relationale-Datenbanken/4.8.4%20SQL-Abfragen.md)
+- [1.1.2.2 Netzplantechnik](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.1%20Projektmanagement/1.1.2%20Pl%C3%A4ne-Diagramme/1.1.2.2%20Netzplantechnik.md)
+- [3.1.3.5 Routing und Subnetting](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.1%20IT-Systeme/3.1.3%20Netzwerkprotokolle/3.1.3.5%20Routing%20und%20Subnetting.md)
+- [3.1.3.6 IPv6-Adressen im Detail](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.1%20IT-Systeme/3.1.3%20Netzwerkprotokolle/3.1.3.6%20IPv6-Adressen%20im%20Detail.md)
+- [3.3.4 Datenmengen und Übertragungsraten berechnen](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20Leistung-Energie/3.3.4%20Datenmengen%20und%20%C3%9Cbertragungsraten%20berechnen.md)
+- [3.3.5 Strom, Spannung und Leistung](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20Leistung-Energie/3.3.5%20Strom%2C%20Spannung%20und%20Leistung.md)
+- [3.3.7 Zahlensysteme umrechnen](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20Leistung-Energie/3.3.7%20Zahlensysteme%20umrechnen.md)
+- [4.1.4 Pseudocode und Struktogramm](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.1%20IT-Konzeption/4.1.4%20Pseudocode%20und%20Struktogramm.md)
+- [4.7.4 Schreibtischtest](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.7%20Programmierwerkzeuge/4.7.4%20Schreibtischtest.md)
+- [4.8.4 SQL-Abfragen](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.8%20Relationale-Datenbanken/4.8.4%20SQL-Abfragen.md)
 
 <br>
 

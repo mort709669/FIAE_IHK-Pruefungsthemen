@@ -5,22 +5,24 @@
 | Element | Pattern |
 | ------- | ------- |
 | Topic | `X. Titel/` + `X.0__Übersicht__.md` + `X.0__Zusammenfassung__.md` |
-| Subtopic | `X.Y [#…] Titel/` + `X.Y.0__Übersicht__.md` + `X.Y.0__Zusammenfassung__.md` |
+| Subtopic | `X.Y Titel/` + `X.Y.0__Übersicht__.md` + `X.Y.0__Zusammenfassung__.md` |
 | Entry | `X.Y.Z Titel.md` |
 | Nested entry | `X.Y.Z Titel/X.Y.Z.N Titel.md` |
 | Complete overview | `__Komplettübersicht__.md` + `_0-img/` in the AP1 root folder |
 | Images | `_X.Y-img/` in the subtopic folder, also for nested entries (`../_X.Y-img/…`); `_X.0-img/` in the topic folder |
 
-Relevance marker: `#`–`###` in folder names, path lines, nav links and overviews; `◆`–`◆◆◆` only in `AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md` and in the diagrams of the complete overview.
+Never use `#` in folder or file names: the GitHub app shows no images in such folders.
+
+Relevance marker `◆`–`◆◆◆`: only in `AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md`, in the overview files (after the title or link) and in the diagrams of the complete overview.
 
 ## Entry Template
 
 Start new entries from this example. If the structure changes, update it here.
 
 ````markdown
-> Prüfungsvorbereitung\Abschlussprüfung Teil 1\2. Kundenberatung\2.3 # Kundenberatung\2.3.3 Nutzwertanalyse.md
+> Prüfungsvorbereitung\Abschlussprüfung Teil 1\2. Kundenberatung\2.3 Kundenberatung\2.3.3 Nutzwertanalyse.md
 
-> ⬆️ [Zurück zu 2.3 # Kundenberatung](2.3.0__%C3%9Cbersicht__.md) | [Themenübersicht](../../AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md)
+> ⬆️ [Zurück zu 2.3 Kundenberatung](2.3.0__%C3%9Cbersicht__.md) | [Themenübersicht](../../AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md)
 
 ---
 <br>
@@ -72,7 +74,7 @@ Inhalt.<sup>[1](#quellenverzeichnis)</sup>
 Subtopic overview `X.Y.0__Übersicht__.md`:
 
 ```markdown
-# 2.1 # Märkte (Übersicht)
+# 2.1 Märkte (Übersicht) ◆
 
 > ⬆️ [Zurück zu 2. Kundenberatung](../2.0__%C3%9Cbersicht__.md) | [Themenübersicht](../../AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md)
 
@@ -91,7 +93,7 @@ Topic overview `X.0__Übersicht__.md`: same layout, with the nav link `[Zurück 
 
 When you add a new entry, also add it to:
 1. the table in `X.Y.0__Übersicht__.md`
-2. `AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md`, section "Themengebiete auf einen Blick", as a list item under its bold subtopic. Keep this section short: one collapsed `<details>` per topic, short names, links only on entries and summaries. Update the number of entries in `<summary>`. Keep the `ap1-menu` markup and the `<link rel="stylesheet">` line directly above it: `assets/markdown-menu.css` styles it as a menu and adds the "Alles aufklappen" switch in every reader that allows HTML and CSS. Don't use `<style>` blocks (GitHub shows their content as text), and give every `--vscode-*` color a fallback. Without the CSS it must still work as a plain list.
+2. `AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md`, section "Themengebiete auf einen Blick", as a list item under its bold subtopic. Keep this section short: one collapsed `<details>` per topic, short names, links only on entries and summaries. Each topic row is an SVG card, `_0-img/menue_N.svg`, so the menu looks the same without CSS and on phones. Update the number of entries and the `wichtig:` label only in the `alt` text, then run `python _0-img/menue_erstellen.py`; it reads the `alt` texts and writes all cards (they switch between light and dark and adapt to the width themselves). Keep `<a name="menue-N">` around the image in `<summary>`: without it GitHub turns the image into a link and a click no longer opens the row. Keep the content as a `>` quote. `assets/markdown-menu.css`, loaded by the `<link>` line above the menu, only adds extras such as "Alles aufklappen"; nothing may depend on it. Don't use `<style>` blocks (GitHub shows their content as text).
 3. both summaries, see below.
 4. the complete overview `__Komplettübersicht__.md`: both diagrams in `_0-img/`, and the tables if a phase, subtopic or cross-chapter thread changes. Do the same when you rename or delete an entry.
 
@@ -121,7 +123,7 @@ When you add a new entry, also add it to:
 
 ## Links
 
-- Use relative paths, URL-encoded: space `%20`, `Ü` `%C3%9C`, `ä` `%C3%A4`, `ö` `%C3%B6`, `ü` `%C3%BC`, `ß` `%C3%9F`, `#` `%23`, `,` `%2C`, `&` `%26`.
+- Use relative paths, URL-encoded: space `%20`, `Ü` `%C3%9C`, `ä` `%C3%A4`, `ö` `%C3%B6`, `ü` `%C3%BC`, `ß` `%C3%9F`, `,` `%2C`, `&` `%26`.
 - Anchors: lowercase, spaces → `-`, no punctuation, umlauts stay. Example: `## Vor- und Nachteile` → `#vor--und-nachteile`.
 - After changes, check that all links and anchors resolve.
 

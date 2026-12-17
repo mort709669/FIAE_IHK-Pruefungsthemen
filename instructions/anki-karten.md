@@ -1,11 +1,6 @@
----
-applyTo: "Prüfungsvorbereitung/Anki/**"
-description: "Anki flashcards for AP1 (JSON cards, SVG diagrams, .apkg build)"
----
-
 # Anki Flashcards (AP1)
 
-The card set covers all 128 entries. `python build_apkg.py` in `Anki/Erstellung/` (needs `pip install genanki anki`) builds `cards_v2/AP1_X.Y_Thema.json` into `Anki/Import/FIAE-AP1_anki-cards_v<VERSION>.apkg`. Raise `VERSION` first, see `versioning.instructions.md`.
+The card set covers all 128 entries. `python build_apkg.py` in `Anki/Erstellung/` (needs `pip install genanki anki`) builds `cards_v2/AP1_X.Y_Thema.json` into `Anki/Import/FIAE-AP1_anki-cards_v<VERSION>.apkg`. Raise `VERSION` first, see `versioning.md`.
 
 Learning happens on the phone: short, large, readable at 390 px.
 

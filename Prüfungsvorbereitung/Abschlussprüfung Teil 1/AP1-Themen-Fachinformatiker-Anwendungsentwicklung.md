@@ -30,6 +30,7 @@ Themen ohne ◆ sind nicht gesondert hervorgehoben (können aber dennoch relevan
 
 Thema anklicken, um die Hefteinträge zu sehen.
 
+<link rel="stylesheet" href="../../assets/markdown-menu.css">
 <div class="ap1-menu">
 <div class="leiste">
 

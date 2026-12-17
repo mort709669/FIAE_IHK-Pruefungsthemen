@@ -4,7 +4,7 @@ Alle Änderungen an den **Hefteinträgen** ([`Abschlussprüfung Teil 1`](Pr%C3%B
 
 | Aktueller Stand | Version | Datum |
 |---|:---:|:---:|
-| 📖 **Gesamt** (Hefteinträge und Karten) | **v1.2.0** | 16.12.2026 |
+| 📖 **Gesamt** (Hefteinträge und Karten) | **v1.2.1** | 17.12.2026 |
 | 🃏 **Anki-Karten** | **v1.2.0** | 16.12.2026 |
 
 <details>
@@ -24,6 +24,20 @@ Eine Version besteht aus drei Stellen: `vGROSS.MITTEL.KLEIN`. Wird eine Stelle e
 - Die **Anki-Version** steigt nur, wenn sich die Karten ändern. Sie steht im Namen der Importdatei. Ist sie neuer als deine, lohnt sich ein neuer Import.
 
 </details>
+
+<br>
+
+---
+
+<br>
+
+## v1.2.1
+
+_17.12.2026_
+
+### 📖 Hefteinträge
+
+- Das Menü der [Themenübersicht](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md) erscheint jetzt auch in anderen Markdown-Readern mit HTML- und CSS-Unterstützung, nicht nur in VS Code.
 
 <br>
 

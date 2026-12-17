@@ -1,8 +1,3 @@
----
-applyTo: "Prüfungsvorbereitung/Abschlussprüfung Teil 1/**/*.md"
-description: "Structure of AP1 notebook entries"
----
-
 # AP1 Notebook Entries
 
 ## Naming
@@ -96,7 +91,7 @@ Topic overview `X.0__Übersicht__.md`: same layout, with the nav link `[Zurück 
 
 When you add a new entry, also add it to:
 1. the table in `X.Y.0__Übersicht__.md`
-2. `AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md`, section "Themengebiete auf einen Blick", as a list item under its bold subtopic. Keep this section short: one collapsed `<details>` per topic, short names, links only on entries and summaries. Update the number of entries in `<summary>`. Keep the `ap1-menu` markup: `.vscode/markdown-menu.css` styles it as a menu and adds the "Alles aufklappen" switch in the VS Code preview; without the CSS it must still work as a plain list.
+2. `AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md`, section "Themengebiete auf einen Blick", as a list item under its bold subtopic. Keep this section short: one collapsed `<details>` per topic, short names, links only on entries and summaries. Update the number of entries in `<summary>`. Keep the `ap1-menu` markup and the `<link rel="stylesheet">` line directly above it: `assets/markdown-menu.css` styles it as a menu and adds the "Alles aufklappen" switch in every reader that allows HTML and CSS. Don't use `<style>` blocks (GitHub shows their content as text), and give every `--vscode-*` color a fallback. Without the CSS it must still work as a plain list.
 3. both summaries, see below.
 4. the complete overview `__Komplettübersicht__.md`: both diagrams in `_0-img/`, and the tables if a phase, subtopic or cross-chapter thread changes. Do the same when you rename or delete an entry.
 

@@ -1,8 +1,3 @@
----
-applyTo: "Prüfungsvorbereitung/Abschlussprüfung Teil 1/**,Prüfungsvorbereitung/Anki/**,CHANGELOG.md"
-description: "Version numbers and changelog for AP1 entries and Anki cards"
----
-
 # Versioning
 
 `CHANGELOG.md` (German) is the only changelog. It holds two versions: overall (entries and cards) and Anki cards.

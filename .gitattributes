@@ -64,3 +64,6 @@
 
 # Markdown-Dateien immer mit LF speichern
 *.md text eol=lf
+
+# Batch-Dateien brauchen CRLF
+*.bat text eol=crlf

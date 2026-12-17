@@ -1,13 +1,8 @@
----
-applyTo: "**/*.md"
-description: "General Markdown and SVG diagram rules"
----
-
 # Markdown & Diagrams
 
 ## General
 
-- Write file content in German (exception: `.github/instructions/` is in English). Reply in chat in German if the user writes in German.
+- Write file content in German (exception: `instructions/`, `AGENTS.md` and `CLAUDE.md` are in English). Reply in chat in German if the user writes in German.
 - In prose and tables write "zum Beispiel"; "z. B." is only for diagrams.
 - Save files as UTF-8 without BOM, with LF line endings (`.gitattributes` enforces LF for `*.md`).
 - Make key terms bold. Put English additions in parentheses, italic: `**Begriff** _(term)_`.

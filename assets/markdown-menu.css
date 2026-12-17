@@ -1,5 +1,7 @@
-/* Menü-Optik für die AP1-Themenübersicht in der VS-Code-Markdown-Vorschau.
-   Eingebunden über "markdown.styles" in .vscode/settings.json.
+/* Menü-Optik für die AP1-Themenübersicht, für jeden Markdown-Reader mit HTML- und CSS-Unterstützung.
+   Eingebunden über <link rel="stylesheet"> in der Markdown-Datei,
+   in VS Code zusätzlich über "markdown.styles" in .vscode/settings.json.
+   Die Farben kommen in VS Code aus dem Theme, sonst gelten die Ersatzwerte hinter dem Komma.
    Wirkt nur innerhalb von <div class="ap1-menu">. Ohne dieses CSS (zum Beispiel auf GitHub)
    bleibt eine normale Liste zum Aufklappen übrig. */
 
@@ -8,7 +10,7 @@
   --rand: var(--vscode-panel-border, rgba(128, 128, 128, 0.35));
   --hover: var(--vscode-list-hoverBackground, rgba(128, 128, 128, 0.18));
   --akzent: var(--vscode-textLink-foreground, #9370db);
-  --leise: var(--vscode-descriptionForeground, #9e9e9e);
+  --leise: var(--vscode-descriptionForeground, color-mix(in srgb, currentColor 70%, transparent));
 }
 
 /* Leiste oben: Komplettübersicht und Schalter */
@@ -112,6 +114,12 @@
 }
 
 .ap1-menu:has(#alle-auf:checked) summary { cursor: default; pointer-events: none; }
+
+/* Ältere Reader kennen ::details-content nicht. Dort würde der Schalter nichts öffnen, also ausblenden. */
+@supports not selector(details::details-content) {
+  .ap1-menu #alle-auf,
+  .ap1-menu label[for="alle-auf"] { display: none; }
+}
 
 /* Inhalt eines Themas */
 .ap1-menu details > p { margin: 12px 16px 4px 34px; }

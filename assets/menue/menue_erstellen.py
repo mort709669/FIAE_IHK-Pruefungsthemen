@@ -9,8 +9,8 @@ Das Symbol rechts zeigt, was beim Antippen passiert. Es ergibt sich aus dem Link
   Pfeil schräg nach oben  führt zu einer anderen Website
   Winkel nach unten       klappt einen Abschnitt auf (Grafik in <summary>)
 
-Die Hinweisbanner (hinweis*.svg) sind keine Links und haben deshalb kein Symbol. Der alt-Text besteht aus dem Titel und
-zwei oder vier Sätzen: Die Hälfte bildet je einen Absatz, am PC nebeneinander, am Handy untereinander.
+Das Hinweisbanner (hinweis.svg) ist kein Link und hat deshalb rechts kein Symbol. Sein alt-Text besteht aus dem Titel und
+drei Punkten der Form "Stichwort – Satz.": am PC drei Spalten, am Handy untereinander.
 
 Jede Karte ist dunkel und schaltet im hellen Design selbst auf helle Farben um.
 """
@@ -31,10 +31,7 @@ KARTEN = {
     "anki_import": ("📥", ORANGE),
     "klappe_wichtig": ("⭐", None), "klappe_kurz": ("📝", None), "klappe_diagramm": ("🃏", None), "klappe_bauen": ("🛠️", None),
 }
-# Dateiname: Symbol, Farbe des Balkens, dann Fläche, Rand und Titel als (dunkel, hell)
-BANNER = {
-    "hinweis": ("⚠️", ORANGE, ("#2a2114", "#fff6e5"), ("#5e4619", "#ecd09a"), ("#ffc266", "#8a5200")),
-}
+PUNKTE = ("🎓", "🔍", "🃏")  # Symbole der drei Punkte im Hinweisbanner
 THEMEN = {"1": "📅", "2": "💬", "3": "💻", "4": "🛠️", "5": "✅", "6": "🔒", "7": "🤝"}
 PFEILE = {
     "seite": "M343 {a} l7 7 l-7 7",
@@ -109,34 +106,37 @@ def knopf(alt):
     ])
 
 
-def banner(name, alt):
+def banner(alt):
     """Hinweisbanner ohne feste Breite (kein viewBox), damit die Schrift am Handy nicht schrumpft."""
-    symbol, balken, flaeche, rand, farbe = BANNER[name]
     titel, _, text = alt.partition(": ")
-    saetze = re.split(r"(?<=\.) ", text)
-    h = len(saetze) // 2
-    absaetze = [" ".join(saetze[:h]), " ".join(saetze[h:])]
-    stil = (f"@media (prefers-color-scheme: light) {{ .flaeche {{ fill: {flaeche[1]}; stroke: {rand[1]} }} .titel {{ fill: {farbe[1]} }} .text {{ fill: #3a3a44 }} }} "
-            "@media (max-width: 720px) { .breit { display: none } .schmal { display: inline } .kopf { transform: none } }")
+    punkte = [p.split(" – ", 1) for p in re.split(r"(?<=\.) ", text)]
+    stil = ("@media (prefers-color-scheme: light) { .flaeche { fill: #fff6e5; stroke: #ecd09a } .titel { fill: #8a5200 } .text { fill: #3a3a44 } "
+            ".kreis { fill: #ffe3b3 } .linie { stroke: #ecd09a } } "
+            "@media (max-width: 720px) { .breit { display: none } .schmal { display: inline } }")
+    kreis = 'class="kreis" fill="#4a3717"'
+    titelstil = 'class="titel" font-weight="600" fill="#ffc266"'
 
     def zeilen(absatz, breite, x, y, abstand):
         return "".join(f'<tspan x="{x}" y="{y + i * abstand}">{escape(z)}</tspan>' for i, z in enumerate(wrap(absatz, breite)))
 
-    schmal, y = "", 60
-    for absatz in absaetze:
-        schmal += zeilen(absatz, 38, 20, y, 18)
-        y += len(wrap(absatz, 38)) * 18 + 8
-    hoehe = y - 8
-    # Am PC ist der Text kürzer als die Grafik, deshalb steht er mittig (k = Grundlinie des Titels)
-    k = (hoehe - 36 - 24 * (max(len(wrap(a, 44)) for a in absaetze) - 1)) // 2 + 6
+    schmal, breit, y = [], [], 56
+    for i, (symbol, (stichwort, satz)) in enumerate(zip(PUNKTE, punkte, strict=True)):
+        schmal.append(f'<circle {kreis} cx="36" cy="{y + 16}" r="16"/><text x="36" y="{y + 21.5}" font-size="15" text-anchor="middle">{symbol}</text>'
+                      f'<text {titelstil} x="64" y="{y + 13}" font-size="14.5">{escape(stichwort)}</text>'
+                      f'<text class="text" font-size="13" fill="#d6d6de">{zeilen(satz, 33, 64, y + 31, 17)}</text>')
+        y += 31 + len(wrap(satz, 33)) * 17
+        linie = '<path class="linie" d="M0 62 V205" stroke="#5e4619"/>' if i else ""
+        breit.append(f'<svg x="{i * 100 / 3:.2f}%" width="33.33%" overflow="visible">{linie}<circle {kreis} cx="50%" cy="84" r="24"/>'
+                     f'<text x="50%" y="92" font-size="22" text-anchor="middle">{symbol}</text>'
+                     f'<text {titelstil} x="50%" y="134" font-size="16" text-anchor="middle">{escape(stichwort)}</text>'
+                     f'<text class="text" font-size="14" text-anchor="middle" fill="#d6d6de">{zeilen(satz, 31, "50%", 157, 20)}</text></svg>')
+    hoehe = max(y, 157 + 20 * max(len(wrap(satz, 31)) for _, satz in punkte))
     return svg(f'width="100%" height="{hoehe}"', alt, stil, [
-        f'<rect class="flaeche" x="0.5" y="0.5" width="100%" height="{hoehe - 1}" rx="8" fill="{flaeche[0]}" stroke="{rand[0]}" style="width:calc(100% - 1px)"/>',
-        f'<path d="M8.5 0.5 H5 V{hoehe - 0.5} H8.5 A8 8 0 0 1 0.5 {hoehe - 8.5} V8.5 A8 8 0 0 1 8.5 0.5 Z" fill="{balken}"/>',
-        f'<g class="kopf" transform="translate(6 {k - 32})"><text x="18" y="33" font-size="18">{symbol}</text>'
-        f'<text class="titel" x="48" y="32" font-size="17" font-weight="600" fill="{farbe[0]}">{escape(titel)}</text></g>',
-        f'<text class="text schmal" display="none" font-size="13" fill="#d6d6de">{schmal}</text>',
-        f'<text class="text breit" font-size="15.5" fill="#d6d6de">{zeilen(absaetze[0], 44, 26, k + 36, 24)}</text>',
-        f'<svg class="breit" x="51%" overflow="visible"><text class="text" font-size="15.5" fill="#d6d6de">{zeilen(absaetze[1], 44, 0, k + 36, 24)}</text></svg>',
+        f'<rect class="flaeche" x="0.5" y="0.5" width="100%" height="{hoehe - 1}" rx="8" fill="#2a2114" stroke="#5e4619" style="width:calc(100% - 1px)"/>',
+        f'<path d="M8.5 0.5 H5 V{hoehe - 0.5} H8.5 A8 8 0 0 1 0.5 {hoehe - 8.5} V8.5 A8 8 0 0 1 8.5 0.5 Z" fill="{ORANGE}"/>',
+        f'<text x="18" y="33" font-size="18">⚠️</text><text {titelstil} x="48" y="32" font-size="17">{escape(titel)}</text>',
+        *(f'<g class="schmal" display="none">{z}</g>' for z in schmal),
+        *(f'<g class="breit">{z}</g>' for z in breit),
     ])
 
 
@@ -165,7 +165,7 @@ def main():
         (HIER / f"{name}.svg").write_text(inhalt, encoding="utf-8", newline="\n")
     namen = {b[2] for b in bilder}
     for name, hoehe, alt in hinweise:
-        inhalt = banner(name, unescape(alt))
+        inhalt = banner(unescape(alt))
         (HIER / f"{name}.svg").write_text(inhalt, encoding="utf-8", newline="\n")
         namen.add(name)
         neu = re.search(r'height="(\d+)"', inhalt)[1]

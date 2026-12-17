@@ -251,7 +251,7 @@ Jedes Themengebiet und jedes Unterthema hat eine **Übersicht** mit Links zu den
 
 <br>
 
-<img src="assets/menue/hinweis.svg" width="100%" height="194" alt="Hinweis: Dies ist ein privates Lernprojekt und kein Angebot der IHK. Alle Angaben sind ohne Gewähr. Die Anki-Karten sind aus den Hefteinträgen erstellt, aber nicht Wort für Wort gegengeprüft. Sie können Fehler enthalten.">
+<img src="assets/menue/hinweis.svg" width="100%" height="237" alt="Hinweis: Privates Lernprojekt – Kein Angebot der IHK. Ohne Gewähr – Das gilt für alle Angaben. Fehler möglich – Die Anki-Karten sind aus den Hefteinträgen erstellt, aber nicht Wort für Wort gegengeprüft.">
 
 <br>
 

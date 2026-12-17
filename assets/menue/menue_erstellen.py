@@ -49,11 +49,6 @@ def svg(groesse, alt, stil, zeilen):
                       f"  <title>{escape(alt)}</title>", f"  <style>{stil}</style>", *("  " + z for z in zeilen), "</svg>", ""])
 
 
-def rahmen(h, farbe):
-    return [f'<rect class="flaeche" x="0.5" y="0.5" width="365" height="{h - 1}" rx="8" fill="#1b1b21" stroke="#38383f"/>',
-            f'<path d="M8.5 0.5 H5 V{h - 0.5} H8.5 A8 8 0 0 1 0.5 {h - 8.5} V8.5 A8 8 0 0 1 8.5 0.5 Z" fill="{farbe}"/>']
-
-
 def pfeil_rechts(pfeil, m):
     return f'<path class="pfeil" d="{PFEILE[pfeil].format(a=m - 7, b=m - 7, d=m + 5)}" {STRICH}/>'
 
@@ -62,7 +57,8 @@ def karte(symbol, farbe, alt, pfeil):
     """Große Karte mit farbigem Balken, Titel und Untertitel."""
     titel, _, unter = alt.partition(": ")
     return svg('width="374" height="68" viewBox="0 0 374 68"', alt, HELL, [
-        *rahmen(68, farbe),
+        '<rect class="flaeche" x="0.5" y="0.5" width="365" height="67" rx="8" fill="#1b1b21" stroke="#38383f"/>',
+        f'<path d="M8.5 0.5 H5 V67.5 H8.5 A8 8 0 0 1 0.5 59.5 V8.5 A8 8 0 0 1 8.5 0.5 Z" fill="{farbe}"/>',
         f'<text x="18" y="42" font-size="22">{symbol}</text>',
         f'<text class="text" x="58" y="30" font-size="16.5" font-weight="600" fill="#d6d6de">{escape(titel)}</text>',
         f'<text class="leise" x="58" y="51" font-size="14" fill="#9a9aa6">{escape(unter)}</text>',
@@ -70,16 +66,16 @@ def karte(symbol, farbe, alt, pfeil):
     ])
 
 
-def flach(symbol, farbe, alt, pfeil, zweizeilig, spalte=False):
+def flach(symbol, farbe, alt, pfeil, zweizeilig):
     """Flache Karte für lange Listen. Zweizeilig steht unten der Untertitel, "wichtig: …" darin farbig.
 
-    spalte: Die Karte steht mit anderen in einem <kbd>-Block. GitHub zeichnet um den Block einen Rahmen mit Hintergrund,
-    deshalb hat die Karte selbst keinen. So stehen am PC zwei Spalten mit je vier Karten nebeneinander, am Handy untereinander.
+    Die Karte steht mit anderen in einem <kbd>-Block. GitHub zeichnet um den Block einen Rahmen mit Hintergrund,
+    deshalb hat die Karte selbst keinen. So stehen am PC zwei gleich lange Spalten nebeneinander, am Handy untereinander.
     """
     titel, _, unter = alt.partition(": ")
     h = 54 if zweizeilig else 44
     zeilen = [
-        *([f'<rect x="1" y="5" width="4" height="{h - 10}" rx="2" fill="{farbe}"/>'] if spalte else rahmen(h, farbe)),
+        f'<rect x="1" y="5" width="4" height="{h - 10}" rx="2" fill="{farbe}"/>',
         f'<text x="16" y="{h // 2 + 6}" font-size="17">{symbol}</text>',
         f'<text class="text" x="46" y="{23 if zweizeilig else 27.5}" font-size="15.5" font-weight="600" fill="#d6d6de">{escape(titel)}</text>',
     ]
@@ -87,8 +83,7 @@ def flach(symbol, farbe, alt, pfeil, zweizeilig, spalte=False):
         unter, _, wichtig = unter.partition(", wichtig: ")
         zusatz = f'<tspan class="akzent" dx="10" fill="#b7a3ea">wichtig: {escape(wichtig)}</tspan>' if wichtig else ""
         zeilen.append(f'<text class="leise" x="46" y="42" font-size="13" fill="#9a9aa6">{escape(unter.replace(", ", " · "))}{zusatz}</text>')
-    groesse = f'width="368" height="{h}" viewBox="0 0 368 {h}"' if spalte else f'width="374" height="{h}" viewBox="0 0 374 {h}"'
-    return svg(groesse, alt, HELL, [*zeilen, pfeil_rechts(pfeil, h // 2)])
+    return svg(f'width="368" height="{h}" viewBox="0 0 368 {h}"', alt, HELL, [*zeilen, pfeil_rechts(pfeil, h // 2)])
 
 
 def klappe(symbol, alt):
@@ -161,11 +156,11 @@ def main():
         else:
             pfeil = "runter" if link.startswith("#") else "extern" if link.startswith("http") else "seite"
             if name.startswith("thema_"):
-                inhalt = flach(THEMEN[name.split("_")[1]], VIOLETT, alt, pfeil, True, spalte=True)
+                inhalt = flach(THEMEN[name.split("_")[1]], VIOLETT, alt, pfeil, True)
             elif name.startswith("kurz_"):
-                inhalt = flach(THEMEN[name.split("_")[1]], BLAU, alt, pfeil, False, spalte=True)
+                inhalt = flach(THEMEN[name.split("_")[1]], BLAU, alt, pfeil, False)
             elif name.startswith("uebung_"):
-                inhalt = flach("🧮", GRUEN, alt, pfeil, False)
+                inhalt = flach("🃏" if name == "uebung_anki" else "🧮", GRUEN, alt, pfeil, False)
             else:
                 inhalt = karte(*KARTEN[name], alt, pfeil)
         (HIER / f"{name}.svg").write_text(inhalt, encoding="utf-8", newline="\n")

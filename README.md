@@ -116,16 +116,17 @@ Unterthemen mit einem ◆ sind immer noch wichtiger als die ohne ◆. Grundlage 
 
 Diese Einträge enthalten Aufgaben zum Selbstrechnen:
 
-<p class="kacheln">
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.1%20Projektmanagement/1.1.2%20Pl%C3%A4ne-Diagramme/1.1.2.2%20Netzplantechnik.md"><img src="assets/menue/uebung_1_1_2_2.svg" width="374" alt="1.1.2.2 Netzplantechnik"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.1%20IT-Systeme/3.1.3%20Netzwerkprotokolle/3.1.3.5%20Routing%20und%20Subnetting.md"><img src="assets/menue/uebung_3_1_3_5.svg" width="374" alt="3.1.3.5 Routing und Subnetting"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.1%20IT-Systeme/3.1.3%20Netzwerkprotokolle/3.1.3.6%20IPv6-Adressen%20im%20Detail.md"><img src="assets/menue/uebung_3_1_3_6.svg" width="374" alt="3.1.3.6 IPv6-Adressen im Detail"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20Leistung-Energie/3.3.4%20Datenmengen%20und%20%C3%9Cbertragungsraten%20berechnen.md"><img src="assets/menue/uebung_3_3_4.svg" width="374" alt="3.3.4 Datenmengen berechnen"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20Leistung-Energie/3.3.5%20Strom%2C%20Spannung%20und%20Leistung.md"><img src="assets/menue/uebung_3_3_5.svg" width="374" alt="3.3.5 Strom, Spannung und Leistung"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20Leistung-Energie/3.3.7%20Zahlensysteme%20umrechnen.md"><img src="assets/menue/uebung_3_3_7.svg" width="374" alt="3.3.7 Zahlensysteme umrechnen"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.1%20IT-Konzeption/4.1.4%20Pseudocode%20und%20Struktogramm.md"><img src="assets/menue/uebung_4_1_4.svg" width="374" alt="4.1.4 Pseudocode und Struktogramm"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.7%20Programmierwerkzeuge/4.7.4%20Schreibtischtest.md"><img src="assets/menue/uebung_4_7_4.svg" width="374" alt="4.7.4 Schreibtischtest"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.8%20Relationale-Datenbanken/4.8.4%20SQL-Abfragen.md"><img src="assets/menue/uebung_4_8_4.svg" width="374" alt="4.8.4 SQL-Abfragen"></a>
+<p class="kacheln spalten">
+<kbd><a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.1%20Projektmanagement/1.1.2%20Pl%C3%A4ne-Diagramme/1.1.2.2%20Netzplantechnik.md"><img src="assets/menue/uebung_1_1_2_2.svg" width="368" alt="1.1.2.2 Netzplantechnik"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.1%20IT-Systeme/3.1.3%20Netzwerkprotokolle/3.1.3.5%20Routing%20und%20Subnetting.md"><img src="assets/menue/uebung_3_1_3_5.svg" width="368" alt="3.1.3.5 Routing und Subnetting"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.1%20IT-Systeme/3.1.3%20Netzwerkprotokolle/3.1.3.6%20IPv6-Adressen%20im%20Detail.md"><img src="assets/menue/uebung_3_1_3_6.svg" width="368" alt="3.1.3.6 IPv6-Adressen im Detail"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20Leistung-Energie/3.3.4%20Datenmengen%20und%20%C3%9Cbertragungsraten%20berechnen.md"><img src="assets/menue/uebung_3_3_4.svg" width="368" alt="3.3.4 Datenmengen berechnen"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20Leistung-Energie/3.3.5%20Strom%2C%20Spannung%20und%20Leistung.md"><img src="assets/menue/uebung_3_3_5.svg" width="368" alt="3.3.5 Strom, Spannung und Leistung"></a></kbd>
+<kbd><a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.3%20Leistung-Energie/3.3.7%20Zahlensysteme%20umrechnen.md"><img src="assets/menue/uebung_3_3_7.svg" width="368" alt="3.3.7 Zahlensysteme umrechnen"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.1%20IT-Konzeption/4.1.4%20Pseudocode%20und%20Struktogramm.md"><img src="assets/menue/uebung_4_1_4.svg" width="368" alt="4.1.4 Pseudocode und Struktogramm"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.7%20Programmierwerkzeuge/4.7.4%20Schreibtischtest.md"><img src="assets/menue/uebung_4_7_4.svg" width="368" alt="4.7.4 Schreibtischtest"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.8%20Relationale-Datenbanken/4.8.4%20SQL-Abfragen.md"><img src="assets/menue/uebung_4_8_4.svg" width="368" alt="4.8.4 SQL-Abfragen"></a><br>
+<a href="#-anki-karten"><img src="assets/menue/uebung_anki.svg" width="368" alt="Mit Karteikarten üben"></a></kbd>
 </p>
 
 <br>

@@ -38,7 +38,7 @@
    "Note": "Nur ganze Euro eingeben, ohne Punkt",
    "Front": "Listenpreis 8.000 €, Rabatt 10 %, Skonto 2 %, Lieferung 94 €, Installation 450 €",
    "Answer": "7600",
-   "Example": "8.000 − 800 = 7.200 €<br>7.200 − 144 = 7.056 €<br>7.056 + 94 + 450 = <b>7.600 €</b>",
+   "Example": "[[f:8.000 − 800 = 7.200 €]]<br>[[f:7.200 − 144 = 7.056 €]]<br>[[f:7.056 + 94 + 450 = <b>7.600 €</b>]]",
    "Back": "Nachlässe abziehen, <b>Nebenkosten</b> bis zur Betriebsbereitschaft dazurechnen. Mehr: [[wiki:Anschaffungskosten]]",
    "Tipp": "Rabatt abziehen, dann Skonto vom <b>neuen</b> Betrag. Lieferung und Installation kommen dazu."
   },
@@ -85,8 +85,8 @@
    ],
    "Question": "Ab welcher Seitenzahl lohnt sich Drucker B?",
    "Front": "<b>A:</b> 200 € Kauf, 0,05 € pro Seite<br><b>B:</b> 500 € Kauf, 0,02 € pro Seite",
-   "Back": "200 + 0,05x = 500 + 0,02x<br>0,03x = 300 → <b>x = 10.000 Seiten</b>[[svg:drucker-vergleich]]<b>Unter</b> 10.000 Seiten ist A günstiger, <b>darüber</b> B. Mehr: [[wiki:Kostenvergleichsrechnung]]",
-   "Tipp": "Kosten = Kaufpreis + Seitenpreis × x<br>Setze A und B gleich."
+   "Back": "[[f:200 + 0,05x = 500 + 0,02x]]<br>[[f:0,03x = 300]] → <b>[[f:x = 10.000 Seiten]]</b>[[svg:drucker-vergleich]]<b>Unter</b> 10.000 Seiten ist A günstiger, <b>darüber</b> B. Mehr: [[wiki:Kostenvergleichsrechnung]]",
+   "Tipp": "[[f:Kosten = Kaufpreis + Seitenpreis × x]]<br>Setze A und B gleich."
   },
   {
    "id": "v2-3-4-tco",
@@ -122,9 +122,9 @@
    "Note": "Nur die Zahl eingeben (Euro)",
    "Front": "Kaufpreis 1.100 €, Einrichtung 100 €, Strom 15 € pro Jahr, Support 85 € pro Jahr",
    "Answer": "1600",
-   "Example": "Einmalig: 1.100 + 100 = 1.200 €<br>Laufend: (15 + 85) × 4 = 400 €<br>Summe: <b>1.600 €</b>",
+   "Example": "Einmalig: [[f:1.100 + 100 = 1.200 €]]<br>Laufend: [[f:(15 + 85) × 4 = 400 €]]<br>Summe: <b>1.600 €</b>",
    "Back": "Laufende Kosten immer mit der <b>Nutzungsdauer</b> multiplizieren. Mehr: [[wiki:Total Cost of Ownership]]",
-   "Tipp": "TCO = einmalige Kosten + laufende Kosten × Jahre"
+   "Tipp": "[[f:TCO = einmalige Kosten + laufende Kosten × Jahre]]"
   },
   {
    "id": "v2-3-4-innen-aussen",
@@ -179,9 +179,9 @@
    "Question": "Server für 40.000 € werden über 5 Jahre linear abgeschrieben und in die Preise einkalkuliert. Wie viel Geld ist nach 3 Jahren zurückgeflossen?",
    "Note": "Nur die Zahl eingeben (Euro)",
    "Answer": "24000",
-   "Example": "40.000 : 5 = 8.000 € pro Jahr, × 3 = <b>24.000 €</b>",
+   "Example": "[[f:40.000 : 5 = 8.000 € pro Jahr]]<br>[[f:8.000 × 3 = <b>24.000 €</b>]]",
    "Back": "Bis zum Ersatz der Server kann das Geld <b>anders genutzt</b> werden. Nach fünf Jahren fehlt es aber, wenn es noch gebunden ist.<br>Mehr: [[wiki:Innenfinanzierung|Finanzierung aus Abschreibungen]]",
-   "Tipp": "Abschreibung pro Jahr = Anschaffungskosten : Nutzungsdauer"
+   "Tipp": "[[f:Abschreibung pro Jahr = Anschaffungskosten : Nutzungsdauer]]"
   },
   {
    "id": "v2-3-4-vermoegensumschichtung",
@@ -201,7 +201,7 @@
     "Quelle::3.4.2"
    ],
    "Question": "Eine neue Gesellschafterin zahlt 24.000 € ein. Das Stammkapital beträgt danach 80.000 €. Welche Folgen hat das?",
-   "Back": "Anteil: 24.000 : 80.000 = <b>30 %</b><br>+ keine Zinsen<br>+ keine Rückzahlung<br>− ihr stehen in der Regel 30 % des ausgeschütteten <b>Gewinns</b> und 30 % der <b>Stimmen</b> zu, dauerhaft<br>Mehr: [[wiki:Beteiligungsfinanzierung]]"
+   "Back": "Anteil: [[f:24.000 : 80.000 = <b>30 %</b>]]<br>+ keine Zinsen<br>+ keine Rückzahlung<br>− ihr stehen in der Regel 30 % des ausgeschütteten <b>Gewinns</b> und 30 % der <b>Stimmen</b> zu, dauerhaft<br>Mehr: [[wiki:Beteiligungsfinanzierung]]"
   },
   {
    "id": "v2-3-4-lieferanten-kontokorrent",
@@ -223,9 +223,9 @@
    ],
    "Question": "Lohnt es sich, für den Skontoabzug das Konto 20 Tage zu überziehen?",
    "Front": "Rechnung 24.000 €, 2 % Skonto in 10 Tagen, 30 Tage netto. Kontokorrentzins 9 % pro Jahr (360 Tage).",
-   "Example": "Skonto: 24.000 × 2 % = 480 €<br>Zinsen: 23.520 × 9 % × 20 : 360 = 117,60 €<br>Vorteil: 480 − 117,60 = <b>362,40 €</b>",
-   "Back": "<div class=\"result\">Ja, der Vorteil beträgt 362,40 €</div>Zinsen nur auf den <b>gezahlten</b> Betrag (24.000 − 480) rechnen. Mehr: [[wiki:Skonto]], [[wiki:Zinsrechnung]]",
-   "Tipp": "Skontobetrag mit den Zinsen vergleichen.<br>Zinsen = Betrag × Zinssatz × Tage : 360"
+   "Example": "Skonto: [[f:24.000 × 2 % = 480 €]]<br>Zinsen: [[f:23.520 × 9 % × 20 : 360 = 117,60 €]]<br>Vorteil: [[f:480 − 117,60 = <b>362,40 €</b>]]",
+   "Back": "<div class=\"result\">Ja, der Vorteil beträgt 362,40 €</div>Zinsen nur auf den <b>gezahlten</b> Betrag ([[f:24.000 − 480]]) rechnen. Mehr: [[wiki:Skonto]], [[wiki:Zinsrechnung]]",
+   "Tipp": "Skontobetrag mit den Zinsen vergleichen.<br>[[f:Zinsen = Betrag × Zinssatz × Tage : 360]]"
   },
   {
    "id": "v2-3-4-factoring",
@@ -268,9 +268,9 @@
    "Question": "Tilgungsdarlehen: 24.000 €, 3 Jahre, 6 % Zinsen pro Jahr, jährliche Zahlung. Wie viel zahlst du im 2. Jahr insgesamt?",
    "Note": "Nur die Zahl eingeben (Euro)",
    "Answer": "8960",
-   "Example": "Tilgung: 24.000 : 3 = 8.000 €<br>Restschuld im 2. Jahr: 16.000 €<br>Zinsen: 16.000 × 6 % = 960 €<br>Zahlung: <b>8.960 €</b>",
+   "Example": "Tilgung: [[f:24.000 : 3 = 8.000 €]]<br>Restschuld im 2. Jahr: 16.000 €<br>Zinsen: [[f:16.000 × 6 % = 960 €]]<br>Zahlung: <b>8.960 €</b>",
    "Back": "Immer zuerst die <b>Restschuld am Jahresanfang</b> bestimmen. Mehr: [[wiki:Tilgungsdarlehen]]",
-   "Tipp": "Tilgung = Darlehen : Laufzeit (jedes Jahr gleich)<br>Zinsen = <b>Restschuld</b> × Zinssatz"
+   "Tipp": "[[f:Tilgung = Darlehen : Laufzeit]] (jedes Jahr gleich)<br>[[f:Zinsen = <b>Restschuld</b> × Zinssatz]]"
   },
   {
    "id": "v2-3-4-leasing",
@@ -304,9 +304,9 @@
    "Note": "Nur die Zahl eingeben (Euro)",
    "Front": "<b>A:</b> 36 Raten zu je 720 €<br><b>B:</b> 3.000 € Sonderzahlung und 36 Raten zu je 640 €",
    "Answer": "120",
-   "Example": "Angebot A: 36 × 720 = 25.920 €<br>Angebot B: 3.000 + 36 × 640 = 26.040 €<br>Differenz: <b>120 €</b> zugunsten von A",
+   "Example": "Angebot A: [[f:36 × 720 = 25.920 €]]<br>Angebot B: [[f:3.000 + 36 × 640 = 26.040 €]]<br>Differenz: <b>120 €</b> zugunsten von A",
    "Back": "Die niedrigere Rate täuscht. Vergleiche immer die <b>Gesamtkosten</b>. Mehr: [[wiki:Leasing]]",
-   "Tipp": "Gesamtkosten = Sonderzahlung + Anzahl der Raten × Rate"
+   "Tipp": "[[f:Gesamtkosten = Sonderzahlung + Anzahl der Raten × Rate]]"
   },
   {
    "id": "v2-3-4-kauf-oder-leasing",
@@ -351,9 +351,9 @@
    "Question": "Ein Server kostet 12.000 € (kein Restwert) und spart 4.800 € pro Jahr. Wie viele Jahre beträgt die Amortisationszeit?",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "2,5",
-   "Example": "(Anschaffungskosten − Restwert) : jährlicher Rückfluss = 12.000 : 4.800 = <b>2,5 Jahre</b>",
+   "Example": "[[f:(Anschaffungskosten − Restwert) : jährlicher Rückfluss = 12.000 : 4.800 = <b>2,5 Jahre</b>]]",
    "Back": "Bei 5 Jahren Nutzung <b>lohnt</b> sich die Investition: Die Amortisationszeit ist kürzer als die Nutzungsdauer. Mehr: [[wiki:Amortisationsrechnung]]",
-   "Tipp": "Anschaffungskosten : Rückfluss pro Jahr"
+   "Tipp": "[[f:Anschaffungskosten : Rückfluss pro Jahr]]"
   },
   {
    "id": "v2-3-4-amortisation-restwert",
@@ -367,9 +367,9 @@
    "Question": "Eine Anlage kostet 20.000 €, hat 2.000 € Restwert und bringt 6.000 € Rückfluss pro Jahr. Wie viele Jahre beträgt die Amortisationszeit?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "3",
-   "Example": "(20.000 − 2.000) : 6.000 = 18.000 : 6.000 = <b>3 Jahre</b>",
+   "Example": "[[f:(20.000 − 2.000) : 6.000 = 18.000 : 6.000 = <b>3 Jahre</b>]]",
    "Back": "Falle: Den <b>Restwert</b> vorher abziehen. Mehr: [[wiki:Amortisationsrechnung]]",
-   "Tipp": "(Anschaffungskosten − Restwert) : Rückfluss pro Jahr"
+   "Tipp": "[[f:(Anschaffungskosten − Restwert) : Rückfluss pro Jahr]]"
   },
   {
    "id": "v2-3-4-break-even",
@@ -382,9 +382,9 @@
    "Question": "Eine App verursacht 18.000 € Fixkosten. Preis 25 €, Gebühren 7 € pro Verkauf. Ab welcher Verkaufszahl sind die Kosten gedeckt?",
    "Note": "Nur die Zahl eingeben, ohne Punkt",
    "Answer": "1000",
-   "Example": "Fixkosten : (Preis − variable Stückkosten) = 18.000 : (25 − 7) = 18.000 : 18 = <b>1.000 Stück</b>",
+   "Example": "[[f:Fixkosten : (Preis − variable Stückkosten) = 18.000 : (25 − 7) = 18.000 : 18 = <b>1.000 Stück</b>]]",
    "Back": "[[svg:break-even-kosten]]Mehr: [[wiki:Gewinnschwelle]]",
-   "Tipp": "Fixkosten : (Preis − variable Kosten pro Stück)"
+   "Tipp": "[[f:Fixkosten : (Preis − variable Kosten pro Stück)]]"
   },
   {
    "id": "v2-3-4-deckungsbeitrag",
@@ -394,7 +394,7 @@
     "Quelle::3.4.3"
    ],
    "Question": "Was ist der Deckungsbeitrag pro Stück, und was passiert, wenn er negativ ist?",
-   "Back": "<b>Deckungsbeitrag = Preis − variable Stückkosten</b><br>Er deckt zuerst die <b>Fixkosten</b>, danach entsteht Gewinn.<br>Ist er <b>negativ</b>, steigt der Verlust mit jedem Verkauf. Es gibt dann keinen Break-even-Point.<br>Mehr: [[wiki:Deckungsbeitrag]]"
+   "Back": "<b>[[f:Deckungsbeitrag = Preis − variable Stückkosten]]</b><br>Er deckt zuerst die <b>Fixkosten</b>, danach entsteht Gewinn.<br>Ist er <b>negativ</b>, steigt der Verlust mit jedem Verkauf. Es gibt dann keinen Break-even-Point.<br>Mehr: [[wiki:Deckungsbeitrag]]"
   },
   {
    "id": "v2-3-4-wertschoepfung",
@@ -407,9 +407,9 @@
    "Question": "Ein Systemhaus verkauft eine Lösung für 20.000 €. Hardware und Lizenzen wurden für 12.000 € eingekauft. Wie hoch ist die Wertschöpfung?",
    "Note": "Nur die Zahl eingeben (Euro)",
    "Answer": "8000",
-   "Example": "Gesamtleistung − Vorleistungen = 20.000 − 12.000 = <b>8.000 €</b>",
+   "Example": "[[f:Gesamtleistung − Vorleistungen = 20.000 − 12.000 = <b>8.000 €</b>]]",
    "Back": "IT kann sie steigern, zum Beispiel durch <b>automatisierte Abläufe</b> und weniger Fehler. Mehr: [[wiki:Wertschöpfung (Wirtschaft)|Wertschöpfung]]",
-   "Tipp": "Wertschöpfung = Gesamtleistung − Vorleistungen"
+   "Tipp": "[[f:Wertschöpfung = Gesamtleistung − Vorleistungen]]"
   },
   {
    "id": "v2-3-4-abschreibung-linear",
@@ -419,7 +419,7 @@
     "Quelle::3.4.3"
    ],
    "Question": "Was ist die lineare Abschreibung (AfA)? Zeige sie an einem PC für 1.200 € und 3 Jahren Nutzungsdauer.",
-   "Back": "Der <b>Wertverlust</b> wird in <b>gleichen Jahresbeträgen</b> verteilt: 1.200 : 3 = <b>400 € pro Jahr</b>[[svg:abschreibung-linear]]Mehr: [[wiki:Abschreibung]], [[wiki:Absetzung für Abnutzung]]"
+   "Back": "Der <b>Wertverlust</b> wird in <b>gleichen Jahresbeträgen</b> verteilt: [[f:1.200 : 3 = <b>400 € pro Jahr</b>]][[svg:abschreibung-linear]]Mehr: [[wiki:Abschreibung]], [[wiki:Absetzung für Abnutzung]]"
   },
   {
    "id": "v2-3-4-abschreibung-monat",
@@ -433,9 +433,9 @@
    "Question": "Ein PC für 1.200 € (3 Jahre Nutzungsdauer) wird im Oktober gekauft. Wie hoch ist die Abschreibung im ersten Jahr?",
    "Note": "Nur die Zahl eingeben (Euro)",
    "Answer": "100",
-   "Example": "Jahresbetrag: 1.200 : 3 = 400 €<br>Oktober bis Dezember = 3 Monate<br>400 × 3 : 12 = <b>100 €</b>",
+   "Example": "Jahresbetrag: [[f:1.200 : 3 = 400 €]]<br>Oktober bis Dezember = 3 Monate<br>[[f:400 × 3 : 12 = <b>100 €</b>]]",
    "Back": "Der <b>Monat der Anschaffung</b> zählt mit. Mehr: [[link:https://www.gesetze-im-internet.de/estg/__7.html|§ 7 EStG]]",
-   "Tipp": "Jahresbetrag = Anschaffungskosten : Nutzungsdauer<br>Im ersten Jahr zählen nur die Monate ab dem Kauf, der Kaufmonat zählt mit."
+   "Tipp": "[[f:Jahresbetrag = Anschaffungskosten : Nutzungsdauer]]<br>Im ersten Jahr zählen nur die Monate ab dem Kauf, der Kaufmonat zählt mit."
   },
   {
    "id": "v2-3-4-angebot-wirtschaftlich",

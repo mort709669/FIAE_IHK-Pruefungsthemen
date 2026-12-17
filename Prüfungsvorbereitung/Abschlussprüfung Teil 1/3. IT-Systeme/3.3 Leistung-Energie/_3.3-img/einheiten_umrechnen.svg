@@ -3,24 +3,24 @@
 <defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="12" refY="6" orient="auto"><path d="M0 0L14 6L0 12Z" fill="#9e9e9e"/></marker></defs>
 <path d="M97 116L169 116" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
 <path d="M169 134L97 134" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="133" y="108" font-size="13" fill="#9370db" font-weight="bold">÷ 8</text>
-<text x="133" y="152" font-size="13" fill="#9370db" font-weight="bold">× 8</text>
+<text x="133" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">÷ 8</text>
+<text x="133" y="152" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">× 8</text>
 <path d="M257 47L329 47" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
 <path d="M329 65L257 65" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="293" y="39" font-size="13" fill="#9370db" font-weight="bold">÷ 1.000</text>
-<text x="293" y="83" font-size="13" fill="#9370db" font-weight="bold">× 1.000</text>
+<text x="293" y="39" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">÷ 1.000</text>
+<text x="293" y="83" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">× 1.000</text>
 <path d="M417 47L489 47" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
 <path d="M489 65L417 65" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="453" y="39" font-size="13" fill="#9370db" font-weight="bold">÷ 1.000</text>
-<text x="453" y="83" font-size="13" fill="#9370db" font-weight="bold">× 1.000</text>
+<text x="453" y="39" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">÷ 1.000</text>
+<text x="453" y="83" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">× 1.000</text>
 <path d="M577 47L649 47" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
 <path d="M649 65L577 65" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="613" y="39" font-size="13" fill="#9370db" font-weight="bold">÷ 1.000</text>
-<text x="613" y="83" font-size="13" fill="#9370db" font-weight="bold">× 1.000</text>
+<text x="613" y="39" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">÷ 1.000</text>
+<text x="613" y="83" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">× 1.000</text>
 <path d="M737 47L809 47" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
 <path d="M809 65L737 65" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="773" y="39" font-size="13" fill="#9370db" font-weight="bold">÷ 1.000</text>
-<text x="773" y="83" font-size="13" fill="#9370db" font-weight="bold">× 1.000</text>
+<text x="773" y="39" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">÷ 1.000</text>
+<text x="773" y="83" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">× 1.000</text>
 <rect x="332" y="34" width="82" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
 <text x="373" y="62" font-size="17" fill="#333333" font-weight="bold">KB</text>
 <rect x="492" y="34" width="82" height="44" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
@@ -31,20 +31,20 @@
 <text x="853" y="62" font-size="17" fill="#333333" font-weight="bold">TB</text>
 <path d="M257 185L329 185" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
 <path d="M329 203L257 203" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="293" y="177" font-size="13" fill="#9370db" font-weight="bold">÷ 1.024</text>
-<text x="293" y="221" font-size="13" fill="#9370db" font-weight="bold">× 1.024</text>
+<text x="293" y="177" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">÷ 1.024</text>
+<text x="293" y="221" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">× 1.024</text>
 <path d="M417 185L489 185" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
 <path d="M489 203L417 203" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="453" y="177" font-size="13" fill="#9370db" font-weight="bold">÷ 1.024</text>
-<text x="453" y="221" font-size="13" fill="#9370db" font-weight="bold">× 1.024</text>
+<text x="453" y="177" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">÷ 1.024</text>
+<text x="453" y="221" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">× 1.024</text>
 <path d="M577 185L649 185" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
 <path d="M649 203L577 203" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="613" y="177" font-size="13" fill="#9370db" font-weight="bold">÷ 1.024</text>
-<text x="613" y="221" font-size="13" fill="#9370db" font-weight="bold">× 1.024</text>
+<text x="613" y="177" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">÷ 1.024</text>
+<text x="613" y="221" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">× 1.024</text>
 <path d="M737 185L809 185" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
 <path d="M809 203L737 203" fill="none" stroke="#9e9e9e" stroke-width="2" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="773" y="177" font-size="13" fill="#9370db" font-weight="bold">÷ 1.024</text>
-<text x="773" y="221" font-size="13" fill="#9370db" font-weight="bold">× 1.024</text>
+<text x="773" y="177" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">÷ 1.024</text>
+<text x="773" y="221" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#9370db" font-weight="bold">× 1.024</text>
 <rect x="332" y="172" width="82" height="44" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
 <text x="373" y="200" font-size="17" fill="#333333" font-weight="bold">KiB</text>
 <rect x="492" y="172" width="82" height="44" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>

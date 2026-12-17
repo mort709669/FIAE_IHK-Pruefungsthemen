@@ -74,7 +74,7 @@
     "Quelle::6.2.2"
    ],
    "Question": "Woraus ergibt sich die Höhe eines Risikos?",
-   "Back": "<div class=\"result\">Risiko = Eintrittshäufigkeit × Schadenshöhe</div>Ein häufiger, aber harmloser Vorfall kann ein <b>kleineres</b> Risiko sein als ein seltener, der die Firma ruiniert.<br>Mehr: [[wiki:Risiko]], [[wiki:Risikoanalyse]]"
+   "Back": "<div class=\"result\">[[f:Risiko = Eintrittshäufigkeit × Schadenshöhe]]</div>Ein häufiger, aber harmloser Vorfall kann ein <b>kleineres</b> Risiko sein als ein seltener, der die Firma ruiniert.<br>Mehr: [[wiki:Risiko]], [[wiki:Risikoanalyse]]"
   },
   {
    "id": "v2-6-2-risikomatrix",
@@ -97,9 +97,9 @@
    "Question": "Ein Ransomware-Angriff wird einmal in fünf Jahren erwartet und kostet 50.000 €. Wie viel Euro Schaden sind das durchschnittlich pro Jahr?",
    "Note": "Nur die Zahl eingeben, ohne Punkt",
    "Answer": "10000",
-   "Example": "1 : 5 = 0,2 pro Jahr, 0,2 × 50.000 = <b>10.000 €</b>",
+   "Example": "[[f:1 : 5 = 0,2 pro Jahr]]<br>[[f:0,2 × 50.000 = <b>10.000 €</b>]]",
    "Back": "Eine Schutzmaßnahme, die das Risiko deutlich senkt und <b>weniger</b> kostet, lohnt sich. Mehr: [[wiki:Erwartungswert]], [[wiki:Risikoanalyse]]",
-   "Tipp": "Häufigkeit pro Jahr × Schaden je Vorfall"
+   "Tipp": "[[f:Häufigkeit pro Jahr × Schaden je Vorfall]]"
   },
   {
    "id": "v2-6-2-risikooptionen",

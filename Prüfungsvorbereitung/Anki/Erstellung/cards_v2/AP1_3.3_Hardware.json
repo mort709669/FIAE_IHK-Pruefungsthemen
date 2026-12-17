@@ -109,9 +109,9 @@
    "Question": "RAID 5 aus fünf Platten mit je 4 TB. Wie viele TB sind nutzbar?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "16",
-   "Example": "(5 − 1) × 4 TB = <b>16 TB</b>",
+   "Example": "[[f:(5 − 1) × 4 TB = <b>16 TB</b>]]",
    "Back": "Bei RAID 5 geht die Kapazität <b>einer</b> Platte für Prüfdaten weg. Mehr: [[wiki:RAID]]",
-   "Tipp": "(Anzahl der Platten − 1) × Größe"
+   "Tipp": "[[f:(Anzahl der Platten − 1) × Größe]]"
   },
   {
    "id": "v2-3-3-raid6-kapazitaet",
@@ -124,9 +124,9 @@
    "Question": "RAID 6 aus sechs Platten mit je 8 TB. Wie viele TB sind nutzbar?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "32",
-   "Example": "(6 − 2) × 8 TB = <b>32 TB</b>",
+   "Example": "[[f:(6 − 2) × 8 TB = <b>32 TB</b>]]",
    "Back": "RAID 6 verträgt den Ausfall von <b>zwei</b> Platten, deshalb fehlt die Kapazität von zwei. Mehr: [[wiki:RAID]]",
-   "Tipp": "(Anzahl der Platten − 2) × Größe"
+   "Tipp": "[[f:(Anzahl der Platten − 2) × Größe]]"
   },
   {
    "id": "v2-3-3-nas",
@@ -169,9 +169,9 @@
    "Question": "CPU 105 W, Grafikkarte 200 W, übrige Teile 75 W, dazu 25 % Reserve. Wie viel Watt muss das Netzteil mindestens liefern?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "475",
-   "Example": "105 + 200 + 75 = 380 W<br>380 × 1,25 = <b>475 W</b>",
+   "Example": "[[f:105 + 200 + 75 = 380 W]]<br>[[f:380 × 1,25 = <b>475 W</b>]]",
    "Back": "Gewählt wird die nächste Größe, zum Beispiel 500 W. Mehr: [[wiki:PC-Netzteil]]",
-   "Tipp": "Erst alle Teile addieren, dann die Reserve aufschlagen (× 1,25)."
+   "Tipp": "Erst alle Teile addieren, dann die Reserve aufschlagen ([[f:× 1,25]])."
   },
   {
    "id": "v2-3-3-netzgeraete",
@@ -266,9 +266,9 @@
    "Question": "Ein Switch versorgt 10 IP-Telefone mit je 6 W und 5 Access Points mit je 18 W. Wie viel Watt PoE-Budget braucht er mindestens?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "150",
-   "Example": "10 × 6 + 5 × 18 = 60 + 90 = <b>150 W</b>",
+   "Example": "[[f:10 × 6 + 5 × 18 = 60 + 90 = <b>150 W</b>]]",
    "Back": "Plane zusätzlich <b>Reserve</b> ein. Mehr: [[wiki:Power over Ethernet]]",
-   "Tipp": "Anzahl × Watt für jede Geräteart, dann addieren."
+   "Tipp": "[[f:Anzahl × Watt]] für jede Geräteart, dann addieren."
   },
   {
    "id": "v2-3-3-ethernet-namen",
@@ -332,9 +332,9 @@
    "Question": "20 PCs mit je 90 W laufen 8 Stunden an 220 Tagen. Strompreis 0,30 €/kWh. Wie hoch sind die Stromkosten im Jahr in €?",
    "Note": "Zahl mit zwei Stellen nach dem Komma, ohne €",
    "Answer": "950,40",
-   "Example": "0,09 kW × 8 h × 220 = 158,4 kWh je PC<br>158,4 × 20 = 3.168 kWh<br>3.168 × 0,30 = <b>950,40 €</b>",
+   "Example": "[[f:0,09 kW × 8 h × 220 = 158,4 kWh je PC]]<br>[[f:158,4 × 20 = 3.168 kWh]]<br>[[f:3.168 × 0,30 = <b>950,40 €</b>]]",
    "Back": "Zuerst <b>Watt in Kilowatt</b> umrechnen (durch 1.000). Mehr: [[wiki:Wattstunde]]",
-   "Tipp": "kWh = Watt : 1.000 × Stunden × Tage<br>Kosten = kWh × Anzahl × Strompreis"
+   "Tipp": "[[f:kWh = Watt : 1.000 × Stunden × Tage]]<br>[[f:Kosten = kWh × Anzahl × Strompreis]]"
   },
   {
    "id": "v2-3-3-standby",
@@ -347,9 +347,9 @@
    "Question": "50 Monitore brauchen im Standby je 1 W, 6.000 Stunden im Jahr. Wie viele kWh sind das?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "300",
-   "Example": "1 W × 6.000 h × 50 = 300.000 Wh = <b>300 kWh</b>",
+   "Example": "[[f:1 W × 6.000 h × 50 = 300.000 Wh = <b>300 kWh</b>]]",
    "Back": "Abhilfe: schaltbare <b>Steckdosenleiste</b>. Mehr: [[wiki:Bereitschaftsbetrieb]]",
-   "Tipp": "Watt × Stunden × Anzahl = Wh<br>: 1.000 = kWh"
+   "Tipp": "[[f:Watt × Stunden × Anzahl = Wh]]<br>[[f:: 1.000 = kWh]]"
   },
   {
    "id": "v2-3-3-green-it",
@@ -389,7 +389,7 @@
     "Quelle::3.3.4"
    ],
    "Question": "Was ist der Unterschied zwischen MB und MiB?",
-   "Back": "<ul><li><b>MB</b> (Mega): 1.000 × 1.000 Byte</li><li><b>MiB</b> (Mebi): 1.024 × 1.024 Byte = 1.048.576 Byte</li></ul>Genauso GB und GiB. Datenraten wie <b>Mbit/s</b> rechnen immer mit <b>1.000</b>.<br>Mehr: [[wiki:Binärpräfix]]"
+   "Back": "<ul><li><b>MB</b> (Mega): [[f:1.000 × 1.000 Byte]]</li><li><b>MiB</b> (Mebi): [[f:1.024 × 1.024 Byte = 1.048.576 Byte]]</li></ul>Genauso GB und GiB. Datenraten wie <b>Mbit/s</b> rechnen immer mit <b>1.000</b>.<br>Mehr: [[wiki:Binärpräfix]]"
   },
   {
    "id": "v2-3-3-einheit-weg",
@@ -399,7 +399,7 @@
     "Quelle::3.3.4"
    ],
    "Question": "Wie rechnest du GB in GiB um?",
-   "Back": "[[svg:einheiten]]Der Weg führt immer über <b>Byte</b>:<br>1) GB in Byte: <b>× 1.000³</b><br>2) Byte in GiB: <b>: 1.024³</b><br>Mehr: [[wiki:Binärpräfix]]"
+   "Back": "[[svg:einheiten]]Der Weg führt immer über <b>Byte</b>:<br>1) GB in Byte: <b>[[f:× 1.000³]]</b><br>2) Byte in GiB: <b>[[f:: 1.024³]]</b><br>Mehr: [[wiki:Binärpräfix]]"
   },
   {
    "id": "v2-3-3-einheit-faktor",
@@ -411,7 +411,7 @@
    ],
    "Question": "Wie rechnest du um?",
    "Front": "1) MB → GB<br>2) MiB → GiB<br>3) GiB → MiB<br>4) MB → MiB<br>5) Mbit → MB",
-   "Back": "1) <b>: 1.000</b><br>2) <b>: 1.024</b><br>3) <b>× 1.024</b><br>4) <b>× 1.000² : 1.024²</b> (über Byte)<br>5) <b>: 8</b><br>Merke: Zur größeren Einheit teilen, zur kleineren malnehmen.<br>Mehr: [[wiki:Binärpräfix]]"
+   "Back": "1) <b>[[f:: 1.000]]</b><br>2) <b>[[f:: 1.024]]</b><br>3) <b>[[f:× 1.024]]</b><br>4) <b>[[f:× 1.000² : 1.024²]]</b> (über Byte)<br>5) <b>[[f:: 8]]</b><br>Merke: Zur größeren Einheit teilen, zur kleineren malnehmen.<br>Mehr: [[wiki:Binärpräfix]]"
   },
   {
    "id": "v2-3-3-einheit-mb-gb",
@@ -424,7 +424,7 @@
    "Question": "Rechne 7.500 MB in GB um.",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "7,5",
-   "Example": "7.500 : 1.000 = <b>7,5 GB</b>",
+   "Example": "[[f:7.500 : 1.000 = <b>7,5 GB</b>]]",
    "Back": "Mega → Giga ist <b>eine Stufe</b> größer, also teilen. Mehr: [[wiki:Binärpräfix]]",
    "Tipp": "Beide Einheiten gehören zur gleichen Reihe.<br>Zur größeren Einheit teilen."
   },
@@ -439,7 +439,7 @@
    "Question": "Rechne 0,75 TB in GB um.",
    "Note": "Nur die Zahl eingeben",
    "Answer": "750",
-   "Example": "0,75 × 1.000 = <b>750 GB</b>",
+   "Example": "[[f:0,75 × 1.000 = <b>750 GB</b>]]",
    "Back": "Tera → Giga ist <b>eine Stufe</b> kleiner, also malnehmen. Mehr: [[wiki:Binärpräfix]]",
    "Tipp": "Beide Einheiten gehören zur gleichen Reihe.<br>Zur kleineren Einheit malnehmen."
   },
@@ -454,7 +454,7 @@
    "Question": "Rechne 5.120 MiB in GiB um.",
    "Note": "Nur die Zahl eingeben",
    "Answer": "5",
-   "Example": "5.120 : 1.024 = <b>5 GiB</b>",
+   "Example": "[[f:5.120 : 1.024 = <b>5 GiB</b>]]",
    "Back": "Mit „i“ rechnest du mit <b>1.024</b>. Mehr: [[wiki:Binärpräfix]]",
    "Tipp": "Beide Einheiten gehören zur gleichen Reihe.<br>Achte auf das „i“."
   },
@@ -469,7 +469,7 @@
    "Question": "Rechne 1,5 GiB in MiB um.",
    "Note": "Nur die Zahl eingeben, ohne Punkt",
    "Answer": "1536",
-   "Example": "1,5 × 1.024 = <b>1.536 MiB</b>",
+   "Example": "[[f:1,5 × 1.024 = <b>1.536 MiB</b>]]",
    "Back": "Mit „i“ rechnest du mit <b>1.024</b>. Mehr: [[wiki:Binärpräfix]]",
    "Tipp": "Beide Einheiten gehören zur gleichen Reihe.<br>Achte auf das „i“."
   },
@@ -484,9 +484,9 @@
    "Question": "Rechne 120 GB in GiB um.",
    "Note": "Auf zwei Nachkommastellen runden",
    "Answer": "111,76",
-   "Example": "120 × 1.000³ = 120.000.000.000 Byte<br>: 1.024³ ≈ <b>111,76 GiB</b>",
+   "Example": "[[f:120 × 1.000³ = 120.000.000.000 Byte]]<br>[[f:: 1.024³ ≈ <b>111,76 GiB</b>]]",
    "Back": "Probe: Die Zahl in GiB ist <b>kleiner</b> als die in GB. Mehr: [[wiki:Binärpräfix]]",
-   "Tipp": "Verschiedene Reihen: zuerst in Byte umrechnen.<br>GB: × 1.000³, GiB: : 1.024³"
+   "Tipp": "Verschiedene Reihen: zuerst in Byte umrechnen.<br>GB: [[f:× 1.000³]], GiB: [[f:: 1.024³]]"
   },
   {
    "id": "v2-3-3-einheit-mb-mib",
@@ -499,9 +499,9 @@
    "Question": "Rechne 900 MB in MiB um.",
    "Note": "Auf zwei Nachkommastellen runden",
    "Answer": "858,31",
-   "Example": "900 × 1.000² = 900.000.000 Byte<br>: 1.024² ≈ <b>858,31 MiB</b>",
+   "Example": "[[f:900 × 1.000² = 900.000.000 Byte]]<br>[[f:: 1.024² ≈ <b>858,31 MiB</b>]]",
    "Back": "Probe: Bei Mega beträgt der Unterschied rund <b>5 %</b>. Mehr: [[wiki:Binärpräfix]]",
-   "Tipp": "Verschiedene Reihen: zuerst in Byte umrechnen.<br>MB: × 1.000², MiB: : 1.024²"
+   "Tipp": "Verschiedene Reihen: zuerst in Byte umrechnen.<br>MB: [[f:× 1.000²]], MiB: [[f:: 1.024²]]"
   },
   {
    "id": "v2-3-3-einheit-gib-gb",
@@ -514,9 +514,9 @@
    "Question": "Rechne 32 GiB in GB um.",
    "Note": "Auf zwei Nachkommastellen runden",
    "Answer": "34,36",
-   "Example": "32 × 1.024³ = 34.359.738.368 Byte<br>: 1.000³ ≈ <b>34,36 GB</b>",
+   "Example": "[[f:32 × 1.024³ = 34.359.738.368 Byte]]<br>[[f:: 1.000³ ≈ <b>34,36 GB</b>]]",
    "Back": "Probe: Die Zahl in GB ist <b>größer</b>, bei Giga um rund 7 %. Mehr: [[wiki:Binärpräfix]]",
-   "Tipp": "Verschiedene Reihen: zuerst in Byte umrechnen.<br>GiB: × 1.024³, GB: : 1.000³"
+   "Tipp": "Verschiedene Reihen: zuerst in Byte umrechnen.<br>GiB: [[f:× 1.024³]], GB: [[f:: 1.000³]]"
   },
   {
    "id": "v2-3-3-einheit-mbit-mb",
@@ -529,9 +529,9 @@
    "Question": "Ein Anschluss schafft 250 Mbit/s. Wie viel ist das in MB/s?",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "31,25",
-   "Example": "250 : 8 = <b>31,25 MB/s</b>",
-   "Back": "1 Byte = <b>8 Bit</b>. Mega bleibt Mega. Mehr: [[wiki:Datenübertragungsrate]]",
-   "Tipp": "1 Byte = 8 Bit"
+   "Example": "[[f:250 : 8 = <b>31,25 MB/s</b>]]",
+   "Back": "[[f:1 Byte = <b>8 Bit</b>]]. Mega bleibt Mega. Mehr: [[wiki:Datenübertragungsrate]]",
+   "Tipp": "[[f:1 Byte = 8 Bit]]"
   },
   {
    "id": "v2-3-3-einheit-mb-mbit",
@@ -544,9 +544,9 @@
    "Question": "Eine Datei hat 75 MB. Wie viel ist das in Mbit?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "600",
-   "Example": "75 × 8 = <b>600 Mbit</b>",
+   "Example": "[[f:75 × 8 = <b>600 Mbit</b>]]",
    "Back": "So beginnt jede Rechnung zur <b>Übertragungsdauer</b>. Mehr: [[wiki:Datenübertragungsrate]]",
-   "Tipp": "1 Byte = 8 Bit"
+   "Tipp": "[[f:1 Byte = 8 Bit]]"
   },
   {
    "id": "v2-3-3-einheit-probe",
@@ -557,8 +557,8 @@
     "FehlerFinden",
     "Prüfungsfalle"
    ],
-   "Question": "Jemand rechnet: 500 GB ≈ 536,87 GiB. Woran erkennst du ohne Taschenrechner, dass das falsch ist?",
-   "Back": "1 GiB ist <b>größer</b> als 1 GB. Deshalb muss die <b>Zahl</b> in GiB <b>kleiner</b> sein.<br>Richtig: 500 × 1.000³ : 1.024³ ≈ 465,66 GiB<br>Hier wurden 1.000 und 1.024 vertauscht.<br>Mehr: [[wiki:Binärpräfix]]"
+   "Question": "Jemand rechnet: [[f:500 GB ≈ 536,87 GiB]]. Woran erkennst du ohne Taschenrechner, dass das falsch ist?",
+   "Back": "1 GiB ist <b>größer</b> als 1 GB. Deshalb muss die <b>Zahl</b> in GiB <b>kleiner</b> sein.<br>Richtig: [[f:500 × 1.000³ : 1.024³ ≈ 465,66 GiB]]<br>Hier wurden 1.000 und 1.024 vertauscht.<br>Mehr: [[wiki:Binärpräfix]]"
   },
   {
    "id": "v2-3-3-einheit-bit-byte",
@@ -570,8 +570,8 @@
     "Prüfungsfalle"
    ],
    "Question": "Ein Download läuft mit 12 MB/s. Nutzt er eine Leitung mit 100 Mbit/s fast aus?",
-   "Back": "<div class=\"richtig\">✔ JA</div>12 MB/s × 8 = <b>96 Mbit/s</b><br>Merke: Kleines <b>b</b> = Bit, großes <b>B</b> = Byte. Dazwischen liegt der Faktor 8.<br>Mehr: [[wiki:Datenübertragungsrate]]",
-   "Tipp": "Beide Werte in dieselbe Einheit umrechnen.<br>1 Byte = 8 Bit"
+   "Back": "<div class=\"richtig\">✔ JA</div>[[f:12 MB/s × 8 = <b>96 Mbit/s</b>]]<br>Merke: Kleines <b>b</b> = Bit, großes <b>B</b> = Byte. Dazwischen liegt der Faktor 8.<br>Mehr: [[wiki:Datenübertragungsrate]]",
+   "Tipp": "Beide Werte in dieselbe Einheit umrechnen.<br>[[f:1 Byte = 8 Bit]]"
   },
   {
    "id": "v2-3-3-bild-mb",
@@ -584,9 +584,9 @@
    "Question": "Wie groß ist ein unkomprimiertes Bild mit 1.600 × 900 Pixeln und 24 Bit Farbtiefe in MB?",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "4,32",
-   "Example": "1.600 × 900 = 1.440.000 Pixel<br>× 24 Bit : 8 = 4.320.000 Byte<br>: 1.000 : 1.000 = <b>4,32 MB</b>",
-   "Back": "Formel: Breite × Höhe × Farbtiefe : 8 = Byte. Mehr: [[wiki:Farbtiefe (Computergrafik)|Farbtiefe]]",
-   "Tipp": "Breite × Höhe × Farbtiefe : 8 = Byte<br>MB: zweimal durch 1.000 teilen"
+   "Example": "[[f:1.600 × 900 = 1.440.000 Pixel]]<br>[[f:× 24 Bit : 8 = 4.320.000 Byte]]<br>[[f:: 1.000 : 1.000 = <b>4,32 MB</b>]]",
+   "Back": "Formel: [[f:Breite × Höhe × Farbtiefe : 8 = Byte]]. Mehr: [[wiki:Farbtiefe (Computergrafik)|Farbtiefe]]",
+   "Tipp": "[[f:Breite × Höhe × Farbtiefe : 8 = Byte]]<br>MB: zweimal durch 1.000 teilen"
   },
   {
    "id": "v2-3-3-bild-mib",
@@ -600,10 +600,10 @@
    "Question": "Wie groß ist ein unkomprimiertes Bild mit 2.048 × 1.024 Pixeln und 24 Bit Farbtiefe in MiB?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "6",
-   "Example": "2.048 × 1.024 × 24 : 8 = 6.291.456 Byte<br>: 1.024 : 1.024 = <b>6 MiB</b>",
+   "Example": "[[f:2.048 × 1.024 × 24 : 8 = 6.291.456 Byte]]<br>[[f:: 1.024 : 1.024 = <b>6 MiB</b>]]",
    "Warning": "<b>Achtung:</b> Bei <b>MiB</b> durch <b>1.024</b> teilen, bei MB durch 1.000.",
    "Back": "Mehr: [[wiki:Binärpräfix]]",
-   "Tipp": "Breite × Höhe × Farbtiefe : 8 = Byte<br>MiB: zweimal durch <b>1.024</b> teilen"
+   "Tipp": "[[f:Breite × Höhe × Farbtiefe : 8 = Byte]]<br>MiB: zweimal durch <b>1.024</b> teilen"
   },
   {
    "id": "v2-3-3-scan",
@@ -613,12 +613,12 @@
     "Quelle::3.3.4",
     "Rechnen"
    ],
-   "Question": "Ein Foto von 10,16 cm × 15,24 cm wird mit 300 dpi und 24 Bit gescannt. Wie groß ist die Datei unkomprimiert in MB? (1 Zoll = 2,54 cm)",
+   "Question": "Ein Foto von 10,16 cm × 15,24 cm wird mit 300 dpi und 24 Bit gescannt. Wie groß ist die Datei unkomprimiert in MB? ([[f:1 Zoll = 2,54 cm]])",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "6,48",
-   "Example": "10,16 : 2,54 = 4 Zoll → 1.200 Pixel<br>15,24 : 2,54 = 6 Zoll → 1.800 Pixel<br>1.200 × 1.800 × 24 : 8 = 6.480.000 Byte = <b>6,48 MB</b>",
+   "Example": "[[f:10,16 : 2,54 = 4 Zoll]] → 1.200 Pixel<br>[[f:15,24 : 2,54 = 6 Zoll]] → 1.800 Pixel<br>[[f:1.200 × 1.800 × 24 : 8 = 6.480.000 Byte = <b>6,48 MB</b>]]",
    "Back": "Doppelte dpi bedeuten die <b>vierfache</b> Datenmenge, weil Breite und Höhe wachsen. Mehr: [[wiki:Punktdichte]]",
-   "Tipp": "Pixel = cm : 2,54 × dpi (für Breite und Höhe)<br>Breite × Höhe × Farbtiefe : 8 = Byte"
+   "Tipp": "[[f:Pixel = cm : 2,54 × dpi]] (für Breite und Höhe)<br>[[f:Breite × Höhe × Farbtiefe : 8 = Byte]]"
   },
   {
    "id": "v2-3-3-kamera-speicher",
@@ -631,9 +631,9 @@
    "Question": "4 Kameras senden je 6 Mbit/s. Die Aufnahmen werden 2 Tage gespeichert. Wie viele GB sind nötig?",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "518,4",
-   "Example": "4 × 6 = 24 Mbit/s : 8 = 3 MB/s<br>3 × 86.400 s = 259.200 MB = 259,2 GB am Tag<br>× 2 = <b>518,4 GB</b>",
-   "Back": "1 Tag = <b>86.400 Sekunden</b>. Speicher immer <b>aufrunden</b>. Mehr: [[wiki:Datenübertragungsrate]]",
-   "Tipp": "Mbit/s : 8 = MB/s<br>× Sekunden (1 Tag = 86.400 s) × Tage"
+   "Example": "[[f:4 × 6 = 24 Mbit/s]]<br>[[f:24 : 8 = 3 MB/s]]<br>[[f:3 × 86.400 s = 259.200 MB = 259,2 GB am Tag]]<br>[[f:× 2 = <b>518,4 GB</b>]]",
+   "Back": "[[f:1 Tag = <b>86.400 Sekunden</b>]]. Speicher immer <b>aufrunden</b>. Mehr: [[wiki:Datenübertragungsrate]]",
+   "Tipp": "[[f:Mbit/s : 8 = MB/s]]<br>[[f:× Sekunden × Tage]] ([[f:1 Tag = 86.400 s]])"
   },
   {
    "id": "v2-3-3-komprimierung",
@@ -645,7 +645,7 @@
     "Prüfungsfalle"
    ],
    "Question": "Eine Datei hat 800 MB. Wie groß ist sie, wenn sie auf 20 % und wenn sie um 20 % komprimiert wird?",
-   "Back": "<ul><li><b>auf</b> 20 %: 800 × 0,20 = <b>160 MB</b> (20 % bleiben)</li><li><b>um</b> 20 %: 800 × 0,80 = <b>640 MB</b> (20 % fallen weg)</li></ul>Verhältnis 4 : 1 hieße 800 : 4 = 200 MB. Mehr: [[wiki:Datenkompression]]",
+   "Back": "<ul><li><b>auf</b> 20 %: [[f:800 × 0,20 = <b>160 MB</b>]] (20 % bleiben)</li><li><b>um</b> 20 %: [[f:800 × 0,80 = <b>640 MB</b>]] (20 % fallen weg)</li></ul>Verhältnis 4 : 1 hieße [[f:800 : 4 = 200 MB]]. Mehr: [[wiki:Datenkompression]]",
    "Tipp": "<b>auf</b> 20 %: Es bleiben 20 %.<br><b>um</b> 20 %: Es fallen 20 % weg."
   },
   {
@@ -659,9 +659,9 @@
    "Question": "1,5 GB werden über 40 Mbit/s hochgeladen, davon sind 75 % nutzbar. Wie viele Sekunden dauert es?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "400",
-   "Example": "1,5 GB × 8 = 12 Gbit = 12.000 Mbit<br>40 × 0,75 = 30 Mbit/s<br>12.000 : 30 = <b>400 s</b> (6 min 40 s)",
+   "Example": "[[f:1,5 GB × 8 = 12 Gbit = 12.000 Mbit]]<br>[[f:40 × 0,75 = 30 Mbit/s]]<br>[[f:12.000 : 30 = <b>400 s</b>]] (6 min 40 s)",
    "Back": "Dauer = Datenmenge in <b>Bit</b> : Datenrate. Beim Senden zählt die <b>Upload-Rate</b>. Mehr: [[wiki:Datenübertragungsrate]]",
-   "Tipp": "Datenmenge in Mbit umrechnen (Byte × 8). Nutzbare Rate = Rate × 0,75<br>Dauer = Datenmenge : Rate"
+   "Tipp": "Datenmenge in Mbit umrechnen ([[f:Byte × 8]]). [[f:Nutzbare Rate = Rate × 0,75]]<br>[[f:Dauer = Datenmenge : Rate]]"
   },
   {
    "id": "v2-3-3-platte-kleiner",
@@ -671,7 +671,7 @@
     "Quelle::3.3.4"
    ],
    "Question": "Eine Festplatte mit 2 TB zeigt im Betriebssystem nur etwa 1,82 TB an. Warum?",
-   "Back": "Der Hersteller rechnet mit <b>1.000</b>, Windows mit <b>1.024</b>, zeigt aber „TB“ statt „TiB“ an.<br>2 × 1.000⁴ : 1.024⁴ ≈ <b>1,82 TiB</b>. Es fehlt also nichts.<br>Mehr: [[wiki:Binärpräfix]]"
+   "Back": "Der Hersteller rechnet mit <b>1.000</b>, Windows mit <b>1.024</b>, zeigt aber „TB“ statt „TiB“ an.<br>[[f:2 × 1.000⁴ : 1.024⁴ ≈ <b>1,82 TiB</b>]]. Es fehlt also nichts.<br>Mehr: [[wiki:Binärpräfix]]"
   },
   {
    "id": "v2-3-3-leistung-formeln",
@@ -681,7 +681,7 @@
     "Quelle::3.3.5"
    ],
    "Question": "Wie hängen Leistung, Spannung, Strom und Energie zusammen?",
-   "Back": "[[svg:leistung]]Vorher <b>mA in A</b> umrechnen: 400 mA = 0,4 A. Mehr: [[wiki:Elektrische Leistung]]"
+   "Back": "[[svg:leistung]]Vorher <b>mA in A</b> umrechnen: [[f:400 mA = 0,4 A]]. Mehr: [[wiki:Elektrische Leistung]]"
   },
   {
    "id": "v2-3-3-netzteil-strom",
@@ -694,9 +694,9 @@
    "Question": "Ein Router braucht 18 W bei 12 V. Wie viel Ampere muss das Netzteil mindestens liefern?",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "1,5",
-   "Example": "I = P : U = 18 : 12 = <b>1,5 A</b>",
+   "Example": "[[f:I = P : U = 18 : 12 = <b>1,5 A</b>]]",
    "Back": "<ul><li><b>Spannung</b> muss genau passen</li><li><b>Strom</b> muss mindestens reichen, mehr schadet nicht</li><li><b>Polung und Stecker</b> müssen stimmen</li></ul>Mehr: [[wiki:Elektrische Stromstärke]]",
-   "Tipp": "P = U × I, also I = P : U"
+   "Tipp": "[[f:P = U × I]], also [[f:I = P : U]]"
   },
   {
    "id": "v2-3-3-usb-strom",
@@ -707,9 +707,9 @@
     "Rechnen"
    ],
    "Question": "Eine externe Platte braucht 4 W bei 5 V. Reicht ein USB-2.0-Anschluss (500 mA)?",
-   "Example": "I = 4 W : 5 V = 0,8 A = <b>800 mA</b>",
+   "Example": "[[f:I = 4 W : 5 V = 0,8 A = <b>800 mA</b>]]",
    "Back": "<div class=\"result\">Nein, 800 mA sind mehr als 500 mA</div>USB 3.x (Typ A) liefert 900 mA und reicht. Alternative: USB-Hub mit eigenem Netzteil.<br>Mehr: [[wiki:Universal Serial Bus]]",
-   "Tipp": "I = P : U. Vergleiche das Ergebnis in mA."
+   "Tipp": "[[f:I = P : U]]. Vergleiche das Ergebnis in mA."
   },
   {
    "id": "v2-3-3-poe-strom",
@@ -722,9 +722,9 @@
    "Question": "Eine PoE-Kamera braucht 9,6 W bei 48 V. Wie groß ist der Strom in mA?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "200",
-   "Example": "I = P : U<br>9,6 : 48 = 0,2 A<br>0,2 · 1.000 = <b>200 mA</b>",
-   "Back": "Am Ende auf die gefragte <b>Einheit</b> achten: 1 A = 1.000 mA. Mehr: [[wiki:Power over Ethernet]]",
-   "Tipp": "I = P : U<br>1 A = 1.000 mA"
+   "Example": "[[f:I = P : U]]<br>[[f:9,6 : 48 = 0,2 A]]<br>[[f:0,2 · 1.000 = <b>200 mA</b>]]",
+   "Back": "Am Ende auf die gefragte <b>Einheit</b> achten: [[f:1 A = 1.000 mA]]. Mehr: [[wiki:Power over Ethernet]]",
+   "Tipp": "[[f:I = P : U]]<br>[[f:1 A = 1.000 mA]]"
   },
   {
    "id": "v2-3-3-stromkreis",
@@ -735,9 +735,9 @@
     "Rechnen"
    ],
    "Question": "An einem Stromkreis mit 230 V und 16 A hängen 10 Arbeitsplätze mit je 300 W. Darf noch ein Laserdrucker mit 900 W dazu?",
-   "Example": "Maximal: 230 V × 16 A = <b>3.680 W</b><br>Bedarf: 10 × 300 + 900 = <b>3.900 W</b>",
+   "Example": "Maximal: [[f:230 V × 16 A = <b>3.680 W</b>]]<br>Bedarf: [[f:10 × 300 + 900 = <b>3.900 W</b>]]",
    "Back": "<div class=\"result\">Nein, der Stromkreis wäre überlastet</div>Die Sicherung löst aus. Den Drucker an einen <b>anderen Stromkreis</b> anschließen. Mehr: [[wiki:Leitungsschutzschalter]]",
-   "Tipp": "Maximale Leistung = Spannung × Stromstärke<br>Vergleiche sie mit der Summe aller Geräte."
+   "Tipp": "[[f:Maximale Leistung = Spannung × Stromstärke]]<br>Vergleiche sie mit der Summe aller Geräte."
   },
   {
    "id": "v2-3-3-wirkungsgrad",
@@ -750,10 +750,10 @@
    "Question": "Die Bauteile eines PCs brauchen 360 W. Das Netzteil hat 90 % Wirkungsgrad. Wie viel Watt nimmt es aus der Steckdose auf?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "400",
-   "Example": "360 : 0,90 = <b>400 W</b>",
+   "Example": "[[f:360 : 0,90 = <b>400 W</b>]]",
    "Warning": "<b>Teilen</b>, nicht malnehmen: Aus der Steckdose kommt immer mehr, als abgegeben wird.",
    "Back": "Die übrigen 40 W werden zu <b>Wärme</b>. Das Siegel <b>80 PLUS</b> steht für mindestens 80 %. Mehr: [[wiki:Wirkungsgrad]]",
-   "Tipp": "Wirkungsgrad = abgegebene : aufgenommene Leistung<br>Gesucht ist die <b>aufgenommene</b>."
+   "Tipp": "[[f:Wirkungsgrad = abgegebene : aufgenommene Leistung]]<br>Gesucht ist die <b>aufgenommene</b>."
   },
   {
    "id": "v2-3-3-akku",
@@ -766,9 +766,9 @@
    "Question": "Ein Notebook-Akku hat 60 Wh, das Gerät braucht im Mittel 12 W. Wie viele Stunden hält der Akku?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "5",
-   "Example": "60 Wh : 12 W = <b>5 h</b>",
-   "Back": "Steht nur die Ladung da: Wh = <b>Volt × Ah</b>. Mehr: [[wiki:Akkumulator]]",
-   "Tipp": "Laufzeit = Energie (Wh) : Leistung (W)"
+   "Example": "[[f:60 Wh : 12 W = <b>5 h</b>]]",
+   "Back": "Steht nur die Ladung da: [[f:Wh = <b>Volt × Ah</b>]]. Mehr: [[wiki:Akkumulator]]",
+   "Tipp": "[[f:Laufzeit = Energie (Wh) : Leistung (W)]]"
   },
   {
    "id": "v2-3-3-usv-va",
@@ -779,9 +779,9 @@
     "Rechnen"
    ],
    "Question": "Eine USV hat 1.500 VA und einen Leistungsfaktor von 0,8. Reicht sie für drei Server mit je 350 W?",
-   "Example": "1.500 VA × 0,8 = <b>1.200 W</b><br>3 × 350 W = <b>1.050 W</b>",
+   "Example": "[[f:1.500 VA × 0,8 = <b>1.200 W</b>]]<br>[[f:3 × 350 W = <b>1.050 W</b>]]",
    "Back": "<div class=\"result\">Ja, 1.050 W sind weniger als 1.200 W</div><b>VA</b> ist Scheinleistung, <b>Watt</b> ist Wirkleistung. Mehr: [[wiki:Scheinleistung]], [[wiki:Unterbrechungsfreie Stromversorgung|USV]]",
-   "Tipp": "Watt = VA × Leistungsfaktor<br>Vergleiche mit dem Bedarf aller Server."
+   "Tipp": "[[f:Watt = VA × Leistungsfaktor]]<br>Vergleiche mit dem Bedarf aller Server."
   },
   {
    "id": "v2-3-3-anschluesse",
@@ -859,9 +859,9 @@
    "Question": "Laserdrucker: 220 € und 2 Cent je Seite. Tintenstrahl: 100 € und 8 Cent je Seite. Bei wie vielen Seiten sind beide gleich teuer?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "2000",
-   "Example": "Mehrpreis: 220 − 100 = 120 €<br>Ersparnis: 0,08 − 0,02 = 0,06 € je Seite<br>120 : 0,06 = <b>2.000 Seiten</b>",
+   "Example": "Mehrpreis: [[f:220 − 100 = 120 €]]<br>Ersparnis: [[f:0,08 − 0,02 = 0,06 € je Seite]]<br>[[f:120 : 0,06 = <b>2.000 Seiten</b>]]",
    "Back": "Danach ist der <b>Laserdrucker</b> günstiger. Mehr: [[wiki:Gewinnschwelle]]",
-   "Tipp": "Mehrpreis beim Kauf : Ersparnis je Seite"
+   "Tipp": "[[f:Mehrpreis beim Kauf : Ersparnis je Seite]]"
   },
   {
    "id": "v2-3-3-sensor-aktor",
@@ -896,7 +896,7 @@
    "Question": "Rechne 1010 0110 in eine Dezimalzahl um.",
    "Note": "Nur die Zahl eingeben",
    "Answer": "166",
-   "Example": "128 + 32 + 4 + 2 = <b>166</b>",
+   "Example": "[[f:128 + 32 + 4 + 2 = <b>166</b>]]",
    "Back": "[[svg:stellenwerte]]Die Stellen mit einer <b>1</b> addieren. Mehr: [[wiki:Dualsystem]]",
    "Tipp": "Stellenwerte: 128, 64, 32, 16, 8, 4, 2, 1. Addiere die Stellen mit einer 1."
   },
@@ -911,7 +911,7 @@
    "Question": "Rechne 93 in eine 8-stellige Binärzahl um.",
    "Note": "Acht Ziffern ohne Leerzeichen eingeben",
    "Answer": "01011101",
-   "Example": "Probe: 64 + 16 + 8 + 4 + 1 = <b>93</b>",
+   "Example": "Probe: [[f:64 + 16 + 8 + 4 + 1 = <b>93</b>]]",
    "Back": "[[svg:restwert]]Reste <b>von unten nach oben</b> lesen: 1011101, vorne mit 0 auffüllen. Mehr: [[wiki:Dualsystem]]",
    "Tipp": "Immer wieder durch 2 teilen und die Reste notieren. Gelesen wird von <b>unten nach oben</b>."
   },
@@ -926,9 +926,9 @@
    "Question": "Welche Dezimalzahl ist 0xB4?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "180",
-   "Example": "B = 11 → 11 × 16 + 4 = <b>180</b>",
+   "Example": "B = 11 → [[f:11 × 16 + 4 = <b>180</b>]]",
    "Back": "A = 10, B = 11, C = 12, D = 13, E = 14, F = 15. Mehr: [[wiki:Hexadezimalsystem]]",
-   "Tipp": "Linke Ziffer × 16 + rechte Ziffer<br>A = 10, B = 11, C = 12 …"
+   "Tipp": "[[f:Linke Ziffer × 16 + rechte Ziffer]]<br>A = 10, B = 11, C = 12 …"
   },
   {
    "id": "v2-3-3-bin-hex",
@@ -941,7 +941,7 @@
    "Question": "Schreibe 1110 1001 hexadezimal.",
    "Note": "Zwei Zeichen in Großbuchstaben eingeben",
    "Answer": "E9",
-   "Example": "1110 = 14 = <b>E</b><br>1001 = 9 = <b>9</b>",
+   "Example": "[[f:1110 = 14 = <b>E</b>]]<br>[[f:1001 = 9 = <b>9</b>]]",
    "Back": "Von rechts in <b>Vierergruppen</b> teilen und jede Gruppe einzeln umrechnen. Mehr: [[wiki:Hexadezimalsystem]]",
    "Tipp": "Jede Vierergruppe hat die Stellenwerte 8, 4, 2, 1. Ab 10 kommen Buchstaben (A = 10)."
   },
@@ -953,12 +953,12 @@
     "Quelle::3.3.7",
     "Rechnen"
    ],
-   "Question": "Addiere binär: 0101 0111 + 0010 1101",
+   "Question": "Addiere binär: [[f:0101 0111 + 0010 1101]]",
    "Note": "Acht Ziffern ohne Leerzeichen eingeben",
    "Answer": "10000100",
-   "Example": "Probe: 87 + 45 = 132 = <b>1000 0100</b>",
-   "Back": "1 + 1 = 0 mit <b>Übertrag 1</b>. Mehr: [[wiki:Dualsystem]]",
-   "Tipp": "Von rechts nach links rechnen.<br>1 + 1 = 0, Übertrag 1<br>1 + 1 + 1 = 1, Übertrag 1"
+   "Example": "Probe: [[f:87 + 45 = 132 = <b>1000 0100</b>]]",
+   "Back": "[[f:1 + 1 = 0]] mit <b>Übertrag 1</b>. Mehr: [[wiki:Dualsystem]]",
+   "Tipp": "Von rechts nach links rechnen.<br>[[f:1 + 1 = 0]], Übertrag 1<br>[[f:1 + 1 + 1 = 1]], Übertrag 1"
   },
   {
    "id": "v2-3-3-werte-bit",
@@ -971,9 +971,9 @@
    "Question": "Wie viele verschiedene Werte lassen sich mit 10 Bit darstellen?",
    "Note": "Nur die Zahl ohne Punkt eingeben",
    "Answer": "1024",
-   "Example": "2¹⁰ = <b>1.024</b>",
-   "Back": "Mit n Bit gibt es <b>2ⁿ</b> Werte, also 0 bis 2ⁿ − 1. Bei 8 Bit: 0 bis 255. Mehr: [[wiki:Bit]]",
-   "Tipp": "Anzahl der Werte = 2ⁿ (n = Anzahl der Bits)"
+   "Example": "[[f:2¹⁰ = <b>1.024</b>]]",
+   "Back": "Mit [[f:n Bit]] gibt es <b>[[f:2ⁿ]]</b> Werte, also 0 bis [[f:2ⁿ − 1]]. Bei 8 Bit: 0 bis 255. Mehr: [[wiki:Bit]]",
+   "Tipp": "[[f:Anzahl der Werte = 2ⁿ]] ([[f:n]] = Anzahl der Bits)"
   },
   {
    "id": "v2-3-3-eva",
@@ -1003,7 +1003,7 @@
     "Quelle::3.3.8"
    ],
    "Question": "Was übertragen Adressbus, Datenbus und Steuerbus?",
-   "Back": "<ul><li><b>Adressbus:</b> <b>wo</b> gelesen oder geschrieben wird</li><li><b>Datenbus:</b> <b>was</b> übertragen wird, in beide Richtungen</li><li><b>Steuerbus:</b> <b>wie</b>, zum Beispiel lesen oder schreiben</li></ul>32 Adressleitungen erreichen 2³² Byte = <b>4 GiB</b>. Mehr: [[wiki:Bus (Datenverarbeitung)|Bus]]"
+   "Back": "<ul><li><b>Adressbus:</b> <b>wo</b> gelesen oder geschrieben wird</li><li><b>Datenbus:</b> <b>was</b> übertragen wird, in beide Richtungen</li><li><b>Steuerbus:</b> <b>wie</b>, zum Beispiel lesen oder schreiben</li></ul>32 Adressleitungen erreichen [[f:2³² Byte = <b>4 GiB</b>]]. Mehr: [[wiki:Bus (Datenverarbeitung)|Bus]]"
   },
   {
    "id": "v2-3-3-parallel-seriell",
@@ -1057,9 +1057,9 @@
    "Question": "Wie hoch ist die theoretische Datenrate von einem Modul DDR5-6000 in GB/s?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "48",
-   "Example": "6.000 MT/s × 64 Bit : 8<br>= 6.000 × 8 = 48.000 MB/s = <b>48 GB/s</b>",
+   "Example": "[[f:6.000 MT/s × 64 Bit : 8]]<br>[[f:= 6.000 × 8 = 48.000 MB/s = <b>48 GB/s</b>]]",
    "Back": "<b>DDR</b> = Double Data Rate: zwei Übertragungen je Takt. Mehr: [[wiki:DDR-SDRAM]]",
-   "Tipp": "Die Zahl hinter DDR5 sind MT/s.<br>Pro Übertragung kommen 64 Bit = 8 Byte."
+   "Tipp": "Die Zahl hinter DDR5 sind MT/s.<br>Pro Übertragung kommen [[f:64 Bit = 8 Byte]]."
   },
   {
    "id": "v2-3-3-flash-zellen",
@@ -1080,7 +1080,7 @@
     "Rechnen"
    ],
    "Question": "Was bedeutet TBW? Wie viele Tage hält eine SSD mit 400 TBW, wenn täglich 40 GB geschrieben werden?",
-   "Example": "400 TB = 400.000 GB<br>400.000 : 40 = <b>10.000 Tage</b> (etwa 27 Jahre)",
+   "Example": "[[f:400 TB = 400.000 GB]]<br>[[f:400.000 : 40 = <b>10.000 Tage</b>]] (etwa 27 Jahre)",
    "Back": "<b>Terabytes Written</b>: Datenmenge, die laut Hersteller geschrieben werden kann.<br>Im Büro unkritisch, bei Datenbankservern wichtig. Mehr: [[wiki:Solid-State-Drive]]",
    "Tipp": "TBW in GB umrechnen, dann durch die tägliche Schreibmenge teilen."
   },
@@ -1095,9 +1095,9 @@
    "Question": "Eine Minute Stereoton mit 48.000 Hz und 16 Bit: Wie viele MB sind das unkomprimiert?",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "11,52",
-   "Example": "48.000 × 16 × 2 × 60 = 92.160.000 Bit<br>: 8 = 11.520.000 Byte = <b>11,52 MB</b>",
-   "Back": "Abtastrate × Bit × Kanäle × Sekunden : 8. Mehr: [[wiki:Abtastrate]]",
-   "Tipp": "Abtastrate × Bit × Kanäle × Sekunden : 8 = Byte<br>Stereo = 2 Kanäle"
+   "Example": "[[f:48.000 × 16 × 2 × 60 = 92.160.000 Bit]]<br>[[f:: 8 = 11.520.000 Byte = <b>11,52 MB</b>]]",
+   "Back": "[[f:Abtastrate × Bit × Kanäle × Sekunden : 8]]. Mehr: [[wiki:Abtastrate]]",
+   "Tipp": "[[f:Abtastrate × Bit × Kanäle × Sekunden : 8 = Byte]]<br>[[f:Stereo = 2 Kanäle]]"
   },
   {
    "id": "v2-3-3-benchmark",
@@ -1130,9 +1130,9 @@
    "Question": "Fünf Switches sollen voll vermascht werden. Wie viele Leitungen sind nötig?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "10",
-   "Example": "n × (n − 1) : 2 = 5 × 4 : 2 = <b>10</b>",
+   "Example": "[[f:n × (n − 1) : 2 = 5 × 4 : 2 = <b>10</b>]]",
    "Back": "Sehr <b>ausfallsicher</b>, aber teuer. Mehr: [[wiki:Vermaschtes Netz]]",
-   "Tipp": "n × (n − 1) : 2"
+   "Tipp": "[[f:n × (n − 1) : 2]]"
   },
   {
    "id": "v2-3-3-verkabelung",

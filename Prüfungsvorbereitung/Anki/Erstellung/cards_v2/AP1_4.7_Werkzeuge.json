@@ -228,7 +228,7 @@
    "Note": "Nur die Zahl eingeben",
    "Front": "<code>summe = 0</code><br><code>FÜR i = 1 BIS 5</code><br><code>&nbsp;&nbsp;WENN i MOD 2 = 0 DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;summe = summe + i</code><br><code>&nbsp;&nbsp;ENDE WENN</code><br><code>ENDE FÜR</code><br><code>AUSGABE summe</code>",
    "Answer": "6",
-   "Example": "Er addiert die <b>geraden</b> Zahlen: 2 + 4 = <b>6</b>",
+   "Example": "Er addiert die <b>geraden</b> Zahlen: [[f:2 + 4 = <b>6</b>]]",
    "Back": "[[svg:trace-gerade]]Mehr: [[wiki:Schreibtischtest]]",
    "Tipp": "Tabelle mit <code>i</code> und <code>summe</code> anlegen. MOD 2 = 0 trifft nur auf bestimmte Zahlen zu."
   },
@@ -260,7 +260,7 @@
    "Note": "Nur die Zahl eingeben",
    "Front": "<code>mengen = [3, 10, 4]</code><br><code>summe = 0</code><br><code>FÜR i = 0 BIS 2</code><br><code>&nbsp;&nbsp;summe = summe + mengen[i] * 20</code><br><code>ENDE FÜR</code><br><code>WENN summe &gt; 300 DANN</code><br><code>&nbsp;&nbsp;summe = summe * 0,9</code><br><code>ENDE WENN</code><br><code>AUSGABE summe</code>",
    "Answer": "306",
-   "Example": "60 → 260 → 340<br>340 &gt; 300 ist wahr<br>340 · 0,9 = <b>306</b>",
+   "Example": "60 → 260 → 340<br>340 &gt; 300 ist wahr<br>[[f:340 · 0,9 = <b>306</b>]]",
    "Back": "Der Rabatt steht <b>nach</b> der Schleife und gilt deshalb nur <b>einmal</b>. Mehr: [[wiki:Schreibtischtest]]",
    "Tipp": "Rechne zuerst die Schleife ganz durch. Was passiert erst <b>danach</b>?"
   },
@@ -275,7 +275,7 @@
    ],
    "Question": "Was liefert die Funktion bei <code>versand(50, falsch)</code>, <code>versand(49, wahr)</code> und <code>versand(80, wahr)</code>?",
    "Front": "<code>FUNKTION versand(betrag, express)</code><br><code>&nbsp;&nbsp;WENN betrag &gt;= 50 DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;preis = 0</code><br><code>&nbsp;&nbsp;SONST</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;preis = 5</code><br><code>&nbsp;&nbsp;ENDE WENN</code><br><code>&nbsp;&nbsp;WENN express = wahr DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;preis = preis + 8</code><br><code>&nbsp;&nbsp;ENDE WENN</code><br><code>&nbsp;&nbsp;RÜCKGABE preis</code>",
-   "Back": "<ul><li><b>0:</b> 50 &gt;= 50 ist <b>wahr</b>, kein Express</li><li><b>13:</b> 5 + 8, weil 49 unter 50 liegt</li><li><b>8:</b> 0 + 8</li></ul>Aufgaben prüfen gern den <b>Grenzwert:</b> Bei <code>&gt;</code> statt <code>&gt;=</code> wäre das erste Ergebnis 5. Mehr: [[wiki:Schreibtischtest]]",
+   "Back": "<ul><li><b>0:</b> 50 &gt;= 50 ist <b>wahr</b>, kein Express</li><li><b>13:</b> [[f:5 + 8]], weil 49 unter 50 liegt</li><li><b>8:</b> [[f:0 + 8]]</li></ul>Aufgaben prüfen gern den <b>Grenzwert:</b> Bei <code>&gt;</code> statt <code>&gt;=</code> wäre das erste Ergebnis 5. Mehr: [[wiki:Schreibtischtest]]",
    "Tipp": "Achte auf den Vergleich: Gilt <code>&gt;=</code> auch bei genau 50? Der Express-Zuschlag kommt am Ende dazu."
   },
   {
@@ -290,7 +290,7 @@
    "Note": "Nur die Zahl eingeben",
    "Front": "<code>plan = &#91;&#91;4, 7, 2],</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[9, 5, 8]]</code><br><code>FÜR z = 0 BIS 1</code><br><code>&nbsp;&nbsp;FÜR s = 0 BIS 2</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;WENN plan[z][s] = wert DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;RÜCKGABE z * 10 + s</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ENDE WENN</code><br><code>&nbsp;&nbsp;ENDE FÜR</code><br><code>ENDE FÜR</code><br><code>RÜCKGABE -1</code>",
    "Answer": "11",
-   "Example": "5 steht in Zeile 1, Spalte 1<br>1 · 10 + 1 = <b>11</b>",
+   "Example": "5 steht in Zeile 1, Spalte 1<br>[[f:1 · 10 + 1 = <b>11</b>]]",
    "Back": "Der <b>erste</b> Index ist die Zeile, der zweite die Spalte. Beide zählen ab <b>0</b>. Wird nichts gefunden, kommt −1 zurück. Mehr: [[wiki:Schreibtischtest]], [[wiki:Feld (Datentyp)|Feld]]",
    "Tipp": "Erster Index = Zeile, zweiter = Spalte. Beide zählen ab <b>0</b>."
   },

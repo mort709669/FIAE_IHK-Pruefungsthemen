@@ -25,84 +25,84 @@
   <rect x="6" y="388" width="788" height="30" rx="6" fill="none" stroke="#ffe082" stroke-width="3"/>
   <text x="12" y="68" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">= Listeneinkaufspreis</text>
   <text x="610" y="68" font-size="14" text-anchor="end" fill="#9370db" font-weight="bold">400,00</text>
-  <text x="638" y="68" font-size="13" text-anchor="start" fill="#9370db">360 + 40</text>
+  <text x="638" y="68" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">360 + 40</text>
   <rect x="400" y="52" width="68" height="22" rx="11" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
   <text x="434" y="68" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">100 %</text>
   <text x="12" y="102" font-size="14" text-anchor="start" fill="#9370db">+ Lieferrabatt</text>
   <text x="610" y="102" font-size="14" text-anchor="end" fill="#9370db">40,00</text>
-  <text x="638" y="102" font-size="13" text-anchor="start" fill="#9370db">360 : 90 × 10</text>
+  <text x="638" y="102" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">360 : 90 × 10</text>
   <text x="434" y="102" font-size="14" text-anchor="middle" fill="#333333">10 %</text>
   <text x="12" y="136" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">= Zieleinkaufspreis</text>
   <text x="610" y="136" font-size="14" text-anchor="end" fill="#9370db" font-weight="bold">360,00</text>
-  <text x="638" y="136" font-size="13" text-anchor="start" fill="#9370db">352,80 + 7,20</text>
+  <text x="638" y="136" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">352,80 + 7,20</text>
   <rect x="266" y="120" width="68" height="22" rx="11" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
   <text x="300" y="136" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">100 %</text>
   <text x="434" y="136" font-size="14" text-anchor="middle" fill="#333333">90 %</text>
   <text x="12" y="170" font-size="14" text-anchor="start" fill="#9370db">+ Lieferskonto</text>
   <text x="610" y="170" font-size="14" text-anchor="end" fill="#9370db">7,20</text>
-  <text x="638" y="170" font-size="13" text-anchor="start" fill="#9370db">352,80 : 98 × 2</text>
+  <text x="638" y="170" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">352,80 : 98 × 2</text>
   <text x="300" y="170" font-size="14" text-anchor="middle" fill="#333333">2 %</text>
   <text x="12" y="204" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">= Bareinkaufspreis</text>
   <text x="610" y="204" font-size="14" text-anchor="end" fill="#9370db" font-weight="bold">352,80</text>
-  <text x="638" y="204" font-size="13" text-anchor="start" fill="#9370db">360 − 7,20</text>
+  <text x="638" y="204" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">360 − 7,20</text>
   <text x="300" y="204" font-size="14" text-anchor="middle" fill="#333333">98 %</text>
   <rect x="400" y="188" width="68" height="22" rx="11" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
   <text x="434" y="204" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">100 %</text>
   <text x="12" y="238" font-size="14" text-anchor="start" fill="#9370db">− Bezugskosten</text>
   <text x="610" y="238" font-size="14" text-anchor="end" fill="#9370db">7,20</text>
   <text x="638" y="238" font-size="13" text-anchor="start" fill="#9370db">gegeben</text>
-  <text x="434" y="238" font-size="14" text-anchor="middle" fill="#333333">x %</text>
+  <text x="434" y="238" font-size="15" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">x</tspan> %</text>
   <text x="12" y="272" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">= Bezugspreis</text>
   <text x="610" y="272" font-size="14" text-anchor="end" fill="#9370db" font-weight="bold">360,00</text>
-  <text x="638" y="272" font-size="13" text-anchor="start" fill="#9370db">432 − 72</text>
+  <text x="638" y="272" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">432 − 72</text>
   <rect x="266" y="256" width="68" height="22" rx="11" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
   <text x="300" y="272" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">100 %</text>
-  <text x="434" y="272" font-size="14" text-anchor="middle" fill="#333333">100 + x %</text>
+  <text x="434" y="272" font-size="15" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333">100 + <tspan font-style="italic">x</tspan> %</text>
   <text x="12" y="306" font-size="14" text-anchor="start" fill="#9370db">− Handlungskosten</text>
   <text x="610" y="306" font-size="14" text-anchor="end" fill="#9370db">72,00</text>
-  <text x="638" y="306" font-size="13" text-anchor="start" fill="#9370db">432 : 120 × 20</text>
+  <text x="638" y="306" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">432 : 120 × 20</text>
   <text x="300" y="306" font-size="14" text-anchor="middle" fill="#333333">20 %</text>
   <text x="12" y="340" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">= Selbstkosten</text>
   <text x="610" y="340" font-size="14" text-anchor="end" fill="#9370db" font-weight="bold">432,00</text>
-  <text x="638" y="340" font-size="13" text-anchor="start" fill="#9370db">475,20 − 43,20</text>
+  <text x="638" y="340" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">475,20 − 43,20</text>
   <text x="300" y="340" font-size="14" text-anchor="middle" fill="#333333">120 %</text>
   <rect x="400" y="324" width="68" height="22" rx="11" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
   <text x="434" y="340" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">100 %</text>
   <text x="12" y="374" font-size="14" text-anchor="start" fill="#9370db">− Gewinn</text>
   <text x="610" y="374" font-size="14" text-anchor="end" fill="#9370db">43,20</text>
-  <text x="638" y="374" font-size="13" text-anchor="start" fill="#9370db">475,20 : 110 × 10</text>
+  <text x="638" y="374" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">475,20 : 110 × 10</text>
   <text x="434" y="374" font-size="14" text-anchor="middle" fill="#333333">10 %</text>
   <text x="12" y="408" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">= Barverkaufspreis</text>
   <text x="610" y="408" font-size="14" text-anchor="end" fill="#9370db" font-weight="bold">475,20</text>
-  <text x="638" y="408" font-size="13" text-anchor="start" fill="#9370db">480 − 4,80</text>
+  <text x="638" y="408" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">480 − 4,80</text>
   <rect x="266" y="392" width="68" height="22" rx="11" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/>
   <text x="300" y="408" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">99 %</text>
   <rect x="400" y="392" width="68" height="22" rx="11" fill="#ffe082" stroke="#9e9e9e" stroke-width="1.5"/>
   <text x="434" y="408" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">110 %</text>
   <text x="12" y="442" font-size="14" text-anchor="start" fill="#9370db">− Kundenskonto</text>
   <text x="610" y="442" font-size="14" text-anchor="end" fill="#9370db">4,80</text>
-  <text x="638" y="442" font-size="13" text-anchor="start" fill="#9370db">480 : 100 × 1</text>
+  <text x="638" y="442" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">480 : 100 × 1</text>
   <text x="300" y="442" font-size="14" text-anchor="middle" fill="#333333">1 %</text>
   <text x="12" y="476" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">= Zielverkaufspreis</text>
   <text x="610" y="476" font-size="14" text-anchor="end" fill="#9370db" font-weight="bold">480,00</text>
-  <text x="638" y="476" font-size="13" text-anchor="start" fill="#9370db">500 − 20</text>
+  <text x="638" y="476" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">500 − 20</text>
   <rect x="266" y="460" width="68" height="22" rx="11" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
   <text x="300" y="476" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">100 %</text>
   <text x="434" y="476" font-size="14" text-anchor="middle" fill="#333333">96 %</text>
   <text x="12" y="510" font-size="14" text-anchor="start" fill="#9370db">− Kundenrabatt</text>
   <text x="610" y="510" font-size="14" text-anchor="end" fill="#9370db">20,00</text>
-  <text x="638" y="510" font-size="13" text-anchor="start" fill="#9370db">500 : 100 × 4</text>
+  <text x="638" y="510" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">500 : 100 × 4</text>
   <text x="434" y="510" font-size="14" text-anchor="middle" fill="#333333">4 %</text>
   <text x="12" y="544" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">= Listenverkaufspreis (netto)</text>
   <text x="610" y="544" font-size="14" text-anchor="end" fill="#9370db" font-weight="bold">500,00</text>
-  <text x="638" y="544" font-size="13" text-anchor="start" fill="#9370db">595 − 95</text>
+  <text x="638" y="544" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">595 − 95</text>
   <rect x="266" y="528" width="68" height="22" rx="11" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
   <text x="300" y="544" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">100 %</text>
   <rect x="400" y="528" width="68" height="22" rx="11" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
   <text x="434" y="544" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">100 %</text>
   <text x="12" y="578" font-size="14" text-anchor="start" fill="#9370db">− Umsatzsteuer</text>
   <text x="610" y="578" font-size="14" text-anchor="end" fill="#9370db">95,00</text>
-  <text x="638" y="578" font-size="13" text-anchor="start" fill="#9370db">595 : 119 × 19</text>
+  <text x="638" y="578" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#9370db">595 : 119 × 19</text>
   <text x="300" y="578" font-size="14" text-anchor="middle" fill="#333333">19 %</text>
   <text x="12" y="612" font-size="14" text-anchor="start" fill="#9370db" font-weight="bold">Bruttoverkaufspreis</text>
   <text x="610" y="612" font-size="14" text-anchor="end" fill="#9370db" font-weight="bold">595,00</text>

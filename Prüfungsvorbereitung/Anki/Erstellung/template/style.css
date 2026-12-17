@@ -688,6 +688,18 @@ li.nein::before {
     border-color: var(--red-border);
 }
 
+/* Formeln und Rechnungen (setzt build_apkg.py aus [[f:…]]). font-size-adjust gleicht die Größe der Schriften an */
+.formel {
+    font-family: Cambria, "Cambria Math", "STIX Two Text", Georgia, "Noto Serif", serif;
+    font-size-adjust: 0.52;
+}
+
+.formel sub,
+.formel sup {
+    font-size: 0.7em;
+    line-height: 0;
+}
+
 /* Lückentext */
 .lueckentext {
     background: rgba(127, 127, 127, 0.08);

@@ -403,7 +403,7 @@
    "Front": "Kunde (KundenNr, Name)<br>Bestellung (BestellNr, KundenNr)<br>Position (BestellNr, ArtikelNr, Menge)<br>Artikel (ArtikelNr, Preis)",
    "Answer": "3",
    "Example": "Kunde → Bestellung → Position → Artikel<br>4 Tabellen, also <b>3</b> Verbindungen",
-   "Back": "Merke: Anzahl der JOINs = Anzahl der Tabellen − 1<br>Der Umsatz ist dann <code>SUM(p.Menge * a.Preis)</code>.<br>Mehr: [[wiki:Join (SQL)|Join]]"
+   "Back": "Merke: [[f:Anzahl der JOINs = Anzahl der Tabellen − 1]]<br>Der Umsatz ist dann <code>SUM(p.Menge * a.Preis)</code>.<br>Mehr: [[wiki:Join (SQL)|Join]]"
   },
   {
    "id": "v2-4-8-sql-bestellwert",

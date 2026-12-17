@@ -174,9 +174,9 @@
    "Question": "Bestellt: 10 Monitore zu je 189 € netto, 5 % Rabatt, 19 % USt. Wie hoch muss der Bruttobetrag sein?",
    "Note": "in Euro, ohne Tausenderpunkt, zwei Nachkommastellen",
    "Answer": "2136,65",
-   "Example": "10 · 189 = 1.890,00<br>− 5 % = 1.795,50 netto<br>· 1,19 = <b>2.136,65 €</b>",
+   "Example": "[[f:10 · 189 = 1.890,00]]<br>[[f:− 5 % = 1.795,50 netto]]<br>[[f:· 1,19 = <b>2.136,65 €</b>]]",
    "Back": "Steht auf der Rechnung 2.238,39 €, wurde mit <b>198 €</b> statt 189 € gerechnet: ein <b>Zahlendreher</b>. Mehr: [[wiki:Rechnungsprüfung]]",
-   "Tipp": "Menge × Einzelpreis, dann Rabatt abziehen, zuletzt 19 % Umsatzsteuer dazu."
+   "Tipp": "[[f:Menge × Einzelpreis]], dann Rabatt abziehen, zuletzt 19 % Umsatzsteuer dazu."
   },
   {
    "id": "v2-7-6-rechnung-skonto",
@@ -189,8 +189,8 @@
    "Question": "Die Rechnung lautet über 2.136,65 € brutto. Du zahlst rechtzeitig mit 2 % Skonto. Wie viel überweist du?",
    "Note": "in Euro, ohne Tausenderpunkt, zwei Nachkommastellen",
    "Answer": "2093,92",
-   "Example": "2 % von 2.136,65 = 42,73<br>2.136,65 − 42,73 = <b>2.093,92 €</b>",
-   "Back": "Schneller geht es mit 2.136,65 · 0,98. Mehr: [[wiki:Skonto]]",
+   "Example": "[[f:2 % von 2.136,65 = 42,73]]<br>[[f:2.136,65 − 42,73 = <b>2.093,92 €</b>]]",
+   "Back": "Schneller geht es mit [[f:2.136,65 · 0,98]]. Mehr: [[wiki:Skonto]]",
    "Tipp": "Nach 2 % Skonto bleiben 98 % vom Bruttobetrag."
   },
   {

@@ -134,7 +134,7 @@
    "Note": "Nur die Zahl eingeben",
    "Front": "<b>A:</b> 120 € je Benutzer<br><b>B:</b> 180 € je gleichzeitigem Nutzer",
    "Answer": "900",
-   "Example": "Modell A: 60 × 120 = 7.200 €<br>Modell B: 35 × 180 = 6.300 €<br>Differenz: <b>900 €</b> für Modell B",
+   "Example": "Modell A: [[f:60 × 120 = 7.200 €]]<br>Modell B: [[f:35 × 180 = 6.300 €]]<br>Differenz: <b>900 €</b> für Modell B",
    "Back": "Der höhere Einzelpreis kann insgesamt <b>günstiger</b> sein. Mehr: [[wiki:Lizenz|Softwarelizenz]]",
    "Tipp": "Modell A zählt <b>alle</b> Mitarbeitenden, Modell B nur die <b>gleichzeitigen</b> Nutzer."
   },

@@ -3,7 +3,8 @@
    Eingebunden über <link rel="stylesheet"> in der Markdown-Datei,
    in VS Code zusätzlich über "markdown.styles" in .vscode/settings.json.
    Die Farben kommen in VS Code aus dem Theme, sonst gelten die Ersatzwerte hinter dem Komma.
-   Wirkt nur innerhalb von <div class="ap1-menu">. */
+   Das Menü-CSS wirkt nur innerhalb von <div class="ap1-menu">. Ganz unten stehen Regeln für alle Seiten:
+   Formeln sowie Textfarbe und Fettdruck in VS Code. */
 
 .ap1-menu {
   margin-bottom: 24px;
@@ -126,7 +127,7 @@
 .kacheln a:hover img,
 .kacheln a:focus-visible img { filter: brightness(1.15); }
 
-/* Spalten der Themengebiete (<kbd>-Blöcke), wie GitHub sie von selbst zeichnet */
+/* Spalten der README (<kbd>-Blöcke), wie GitHub sie von selbst zeichnet. Ohne diese Regel zerfallen sie in VS Code */
 .spalten kbd {
   display: inline-block;
   max-width: 100%;
@@ -142,3 +143,14 @@
 
 /* Abstand unter den Aufklappzeilen der README, auf GitHub schon vorhanden */
 details:has(> summary > a[name^="klappe-"]) { margin-bottom: 16px; }
+
+/* Formeln in den Hefteinträgen. GitHub kennt die Schrift nicht und zeigt sie in der normalen Textschrift */
+.formel { font-family: Cambria, "Cambria Math", "STIX Two Text", Georgia, serif; font-size: 1.12em; }
+.formel sub, .formel sup { font-size: 0.7em; line-height: 0; }
+
+/* VS Code, dunkles Design: Text etwas gedämpft, damit er nicht zu fett wirkt. Überschriften und Fettes bleiben heller */
+body.vscode-dark { color: #d4d4d4; }
+body.vscode-dark :is(h1, h2, h3, h4, h5, h6, th, strong, b):not(a *) { color: #f5f5f5; }
+
+/* VS Code: Fettes halbfett statt fett (normal wäre 700) */
+body.vscode-body :is(th, strong, b) { font-weight: 600; }

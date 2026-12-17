@@ -90,7 +90,7 @@
    "Question": "20 PCs einrichten: von Hand 90 Minuten je PC, mit Image einmalig 240 Minuten und dann 15 Minuten je PC. Wie viele Stunden spart das Image?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "21",
-   "Example": "Von Hand: 20 × 90 = 1.800 min = 30 h<br>Mit Image: 240 + 20 × 15 = 540 min = 9 h<br>30 − 9 = <b>21 Stunden</b>",
+   "Example": "Von Hand: [[f:20 × 90 = 1.800 min = 30 h]]<br>Mit Image: [[f:240 + 20 × 15 = 540 min = 9 h]]<br>[[f:30 − 9 = <b>21 Stunden</b>]]",
    "Back": "[[svg:image-rechnung]]Mehr: [[wiki:Image-Datei|Image]]",
    "Tipp": "Beide Wege in Minuten ausrechnen, Differenz bilden, dann durch 60 teilen."
   },
@@ -209,7 +209,7 @@
    "Question": "Der Eigentümer soll lesen und schreiben, Gruppe und andere nur lesen. Welche Zahl gibst du bei <code>chmod</code> an?",
    "Note": "Drei Ziffern eingeben",
    "Answer": "644",
-   "Example": "Eigentümer: 4 + 2 = 6, Gruppe: 4, andere: 4 → <b>644</b> (<code>rw-r--r--</code>)",
+   "Example": "Eigentümer: [[f:4 + 2 = 6]], Gruppe: 4, andere: 4 → <b>644</b> (<code>rw-r--r--</code>)",
    "Back": "Zum <b>Ausführen</b> käme jeweils + 1 dazu, zum Beispiel <code>755</code>. Mehr: [[wiki:Unix-Dateirechte]]",
    "Tipp": "lesen = 4, schreiben = 2, ausführen = 1<br>Reihenfolge: Eigentümer, Gruppe, andere"
   },

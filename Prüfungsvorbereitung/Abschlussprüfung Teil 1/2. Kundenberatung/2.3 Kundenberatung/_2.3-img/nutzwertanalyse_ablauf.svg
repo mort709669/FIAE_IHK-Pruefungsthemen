@@ -24,7 +24,7 @@
 <text x="650.3" y="53" font-size="14" fill="#333333">scheidet aus</text>
 <rect x="554.7" y="269.4" width="191.2" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
 <text x="650.3" y="303.4" font-size="15" fill="#333333" font-weight="bold">3. Kriterien gewichten</text>
-<text x="650.3" y="321.4" font-size="14" fill="#333333">Summe = 100 %</text>
+<text x="650.3" y="321.4" font-size="15" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#333333">Summe = 100 %</text>
 <rect x="252.8" y="269.4" width="210.3" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
 <text x="357.9" y="294.4" font-size="15" fill="#333333" font-weight="bold">4. Punkte je Kriterium</text>
 <text x="357.9" y="312.4" font-size="15" fill="#333333" font-weight="bold">vergeben</text>
@@ -32,7 +32,7 @@
 <rect x="10" y="269.4" width="196.8" height="76" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
 <text x="108.4" y="294.4" font-size="15" fill="#333333" font-weight="bold">5. Teilnutzwert</text>
 <text x="108.4" y="312.4" font-size="15" fill="#333333" font-weight="bold">berechnen</text>
-<text x="108.4" y="330.4" font-size="14" fill="#333333">Gewichtung × Punkte</text>
+<text x="108.4" y="330.4" font-size="15" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" fill="#333333">Gewichtung × Punkte</text>
 <rect x="10" y="389.4" width="196.8" height="58" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
 <text x="108.4" y="414.4" font-size="15" fill="#333333" font-weight="bold">6. Nutzwert berechnen</text>
 <text x="108.4" y="432.4" font-size="14" fill="#333333">Summe der Teilnutzwerte</text>

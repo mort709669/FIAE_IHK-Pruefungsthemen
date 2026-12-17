@@ -120,7 +120,7 @@
     "Quelle::1.1.2.2"
    ],
    "Question": "Wie rechnet man im Netzplan vorwärts?",
-   "Back": "<ul><li>Start: <b>FAZ = 0</b></li><li><b>FEZ = FAZ + D</b></li><li>FAZ eines Nachfolgers = <b>größter</b> FEZ aller Vorgänger</li></ul>Grund: Er darf erst beginnen, wenn <b>alle</b> Vorgänger fertig sind.<br>Mehr: [[wiki:Netzplantechnik]]"
+   "Back": "<ul><li>Start: <b>[[f:FAZ = 0]]</b></li><li><b>[[f:FEZ = FAZ + D]]</b></li><li>FAZ eines Nachfolgers = <b>größter</b> FEZ aller Vorgänger</li></ul>Grund: Er darf erst beginnen, wenn <b>alle</b> Vorgänger fertig sind.<br>Mehr: [[wiki:Netzplantechnik]]"
   },
   {
    "id": "v2-1-1-netz-rueckwaerts",
@@ -130,7 +130,7 @@
     "Quelle::1.1.2.2"
    ],
    "Question": "Wie rechnet man im Netzplan rückwärts?",
-   "Back": "<ul><li>Letzter Vorgang: <b>SEZ = FEZ</b></li><li><b>SAZ = SEZ − D</b></li><li>SEZ eines Vorgängers = <b>kleinster</b> SAZ aller Nachfolger</li></ul>Mehr: [[wiki:Netzplantechnik]]"
+   "Back": "<ul><li>Letzter Vorgang: <b>[[f:SEZ = FEZ]]</b>, bei vorgegebenem Endtermin <b>[[f:SEZ = Endtermin]]</b></li><li><b>[[f:SAZ = SEZ − D]]</b></li><li>SEZ eines Vorgängers = <b>kleinster</b> SAZ aller Nachfolger</li></ul>Mehr: [[wiki:Netzplantechnik]]"
   },
   {
    "id": "v2-1-1-netz-puffer",
@@ -140,7 +140,7 @@
     "Quelle::1.1.2.2"
    ],
    "Question": "Wie berechnet man Gesamtpuffer und freien Puffer? Was sagen sie aus?",
-   "Back": "<ul><li><b>GP = SAZ − FAZ</b> → so viel Verzug verträgt der Vorgang, ohne dass sich das <b>Projektende</b> verschiebt</li><li><b>FP = kleinster FAZ der Nachfolger − FEZ</b> → so viel Verzug stört nicht einmal den <b>Nachfolger</b></li></ul>Es gilt immer FP ≤ GP.<br>Mehr: [[wiki:Pufferzeit]]"
+   "Back": "<ul><li><b>[[f:GP = SAZ − FAZ]]</b> → so viel Verzug verträgt der Vorgang, ohne dass sich das <b>Projektende</b> verschiebt</li><li><b>[[f:FP = kleinster FAZ der Nachfolger − FEZ]]</b> → so viel Verzug stört nicht einmal den <b>Nachfolger</b></li></ul>Es gilt [[f:FP ≤ GP]].<br>Mehr: [[wiki:Pufferzeit]]"
   },
   {
    "id": "v2-1-1-netz-kritischer-pfad",
@@ -149,8 +149,8 @@
    "tags": [
     "Quelle::1.1.2.2"
    ],
-   "Text": "Auf dem <b>kritischen Pfad</b> liegen alle Vorgänge mit {{c1::GP = 0}}. Jede Verzögerung dort verschiebt das {{c1::Projektende}}.",
-   "Back Extra": "[[svg:netz-voll]]Rot: kritischer Pfad 1 → 2 → 4 → 5.<br>Mehr: [[wiki:Methode des kritischen Pfades]]"
+   "Text": "Auf dem <b>kritischen Pfad</b> liegen alle Vorgänge mit dem {{c1::kleinsten}} Gesamtpuffer. Ohne vorgegebenen Endtermin ist das {{c1::[[f:GP = 0]]}}, und jede Verzögerung dort verschiebt das {{c1::Projektende}}.",
+   "Back Extra": "[[svg:netz-voll]]Rot: kritischer Pfad 1 → 2 → 4 → 5.<br>Beispiel: Ist der Endtermin 37 vorgegeben (FEZ 35), haben diese Vorgänge <b>[[f:GP = 2]]</b>.<br>Mehr: [[wiki:Methode des kritischen Pfades]]"
   },
   {
    "id": "v2-1-1-netz-fez",
@@ -163,9 +163,9 @@
    "Question": "Vorgang D (Dauer 6) hat zwei Vorgänger: B mit FEZ 9 und C mit FEZ 12. Wie groß ist der FEZ von D?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "18",
-   "Example": "FAZ = größter FEZ = 12<br>FEZ = 12 + 6 = <b>18</b>",
+   "Example": "[[f:FAZ = größter FEZ = 12]]<br>[[f:FEZ = 12 + 6 = <b>18</b>]]",
    "Back": "Beim Vorwärtsrechnen zählt der <b>größte</b> FEZ der Vorgänger. Mehr: [[wiki:Netzplantechnik]]",
-   "Tipp": "FAZ = <b>größter</b> FEZ der Vorgänger<br>FEZ = FAZ + Dauer"
+   "Tipp": "[[f:FAZ = <b>größter</b> FEZ der Vorgänger]]<br>[[f:FEZ = FAZ + Dauer]]"
   },
   {
    "id": "v2-1-1-netz-saz",
@@ -178,9 +178,9 @@
    "Question": "Vorgang B (Dauer 4) hat zwei Nachfolger: C mit SAZ 15 und D mit SAZ 11. Wie groß ist der SAZ von B?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "7",
-   "Example": "SEZ = kleinster SAZ = 11<br>SAZ = 11 − 4 = <b>7</b>",
+   "Example": "[[f:SEZ = kleinster SAZ = 11]]<br>[[f:SAZ = 11 − 4 = <b>7</b>]]",
    "Back": "Beim Rückwärtsrechnen zählt der <b>kleinste</b> SAZ der Nachfolger. Mehr: [[wiki:Netzplantechnik]]",
-   "Tipp": "SEZ = <b>kleinster</b> SAZ der Nachfolger<br>SAZ = SEZ − Dauer"
+   "Tipp": "[[f:SEZ = <b>kleinster</b> SAZ der Nachfolger]]<br>[[f:SAZ = SEZ − Dauer]]"
   },
   {
    "id": "v2-1-1-netz-fehler",
@@ -192,7 +192,7 @@
    ],
    "Question": "D folgt auf B und C. Welche zwei Zahlen im Netzplan sind falsch?",
    "Front": "<table><tr><th></th><th>Dauer</th><th>FAZ</th><th>FEZ</th></tr><tr><td>A</td><td>4</td><td>0</td><td>4</td></tr><tr><td>B</td><td>5</td><td>4</td><td>9</td></tr><tr><td>C</td><td>2</td><td>4</td><td>6</td></tr><tr><td>D</td><td>3</td><td>6</td><td>9</td></tr></table>",
-   "Back": "Bei <b>D</b> wurde nur C beachtet. Es zählt der <b>größte</b> FEZ der Vorgänger:<ul><li>FAZ von D = <b>9</b> (von B)</li><li>FEZ von D = 9 + 3 = <b>12</b></li></ul>Tipp: Rechne in jedem Knoten <b>FAZ + D = FEZ</b> nach und vergleiche dann mit <b>allen</b> Vorgängern. Mehr: [[wiki:Netzplantechnik]]"
+   "Back": "Bei <b>D</b> wurde nur C beachtet. Es zählt der <b>größte</b> FEZ der Vorgänger:<ul><li>[[f:FAZ(D) = <b>9</b>]] (von B)</li><li>[[f:FEZ(D) = 9 + 3 = <b>12</b>]]</li></ul>Tipp: Rechne in jedem Knoten <b>[[f:FAZ + D = FEZ]]</b> nach und vergleiche dann mit <b>allen</b> Vorgängern. Mehr: [[wiki:Netzplantechnik]]"
   },
   {
    "id": "v2-1-1-netz-verzug",
@@ -206,9 +206,9 @@
    "Question": "Ein Vorgang hat 3 Tage Gesamtpuffer und dauert 5 Tage länger. Um wie viele Tage verschiebt sich das Projektende?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "2",
-   "Example": "5 − 3 = <b>2 Tage</b>",
+   "Example": "[[f:5 − 3 = <b>2 Tage</b>]]",
    "Back": "<ul><li>Verzug ≤ FP: keine Auswirkung</li><li>Verzug &gt; FP, aber ≤ GP: nur Nachfolger verschieben sich</li><li>Verzug &gt; GP: Projektende verschiebt sich um die Differenz</li></ul>Mehr: [[wiki:Pufferzeit]]",
-   "Tipp": "Der Gesamtpuffer fängt einen Teil ab.<br>Verschiebung = Verzug − Gesamtpuffer"
+   "Tipp": "Der Gesamtpuffer fängt einen Teil ab.<br>[[f:Verschiebung = Verzug − Gesamtpuffer]]"
   },
   {
    "id": "v2-1-1-netz-beschleunigen",
@@ -252,7 +252,7 @@
    "Question": "A dauert 2 Wochen. Danach starten B (4 Wochen) und C (1 Woche) gleichzeitig. D (2 Wochen) beginnt, wenn B und C fertig sind. Nach wie vielen Wochen endet das Projekt?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "8",
-   "Example": "A 2 + B 4 + D 2 = <b>8 Wochen</b>",
+   "Example": "A + B + D: [[f:2 + 4 + 2 = <b>8 Wochen</b>]]",
    "Back": "[[svg:gantt]]C ist nicht kritisch, weil B länger dauert. Mehr: [[wiki:Gantt-Diagramm]]",
    "Tipp": "Zeichne die Balken auf. Laufen zwei Vorgänge gleichzeitig, zählt der <b>längere</b>."
   },
@@ -478,7 +478,7 @@
    "Question": "60:40-Regel: Wie viele Minuten eines 8-Stunden-Tages darfst du höchstens fest verplanen?",
    "Note": "Nur die Zahl eingeben (Minuten)",
    "Answer": "288",
-   "Example": "8 h = 480 min<br>480 × 0,60 = <b>288 min</b> (4 h 48 min)",
+   "Example": "[[f:8 h = 480 min]]<br>[[f:480 × 0,60 = <b>288 min</b>]] (4 h 48 min)",
    "Back": "Die übrigen 40 % sind <b>Puffer</b> für Störungen und Rückfragen. Mehr: [[wiki:ALPEN-Methode]]",
    "Tipp": "Rechne zuerst die Stunden in Minuten um. Fest verplanen darfst du <b>60 %</b>."
   },

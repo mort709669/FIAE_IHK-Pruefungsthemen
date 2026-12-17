@@ -19,15 +19,15 @@
   <line x1="38" y1="38" x2="38" y2="64" stroke="#9370db"/>
   <line x1="70" y1="64" x2="70" y2="90" stroke="#9370db"/>
   <line x1="129" y1="64" x2="129" y2="90" stroke="#9370db"/>
-  <text x="20" y="30" font-size="13" text-anchor="start" fill="#333333">FAZ <tspan font-weight="bold">0</tspan></text>
-  <text x="180" y="30" font-size="13" text-anchor="end" fill="#333333">FEZ <tspan font-weight="bold">4</tspan></text>
+  <text x="20" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="180" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold">4</tspan></text>
   <text x="25" y="56" font-size="13" text-anchor="middle" fill="#333333"><tspan font-weight="bold">A</tspan></text>
   <text x="113" y="56" font-size="12" text-anchor="middle" fill="#333333">Ist-Zustand aufnehmen</text>
-  <text x="41" y="82" font-size="13" text-anchor="middle" fill="#333333">D <tspan font-weight="bold">4</tspan></text>
-  <text x="100" y="82" font-size="13" text-anchor="middle" fill="#333333">GP <tspan font-weight="bold">0</tspan></text>
-  <text x="159" y="82" font-size="13" text-anchor="middle" fill="#333333">FP <tspan font-weight="bold">0</tspan></text>
-  <text x="20" y="108" font-size="13" text-anchor="start" fill="#333333">SAZ <tspan font-weight="bold">0</tspan></text>
-  <text x="180" y="108" font-size="13" text-anchor="end" fill="#333333">SEZ <tspan font-weight="bold">4</tspan></text>
+  <text x="41" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold">4</tspan></text>
+  <text x="100" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="159" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="20" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="180" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold">4</tspan></text>
   <rect x="12" y="12" width="176" height="104" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
   <rect x="230" y="12" width="176" height="26" fill="#a5d6a7"/>
   <rect x="230" y="38" width="176" height="26" fill="#ececff"/>
@@ -39,15 +39,15 @@
   <line x1="256" y1="38" x2="256" y2="64" stroke="#9370db"/>
   <line x1="288" y1="64" x2="288" y2="90" stroke="#9370db"/>
   <line x1="347" y1="64" x2="347" y2="90" stroke="#9370db"/>
-  <text x="238" y="30" font-size="13" text-anchor="start" fill="#333333">FAZ <tspan font-weight="bold">4</tspan></text>
-  <text x="398" y="30" font-size="13" text-anchor="end" fill="#333333">FEZ <tspan font-weight="bold">10</tspan></text>
+  <text x="238" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold">4</tspan></text>
+  <text x="398" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold">10</tspan></text>
   <text x="243" y="56" font-size="13" text-anchor="middle" fill="#333333"><tspan font-weight="bold">B</tspan></text>
   <text x="331" y="56" font-size="12" text-anchor="middle" fill="#333333">Software auswählen</text>
-  <text x="259" y="82" font-size="13" text-anchor="middle" fill="#333333">D <tspan font-weight="bold">6</tspan></text>
-  <text x="318" y="82" font-size="13" text-anchor="middle" fill="#333333">GP <tspan font-weight="bold">0</tspan></text>
-  <text x="377" y="82" font-size="13" text-anchor="middle" fill="#333333">FP <tspan font-weight="bold">0</tspan></text>
-  <text x="238" y="108" font-size="13" text-anchor="start" fill="#333333">SAZ <tspan font-weight="bold">4</tspan></text>
-  <text x="398" y="108" font-size="13" text-anchor="end" fill="#333333">SEZ <tspan font-weight="bold">10</tspan></text>
+  <text x="259" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold">6</tspan></text>
+  <text x="318" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="377" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="238" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold">4</tspan></text>
+  <text x="398" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold">10</tspan></text>
   <rect x="230" y="12" width="176" height="104" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
   <rect x="230" y="136" width="176" height="26" fill="#a5d6a7"/>
   <rect x="230" y="162" width="176" height="26" fill="#ececff"/>
@@ -59,15 +59,15 @@
   <line x1="256" y1="162" x2="256" y2="188" stroke="#9370db"/>
   <line x1="288" y1="188" x2="288" y2="214" stroke="#9370db"/>
   <line x1="347" y1="188" x2="347" y2="214" stroke="#9370db"/>
-  <text x="238" y="154" font-size="13" text-anchor="start" fill="#333333">FAZ <tspan font-weight="bold">4</tspan></text>
-  <text x="398" y="154" font-size="13" text-anchor="end" fill="#333333">FEZ <tspan font-weight="bold">7</tspan></text>
+  <text x="238" y="154" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold">4</tspan></text>
+  <text x="398" y="154" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold">7</tspan></text>
   <text x="243" y="180" font-size="13" text-anchor="middle" fill="#333333"><tspan font-weight="bold">C</tspan></text>
   <text x="331" y="180" font-size="12" text-anchor="middle" fill="#333333">Schulung planen</text>
-  <text x="259" y="206" font-size="13" text-anchor="middle" fill="#333333">D <tspan font-weight="bold">3</tspan></text>
-  <text x="318" y="206" font-size="13" text-anchor="middle" fill="#333333">GP <tspan font-weight="bold">8</tspan></text>
-  <text x="377" y="206" font-size="13" text-anchor="middle" fill="#333333">FP <tspan font-weight="bold">8</tspan></text>
-  <text x="238" y="232" font-size="13" text-anchor="start" fill="#333333">SAZ <tspan font-weight="bold">12</tspan></text>
-  <text x="398" y="232" font-size="13" text-anchor="end" fill="#333333">SEZ <tspan font-weight="bold">15</tspan></text>
+  <text x="259" y="206" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold">3</tspan></text>
+  <text x="318" y="206" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold">8</tspan></text>
+  <text x="377" y="206" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold">8</tspan></text>
+  <text x="238" y="232" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold">12</tspan></text>
+  <text x="398" y="232" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold">15</tspan></text>
   <rect x="230" y="136" width="176" height="104" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
   <rect x="448" y="12" width="176" height="26" fill="#a5d6a7"/>
   <rect x="448" y="38" width="176" height="26" fill="#ececff"/>
@@ -79,15 +79,15 @@
   <line x1="474" y1="38" x2="474" y2="64" stroke="#9370db"/>
   <line x1="506" y1="64" x2="506" y2="90" stroke="#9370db"/>
   <line x1="565" y1="64" x2="565" y2="90" stroke="#9370db"/>
-  <text x="456" y="30" font-size="13" text-anchor="start" fill="#333333">FAZ <tspan font-weight="bold">10</tspan></text>
-  <text x="616" y="30" font-size="13" text-anchor="end" fill="#333333">FEZ <tspan font-weight="bold">12</tspan></text>
+  <text x="456" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold">10</tspan></text>
+  <text x="616" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold">12</tspan></text>
   <text x="461" y="56" font-size="13" text-anchor="middle" fill="#333333"><tspan font-weight="bold">D</tspan></text>
   <text x="549" y="56" font-size="12" text-anchor="middle" fill="#333333">Software installieren</text>
-  <text x="477" y="82" font-size="13" text-anchor="middle" fill="#333333">D <tspan font-weight="bold">2</tspan></text>
-  <text x="536" y="82" font-size="13" text-anchor="middle" fill="#333333">GP <tspan font-weight="bold">0</tspan></text>
-  <text x="595" y="82" font-size="13" text-anchor="middle" fill="#333333">FP <tspan font-weight="bold">0</tspan></text>
-  <text x="456" y="108" font-size="13" text-anchor="start" fill="#333333">SAZ <tspan font-weight="bold">10</tspan></text>
-  <text x="616" y="108" font-size="13" text-anchor="end" fill="#333333">SEZ <tspan font-weight="bold">15</tspan></text>
+  <text x="477" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold">2</tspan></text>
+  <text x="536" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="595" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="456" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold">10</tspan></text>
+  <text x="616" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold">15</tspan></text>
   <rect x="448" y="12" width="176" height="104" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
   <rect x="666" y="136" width="176" height="26" fill="#a5d6a7"/>
   <rect x="666" y="162" width="176" height="26" fill="#ececff"/>
@@ -99,15 +99,15 @@
   <line x1="692" y1="162" x2="692" y2="188" stroke="#9370db"/>
   <line x1="724" y1="188" x2="724" y2="214" stroke="#9370db"/>
   <line x1="783" y1="188" x2="783" y2="214" stroke="#9370db"/>
-  <text x="674" y="154" font-size="13" text-anchor="start" fill="#333333">FAZ <tspan font-weight="bold">7</tspan></text>
-  <text x="834" y="154" font-size="13" text-anchor="end" fill="#333333">FEZ <tspan font-weight="bold">14</tspan></text>
+  <text x="674" y="154" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold">7</tspan></text>
+  <text x="834" y="154" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold">14</tspan></text>
   <text x="679" y="180" font-size="13" text-anchor="middle" fill="#333333"><tspan font-weight="bold">E</tspan></text>
   <text x="767" y="180" font-size="12" text-anchor="middle" fill="#333333">Schulung durchführen</text>
-  <text x="695" y="206" font-size="13" text-anchor="middle" fill="#333333">D <tspan font-weight="bold">2</tspan></text>
-  <text x="754" y="206" font-size="13" text-anchor="middle" fill="#333333">GP <tspan font-weight="bold">3</tspan></text>
-  <text x="813" y="206" font-size="13" text-anchor="middle" fill="#333333">FP <tspan font-weight="bold">3</tspan></text>
-  <text x="674" y="232" font-size="13" text-anchor="start" fill="#333333">SAZ <tspan font-weight="bold">15</tspan></text>
-  <text x="834" y="232" font-size="13" text-anchor="end" fill="#333333">SEZ <tspan font-weight="bold">17</tspan></text>
+  <text x="695" y="206" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold">2</tspan></text>
+  <text x="754" y="206" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold">3</tspan></text>
+  <text x="813" y="206" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold">3</tspan></text>
+  <text x="674" y="232" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold">15</tspan></text>
+  <text x="834" y="232" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold">17</tspan></text>
   <rect x="666" y="136" width="176" height="104" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
   <rect x="666" y="12" width="176" height="26" fill="#a5d6a7"/>
   <rect x="666" y="38" width="176" height="26" fill="#ececff"/>
@@ -119,15 +119,15 @@
   <line x1="692" y1="38" x2="692" y2="64" stroke="#9370db"/>
   <line x1="724" y1="64" x2="724" y2="90" stroke="#9370db"/>
   <line x1="783" y1="64" x2="783" y2="90" stroke="#9370db"/>
-  <text x="674" y="30" font-size="13" text-anchor="start" fill="#333333">FAZ <tspan font-weight="bold">12</tspan></text>
-  <text x="834" y="30" font-size="13" text-anchor="end" fill="#333333">FEZ <tspan font-weight="bold">17</tspan></text>
+  <text x="674" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold">12</tspan></text>
+  <text x="834" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold">17</tspan></text>
   <text x="679" y="56" font-size="13" text-anchor="middle" fill="#333333"><tspan font-weight="bold">F</tspan></text>
   <text x="767" y="56" font-size="12" text-anchor="middle" fill="#333333">Testbetrieb</text>
-  <text x="695" y="82" font-size="13" text-anchor="middle" fill="#333333">D <tspan font-weight="bold">5</tspan></text>
-  <text x="754" y="82" font-size="13" text-anchor="middle" fill="#333333">GP <tspan font-weight="bold">0</tspan></text>
-  <text x="813" y="82" font-size="13" text-anchor="middle" fill="#333333">FP <tspan font-weight="bold">0</tspan></text>
-  <text x="674" y="108" font-size="13" text-anchor="start" fill="#333333">SAZ <tspan font-weight="bold">12</tspan></text>
-  <text x="834" y="108" font-size="13" text-anchor="end" fill="#333333">SEZ <tspan font-weight="bold">17</tspan></text>
+  <text x="695" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold">5</tspan></text>
+  <text x="754" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="813" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="674" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold">12</tspan></text>
+  <text x="834" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold">17</tspan></text>
   <rect x="666" y="12" width="176" height="104" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
   <rect x="884" y="12" width="176" height="26" fill="#a5d6a7"/>
   <rect x="884" y="38" width="176" height="26" fill="#ececff"/>
@@ -139,15 +139,15 @@
   <line x1="910" y1="38" x2="910" y2="64" stroke="#9370db"/>
   <line x1="942" y1="64" x2="942" y2="90" stroke="#9370db"/>
   <line x1="1001" y1="64" x2="1001" y2="90" stroke="#9370db"/>
-  <text x="892" y="30" font-size="13" text-anchor="start" fill="#333333">FAZ <tspan font-weight="bold">17</tspan></text>
-  <text x="1052" y="30" font-size="13" text-anchor="end" fill="#333333">FEZ <tspan font-weight="bold">18</tspan></text>
+  <text x="892" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold">17</tspan></text>
+  <text x="1052" y="30" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold">18</tspan></text>
   <text x="897" y="56" font-size="13" text-anchor="middle" fill="#333333"><tspan font-weight="bold">G</tspan></text>
   <text x="985" y="56" font-size="12" text-anchor="middle" fill="#333333">Freigabe</text>
-  <text x="913" y="82" font-size="13" text-anchor="middle" fill="#333333">D <tspan font-weight="bold">1</tspan></text>
-  <text x="972" y="82" font-size="13" text-anchor="middle" fill="#333333">GP <tspan font-weight="bold">0</tspan></text>
-  <text x="1031" y="82" font-size="13" text-anchor="middle" fill="#333333">FP <tspan font-weight="bold">0</tspan></text>
-  <text x="892" y="108" font-size="13" text-anchor="start" fill="#333333">SAZ <tspan font-weight="bold">17</tspan></text>
-  <text x="1052" y="108" font-size="13" text-anchor="end" fill="#333333">SEZ <tspan font-weight="bold">18</tspan></text>
+  <text x="913" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold">1</tspan></text>
+  <text x="972" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="1031" y="82" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold">0</tspan></text>
+  <text x="892" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold">17</tspan></text>
+  <text x="1052" y="108" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold">18</tspan></text>
   <rect x="884" y="12" width="176" height="104" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
   <text x="12" y="264" font-size="13" fill="#9370db">Achtung: Drei Zahlen in diesem Netzplan sind falsch.</text>
 </svg>

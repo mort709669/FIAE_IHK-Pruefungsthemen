@@ -35,6 +35,13 @@ Don't change note type names or IDs in `build_apkg.py` (Anki matches by ID).
 Fields: `Question` blue, `Note` hint (for example how to type the answer), `Front` diagram or options A–D, `Definition` purple, `Example` grey (calculation steps), `Warning` orange (`<b>Achtung:</b> …`), `Back` answer.
 Markup: keywords in `<b>`, lists instead of sentences, result as `<div class=\"result\">…</div>`, true/false as `<div class=\"richtig\">✔ RICHTIG</div>` or `<div class=\"falsch\">✘ FALSCH</div>` at the very start of `Back` (the build script moves it above the answer block) plus a one-line reason.
 
+Formulas and calculations, in every field except `Answer`:
+
+- Write them as `[[f:P = U × I = 18 W]]`. The build adds the font (`.formel` in `style.css`), italic variables and non-breaking spaces; don't write `<var>`, `<sup>` or `&nbsp;` yourself.
+- Powers: `2ⁿ`, `1.024³` or `2^(32 − Präfix)`; index: `FAZ(D)`. New variables go into `VARIABLE` in `build_apkg.py`.
+- `<b>` for the result goes inside: `[[f:12 + 6 = <b>18</b>]]`. If the whole formula is bold, put `<b>` around it.
+- What counts as a formula, and what stays outside: see "Formulas and Calculations" in `markdown.md`. One step per line (`<br>`).
+
 Line structure in `Back` (lines separated by `<br>`, the build turns them into paragraphs and lists):
 
 - One thought per line. `<b>Begriff:</b> …` or `<b>Begriff</b> – …` at the start of a line or list item becomes an orange term (`--term`), and so does any `<b>` at the start of a list item. Other `<b>` becomes purple (`--strong`), except in colored boxes; blue is only for links.
@@ -65,7 +72,7 @@ Hints and gap diagrams:
 
 ## Diagrams
 
-No Mermaid (needs JavaScript and internet). Use `[[svg:name]]` in any field. Register the diagram in `diagrams_v2.py` with `neu("name", baustein, …)`; use the building blocks there (`ablauf`, `kette`, `kreis`, `schichten`, `spalten`, `baum`, `matrix`, `pyramide`, `sequenz`, `balken`, `zeitstrahl`, `tabelle`) before drawing by hand. `~` marks a hyphenation point, a step without subtitle is `"Titel||b"`. Use only `currentColor` and semi-transparent fills (dark and light mode); accents blue `#0a84ff`, red `#ff3b30`. Width 340 px, font at least 12.5, vertical layouts.
+No Mermaid (needs JavaScript and internet). Use `[[svg:name]]` in any field. Register the diagram in `diagrams_v2.py` with `neu("name", baustein, …)`; use the building blocks there (`ablauf`, `kette`, `kreis`, `schichten`, `spalten`, `baum`, `matrix`, `pyramide`, `sequenz`, `balken`, `zeitstrahl`, `tabelle`) before drawing by hand. Put formulas and calculations in backticks (`` "Leistung|`P = U × I`" ``), not in `[[f:…]]`; they must fit on one line. `~` marks a hyphenation point, a step without subtitle is `"Titel||b"`. Use only `currentColor` and semi-transparent fills (dark and light mode); accents blue `#0a84ff`, red `#ff3b30`. Width 340 px, font at least 12.5, vertical layouts.
 
 ## CSS
 

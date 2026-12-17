@@ -2,5 +2,8 @@
     "preview.previewTheme": "Dark",
     "markdown-mermaid.darkModeTheme": "default",
     "markdown-mermaid.lightModeTheme": "default",
-    "markdown.styles": ["assets/markdown-menu.css"]
+    "markdown.styles": ["assets/markdown-menu.css"],
+    "markdown.preview.fontFamily": "'Segoe UI Variable Text', 'Segoe UI', Helvetica, Arial, sans-serif",
+    "markdown.preview.fontSize": 15,
+    "markdown.preview.lineHeight": 1.7
 }

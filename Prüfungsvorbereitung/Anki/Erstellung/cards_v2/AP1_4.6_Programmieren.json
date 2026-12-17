@@ -183,7 +183,7 @@
    "Question": "Welchen Wert hat <code>x</code> in Java? <code>double x = 7 / 2;</code>",
    "Note": "Zahl mit Punkt eingeben, eine Nachkommastelle",
    "Answer": "3.0",
-   "Example": "Beide Zahlen sind <code>int</code>: 7 / 2 = <b>3</b> (Nachkommastellen fallen weg). Erst danach wird daraus 3.0.",
+   "Example": "Beide Zahlen sind <code>int</code>: [[f:7 / 2 = <b>3</b>]] (Nachkommastellen fallen weg). Erst danach wird daraus 3.0.",
    "Back": "Richtig rechnet <code>7.0 / 2</code> oder <code>(double) 7 / 2</code>, das ergibt 3.5. Mehr: [[wiki:Division mit Rest]]",
    "Tipp": "Welchen Datentyp haben 7 und 2? Das Ergebnis der Division hat denselben."
   },

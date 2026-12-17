@@ -104,10 +104,10 @@
    "Question": "Einzelkosten 12.000 €, Gemeinkostenzuschlag 20 %, Gewinnzuschlag 10 %. Wie hoch ist der Nettoangebotspreis?",
    "Note": "Nur die Zahl ohne Punkt und € eingeben",
    "Answer": "15840",
-   "Example": "Selbstkosten: 12.000 × 1,20 = 14.400 €<br>Netto: 14.400 × 1,10 = <b>15.840 €</b>",
+   "Example": "Selbstkosten: [[f:12.000 × 1,20 = 14.400 €]]<br>Netto: [[f:14.400 × 1,10 = <b>15.840 €</b>]]",
    "Warning": "<b>Achtung:</b> Der Gewinn wird auf die <b>Selbstkosten</b> gerechnet, nicht auf die Einzelkosten.",
    "Back": "Die Selbstkosten sind die langfristige Preisuntergrenze. Mehr: [[wiki:Zuschlagskalkulation]]",
-   "Tipp": "Selbstkosten = Einzelkosten + Gemeinkostenzuschlag<br>Nettopreis = Selbstkosten + Gewinnzuschlag"
+   "Tipp": "[[f:Selbstkosten = Einzelkosten + Gemeinkostenzuschlag]]<br>[[f:Nettopreis = Selbstkosten + Gewinnzuschlag]]"
   },
   {
    "id": "v2-1-2-handel-richtungen",
@@ -141,9 +141,9 @@
    "Question": "Listeneinkaufspreis 800 €, Lieferrabatt 25 %, Lieferskonto 2 %, Bezugskosten 12 €. Wie hoch ist der Bezugspreis in €?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "600",
-   "Example": "800 − 200 = 600 € (Zieleinkaufspreis)<br>600 − 12 = 588 € (Bareinkaufspreis)<br>588 + 12 = <b>600 €</b>",
+   "Example": "[[f:800 − 200 = 600 €]] (Zieleinkaufspreis)<br>[[f:600 − 12 = 588 €]] (Bareinkaufspreis)<br>[[f:588 + 12 = <b>600 €</b>]]",
    "Back": "Skonto wird vom <b>Zieleinkaufspreis</b> berechnet, nicht vom Listenpreis. Mehr: [[wiki:Einstandspreis|Bezugspreis]]",
-   "Tipp": "Listenpreis − Rabatt = Zieleinkaufspreis<br>− Skonto = Bareinkaufspreis<br>+ Bezugskosten = Bezugspreis"
+   "Tipp": "[[f:Listenpreis − Rabatt = Zieleinkaufspreis]]<br>[[f:− Skonto = Bareinkaufspreis]]<br>[[f:+ Bezugskosten = Bezugspreis]]"
   },
   {
    "id": "v2-1-2-kundenskonto",
@@ -157,8 +157,8 @@
    "Question": "Barverkaufspreis 776 €, Kundenskonto 3 %. Wie hoch ist der Zielverkaufspreis in €?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "800",
-   "Example": "776 € = 97 %<br>776 : 97 × 100 = <b>800 €</b>",
-   "Warning": "<b>Achtung:</b> Nicht 776 × 1,03 rechnen. 100 % sind der <b>Zielverkaufspreis</b>.",
+   "Example": "[[f:776 € = 97 %]]<br>[[f:776 : 97 × 100 = <b>800 €</b>]]",
+   "Warning": "<b>Achtung:</b> Nicht [[f:776 × 1,03]] rechnen. 100 % sind der <b>Zielverkaufspreis</b>.",
    "Back": "Das ist eine Rechnung <b>im Hundert</b>: Der bekannte Betrag ist weniger als 100 %. Mehr: [[wiki:Prozentrechnung]]",
    "Tipp": "Welcher Preis ist <b>100 %</b>? Der Barverkaufspreis ist schon um das Skonto vermindert."
   },
@@ -174,7 +174,7 @@
    "Question": "Rückwärtskalkulation: Barverkaufspreis 660 €, Gewinnzuschlag 10 %. Wie hoch sind die Selbstkosten in €?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "600",
-   "Example": "660 € = 110 %<br>660 : 110 × 100 = <b>600 €</b>",
+   "Example": "[[f:660 € = 110 %]]<br>[[f:660 : 110 × 100 = <b>600 €</b>]]",
    "Back": "100 % sind die <b>Selbstkosten</b>. Deshalb durch 110 teilen und nicht 10 % abziehen (594 € wäre falsch). Mehr: [[wiki:Handelskalkulation]]",
    "Tipp": "Welcher Wert ist <b>100 %</b>? Im Barverkaufspreis steckt der Gewinn schon drin."
   },
@@ -189,9 +189,9 @@
    "Question": "Differenzkalkulation: Selbstkosten 400 €, Barverkaufspreis 430 €. Wie viel Prozent Gewinn bleiben?",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "7,5",
-   "Example": "Gewinn: 430 − 400 = 30 €<br>30 : 400 = <b>7,5 %</b>",
+   "Example": "Gewinn: [[f:430 − 400 = 30 €]]<br>[[f:30 : 400 = <b>7,5 %</b>]]",
    "Back": "Gewinn in Prozent immer auf die <b>Selbstkosten</b> beziehen. Mehr: [[wiki:Handelskalkulation]]",
-   "Tipp": "Gewinn = Barverkaufspreis − Selbstkosten<br>Prozent = Gewinn : Selbstkosten × 100"
+   "Tipp": "[[f:Gewinn = Barverkaufspreis − Selbstkosten]]<br>[[f:Prozent = Gewinn : Selbstkosten × 100]]"
   },
   {
    "id": "v2-1-2-handelsspanne",
@@ -202,8 +202,8 @@
     "Rechnen"
    ],
    "Question": "Bezugspreis 150 €, Verkaufspreis 200 €. Berechne Kalkulationszuschlag, Kalkulationsfaktor und Handelsspanne.",
-   "Back": "<ul><li><b>Zuschlag:</b> 50 : <b>150</b> = 33,33 %</li><li><b>Faktor:</b> 200 : 150 = 1,3333</li><li><b>Handelsspanne:</b> 50 : <b>200</b> = 25 %</li></ul>Merke: Der Zuschlag bezieht sich auf den Einkauf, die Spanne auf den Verkauf. Mehr: [[wiki:Handelsspanne]]",
-   "Tipp": "Zuschlag = Differenz : Bezugspreis<br>Faktor = Verkaufspreis : Bezugspreis<br>Spanne = Differenz : Verkaufspreis"
+   "Back": "<ul><li><b>Zuschlag:</b> [[f:50 : <b>150</b> = 33,33 %]]</li><li><b>Faktor:</b> [[f:200 : 150 = 1,3333]]</li><li><b>Handelsspanne:</b> [[f:50 : <b>200</b> = 25 %]]</li></ul>Merke: Der Zuschlag bezieht sich auf den Einkauf, die Spanne auf den Verkauf. Mehr: [[wiki:Handelsspanne]]",
+   "Tipp": "[[f:Zuschlag = Differenz : Bezugspreis]]<br>[[f:Faktor = Verkaufspreis : Bezugspreis]]<br>[[f:Spanne = Differenz : Verkaufspreis]]"
   },
   {
    "id": "v2-1-2-bezugs-handlungskosten",

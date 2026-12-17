@@ -423,7 +423,7 @@
     "Quelle::3.1.3.5"
    ],
    "Question": "Wie viele nutzbare Hosts haben /24, /25, /26, /27, /28 und /30? Nenne die Formel.",
-   "Back": "<div class=\"result\">Hosts = 2^(32 − Präfix) − 2</div><table><tr><th>Präfix</th><th>Maske endet auf</th><th>Hosts</th></tr><tr><td>/24</td><td>.0</td><td>254</td></tr><tr><td>/25</td><td>.128</td><td>126</td></tr><tr><td>/26</td><td>.192</td><td>62</td></tr><tr><td>/27</td><td>.224</td><td>30</td></tr><tr><td>/28</td><td>.240</td><td>14</td></tr><tr><td>/30</td><td>.252</td><td>2</td></tr></table>Minus 2, weil Netz- und Broadcast-Adresse wegfallen. Mehr: [[wiki:Subnetz]]"
+   "Back": "<div class=\"result\">[[f:Hosts = 2^(32 − Präfix) − 2]]</div><table><tr><th>Präfix</th><th>Maske endet auf</th><th>Hosts</th></tr><tr><td>/24</td><td>.0</td><td>254</td></tr><tr><td>/25</td><td>.128</td><td>126</td></tr><tr><td>/26</td><td>.192</td><td>62</td></tr><tr><td>/27</td><td>.224</td><td>30</td></tr><tr><td>/28</td><td>.240</td><td>14</td></tr><tr><td>/30</td><td>.252</td><td>2</td></tr></table>Minus 2, weil Netz- und Broadcast-Adresse wegfallen. Mehr: [[wiki:Subnetz]]"
   },
   {
    "id": "v2-3-1-subnetz-teilen",
@@ -434,9 +434,9 @@
     "Rechnen"
    ],
    "Question": "Teile 192.168.10.0/24 in vier gleich große Subnetze. Wie gehst du vor?",
-   "Example": "2² = 4 → <b>2 Bit</b> leihen<br>Präfix: 24 + 2 = <b>/26</b><br>Blockgröße: 256 − 192 = <b>64</b>",
+   "Example": "[[f:2² = 4]] → <b>2 Bit</b> leihen<br>Präfix: [[f:24 + 2 = <b>/26</b>]]<br>Blockgröße: [[f:256 − 192 = <b>64</b>]]",
    "Back": "[[svg:subnetz-26]]Mehr: [[wiki:Subnetz]]",
-   "Tipp": "Wie viele Bits brauchst du für vier Netze (2ⁿ = 4)? Die Bits kommen zum Präfix dazu.<br>Blockgröße = 256 − Maskenwert"
+   "Tipp": "Wie viele Bits brauchst du für vier Netze ([[f:2ⁿ = 4]])? Die Bits kommen zum Präfix dazu.<br>[[f:Blockgröße = 256 − Maskenwert]]"
   },
   {
    "id": "v2-3-1-subnetz-broadcast",
@@ -449,9 +449,9 @@
    "Question": "Wie lautet die Broadcast-Adresse zum Host 192.168.5.77/27?",
    "Note": "Nur die letzte Zahl der Adresse eingeben",
    "Answer": "95",
-   "Example": "Maske .224 → Blockgröße 256 − 224 = 32<br>Netze: .0, .32, <b>.64</b>, .96 …<br>77 liegt im Netz .64<br>Broadcast: 64 + 32 − 1 = <b>95</b>",
+   "Example": "Maske .224 → Blockgröße [[f:256 − 224 = 32]]<br>Netze: .0, .32, <b>.64</b>, .96 …<br>77 liegt im Netz .64<br>Broadcast: [[f:64 + 32 − 1 = <b>95</b>]]",
    "Back": "Der Broadcast ist immer die Adresse <b>vor dem nächsten Netz</b>. Mehr: [[wiki:Broadcast]]",
-   "Tipp": "/27 hat die Maske .224.<br>Blockgröße = 256 − Maskenwert<br>Broadcast = nächstes Netz − 1"
+   "Tipp": "/27 hat die Maske .224.<br>[[f:Blockgröße = 256 − Maskenwert]]<br>[[f:Broadcast = nächstes Netz − 1]]"
   },
   {
    "id": "v2-3-1-subnetz-werte",
@@ -462,8 +462,8 @@
     "Rechnen"
    ],
    "Question": "Ein PC hat 192.168.30.100/25. Nenne Subnetzmaske, Netzadresse, Broadcast, Anzahl der Hosts und Hostbereich.",
-   "Back": "Blockgröße: 256 − 128 = <b>128</b>, also Netze .0 und .128<table><tr><th>Gesucht</th><th>Wert</th></tr><tr><td>Maske</td><td>255.255.255.128</td></tr><tr><td>Netz</td><td>192.168.30.0</td></tr><tr><td>Broadcast</td><td>192.168.30.127</td></tr><tr><td>Hosts</td><td>126</td></tr><tr><td>Bereich</td><td>.1 bis .126</td></tr></table>Mehr: [[wiki:Subnetz]]",
-   "Tipp": "/25 hat die Maske .128.<br>Blockgröße = 256 − Maskenwert<br>Hosts = Blockgröße − 2"
+   "Back": "Blockgröße: [[f:256 − 128 = <b>128</b>]], also Netze .0 und .128<table><tr><th>Gesucht</th><th>Wert</th></tr><tr><td>Maske</td><td>255.255.255.128</td></tr><tr><td>Netz</td><td>192.168.30.0</td></tr><tr><td>Broadcast</td><td>192.168.30.127</td></tr><tr><td>Hosts</td><td>126</td></tr><tr><td>Bereich</td><td>.1 bis .126</td></tr></table>Mehr: [[wiki:Subnetz]]",
+   "Tipp": "/25 hat die Maske .128.<br>[[f:Blockgröße = 256 − Maskenwert]]<br>[[f:Hosts = Blockgröße − 2]]"
   },
   {
    "id": "v2-3-1-subnetz-vorletzte",
@@ -491,9 +491,9 @@
    "Question": "Eine Abteilung braucht 50 IP-Adressen für Geräte. Welches Präfix ist das kleinste passende Netz?",
    "Note": "Nur die Zahl hinter dem Schrägstrich eingeben",
    "Answer": "26",
-   "Example": "/27 → 2⁵ − 2 = 30 Hosts, zu klein<br>/26 → 2⁶ − 2 = <b>62 Hosts</b>, passt",
+   "Example": "/27 → [[f:2⁵ − 2 = 30 Hosts]], zu klein<br>/26 → [[f:2⁶ − 2 = <b>62 Hosts</b>]], passt",
    "Back": "Rechne in der Praxis noch etwas Reserve ein. Mehr: [[wiki:Subnetz]]",
-   "Tipp": "Hosts = 2ⁿ − 2 (n = Anzahl der Hostbits)<br>Präfix = 32 − n"
+   "Tipp": "[[f:Hosts = 2ⁿ − 2]] ([[f:n]] = Anzahl der Hostbits)<br>[[f:Präfix = 32 − n]]"
   },
   {
    "id": "v2-3-1-gleiches-netz",
@@ -506,7 +506,7 @@
    "Question": "Können 10.0.0.60/26 und 10.0.0.70/26 direkt miteinander sprechen?",
    "Example": "Blockgröße: 64 → Netze .0, .64 …<br>60 liegt in <b>.0</b> (0 bis 63)<br>70 liegt in <b>.64</b> (64 bis 127)",
    "Back": "<div class=\"result\">Nein, es sind zwei verschiedene Netze</div>Sie brauchen einen <b>Router</b> als Standard-Gateway. Mehr: [[wiki:Routing]]",
-   "Tipp": "Blockgröße = 256 − Maskenwert (/26 → .192). In welchem Block liegt jede Adresse?"
+   "Tipp": "[[f:Blockgröße = 256 − Maskenwert]] (/26 → .192). In welchem Block liegt jede Adresse?"
   },
   {
    "id": "v2-3-1-gateway-falsch",
@@ -600,7 +600,7 @@
     "Quelle::3.1.3.6"
    ],
    "Question": "Was ist beim Subnetting mit IPv6 anders als mit IPv4?",
-   "Back": "<table><tr><th></th><th>IPv4</th><th>IPv6</th></tr><tr><td>Zählen</td><td>dezimal</td><td>hexa&shy;dezimal</td></tr><tr><td>Broadcast</td><td>ja</td><td>nein</td></tr><tr><td>Hosts</td><td>2ⁿ − 2 berechnen</td><td>nicht nötig</td></tr><tr><td>Teilnetz</td><td>je nach Bedarf</td><td>/64</td></tr></table>Mehr: [[wiki:IPv6]], [[wiki:Subnetz]]"
+   "Back": "<table><tr><th></th><th>IPv4</th><th>IPv6</th></tr><tr><td>Zählen</td><td>dezimal</td><td>hexa&shy;dezimal</td></tr><tr><td>Broadcast</td><td>ja</td><td>nein</td></tr><tr><td>Hosts</td><td>[[f:2ⁿ − 2]] berechnen</td><td>nicht nötig</td></tr><tr><td>Teilnetz</td><td>je nach Bedarf</td><td>/64</td></tr></table>Mehr: [[wiki:IPv6]], [[wiki:Subnetz]]"
   },
   {
    "id": "v2-3-1-ipv6-subnetz-anzahl",
@@ -613,9 +613,9 @@
    "Question": "Ein Anbieter teilt dir ein /56 zu. Wie viele /64-Netze kannst du daraus bilden?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "256",
-   "Example": "64 − 56 = <b>8 Bit</b><br>2⁸ = <b>256</b>",
-   "Back": "Zum Vergleich: Ein /48 ergibt 2¹⁶ = <b>65.536</b> Netze. Mehr: [[wiki:IPv6]]",
-   "Tipp": "Anzahl = 2ⁿ<br>n = neues Präfix − altes Präfix"
+   "Example": "[[f:64 − 56 = <b>8 Bit</b>]]<br>[[f:2⁸ = <b>256</b>]]",
+   "Back": "Zum Vergleich: Ein /48 ergibt [[f:2¹⁶ = <b>65.536</b>]] Netze. Mehr: [[wiki:IPv6]]",
+   "Tipp": "[[f:Anzahl = 2ⁿ]]<br>[[f:n = neues Präfix − altes Präfix]]"
   },
   {
    "id": "v2-3-1-ipv6-subnetz-praefix",
@@ -628,9 +628,9 @@
    "Question": "Du teilst ein /48 in 16 gleich große Bereiche. Welches Präfix haben sie?",
    "Note": "Nur die Zahl hinter dem Schrägstrich eingeben",
    "Answer": "52",
-   "Example": "16 = 2⁴ → <b>4 Bit</b><br>48 + 4 = <b>52</b>",
+   "Example": "[[f:16 = 2⁴]] → <b>4 Bit</b><br>[[f:48 + 4 = <b>52</b>]]",
    "Back": "4 Bit sind genau <b>eine Hexziffer</b>. Darum zählt nur die erste Ziffer im 4. Block. Mehr: [[wiki:IPv6]]",
-   "Tipp": "Wie viele Bits brauchst du für 16 Bereiche (2ⁿ = 16)? Die Bits kommen zum Präfix dazu."
+   "Tipp": "Wie viele Bits brauchst du für 16 Bereiche ([[f:2ⁿ = 16]])? Die Bits kommen zum Präfix dazu."
   },
   {
    "id": "v2-3-1-ipv6-subnetz-teilen",
@@ -644,7 +644,7 @@
    "Question": "Teile 2001:db8:10::/48 in 16 Bereiche mit /52. Nenne die ersten drei und den letzten.",
    "Warning": "<b>Achtung:</b> 2001:db8:10:<b>1</b>:: bedeutet im 4. Block <b>0001</b>, nicht 1000.",
    "Back": "[[svg:ipv6-subnetz-52]]Mehr: [[wiki:IPv6]]",
-   "Tipp": "Schreibe den 4. Block vierstellig.<br>4 Bit = eine Hexziffer: Nur die erste Ziffer zählt hoch, von 0 bis f."
+   "Tipp": "Schreibe den 4. Block vierstellig.<br>[[f:4 Bit = eine Hexziffer]]: Nur die erste Ziffer zählt hoch, von 0 bis f."
   },
   {
    "id": "v2-3-1-ipv6-subnetz-bestimmen",
@@ -805,9 +805,9 @@
    "Question": "Eigener Server: 4.800 € Kauf + 80 € pro Monat. Cloud: 280 € pro Monat. Nach wie vielen Monaten sind die Kosten gleich?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "24",
-   "Example": "4.800 + 80 × m = 280 × m<br>4.800 = 200 × m<br>m = <b>24 Monate</b>",
+   "Example": "[[f:4.800 + 80 × m = 280 × m]]<br>[[f:4.800 = 200 × m]]<br>[[f:m = <b>24 Monate</b>]]",
    "Back": "Vorher ist die <b>Cloud</b> günstiger, danach der <b>eigene Server</b>. Mehr: [[wiki:Gewinnschwelle|Break-even-Point]]",
-   "Tipp": "Kauf + Monatskosten × m = Cloudkosten × m<br>Nach m auflösen."
+   "Tipp": "[[f:Kauf + Monatskosten × m = Cloudkosten × m]]<br>Nach m auflösen."
   },
   {
    "id": "v2-3-1-ki-arten",
@@ -870,7 +870,7 @@
    "Question": "Ein Server soll 20 virtuelle Desktops mit je 8 GB RAM tragen, dazu 10 GB für den Hypervisor und 20 % Reserve. Wie viel GB RAM sind nötig?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "204",
-   "Example": "20 × 8 = 160 GB<br>160 + 10 = 170 GB<br>170 × 1,2 = <b>204 GB</b>",
+   "Example": "[[f:20 × 8 = 160 GB]]<br>[[f:160 + 10 = 170 GB]]<br>[[f:170 × 1,2 = <b>204 GB</b>]]",
    "Back": "Gekauft wird die nächste verfügbare Größe, zum Beispiel 256 GB. Mehr: [[wiki:Hypervisor]]",
    "Tipp": "Erst alle Desktops, dann den Hypervisor addieren. Die Reserve kommt auf die <b>Summe</b>."
   },
@@ -968,7 +968,7 @@
    ],
    "Question": "Wie heißen die zwei fehlenden Teile der IPv6-Adresse?",
    "Front": "[[svg:ipv6-aufbau?Präfix;Interface-ID]]",
-   "Back": "48 + 16 + 64 = <b>128 Bit</b>.<br>Mehr: [[wiki:IPv6]]"
+   "Back": "[[f:48 + 16 + 64 = <b>128 Bit</b>]].<br>Mehr: [[wiki:IPv6]]"
   },
   {
    "id": "v2-3-1-ipv6-subnetz-luecke",

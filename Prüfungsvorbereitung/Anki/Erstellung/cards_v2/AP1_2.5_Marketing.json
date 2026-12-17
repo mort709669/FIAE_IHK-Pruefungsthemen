@@ -99,7 +99,7 @@
    "Question": "Reisender: 2.400 € Fixum + 3 % Provision. Handelsvertreter: 9 % Provision. Bei welchem Umsatz in € kosten beide gleich viel?",
    "Note": "Nur die Zahl ohne Punkt eingeben",
    "Answer": "40000",
-   "Example": "2.400 + 0,03 × U = 0,09 × U<br>2.400 = 0,06 × U<br>U = <b>40.000 €</b>",
+   "Example": "[[f:2.400 + 0,03 × U = 0,09 × U]]<br>[[f:2.400 = 0,06 × U]]<br>[[f:U = <b>40.000 €</b>]]",
    "Back": "Darüber ist der <b>Reisende</b> günstiger, darunter der <b>Handelsvertreter</b>. Mehr: [[wiki:Handelsvertreter]]",
    "Tipp": "Stelle für beide eine Kostenformel mit dem Umsatz U auf und setze sie <b>gleich</b>."
   }

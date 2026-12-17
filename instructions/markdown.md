@@ -11,6 +11,20 @@
 - Statistics: use real data with source, period and retrieval date, or label them as fictional.
 - Never invent sources or results. If fetching or validation isn't possible, tell the user.
 
+## Formulas and Calculations
+
+Applies to every formula and calculation: in prose, tables, lists, exercises and summaries. Anki cards use `[[f:…]]` instead of the HTML, see `anki-karten.md`.
+
+- No `$` or `$$` (the GitHub app doesn't render them) and no code blocks or inline code. Wrap each formula in `<span class="formel">…</span>`; the font comes from `assets/markdown-menu.css`, GitHub shows its normal font.
+- Example: `<span class="formel"><var>P</var><sub>zu</sub> =&nbsp;270&nbsp;W&nbsp;/&nbsp;0,90 =&nbsp;**300&nbsp;W**</span>`
+- `<var>` only for symbols and abbreviations used as variables (`P`, `n`, `FEZ`). Words, numbers and units stay upright.
+- Powers as `<sup>`, indices as `<sub>`; no `²`, `ⁿ`, `^` or `P(zu)`. Use `−` and `≈`; for multiplication and division keep the signs the entry already uses (`×` or `·`; `/`, `:` or `÷`).
+- `&nbsp;` between number and unit and after `=` and operators. Keep a normal space before `=`, in long formulas and in tables with 3+ columns also before operators, so that lines break there on phones.
+- One calculation: its own line or inside the sentence. Several steps: a list, one step per bullet. Three or more labeled steps: a table with two columns (`Schritt | Rechnung`, `Position | Rechnung`).
+- Text stays outside the span: labels (`Höhe:`), conclusions (`→ reicht`) and notes in parentheses.
+- Don't chain different values with `=`: write `340 / 1.020 = 0,333 h` and `0,333 h × 60 = 20 min` as two formulas.
+- Not a formula: definitions (`Router = L3`), program code, pseudocode and its variables, addresses, hash values and aligned bit patterns. They stay as text or code.
+
 ## Diagrams
 
 - Draw every diagram as SVG. Don't use Mermaid or downloaded raster images (PNG, JPEG, WebP).
@@ -29,5 +43,6 @@ These rules don't apply to the user's own drawings (for example `*.drawio.svg`).
 - Don't rely on color alone: add a label or a legend, and use solid and dashed lines for different line types.
 - Arrowheads: `<marker orient="auto">`. Don't use `auto-start-reverse` (some renderers draw it wrong); for two-way arrows, define a second, mirrored marker.
 - Font: `font-family="Segoe UI, Helvetica, Arial, sans-serif"`, at least 12 px.
+- Formulas and calculations: `font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif"` on the `<text>` or on a `<tspan>` around the formula part, 1 px larger than the surrounding text, variables in `<tspan font-style="italic">`. Labels, position names (`= Bezugspreis`) and code keep the normal font.
 - Keep numbers and definitions in the Markdown as well (for example a table with the activity list). For pure flows, a descriptive alt text is enough.
 - Validate: render the final SVG on a dark (`#0d1117`) and a light (`#ffffff`) background. All text must be readable and nothing may be clipped or overlap.

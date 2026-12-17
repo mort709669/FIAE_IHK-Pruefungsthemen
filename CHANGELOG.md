@@ -4,8 +4,8 @@ Alle Änderungen an den **Hefteinträgen** ([`Abschlussprüfung Teil 1`](Pr%C3%B
 
 | Aktueller Stand | Version | Datum |
 |---|:---:|:---:|
-| 📖 **Gesamt** (Hefteinträge und Karten) | **v1.2.2** | 17.12.2026 |
-| 🃏 **Anki-Karten** | **v1.2.1** | 17.12.2026 |
+| 📖 **Gesamt** (Hefteinträge und Karten) | **v1.3.0** | 17.12.2026 |
+| 🃏 **Anki-Karten** | **v1.2.2** | 17.12.2026 |
 
 <details>
 <summary><b>Was bedeuten die Versionsnummern?</b></summary>
@@ -24,6 +24,27 @@ Eine Version besteht aus drei Stellen: `vGROSS.MITTEL.KLEIN`. Wird eine Stelle e
 - Die **Anki-Version** steigt nur, wenn sich die Karten ändern. Sie steht im Namen der Importdatei. Ist sie neuer als deine, lohnt sich ein neuer Import.
 
 </details>
+
+<br>
+
+---
+
+<br>
+
+## v1.3.0
+
+_17.12.2026_
+
+### 📖 Hefteinträge
+
+- [1.1.2.2 Netzplantechnik](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.1%20Projektmanagement/1.1.2%20Pl%C3%A4ne-Diagramme/1.1.2.2%20Netzplantechnik.md) korrigiert: Der kritische Pfad hat den **kleinsten** Gesamtpuffer, nicht immer GP = 0. Bei einem vorgegebenen Endtermin kann der SEZ des letzten Vorgangs vom FEZ abweichen, mit Rechenbeispiel und neuer Grafik.
+- **Formeln und Rechnungen** haben in allen Einträgen und Grafiken dieselbe Schreibweise, mit Hoch- und Tiefstellung und ohne Matheblöcke. Sie sind auch in der GitHub-App lesbar.
+
+<br>
+
+### 🃏 Anki-Karten (v1.2.2)
+
+- Karten 12 und 14 zum Netzplan korrigiert, Formeln und Rechnungen wie in den Hefteinträgen. Dafür die Karten aus [`Anki/Import`](Pr%C3%BCfungsvorbereitung/Anki/Import) neu importieren.
 
 <br>
 

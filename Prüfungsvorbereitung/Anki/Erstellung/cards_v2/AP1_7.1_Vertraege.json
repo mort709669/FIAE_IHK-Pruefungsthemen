@@ -131,9 +131,9 @@
    "Question": "Das SLA verspricht 99,5 % Verfügbarkeit im Monat (30 Tage, rund um die Uhr). Wie viele Stunden Ausfall sind erlaubt?",
    "Note": "Zahl mit Komma",
    "Answer": "3,6",
-   "Example": "30 · 24 = 720 h<br>0,5 % von 720 = <b>3,6 h</b>",
+   "Example": "[[f:30 · 24 = 720 h]]<br>[[f:0,5 % von 720 = <b>3,6 h</b>]]",
    "Back": "Fällt der Dienst 5 Stunden aus, ist das SLA <b>verletzt</b>. Mehr: [[wiki:Verfügbarkeit]]",
-   "Tipp": "Monat in Stunden umrechnen. Erlaubter Ausfall = Stunden × (100 % − Verfügbarkeit)"
+   "Tipp": "Monat in Stunden umrechnen. [[f:Erlaubter Ausfall = Stunden × (100 % − Verfügbarkeit)]]"
   },
   {
    "id": "v2-7-1-vertragsstoerungen",
@@ -197,9 +197,9 @@
    ],
    "Question": "Eine GmbH zahlt 2.000 € 90 Tage zu spät an ein Systemhaus. Annahme: Basiszins 2 %, 360 Tage pro Jahr. Wie viel Euro Verzugszinsen fallen an?",
    "Answer": "55",
-   "Example": "B2B: 9 Prozentpunkte über Basiszins<br>9 % + 2 % = 11 %<br>2.000 · 0,11 · 90 / 360 = <b>55 €</b>",
+   "Example": "B2B: 9 Prozentpunkte über Basiszins<br>[[f:9 % + 2 % = 11 %]]<br>[[f:2.000 · 0,11 · 90 / 360 = <b>55 €</b>]]",
    "Back": "Bei <b>Verbrauchern</b> sind es 5 Prozentpunkte über dem Basiszins. Zwischen Unternehmen kommen pauschal <b>40 €</b> dazu. Mehr: [[link:https://www.gesetze-im-internet.de/bgb/__288.html|§ 288 BGB]]",
-   "Tipp": "Zwischen Unternehmen: Basiszins + 9 Prozentpunkte<br>Zinsen = Betrag × Zinssatz × Tage : 360"
+   "Tipp": "Zwischen Unternehmen: [[f:Basiszins + 9 Prozentpunkte]]<br>[[f:Zinsen = Betrag × Zinssatz × Tage : 360]]"
   },
   {
    "id": "v2-7-1-mahnverfahren",

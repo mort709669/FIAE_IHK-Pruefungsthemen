@@ -121,7 +121,7 @@
    ],
    "Question": "Welches Angebot ist günstiger?",
    "Front": "<b>A:</b> Listenpreis 500 €, 20 % Rabatt, 3 % Skonto, 15 € Fracht<br><b>B:</b> Listenpreis 420 €, frei Haus, kein Nachlass",
-   "Example": "Angebot A: 500 − 100 = 400 €<br>400 − 12 = 388 €<br>388 + 15 = <b>403 €</b><br>Angebot B: <b>420 €</b>",
+   "Example": "Angebot A: [[f:500 − 100 = 400 €]]<br>[[f:400 − 12 = 388 €]]<br>[[f:388 + 15 = <b>403 €</b>]]<br>Angebot B: <b>420 €</b>",
    "Back": "<div class=\"result\">Angebot A ist 17 € günstiger</div>Vergleiche immer den <b>Bezugspreis</b>, nicht den Listenpreis. Mehr: [[wiki:Angebotsvergleich]]",
    "Tipp": "Rechne für beide den <b>Bezugspreis</b> aus: erst Rabatt, dann Skonto abziehen, zuletzt die Fracht dazu."
   },
@@ -136,9 +136,9 @@
    "Question": "2 % Skonto bei Zahlung in 14 Tagen, sonst 30 Tage netto. Wie hoch ist der Skontozinssatz pro Jahr (Näherung, 360 Tage)?",
    "Note": "Nur die Zahl eingeben (Prozent)",
    "Answer": "45",
-   "Example": "Skontosatz × 360 : (Zahlungsziel − Skontofrist)<br>2 × 360 : (30 − 14) = 720 : 16 = <b>45 %</b>",
+   "Example": "[[f:Skontosatz × 360 : (Zahlungsziel − Skontofrist)]]<br>[[f:2 × 360 : (30 − 14) = 720 : 16 = <b>45 %</b>]]",
    "Back": "Skonto nutzen lohnt sich fast immer, oft sogar mit Bankkredit. Mehr: [[wiki:Skonto]]",
-   "Tipp": "Skontosatz × 360 : (Zahlungsziel − Skontofrist)"
+   "Tipp": "[[f:Skontosatz × 360 : (Zahlungsziel − Skontofrist)]]"
   },
   {
    "id": "v2-2-3-nutzwert-vorgehen",
@@ -148,7 +148,7 @@
     "Quelle::2.3.3"
    ],
    "Question": "Wie gehst du bei einer Nutzwertanalyse vor?",
-   "Back": "<ol><li><b>Kriterien</b> festlegen</li><li><b>gewichten</b> (Summe 100 %)</li><li><b>Punkte</b> je Angebot vergeben</li><li>Gewicht × Punkte = <b>Teilnutzwert</b></li><li>addieren → <b>höchster Nutzwert</b> gewinnt</li></ol>Mehr: [[wiki:Nutzwertanalyse]]"
+   "Back": "<ol><li><b>Kriterien</b> festlegen</li><li><b>gewichten</b> (Summe 100 %)</li><li><b>Punkte</b> je Angebot vergeben</li><li>[[f:Gewicht × Punkte = <b>Teilnutzwert</b>]]</li><li>addieren → <b>höchster Nutzwert</b> gewinnt</li></ol>Mehr: [[wiki:Nutzwertanalyse]]"
   },
   {
    "id": "v2-2-3-nutzwert-rechnen",
@@ -161,9 +161,9 @@
    "Question": "Berechne den Nutzwert: Preis 40 % (4 Punkte), Leistung 35 % (3 Punkte), Service 25 % (5 Punkte).",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "3,9",
-   "Example": "1,60 + 1,05 + 1,25 = <b>3,90</b>",
+   "Example": "[[f:1,60 + 1,05 + 1,25 = <b>3,90</b>]]",
    "Back": "[[svg:nutzwert]]Mehr: [[wiki:Nutzwertanalyse]]",
-   "Tipp": "Gewicht × Punkte für jedes Kriterium, dann alles addieren. 40 % = 0,40"
+   "Tipp": "[[f:Gewicht × Punkte]] für jedes Kriterium, dann alles addieren. [[f:40 % = 0,40]]"
   },
   {
    "id": "v2-2-3-nutzwert-kritik",

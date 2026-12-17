@@ -106,7 +106,7 @@
     "Quelle::4.3.2"
    ],
    "Question": "Warum kann ein 32-Bit-System normalerweise nur 4 GiB RAM nutzen?",
-   "Back": "Mit 32 Bit gibt es <b>2³² Adressen</b> (rund 4,3 Milliarden). Jede Adresse steht für <b>1 Byte</b>, also sind es <b>4 GiB</b>.<br>64-Bit-Systeme können weit mehr adressieren. Mehr: [[wiki:64-Bit-Architektur]]"
+   "Back": "Mit 32 Bit gibt es <b>[[f:2³² Adressen]]</b> (rund 4,3 Milliarden). Jede Adresse steht für <b>1 Byte</b>, also sind es <b>4 GiB</b>.<br>64-Bit-Systeme können weit mehr adressieren. Mehr: [[wiki:64-Bit-Architektur]]"
   },
   {
    "id": "v2-4-3-os-empfehlung",

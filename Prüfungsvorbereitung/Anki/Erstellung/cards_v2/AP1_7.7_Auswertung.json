@@ -25,7 +25,7 @@
    ],
    "Question": "Wie berechnest du absolute und relative Abweichung?",
    "Warning": "<b>Achtung:</b> Geteilt wird durch das <b>Soll</b>, nicht durch das Ist.",
-   "Back": "<div class=\"result\">Absolut = Ist − Soll</div><div class=\"result\">Relativ = (Ist − Soll) / Soll · 100</div>Bei Kosten und Zeit gilt: <b>positiv</b> = überschritten, <b>negativ</b> = besser als geplant.<br>Mehr: [[wiki:Soll-Ist-Vergleich]]"
+   "Back": "<div class=\"result\">[[f:Absolut = Ist − Soll]]</div><div class=\"result\">[[f:Relativ = (Ist − Soll) / Soll · 100]]</div>Bei Kosten und Zeit gilt: <b>positiv</b> = überschritten, <b>negativ</b> = besser als geplant.<br>Mehr: [[wiki:Soll-Ist-Vergleich]]"
   },
   {
    "id": "v2-7-7-abweichung-prozent",
@@ -37,9 +37,9 @@
    ],
    "Question": "Geplant waren 40 Stunden, gebraucht wurden 52. Wie hoch ist die relative Abweichung in Prozent?",
    "Answer": "30",
-   "Example": "52 − 40 = 12 h<br>12 / 40 · 100 = <b>30 %</b>",
+   "Example": "[[f:52 − 40 = 12 h]]<br>[[f:12 / 40 · 100 = <b>30 %</b>]]",
    "Back": "Der Aufwand wurde um 30 % <b>überschritten</b>. Mehr: [[wiki:Soll-Ist-Vergleich]]",
-   "Tipp": "(Ist − Plan) : Plan × 100"
+   "Tipp": "[[f:(Ist − Plan) : Plan × 100]]"
   },
   {
    "id": "v2-7-7-abweichung-kosten",
@@ -52,9 +52,9 @@
    "Question": "Budget 6.000 €, tatsächliche Kosten 5.400 €. Wie hoch ist die relative Abweichung in Prozent?",
    "Note": "Vorzeichen mit eingeben",
    "Answer": "-10",
-   "Example": "5.400 − 6.000 = −600 €<br>−600 / 6.000 · 100 = <b>−10 %</b>",
+   "Example": "[[f:5.400 − 6.000 = −600 €]]<br>[[f:−600 / 6.000 · 100 = <b>−10 %</b>]]",
    "Back": "Das Projekt blieb <b>unter</b> dem Budget. Mehr: [[wiki:Soll-Ist-Vergleich]]",
-   "Tipp": "(Ist − Plan) : Plan × 100<br>Achte auf das Vorzeichen."
+   "Tipp": "[[f:(Ist − Plan) : Plan × 100]]<br>Achte auf das Vorzeichen."
   },
   {
    "id": "v2-7-7-abweichungsanalyse",
@@ -87,9 +87,9 @@
    "Question": "Festpreis 6.534 € netto. Ist: 52 h zu je 80 €, Material 2.000 €, Reise 250 €, Gemeinkosten 10 %. Wie hoch ist das Ergebnis in Euro?",
    "Note": "Verlust mit Minuszeichen, ohne Tausenderpunkt",
    "Answer": "-517",
-   "Example": "52 · 80 = 4.160<br>+ 2.000 + 250 = 6.410<br>+ 10 % = 7.051 Selbstkosten<br>6.534 − 7.051 = <b>−517 €</b>",
+   "Example": "[[f:52 · 80 = 4.160]]<br>[[f:+ 2.000 + 250 = 6.410]]<br>[[f:+ 10 % = 7.051 Selbstkosten]]<br>[[f:6.534 − 7.051 = <b>−517 €</b>]]",
    "Back": "Beim <b>Festpreis</b> trägt der Anbieter das Risiko. Mehr: [[wiki:Nachkalkulation]]",
-   "Tipp": "Einzelkosten addieren, Gemeinkosten aufschlagen. Ergebnis = Festpreis − Selbstkosten"
+   "Tipp": "Einzelkosten addieren, Gemeinkosten aufschlagen. [[f:Ergebnis = Festpreis − Selbstkosten]]"
   },
   {
    "id": "v2-7-7-nachkalkulation-folgen",

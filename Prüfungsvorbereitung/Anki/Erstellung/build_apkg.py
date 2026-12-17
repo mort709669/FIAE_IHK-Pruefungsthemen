@@ -4,7 +4,7 @@ Voraussetzung: pip install genanki anki
 Aufruf:        python build_apkg.py                              -> ../Import/FIAE-AP1_anki-cards_v<VERSION>.apkg
                python build_apkg.py --check cards_v2/datei.json  -> nur prüfen
 
-Vor dem Bauen VERSION erhöhen (Regeln in CHANGELOG.md). Die Importdatei der vorigen Version wird gelöscht.
+Vor dem Bauen VERSION prüfen (Regeln in instructions/versioning.md). Die Importdatei der vorigen Version wird gelöscht.
 
 Kartentypen ("type" in der JSON, Standard "basic"):
   basic      Frage -> Antwort, Notiztyp "**Simple Modern**"
@@ -20,6 +20,7 @@ Jede Karte erhält automatisch das Tag "Typ::<Art>". Platzhalter in Feldern:
   [[svg:name?Feld;Feld]]     Diagramm mit Lücken (nur in "Front"); die Rückseite zeigt automatisch die Lösung
   [[wiki:Titel|Text]]        Link auf die deutsche Wikipedia ("|Text" ist optional)
   [[link:https://…|Text]]    Link auf eine andere Seite
+  [[f:P = U × I]]            Formel oder Rechnung, siehe formeln(): ^ für Hochzahlen, FAZ(D) für FAZ mit Index D
 
 Die Antwort wird beim Bauen gegliedert (siehe gliedern()): Absätze, nummerierte Zeilen ("1) …"),
 Vor- und Nachteile ("+ …", "− …", "✔ …", "✘ …"), Begriffe ("<b>Begriff:</b> …") und Signalwörter
@@ -52,7 +53,7 @@ import genanki
 
 from diagrams_v2 import render
 
-VERSION = "1.2.1"
+VERSION = "1.2.2"
 
 HERE = Path(__file__).parent
 TEMPLATE = HERE / "template"
@@ -268,6 +269,35 @@ def links(value: str) -> str:
                   lambda m: f'<a href="{escape(m[1])}">{m[2]}</a>', value)
 
 
+HOCH = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ", "0123456789n")
+# Formelzeichen, die in Formeln kursiv stehen. Wörter, Zahlen und Einheiten bleiben gerade
+VARIABLE = re.compile(r"(?<![A-Za-zÄÖÜäöüß&])(?<!\d )(FAZ|FEZ|SAZ|SEZ|GP|FP|TCO|[DPUInmx])(?![A-Za-zÄÖÜäöüß])")
+RECHENZEICHEN = "×/+−:·"
+
+
+def formeln(value: str) -> str:
+    """Ersetzt [[f:P = U × I]] durch eine gesetzte Formel (Schrift in style.css, .formel).
+
+    Geschützte Leerzeichen sorgen dafür, dass nur vor "=" umgebrochen wird, in langen Teilen auch vor Rechenzeichen.
+    """
+    def setzen(m: re.Match) -> str:
+        t = re.sub("[⁰¹²³⁴⁵⁶⁷⁸⁹ⁿ]+", lambda h: f"<sup>{h[0].translate(HOCH)}</sup>", m[1])
+        t = re.sub(r"\^(?:\(([^()]*)\)|(\w+))", lambda h: f"<sup>{h[1] or h[2]}</sup>", t)
+        t = re.sub(r"\b(FAZ|FEZ|SAZ|SEZ)\((\w+)\)", r"\1<sub>\2</sub>", t)
+        t = VARIABLE.sub(r"<var>\1</var>", t)
+        teile = []
+        for teil in re.split(r" (?=(?:=|≈|≤|&lt;|&gt;) )", t):
+            if len(re.sub(r"<[^>]+>", "", teil)) <= 22:
+                teil = teil.replace(" ", "&nbsp;")
+            else:
+                teil = re.sub(rf"(?<=[=≈{RECHENZEICHEN}]) ", "&nbsp;", teil)
+                teil = re.sub(rf"(?<=\d) (?=[^\s=≈{RECHENZEICHEN}])", "&nbsp;", teil)
+            teile.append(teil)
+        return f'<span class="formel">{" ".join(teile)}</span>'
+
+    return re.sub(r"\[\[f:(.*?)\]\]", setzen, value)
+
+
 def entry_titles() -> dict[str, tuple[str, str]]:
     """Titel und GitHub-Link der Hefteinträge: "1.1.1" -> ("Merkmale eines Projekts", "https://…")."""
     titles = {}
@@ -290,7 +320,7 @@ def fuss(tags: list[str], mehr: str, titles: dict[str, tuple[str, str]]) -> str:
 
 
 def clean(value: str) -> str:
-    value = links(render(value))
+    value = links(render(formeln(value)))
     if "[[" in value:
         raise ValueError(f"Unbekannter Platzhalter: {value[value.index('[['):][:60]!r}")
     if "\t" in value:

@@ -61,9 +61,9 @@
    "Question": "Ein Dienst läuft 24/7 (8.760 Stunden im Jahr). Zugesagt sind 99,9 % Verfügbarkeit. Wie viele Stunden darf er im Jahr ausfallen?",
    "Note": "Zahl mit Komma eingeben, zwei Nachkommastellen",
    "Answer": "8,76",
-   "Example": "8.760 × (1 − 0,999) = <b>8,76 Stunden</b>",
+   "Example": "[[f:8.760 × (1 − 0,999) = <b>8,76 Stunden</b>]]",
    "Back": "Jede weitere Neun teilt die erlaubte Ausfallzeit durch 10:[[svg:verfuegbarkeit]]Mehr: [[wiki:Verfügbarkeit]]",
-   "Tipp": "Erlaubter Ausfall = Gesamtzeit × (100 % − Verfügbarkeit)"
+   "Tipp": "[[f:Erlaubter Ausfall = Gesamtzeit × (100 % − Verfügbarkeit)]]"
   },
   {
    "id": "v2-6-1-verfuegbarkeit-ist",
@@ -76,9 +76,9 @@
    "Question": "Ein Server sollte im Monat 720 Stunden laufen und war ungeplant 18 Stunden ausgefallen. Wie viel Prozent Verfügbarkeit sind das?",
    "Note": "Zahl mit Komma eingeben",
    "Answer": "97,5",
-   "Example": "(720 − 18) : 720 = 702 : 720 = 0,975 = <b>97,5 %</b>",
+   "Example": "[[f:(720 − 18) : 720 = 702 : 720 = 0,975 = <b>97,5 %</b>]]",
    "Back": "<b>Geplante</b> Wartung außerhalb der vereinbarten Zeit zählt nicht als Ausfall. Mehr: [[wiki:Service-Level-Agreement]]",
-   "Tipp": "(Sollzeit − Ausfallzeit) : Sollzeit × 100"
+   "Tipp": "[[f:(Sollzeit − Ausfallzeit) : Sollzeit × 100]]"
   },
   {
    "id": "v2-6-1-datenschutz-datensicherheit",
@@ -356,7 +356,7 @@
    "Question": "Ein Konzern mit 2 Mrd. € Jahresumsatz hat Daten ohne Rechtsgrundlage verarbeitet (Stufe 2). Wie viele Millionen Euro beträgt die Obergrenze der Geldbuße?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "80",
-   "Example": "4 % von 2.000 Mio. € = <b>80 Mio. €</b> &gt; 20 Mio. €",
+   "Example": "[[f:4 % von 2.000 Mio. € = <b>80 Mio. €</b> &gt; 20 Mio. €]]",
    "Back": "Bei einem Betrieb mit 5 Mio. € Umsatz wären 4 % nur 200.000 €. Dann gilt die Grenze von <b>20 Mio. €</b>. Mehr: [[link:https://dsgvo-gesetz.de/art-83-dsgvo/|Art. 83 DSGVO]]",
    "Tipp": "Stufe 2: 20 Mio. € oder 4 % vom Jahresumsatz. Es gilt der <b>höhere</b> Betrag."
   },

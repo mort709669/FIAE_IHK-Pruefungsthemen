@@ -3,7 +3,7 @@
 Jeder Baustein (ablauf, kreis, schichten, spalten, ...) zeichnet aus einfachen Listen ein
 Inline-SVG. Erlaubt sind nur currentColor und halbtransparente Füllungen (Hell- und Dunkelmodus).
 Farbkürzel: "" grau, b blau, g grün, o orange, r rot, p lila. "\n" erzwingt einen Umbruch,
-"~" erlaubt eine Trennung im Wort.
+"~" erlaubt eine Trennung im Wort, `P = U × I` in Backticks wird als Formel gesetzt.
 """
 import re
 from html import escape
@@ -13,6 +13,7 @@ BLUE = "#0a84ff"
 RED = "#ff3b30"
 FILL = "rgba(127,127,127,0.12)"
 W = 340
+FORMELZEICHEN = re.compile(r"(?<![A-Za-zÄÖÜäöüß])(FAZ|FEZ|SAZ|SEZ|GP|FP|[DPUIEt])(?![A-Za-zÄÖÜäöüß])")
 MARKE = "\ue001"  # unsichtbares Zeichen vor Wörtern, die in der Lösung farbig erscheinen
 FARBE = {
     "": ("rgba(127,127,127,0.14)", "currentColor"),
@@ -44,7 +45,15 @@ def _text(x, y, s, anchor="middle", size=None, weight=None, opacity=None):
         attrs += f' font-weight="{weight}"'
     if opacity:
         attrs += f' opacity="{opacity}"'
-    return f"<text {attrs}>{escape(str(s))}</text>"
+    return f"<text {attrs}>{_formeln(escape(str(s)))}</text>"
+
+
+def _formeln(s: str) -> str:
+    """Setzt `Formel` in der Formelschrift (style.css, .formel), Formelzeichen kursiv."""
+    if s.count("`") % 2:
+        raise ValueError(f"Formel ohne Ende oder umgebrochen: {s}")
+    return re.sub("`([^`]+)`", lambda m: '<tspan class="formel">'
+                  + FORMELZEICHEN.sub(r'<tspan font-style="italic">\1</tspan>', m[1]) + "</tspan>", s)
 
 
 def _rect(x, y, w, h, stroke="currentColor", width=1.5, fill=FILL, rx=6):
@@ -61,7 +70,7 @@ def _line(x1, y1, x2, y2, stroke="currentColor", width=1.5):
 def _tw(s: str, size: float, bold: bool = False) -> float:
     """Geschätzte Textbreite (reicht für Umbruch und Zentrierung)."""
     total = 0.0
-    for c in s.replace(MARKE, ""):
+    for c in s.replace(MARKE, "").replace("`", ""):
         if c in "iljI.,:;!|'()[]·":
             total += 0.31
         elif c in "ftr- /\"":
@@ -472,8 +481,8 @@ def knoten(nummeriert: bool = False) -> str:
         t = {k: f"({i})" for i, k in enumerate(
             ["SEZ", "D", "FAZ", "GP", "Nr", "FEZ", "Bez", "SAZ", "FP"], 1)}
     else:
-        t = {"FAZ": "FAZ", "FEZ": "FEZ", "Nr": "Nummer", "Bez": "Vorgangsbezeichnung", "D": "Dauer",
-             "FP": "Freier Puffer", "GP": "Gesamtpuffer", "SAZ": "SAZ", "SEZ": "SEZ"}
+        t = {"FAZ": "`FAZ`", "FEZ": "`FEZ`", "Nr": "Nummer", "Bez": "Vorgangsbezeichnung", "D": "Dauer",
+             "FP": "Freier Puffer", "GP": "Gesamtpuffer", "SAZ": "`SAZ`", "SEZ": "`SEZ`"}
     fs = 16
     body = _rect(x0, y0, w, h, rx=2)
     body += _line(x0, y0 + h / 2, x0 + w, y0 + h / 2)
@@ -549,17 +558,17 @@ def netzplan(voll: bool) -> str:
         body += _line(x, y + 29, x + nw, y + 29, sc, 1) + _line(x + 32, y, x + 32, y + 29, sc, 1)
         body += _line(x + 44, y + 29, x + 44, y + nh, sc, 1) + _line(x + 96, y + 29, x + 96, y + nh, sc, 1)
         body += _text(x + 16, y + 20, n, weight=700, size=14) + _text(x + 90, y + 20, name, size=13)
-        body += _text(x + 22, y + 49, f"D={d}", size=12)
+        body += _text(x + 22, y + 49, f"`D={d}`", size=12)
         top, bottom = {}, {}
         if voll:
-            body += _text(x + 70, y + 49, f"FP={v['FP']}", size=12) + _text(x + 122, y + 49, f"GP={v['GP']}", size=12)
-            top = {"FAZ": f"FAZ {v['FAZ']}", "FEZ": f"FEZ {v['FEZ']}"}
-            bottom = {"SAZ": f"SAZ {v['SAZ']}", "SEZ": f"SEZ {v['SEZ']}"}
+            body += _text(x + 70, y + 49, f"`FP={v['FP']}`", size=12) + _text(x + 122, y + 49, f"`GP={v['GP']}`", size=12)
+            top = {"FAZ": f"`FAZ {v['FAZ']}`", "FEZ": f"`FEZ {v['FEZ']}`"}
+            bottom = {"SAZ": f"`SAZ {v['SAZ']}`", "SEZ": f"`SEZ {v['SEZ']}`"}
             wgt, op = 700, None
         else:
-            body += _text(x + 70, y + 49, "FP", size=12, opacity="0.5") + _text(x + 122, y + 49, "GP", size=12, opacity="0.5")
-            top = {"FAZ": "FAZ", "FEZ": "FEZ"}
-            bottom = {"SAZ": "SAZ", "SEZ": "SEZ"}
+            body += _text(x + 70, y + 49, "`FP`", size=12, opacity="0.5") + _text(x + 122, y + 49, "`GP`", size=12, opacity="0.5")
+            top = {"FAZ": "`FAZ`", "FEZ": "`FEZ`"}
+            bottom = {"SAZ": "`SAZ`", "SEZ": "`SEZ`"}
             wgt, op = None, "0.5"
         body += _text(x + 2, y - 6, top["FAZ"], "start", size=13, weight=wgt, opacity=op)
         body += _text(x + nw - 2, y - 6, top["FEZ"], "end", size=13, weight=wgt, opacity=op)
@@ -961,7 +970,7 @@ neu("verkabelung", ablauf, "Standortverteiler", "Primär|zwischen Gebäuden: Gla
 neu("patchweg", ablauf, "PC", "Netzwerkdose|im Raum, z. B. 2.14-A", "Patchfeld|im Schrank, passiv|b", "Switch|aktiv|g", w=240)
 neu("wlan-baender", spalten, "2,4 GHz|große Reichweite|langsamer|viele Störungen|o", "5 GHz|mittlere Reichweite|schneller|weniger Störungen|b", "6 GHz|kleine Reichweite|am schnellsten|kaum Störungen|g", size=13.5)
 neu("stellenwerte", tabelle, [1] * 8, "128|64|32|16|8|4|2|1", "1|0|1|0|0|1|1|0", size=14.5)
-neu("restwert", tabelle, [1.3, 0.8, 0.8], "Rechnung|Ergebnis|Rest ↑", "93 : 2|46|1", "46 : 2|23|0", "23 : 2|11|1", "11 : 2|5|1", "5 : 2|2|1", "2 : 2|1|0", "1 : 2|0|1", size=14.5, w=300)
+neu("restwert", tabelle, [1.3, 0.8, 0.8], "Rechnung|Ergebnis|Rest ↑", "`93 : 2`|46|1", "`46 : 2`|23|0", "`23 : 2`|11|1", "`11 : 2`|5|1", "`5 : 2`|2|1", "`2 : 2`|1|0", "`1 : 2`|0|1", size=14.5, w=300)
 neu("lwl", spalten, "Singlemode|Kern ca. 9 µm|ein Lichtweg|viele Kilometer|zwischen Gebäuden|b", "Multimode|Kern 50 µm|viele Lichtwege|einige 100 m|im Gebäude|o")
 
 
@@ -984,24 +993,24 @@ def stecker(uid) -> str:
 
 
 neu("stecker", stecker)
-neu("leistung", tabelle, [1, 1, 1.4], "Größe|Einheit|Formel", "Leistung P|Watt|P = U × I", "Strom I|Ampere|I = P : U", "Spannung U|Volt|U = P : I", "Energie E|kWh|E = P × t", size=14.5)
+neu("leistung", tabelle, [1, 1, 1.4], "Größe|Einheit|Formel", "Leistung `P`|Watt|`P = U × I`", "Strom `I`|Ampere|`I = P : U`", "Spannung `U`|Volt|`U = P : I`", "Energie `E`|kWh|`E = P × t`", size=14.5)
 neu("daisy-chain", kette, "PC", "Monitor 1", "Monitor 2|MST|b")
 
 
 
 def einheiten(uid) -> str:
     """Zwei Reihen von Einheiten: links mit 1.000, rechts mit 1.024, verbunden nur über Byte."""
-    body = _kasten(90, 4, 160, "Byte", "1 Byte = 8 Bit", "o", 15)[0]
+    body = _kasten(90, 4, 160, "Byte", "`1 Byte = 8 Bit`", "o", 15)[0]
     for x, faktor, namen, f in ((4, "1.000", ("KB", "MB", "GB", "TB"), "b"), (206, "1.024", ("KiB", "MiB", "GiB", "TiB"), "g")):
         m = x + 65
         links = x < 100
         body += _pfeil(m + (40 if links else -40), 57, m, 90, uid)
-        body += _text(m + 36 if links else m - 36, 79, ": " + faktor, "start" if links else "end", 13.5)
+        body += _text(m + 36 if links else m - 36, 79, f"`: {faktor}`", "start" if links else "end", 13.5)
         for i, t in enumerate(namen):
             y = 92 + i * 60
             body += _kasten(x, y, 130, t, "", f, 15, h=34)[0]
             if i:
-                body += _pfeil(m, y - 25, m, y - 2, uid) + _text(m + 8, y - 8, ": " + faktor, "start", 13.5)
+                body += _pfeil(m, y - 25, m, y - 2, uid) + _text(m + 8, y - 8, f"`: {faktor}`", "start", 13.5)
     body += _text(170, 198, "kein", size=13.5) + _text(170, 215, "direkter", size=13.5) + _text(170, 232, "Weg", size=13.5)
     return _wrap(W, 312, body, uid)
 
@@ -1098,8 +1107,8 @@ def tilgung(uid) -> str:
 neu("darlehensarten", tilgung)
 neu("leasing-dreieck", sequenz, "Leasing~geber|Leasing~nehmer", "1>2|überlässt das Gerät zur Nutzung", "2>1|zahlt monatliche Rate", "1>1|Leasinggeber bleibt Eigentümer",
     "2>1|am Ende: Rückgabe, Verlängerung oder Kauf")
-neu("factoring", ablauf, "Rechnung über 30.000 €|fällig in 30 Tagen", "Verkauf an den Factor|zahlt sofort 90 % = 27.000 €|b", "Kunde zahlt an den Factor|nach 30 Tagen", "Rest minus Kosten|3.000 € − 435 € = 2.565 €|g", w=310)
-neu("wirtschaftlich", schichten, [1, 1.6], "> 1|wirtschaftlich|g", "= 1|kostendeckend|o", "< 1|unwirtschaftlich|r", kopf="Ertrag : Aufwand|Bewertung")
+neu("factoring", ablauf, "Rechnung über 30.000 €|fällig in 30 Tagen", "Verkauf an den Factor|zahlt sofort `90 % = 27.000 €`|b", "Kunde zahlt an den Factor|nach 30 Tagen", "Rest minus Kosten|`3.000 € − 435 € = 2.565 €`|g", w=310)
+neu("wirtschaftlich", schichten, [1, 1.6], "`> 1`|wirtschaftlich|g", "`= 1`|kostendeckend|o", "`< 1`|unwirtschaftlich|r", kopf="`Ertrag : Aufwand`|Bewertung")
 neu("abschreibung-linear", balken, "Anschaffung|1200|1.200 €|b", "nach Jahr 1|800|800 €|o", "nach Jahr 2|400|400 €|o", "nach Jahr 3|0|0 €|r")
 
 
@@ -1372,7 +1381,7 @@ neu("nutzungsrecht", baum, "Urheber (nicht übertragbar)", ("einfaches Nutzungsr
 neu("installation", ablauf, "Vorbereiten|Anforderungen, Backup, Lizenz, Treiber|b", "Installieren|Partition, System, Treiber", "Konfigurieren|Netzwerk, Domäne, Benutzer, Updates", "Testen|mit Standardkonto, nach Neustart|o", "Dokumentieren und übergeben||g", w=310, nr=True)
 neu("dateisysteme", schichten, [0.8, 1.1, 1.3], "FAT32|USB-Stick, EFI-Partition|Datei höchstens 4 GiB|r", "exFAT|Stick für Windows und macOS|große Dateien, keine Rechte|o", "NTFS|Windows|Rechte, Journaling|b", "ext4|Linux|Rechte, Journaling|g", "APFS|macOS, iOS|Rechte, Snapshots|p", kopf="System|typisch für|Merkmal")
 neu("mbr-gpt", spalten, "MBR|alter Standard (BIOS)|bis 2 TiB|höchstens 4 primäre Partitionen|", "GPT|moderner Standard (UEFI)|sehr große Datenträger|128 Partitionen unter Windows|g")
-neu("image-rechnung", balken, "von Hand|1800|20 × 90 min = 30 Stunden|r", "mit Image|540|240 + 20 × 15 min = 9 Stunden|g")
+neu("image-rechnung", balken, "von Hand|1800|`20 × 90 min = 30 Stunden`|r", "mit Image|540|`240 + 20 × 15 min = 9 Stunden`|g")
 
 
 def domaene(uid) -> str:
@@ -1656,7 +1665,7 @@ def risikomatrix(uid) -> str:
 
 neu("risikomatrix", risikomatrix)
 neu("risikooptionen", baum, "Risiko behandeln", ("Vermeiden|r", "alten Dienst abschalten"), ("Reduzieren|o", "MFA, Backup, Verschlüsselung"), ("Übertragen|b", "Cyberversicherung, Dienstleister"), ("Akzeptieren|g", "kurzer Ausfall ist tragbar"))
-neu("risikoanalyse", ablauf, "Gefährdungen sammeln|aus der Liste des BSI und per Workshop", "Risiko einschätzen|Häufigkeit × Schaden|o", "Risiko behandeln|vermeiden, reduzieren, übertragen, akzeptieren|b", "Restrisiko tragen|Leitung entscheidet und unterschreibt|r", "ins Sicherheitskonzept aufnehmen||g", w=320)
+neu("risikoanalyse", ablauf, "Gefährdungen sammeln|aus der Liste des BSI und per Workshop", "Risiko einschätzen|`Häufigkeit × Schaden`|o", "Risiko behandeln|vermeiden, reduzieren, übertragen, akzeptieren|b", "Restrisiko tragen|Leitung entscheidet und unterschreibt|r", "ins Sicherheitskonzept aufnehmen||g", w=320)
 
 
 # 6.3 Sicherheitskonzept

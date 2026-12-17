@@ -295,7 +295,7 @@
    "Note": "Nur die Zahl eingeben",
    "Front": "<code>summe = 0</code><br><code>FÜR i = 1 BIS 5</code><br><code>&nbsp;&nbsp;WENN i % 2 == 1 DANN</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;summe = summe + i</code><br><code>&nbsp;&nbsp;ENDE WENN</code><br><code>ENDE FÜR</code><br><code>AUSGABE summe</code>",
    "Answer": "9",
-   "Example": "Nur ungerade Zahlen werden addiert: 1 + 3 + 5 = <b>9</b>",
+   "Example": "Nur ungerade Zahlen werden addiert: [[f:1 + 3 + 5 = <b>9</b>]]",
    "Back": "<code>i % 2 == 1</code> heißt: Der Rest bei Division durch 2 ist 1, also <b>ungerade</b>. Mehr: [[wiki:Schreibtischtest]]",
    "Tipp": "Lege eine Tabelle mit <code>i</code> und <code>summe</code> an. <code>%</code> liefert den Rest der Division."
   },
@@ -327,7 +327,7 @@
    "Question": "Welches Ergebnis liefert <code>17 % 5</code>?",
    "Note": "Nur die Zahl eingeben",
    "Answer": "2",
-   "Example": "17 : 5 = 3 Rest <b>2</b>, denn 3 × 5 = 15",
+   "Example": "[[f:17 : 5 = 3]] Rest <b>2</b>, denn [[f:3 × 5 = 15]]",
    "Back": "Typisch für Modulo: <b>gerade Zahlen</b> erkennen (<code>zahl % 2 == 0</code>) oder Restminuten berechnen (<code>135 % 60 = 15</code>). Mehr: [[wiki:Division mit Rest|Modulo]]",
    "Tipp": "Modulo liefert den <b>Rest</b> der Division. Wie oft passt die 5 ganz hinein?"
   },

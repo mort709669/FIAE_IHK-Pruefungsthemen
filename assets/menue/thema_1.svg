@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="374" height="54" viewBox="0 0 374 54" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="54" viewBox="0 0 368 54" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
   <title>1. Planung und Durchführung: 14 Einträge, 79 Karten, wichtig: 1.1</title>
   <style>@media (prefers-color-scheme: light) { .flaeche { fill: #f7f7fa; stroke: #d5d5de } .text { fill: #3a3a44 } .leise { fill: #6b6b76 } .akzent { fill: #6f4fc0 } .pfeil { stroke: #6b6b76 } }</style>
-  <rect class="flaeche" x="0.5" y="0.5" width="365" height="53" rx="8" fill="#1b1b21" stroke="#38383f"/>
-  <path d="M8.5 0.5 H5 V53.5 H8.5 A8 8 0 0 1 0.5 45.5 V8.5 A8 8 0 0 1 8.5 0.5 Z" fill="#9370db"/>
+  <rect x="1" y="5" width="4" height="44" rx="2" fill="#9370db"/>
   <text x="16" y="33" font-size="17">📅</text>
   <text class="text" x="46" y="23" font-size="15.5" font-weight="600" fill="#d6d6de">1. Planung und Durchführung</text>
   <text class="leise" x="46" y="42" font-size="13" fill="#9a9aa6">14 Einträge · 79 Karten<tspan class="akzent" dx="10" fill="#b7a3ea">wichtig: 1.1</tspan></text>

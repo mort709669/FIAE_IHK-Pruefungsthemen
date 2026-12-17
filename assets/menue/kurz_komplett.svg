@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="368" height="44" viewBox="0 0 368 44" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Komplettübersicht: Alle Themen im Zusammenhang</title>
+  <style>@media (prefers-color-scheme: light) { .flaeche { fill: #f7f7fa; stroke: #d5d5de } .text { fill: #3a3a44 } .leise { fill: #6b6b76 } .akzent { fill: #6f4fc0 } .pfeil { stroke: #6b6b76 } }</style>
+  <rect x="1" y="5" width="4" height="34" rx="2" fill="#2f9bff"/>
+  <text x="16" y="28" font-size="17">🗺️</text>
+  <text class="text" x="46" y="27.5" font-size="15.5" font-weight="600" fill="#d6d6de">Komplettübersicht</text>
+  <path class="pfeil" d="M343 15 l7 7 l-7 7" fill="none" stroke="#9a9aa6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

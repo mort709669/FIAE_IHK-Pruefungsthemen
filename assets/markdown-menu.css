@@ -125,3 +125,20 @@
 .kacheln img { max-width: 100%; }
 .kacheln a:hover img,
 .kacheln a:focus-visible img { filter: brightness(1.15); }
+
+/* Spalten der Themengebiete (<kbd>-Blöcke), wie GitHub sie von selbst zeichnet */
+.spalten kbd {
+  display: inline-block;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 4px;
+  border: 1px solid var(--vscode-panel-border, rgba(128, 128, 128, 0.35));
+  border-radius: 6px;
+  background: rgba(128, 128, 128, 0.08);
+  box-shadow: none;
+  line-height: 10px;
+  vertical-align: middle;
+}
+
+/* Abstand unter den Aufklappzeilen der README, auf GitHub schon vorhanden */
+details:has(> summary > a[name^="klappe-"]) { margin-bottom: 16px; }

@@ -40,14 +40,15 @@
 
 ## 📖 Themengebiete
 
-<p class="kacheln">
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_1.svg" width="374" alt="1. Planung und Durchführung: 14 Einträge, 79 Karten, wichtig: 1.1"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/2.%20Kundenberatung/2.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_2.svg" width="374" alt="2. Kundenberatung: 15 Einträge, 72 Karten"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_3.svg" width="374" alt="3. IT-Systeme: 28 Einträge, 242 Karten, wichtig: 3.1, 3.3, 3.4"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_4.svg" width="374" alt="4. IT-Lösungen: 27 Einträge, 224 Karten, wichtig: 4.1, 4.7, 4.8"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/5.%20Qualit%C3%A4t-Dokumentation/5.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_5.svg" width="374" alt="5. Qualität und Dokumentation: 5 Einträge, 23 Karten"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/6.%20IT-Sicherheit/6.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_6.svg" width="374" alt="6. IT-Sicherheit: 21 Einträge, 187 Karten, wichtig: 6.1, 6.4"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/7.%20Auftragsabschluss/7.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_7.svg" width="374" alt="7. Auftragsabschluss: 18 Einträge, 115 Karten, wichtig: 7.1"></a>
+<p class="kacheln spalten">
+<kbd><a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_1.svg" width="368" alt="1. Planung und Durchführung: 14 Einträge, 79 Karten, wichtig: 1.1"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/2.%20Kundenberatung/2.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_2.svg" width="368" alt="2. Kundenberatung: 15 Einträge, 72 Karten"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_3.svg" width="368" alt="3. IT-Systeme: 28 Einträge, 242 Karten, wichtig: 3.1, 3.3, 3.4"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_4.svg" width="368" alt="4. IT-Lösungen: 27 Einträge, 224 Karten, wichtig: 4.1, 4.7, 4.8"></a></kbd>
+<kbd><a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/5.%20Qualit%C3%A4t-Dokumentation/5.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_5.svg" width="368" alt="5. Qualität und Dokumentation: 5 Einträge, 23 Karten"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/6.%20IT-Sicherheit/6.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_6.svg" width="368" alt="6. IT-Sicherheit: 21 Einträge, 187 Karten, wichtig: 6.1, 6.4"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/7.%20Auftragsabschluss/7.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_7.svg" width="368" alt="7. Auftragsabschluss: 18 Einträge, 115 Karten, wichtig: 7.1"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md"><img src="assets/menue/thema_alle.svg" width="368" alt="Alle Themen: 128 Einträge, 942 Karten"></a></kbd>
 </p>
 
 <details>
@@ -55,19 +56,18 @@
 
 <br>
 
-<p class="kacheln">
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.0__Zusammenfassung__.md"><img src="assets/menue/kurz_1.svg" width="374" alt="1. Planung und Durchführung: Zusammenfassung"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/2.%20Kundenberatung/2.0__Zusammenfassung__.md"><img src="assets/menue/kurz_2.svg" width="374" alt="2. Kundenberatung: Zusammenfassung"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.0__Zusammenfassung__.md"><img src="assets/menue/kurz_3.svg" width="374" alt="3. IT-Systeme: Zusammenfassung"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.0__Zusammenfassung__.md"><img src="assets/menue/kurz_4.svg" width="374" alt="4. IT-Lösungen: Zusammenfassung"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/5.%20Qualit%C3%A4t-Dokumentation/5.0__Zusammenfassung__.md"><img src="assets/menue/kurz_5.svg" width="374" alt="5. Qualität und Dokumentation: Zusammenfassung"></a>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/6.%20IT-Sicherheit/6.0__Zusammenfassung__.md"><img src="assets/menue/kurz_6.svg" width="374" alt="6. IT-Sicherheit: Zusammenfassung"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/7.%20Auftragsabschluss/7.0__Zusammenfassung__.md"><img src="assets/menue/kurz_7.svg" width="374" alt="7. Auftragsabschluss: Zusammenfassung"></a>
+<p class="kacheln spalten">
+<kbd><a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.0__Zusammenfassung__.md"><img src="assets/menue/kurz_1.svg" width="368" alt="1. Planung und Durchführung: Zusammenfassung"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/2.%20Kundenberatung/2.0__Zusammenfassung__.md"><img src="assets/menue/kurz_2.svg" width="368" alt="2. Kundenberatung: Zusammenfassung"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.0__Zusammenfassung__.md"><img src="assets/menue/kurz_3.svg" width="368" alt="3. IT-Systeme: Zusammenfassung"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.0__Zusammenfassung__.md"><img src="assets/menue/kurz_4.svg" width="368" alt="4. IT-Lösungen: Zusammenfassung"></a></kbd>
+<kbd><a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/5.%20Qualit%C3%A4t-Dokumentation/5.0__Zusammenfassung__.md"><img src="assets/menue/kurz_5.svg" width="368" alt="5. Qualität und Dokumentation: Zusammenfassung"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/6.%20IT-Sicherheit/6.0__Zusammenfassung__.md"><img src="assets/menue/kurz_6.svg" width="368" alt="6. IT-Sicherheit: Zusammenfassung"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/7.%20Auftragsabschluss/7.0__Zusammenfassung__.md"><img src="assets/menue/kurz_7.svg" width="368" alt="7. Auftragsabschluss: Zusammenfassung"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/__Komplett%C3%BCbersicht__.md"><img src="assets/menue/kurz_komplett.svg" width="368" alt="Komplettübersicht: Alle Themen im Zusammenhang"></a></kbd>
 </p>
 
 </details>
-
-<br>
 
 <details>
 <summary><a name="klappe-wichtig"><img src="assets/menue/klappe_wichtig.svg" width="92%" height="44" align="middle" alt="Themen nach Wichtigkeit"></a></summary>

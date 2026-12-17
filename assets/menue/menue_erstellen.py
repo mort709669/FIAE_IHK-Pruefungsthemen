@@ -32,7 +32,8 @@ KARTEN = {
     "klappe_wichtig": ("⭐", None), "klappe_kurz": ("📝", None), "klappe_diagramm": ("🃏", None), "klappe_bauen": ("🛠️", None),
 }
 PUNKTE = ("🎓", "🔍", "🃏")  # Symbole der drei Punkte im Hinweisbanner
-THEMEN = {"1": "📅", "2": "💬", "3": "💻", "4": "🛠️", "5": "✅", "6": "🔒", "7": "🤝"}
+THEMEN = {"1": "📅", "2": "💬", "3": "💻", "4": "🛠️", "5": "✅", "6": "🔒", "7": "🤝",
+          "alle": "📖", "komplett": "🗺️"}
 PFEILE = {
     "seite": "M343 {a} l7 7 l-7 7",
     "runter": "M345 {b} v14 m-6 -6 l6 6 l6 -6",
@@ -69,12 +70,16 @@ def karte(symbol, farbe, alt, pfeil):
     ])
 
 
-def flach(symbol, farbe, alt, pfeil, zweizeilig):
-    """Flache Karte für lange Listen. Zweizeilig steht unten der Untertitel, "wichtig: …" darin farbig."""
+def flach(symbol, farbe, alt, pfeil, zweizeilig, spalte=False):
+    """Flache Karte für lange Listen. Zweizeilig steht unten der Untertitel, "wichtig: …" darin farbig.
+
+    spalte: Die Karte steht mit anderen in einem <kbd>-Block. GitHub zeichnet um den Block einen Rahmen mit Hintergrund,
+    deshalb hat die Karte selbst keinen. So stehen am PC zwei Spalten mit je vier Karten nebeneinander, am Handy untereinander.
+    """
     titel, _, unter = alt.partition(": ")
     h = 54 if zweizeilig else 44
     zeilen = [
-        *rahmen(h, farbe),
+        *([f'<rect x="1" y="5" width="4" height="{h - 10}" rx="2" fill="{farbe}"/>'] if spalte else rahmen(h, farbe)),
         f'<text x="16" y="{h // 2 + 6}" font-size="17">{symbol}</text>',
         f'<text class="text" x="46" y="{23 if zweizeilig else 27.5}" font-size="15.5" font-weight="600" fill="#d6d6de">{escape(titel)}</text>',
     ]
@@ -82,7 +87,8 @@ def flach(symbol, farbe, alt, pfeil, zweizeilig):
         unter, _, wichtig = unter.partition(", wichtig: ")
         zusatz = f'<tspan class="akzent" dx="10" fill="#b7a3ea">wichtig: {escape(wichtig)}</tspan>' if wichtig else ""
         zeilen.append(f'<text class="leise" x="46" y="42" font-size="13" fill="#9a9aa6">{escape(unter.replace(", ", " · "))}{zusatz}</text>')
-    return svg(f'width="374" height="{h}" viewBox="0 0 374 {h}"', alt, HELL, [*zeilen, pfeil_rechts(pfeil, h // 2)])
+    groesse = f'width="368" height="{h}" viewBox="0 0 368 {h}"' if spalte else f'width="374" height="{h}" viewBox="0 0 374 {h}"'
+    return svg(groesse, alt, HELL, [*zeilen, pfeil_rechts(pfeil, h // 2)])
 
 
 def klappe(symbol, alt):
@@ -155,9 +161,9 @@ def main():
         else:
             pfeil = "runter" if link.startswith("#") else "extern" if link.startswith("http") else "seite"
             if name.startswith("thema_"):
-                inhalt = flach(THEMEN[name[-1]], VIOLETT, alt, pfeil, True)
+                inhalt = flach(THEMEN[name.split("_")[1]], VIOLETT, alt, pfeil, True, spalte=True)
             elif name.startswith("kurz_"):
-                inhalt = flach(THEMEN[name[-1]], BLAU, alt, pfeil, False)
+                inhalt = flach(THEMEN[name.split("_")[1]], BLAU, alt, pfeil, False, spalte=True)
             elif name.startswith("uebung_"):
                 inhalt = flach("🧮", GRUEN, alt, pfeil, False)
             else:

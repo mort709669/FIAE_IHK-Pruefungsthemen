@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+  <title>Kurzfassungen aller Themen</title>
+  <style>@media (prefers-color-scheme: light) { .flaeche { fill: #f7f7fa; stroke: #d5d5de } .text { fill: #3a3a44 } .leise { fill: #6b6b76 } .akzent { fill: #6f4fc0 } .pfeil { stroke: #6b6b76 } } @media (max-width: 480px) { .breit { display: none } }</style>
+  <rect class="flaeche" x="0.5" y="0.5" width="100%" height="43" rx="8" fill="#1b1b21" stroke="#38383f" style="width:calc(100% - 1px)"/>
+  <text x="13" y="28.5" font-size="17">📝</text>
+  <text class="text" x="44" y="27.5" font-size="15" font-weight="600" fill="#d6d6de">Kurzfassungen aller Themen</text>
+  <svg x="100%" overflow="visible"><text class="leise breit" x="-38" y="26.8" font-size="13" text-anchor="end" fill="#9a9aa6">aufklappen</text><path class="pfeil" d="M-28 19 l6 6 l6 -6" fill="none" stroke="#9a9aa6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</svg>

@@ -121,61 +121,7 @@
 
 .ap1-menu details li > a:hover { background: var(--hover); }
 
-/* Kacheln im Schnelleinstieg der README.
-   Ohne dieses CSS (zum Beispiel auf GitHub) bleibt eine normale Tabelle mit vier Feldern übrig. */
-.kacheln table {
-  table-layout: fixed;
-  border-collapse: separate;
-  border-spacing: 12px;
-  margin: 0 -12px;
-  width: calc(100% + 24px);
-}
-
-.kacheln tr { background: none; border: 0; }
-
-.kacheln td {
-  padding: 14px 18px;
-  border: 1px solid var(--vscode-panel-border, rgba(128, 128, 128, 0.35));
-  border-left: 4px solid #2f9bff;
-  border-radius: 8px;
-  line-height: 1.6;
-}
-
-/* Farben wie im Logo */
-.kacheln tr:first-child td:last-child { border-left-color: #2fd08a; }
-.kacheln tr:last-child td:first-child { border-left-color: #ff9a1f; }
-.kacheln tr:last-child td:last-child { border-left-color: #c06bff; }
-
-.kacheln td:hover { background: var(--vscode-list-hoverBackground, rgba(128, 128, 128, 0.18)); }
-.kacheln b { font-size: 1.1em; }
-.kacheln a { text-decoration: none; }
-
-/* Links als Buttons. Auf GitHub erscheint <kbd> von selbst als kleine Taste. */
-.kacheln td { --knopf: #2f9bff; }
-.kacheln tr:first-child td:last-child { --knopf: #2fd08a; }
-.kacheln tr:last-child td:first-child { --knopf: #ff9a1f; }
-.kacheln tr:last-child td:last-child { --knopf: #c06bff; }
-
-.kacheln kbd {
-  display: inline-block;
-  padding: 4px 10px;
-  border: 1px solid color-mix(in srgb, var(--knopf) 30%, transparent);
-  border-radius: 6px;
-  background: linear-gradient(135deg,
-    color-mix(in srgb, var(--knopf) 50%, transparent),
-    color-mix(in srgb, var(--knopf) 14%, transparent));
-  box-shadow: none;
-  color: var(--vscode-foreground, inherit);
-  font-family: inherit;
-  font-size: 0.95em;
-  line-height: 1.4;
-  cursor: pointer;
-}
-
-.kacheln a:hover kbd,
-.kacheln a:focus-visible kbd {
-  border-color: color-mix(in srgb, var(--knopf) 60%, transparent);
-  background: linear-gradient(135deg,
-    color-mix(in srgb, var(--knopf) 75%, transparent),
-    color-mix(in srgb, var(--knopf) 35%, transparent));
-}
+/* Menükarten der README: Grafiken (assets/menue), hier nur Breite und Hover */
+.kacheln img { max-width: 100%; }
+.kacheln a:hover img,
+.kacheln a:focus-visible img { filter: brightness(1.15); }

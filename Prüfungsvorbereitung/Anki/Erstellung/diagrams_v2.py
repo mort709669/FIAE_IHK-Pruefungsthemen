@@ -904,11 +904,12 @@ neu("speicherhierarchie", pyramide, "Cache|r", "RAM|o", "SSD|b", "HDD, NAS, Band
 
 
 def raid(uid) -> str:
-    """RAID 0, 1, 5 und 6 mit Datenblöcken."""
+    """RAID 0, 1, 5, 6 und 10 mit Datenblöcken."""
     body, y = "", 0
     for titel, platten in (("RAID 0 – schnell, kein Schutz", [["A1", "A3"], ["A2", "A4"]]), ("RAID 1 – gespiegelt", [["A1", "A2"], ["A1", "A2"]]),
                            ("RAID 5 – eine Platte darf ausfallen", [["A1", "B1", "P"], ["A2", "P", "C1"], ["P", "B2", "C2"]]),
-                           ("RAID 6 – zwei Platten dürfen ausfallen", [["A1", "P", "Q"], ["A2", "Q", "C1"], ["P", "B1", "C2"], ["Q", "B2", "P"]])):
+                           ("RAID 6 – zwei Platten dürfen ausfallen", [["A1", "P", "Q"], ["A2", "Q", "C1"], ["P", "B1", "C2"], ["Q", "B2", "P"]]),
+                           ("RAID 10 – gespiegelt und verteilt", [["A1", "A3"], ["A1", "A3"], ["A2", "A4"], ["A2", "A4"]])):
         body += _text(4, y + 18, titel, "start", 14.5, 700)
         for i, p in enumerate(platten):
             x = 4 + i * 84

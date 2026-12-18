@@ -972,7 +972,7 @@
    "nr": 734,
    "type": "eingabe",
    "tags": [
-    "Quelle::6.4.8",
+    "Quelle::3.3.1",
     "Rechnen"
    ],
    "Question": "RAID 10 aus vier Platten mit je 1 TB. Wie viele TB sind nutzbar?",
@@ -986,7 +986,7 @@
    "nr": 735,
    "type": "basic",
    "tags": [
-    "Quelle::6.4.8"
+    "Quelle::3.3.1"
    ],
    "Question": "Was unterscheidet Hardware-RAID und Software-RAID? Was ist JBOD?",
    "Back": "<ul><li><b>Hardware-RAID:</b> eigener <b>Controller</b>, entlastet die CPU, teurer. Bei Defekt braucht man oft den gleichen Controller.</li><li><b>Software-RAID:</b> macht das <b>Betriebssystem</b>, günstig</li><li><b>JBOD:</b> mehrere Platten <b>ohne</b> RAID, <b>keine</b> Ausfallsicherheit</li></ul>Mehr: [[wiki:RAID]]"

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="344" viewBox="0 0 860 344" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Wie weit die Lizenz einer eingebundenen Bibliothek auf das eigene Programm wirkt</title>
+<text x="145" y="24" font-size="16" fill="#9370db" font-weight="bold">Starkes Copyleft</text>
+<text x="145" y="44" font-size="14" fill="#9370db">GPL</text>
+<rect x="10" y="56" width="270" height="178" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="145" y="79" font-size="13" fill="#333333" font-weight="bold">Programm, das verkauft wird</text>
+<rect x="24" y="90" width="242" height="60" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="145.0" y="116.2" font-size="14" fill="#333333" font-weight="bold">Eigener Code</text>
+<text x="145.0" y="134.1" font-size="13" fill="#333333">muss auch unter die GPL</text>
+<rect x="24" y="162" width="242" height="60" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="145.0" y="188.2" font-size="14" fill="#333333" font-weight="bold">GPL-Bibliothek</text>
+<text x="145.0" y="206.1" font-size="13" fill="#333333">Quellcode bereitstellen</text>
+<text x="145" y="260" font-size="13" fill="#9370db">In proprietärer Software nutzbar?</text>
+<text x="145" y="281" font-size="15" fill="#9370db" font-weight="bold">nein</text>
+<text x="430" y="24" font-size="16" fill="#9370db" font-weight="bold">Schwaches Copyleft</text>
+<text x="430" y="44" font-size="14" fill="#9370db">LGPL</text>
+<rect x="295" y="56" width="270" height="178" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="430" y="79" font-size="13" fill="#333333" font-weight="bold">Programm, das verkauft wird</text>
+<rect x="309" y="90" width="242" height="60" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="430.0" y="116.2" font-size="14" fill="#333333" font-weight="bold">Eigener Code</text>
+<text x="430.0" y="134.1" font-size="13" fill="#333333">darf geschlossen bleiben</text>
+<rect x="309" y="162" width="242" height="60" rx="6" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="430.0" y="188.2" font-size="14" fill="#333333" font-weight="bold">LGPL-Bibliothek</text>
+<text x="430.0" y="206.1" font-size="13" fill="#333333">Änderungen daran offenlegen</text>
+<text x="430" y="260" font-size="13" fill="#9370db">In proprietärer Software nutzbar?</text>
+<text x="430" y="281" font-size="15" fill="#9370db" font-weight="bold">ja, unter Bedingungen</text>
+<text x="715" y="24" font-size="16" fill="#9370db" font-weight="bold">Permissiv</text>
+<text x="715" y="44" font-size="14" fill="#9370db">MIT, BSD, Apache</text>
+<rect x="580" y="56" width="270" height="178" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="715" y="79" font-size="13" fill="#333333" font-weight="bold">Programm, das verkauft wird</text>
+<rect x="594" y="90" width="242" height="60" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="715.0" y="116.2" font-size="14" fill="#333333" font-weight="bold">Eigener Code</text>
+<text x="715.0" y="134.1" font-size="13" fill="#333333">darf geschlossen bleiben</text>
+<rect x="594" y="162" width="242" height="60" rx="6" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="715.0" y="188.2" font-size="14" fill="#333333" font-weight="bold">MIT-Bibliothek</text>
+<text x="715.0" y="206.1" font-size="13" fill="#333333">Lizenztext, Urhebervermerk beilegen</text>
+<text x="715" y="260" font-size="13" fill="#9370db">In proprietärer Software nutzbar?</text>
+<text x="715" y="281" font-size="15" fill="#9370db" font-weight="bold">ja</text>
+<rect x="90" y="310" width="26" height="22" rx="4" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="126" y="326" font-size="13" fill="#9370db" text-anchor="start">Copyleft wirkt: Pflicht zum Offenlegen</text>
+<rect x="470" y="310" width="26" height="22" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+<text x="506" y="326" font-size="13" fill="#9370db" text-anchor="start">kein Copyleft: darf geschlossen bleiben</text>
+</svg>

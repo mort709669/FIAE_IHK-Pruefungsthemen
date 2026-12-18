@@ -4,7 +4,7 @@
    in VS Code zusätzlich über "markdown.styles" in .vscode/settings.json.
    Die Farben kommen in VS Code aus dem Theme, sonst gelten die Ersatzwerte hinter dem Komma.
    Das Menü-CSS wirkt nur innerhalb von <div class="ap1-menu">. Ganz unten stehen Regeln für alle Seiten:
-   Formeln sowie Textfarbe und Fettdruck in VS Code. */
+   Formeln und Hinweisblöcke sowie Textfarbe und Fettdruck in VS Code. */
 
 .ap1-menu {
   margin-bottom: 24px;
@@ -147,6 +147,31 @@ details:has(> summary > a[name^="klappe-"]) { margin-bottom: 16px; }
 /* Formeln in den Hefteinträgen. GitHub kennt die Schrift nicht und zeigt sie in der normalen Textschrift */
 .formel { font-family: Cambria, "Cambria Math", "STIX Two Text", Georgia, serif; font-size: 1.12em; }
 .formel sub, .formel sup { font-size: 0.7em; line-height: 0; }
+
+/* Hinweisblöcke (> [!IMPORTANT] usw.) in den Hefteinträgen. GitHub färbt sie selbst.
+   In VS Code setzt die Erweiterung "yahyabatulu.vscode-markdown-alert" die Klassen. Ohne sie steht [!IMPORTANT] als Text da.
+   Die englische Überschrift ist hier ausgeblendet, das Symbol bleibt. */
+.markdown-alert { --farbe: #539bf5; }
+.markdown-alert.important { --farbe: #986ee2; }
+.markdown-alert.tip { --farbe: #57ab5a; }
+.markdown-alert.warning { --farbe: #c69026; }
+.markdown-alert.caution { --farbe: #e5534b; }
+
+.markdown-alert {
+  position: relative;
+  margin: 0 0 16px;
+  padding: 10px 16px 10px 44px;
+  border: 0;
+  border-left: 4px solid var(--farbe);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--farbe) 14%, transparent);
+}
+
+.markdown-alert > span { position: absolute; left: 14px; top: 14px; font-size: 0; }
+.markdown-alert .markdown-alert-icon { margin: 0; fill: var(--farbe); }
+.markdown-alert > p { margin-top: 0; }
+.markdown-alert > :last-child { margin-bottom: 0; }
+.markdown-alert > p:first-of-type > strong:first-child { color: var(--farbe); }
 
 /* VS Code, dunkles Design: Text etwas gedämpft, damit er nicht zu fett wirkt. Überschriften und Fettes bleiben heller */
 body.vscode-dark { color: #d4d4d4; }

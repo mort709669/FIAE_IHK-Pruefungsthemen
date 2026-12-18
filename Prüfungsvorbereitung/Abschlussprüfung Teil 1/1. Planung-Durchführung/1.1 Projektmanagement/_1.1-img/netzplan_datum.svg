@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="922" height="500" viewBox="0 0 922 500" role="img" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Netzplan Kellerbau mit Datum ab Montag, 06.09.2027: FAZ und SAZ sind der Beginn, FEZ und SEZ das Ende eines Arbeitstags, Dauer und Puffer bleiben in Arbeitstagen, Projektende Freitag, 22.10.2027</title>
+  <defs><marker id="k" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="8.4" refY="7" orient="auto"><path d="M0,0 L14,7 L0,14 z" fill="#9370db"/></marker><marker id="n" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="6.6" refY="5.5" orient="auto"><path d="M0,0 L11,5.5 L0,11 z" fill="#9e9e9e"/></marker></defs>
+  <path d="M202,206 H243" fill="none" stroke="#9370db" stroke-width="4" marker-end="url(#k)"/>
+  <path d="M438,206 H461 V118 H479" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#n)"/>
+  <path d="M438,206 H461 V296 H479" fill="none" stroke="#9370db" stroke-width="4" marker-end="url(#k)"/>
+  <path d="M674,118 H697 V206 H715" fill="none" stroke="#9e9e9e" stroke-width="2" marker-end="url(#n)"/>
+  <path d="M674,296 H697 V206 H715" fill="none" stroke="#9370db" stroke-width="4" marker-end="url(#k)"/>
+  <rect x="12" y="150" width="190" height="28" fill="#a5d6a7"/>
+  <rect x="12" y="178" width="190" height="56" fill="#ececff"/>
+  <rect x="12" y="234" width="190" height="28" fill="#90caf9"/>
+  <line x1="12" y1="178" x2="202" y2="178" stroke="#9370db" stroke-width="1"/>
+  <line x1="12" y1="206" x2="202" y2="206" stroke="#9370db" stroke-width="1"/>
+  <line x1="12" y1="234" x2="202" y2="234" stroke="#9370db" stroke-width="1"/>
+  <line x1="44" y1="178" x2="44" y2="206" stroke="#9370db" stroke-width="1"/>
+  <line x1="107" y1="150" x2="107" y2="178" stroke="#9370db" stroke-width="1"/>
+  <line x1="107" y1="234" x2="107" y2="262" stroke="#9370db" stroke-width="1"/>
+  <line x1="75" y1="206" x2="75" y2="234" stroke="#9370db" stroke-width="1"/>
+  <line x1="139" y1="206" x2="139" y2="234" stroke="#9370db" stroke-width="1"/>
+  <text x="20" y="169" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">06.09.</tspan></text>
+  <text x="194" y="169" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">10.09.</tspan></text>
+  <text x="28" y="197" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">1</text>
+  <text x="123" y="197" font-size="13" text-anchor="middle" fill="#333333">Fundament errichten</text>
+  <text x="43" y="225" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">5</tspan></text>
+  <text x="107" y="225" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">0</tspan></text>
+  <text x="170" y="225" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">0</tspan></text>
+  <text x="20" y="253" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">06.09.</tspan></text>
+  <text x="194" y="253" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">10.09.</tspan></text>
+  <rect x="12" y="150" width="190" height="112" fill="none" stroke="#9370db" stroke-width="3"/>
+  <rect x="248" y="150" width="190" height="28" fill="#a5d6a7"/>
+  <rect x="248" y="178" width="190" height="56" fill="#ececff"/>
+  <rect x="248" y="234" width="190" height="28" fill="#90caf9"/>
+  <line x1="248" y1="178" x2="438" y2="178" stroke="#9370db" stroke-width="1"/>
+  <line x1="248" y1="206" x2="438" y2="206" stroke="#9370db" stroke-width="1"/>
+  <line x1="248" y1="234" x2="438" y2="234" stroke="#9370db" stroke-width="1"/>
+  <line x1="280" y1="178" x2="280" y2="206" stroke="#9370db" stroke-width="1"/>
+  <line x1="343" y1="150" x2="343" y2="178" stroke="#9370db" stroke-width="1"/>
+  <line x1="343" y1="234" x2="343" y2="262" stroke="#9370db" stroke-width="1"/>
+  <line x1="311" y1="206" x2="311" y2="234" stroke="#9370db" stroke-width="1"/>
+  <line x1="375" y1="206" x2="375" y2="234" stroke="#9370db" stroke-width="1"/>
+  <text x="256" y="169" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">13.09.</tspan></text>
+  <text x="430" y="169" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">23.09.</tspan></text>
+  <text x="264" y="197" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">2</text>
+  <text x="359" y="197" font-size="13" text-anchor="middle" fill="#333333">Kanalisationsanschlüsse</text>
+  <text x="279" y="225" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">9</tspan></text>
+  <text x="343" y="225" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">0</tspan></text>
+  <text x="406" y="225" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">0</tspan></text>
+  <text x="256" y="253" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">13.09.</tspan></text>
+  <text x="430" y="253" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">23.09.</tspan></text>
+  <rect x="248" y="150" width="190" height="112" fill="none" stroke="#9370db" stroke-width="3"/>
+  <rect x="484" y="62" width="190" height="28" fill="#a5d6a7"/>
+  <rect x="484" y="90" width="190" height="56" fill="#ececff"/>
+  <rect x="484" y="146" width="190" height="28" fill="#90caf9"/>
+  <line x1="484" y1="90" x2="674" y2="90" stroke="#9370db" stroke-width="1"/>
+  <line x1="484" y1="118" x2="674" y2="118" stroke="#9370db" stroke-width="1"/>
+  <line x1="484" y1="146" x2="674" y2="146" stroke="#9370db" stroke-width="1"/>
+  <line x1="516" y1="90" x2="516" y2="118" stroke="#9370db" stroke-width="1"/>
+  <line x1="579" y1="62" x2="579" y2="90" stroke="#9370db" stroke-width="1"/>
+  <line x1="579" y1="146" x2="579" y2="174" stroke="#9370db" stroke-width="1"/>
+  <line x1="547" y1="118" x2="547" y2="146" stroke="#9370db" stroke-width="1"/>
+  <line x1="611" y1="118" x2="611" y2="146" stroke="#9370db" stroke-width="1"/>
+  <text x="492" y="81" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">24.09.</tspan></text>
+  <text x="666" y="81" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">30.09.</tspan></text>
+  <text x="500" y="109" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">3</text>
+  <text x="595" y="109" font-size="13" text-anchor="middle" fill="#333333">Kellerboden ausgießen</text>
+  <text x="515" y="137" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">5</tspan></text>
+  <text x="579" y="137" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">7</tspan></text>
+  <text x="642" y="137" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">7</tspan></text>
+  <text x="492" y="165" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">05.10.</tspan></text>
+  <text x="666" y="165" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">11.10.</tspan></text>
+  <rect x="484" y="62" width="190" height="112" fill="none" stroke="#9e9e9e" stroke-width="1.5"/>
+  <rect x="484" y="240" width="190" height="28" fill="#a5d6a7"/>
+  <rect x="484" y="268" width="190" height="56" fill="#ececff"/>
+  <rect x="484" y="324" width="190" height="28" fill="#90caf9"/>
+  <line x1="484" y1="268" x2="674" y2="268" stroke="#9370db" stroke-width="1"/>
+  <line x1="484" y1="296" x2="674" y2="296" stroke="#9370db" stroke-width="1"/>
+  <line x1="484" y1="324" x2="674" y2="324" stroke="#9370db" stroke-width="1"/>
+  <line x1="516" y1="268" x2="516" y2="296" stroke="#9370db" stroke-width="1"/>
+  <line x1="579" y1="240" x2="579" y2="268" stroke="#9370db" stroke-width="1"/>
+  <line x1="579" y1="324" x2="579" y2="352" stroke="#9370db" stroke-width="1"/>
+  <line x1="547" y1="296" x2="547" y2="324" stroke="#9370db" stroke-width="1"/>
+  <line x1="611" y1="296" x2="611" y2="324" stroke="#9370db" stroke-width="1"/>
+  <text x="492" y="259" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">24.09.</tspan></text>
+  <text x="666" y="259" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">11.10.</tspan></text>
+  <text x="500" y="287" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">4</text>
+  <text x="595" y="287" font-size="13" text-anchor="middle" fill="#333333">Kellerwände hochziehen</text>
+  <text x="515" y="315" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">12</tspan></text>
+  <text x="579" y="315" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">0</tspan></text>
+  <text x="642" y="315" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">0</tspan></text>
+  <text x="492" y="343" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">24.09.</tspan></text>
+  <text x="666" y="343" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">11.10.</tspan></text>
+  <rect x="484" y="240" width="190" height="112" fill="none" stroke="#9370db" stroke-width="3"/>
+  <rect x="720" y="150" width="190" height="28" fill="#a5d6a7"/>
+  <rect x="720" y="178" width="190" height="56" fill="#ececff"/>
+  <rect x="720" y="234" width="190" height="28" fill="#90caf9"/>
+  <line x1="720" y1="178" x2="910" y2="178" stroke="#9370db" stroke-width="1"/>
+  <line x1="720" y1="206" x2="910" y2="206" stroke="#9370db" stroke-width="1"/>
+  <line x1="720" y1="234" x2="910" y2="234" stroke="#9370db" stroke-width="1"/>
+  <line x1="752" y1="178" x2="752" y2="206" stroke="#9370db" stroke-width="1"/>
+  <line x1="815" y1="150" x2="815" y2="178" stroke="#9370db" stroke-width="1"/>
+  <line x1="815" y1="234" x2="815" y2="262" stroke="#9370db" stroke-width="1"/>
+  <line x1="783" y1="206" x2="783" y2="234" stroke="#9370db" stroke-width="1"/>
+  <line x1="847" y1="206" x2="847" y2="234" stroke="#9370db" stroke-width="1"/>
+  <text x="728" y="169" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">FAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">12.10.</tspan></text>
+  <text x="902" y="169" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">FEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">22.10.</tspan></text>
+  <text x="736" y="197" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">5</text>
+  <text x="831" y="197" font-size="13" text-anchor="middle" fill="#333333">Kellerwände isolieren</text>
+  <text x="751" y="225" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">D</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">9</tspan></text>
+  <text x="815" y="225" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">FP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">0</tspan></text>
+  <text x="878" y="225" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="middle" fill="#333333"><tspan font-style="italic">GP</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">0</tspan></text>
+  <text x="728" y="253" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="start" fill="#333333"><tspan font-style="italic">SAZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">12.10.</tspan></text>
+  <text x="902" y="253" font-size="14" font-family="Cambria, Cambria Math, STIX Two Text, Georgia, serif" text-anchor="end" fill="#333333"><tspan font-style="italic">SEZ</tspan> <tspan font-weight="bold" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">22.10.</tspan></text>
+  <rect x="720" y="150" width="190" height="112" fill="none" stroke="#9370db" stroke-width="3"/>
+  <text x="12" y="24" font-size="16" fill="#9370db" font-weight="bold">Netzplan mit Datum: Kellerbau ab Montag, 06.09.2027</text>
+  <line x1="12" y1="46" x2="52" y2="46" stroke="#9370db" stroke-width="4"/>
+  <text x="60" y="51" font-size="13" fill="#9370db">kritischer Pfad</text>
+  <line x1="180" y1="46" x2="220" y2="46" stroke="#9e9e9e" stroke-width="2"/>
+  <text x="228" y="51" font-size="13" fill="#9370db">Vorgang mit Puffer</text>
+  <text x="12" y="132" font-size="13" fill="#9370db">Start: Mo 06.09. morgens</text>
+  <text x="12" y="284" font-size="13" fill="#9370db">Fr 10.09. abends fertig,</text>
+  <text x="12" y="301" font-size="13" fill="#9370db">Nachfolger startet am</text>
+  <text x="12" y="318" font-size="13" fill="#9370db">nächsten Arbeitstag Mo 13.09.</text>
+  <text x="720" y="116" font-size="13" fill="#9370db">FAZ = Arbeitstag nach dem</text>
+  <text x="720" y="133" font-size="13" fill="#9370db">größten FEZ (30.09./11.10.)</text>
+  <text x="720" y="284" font-size="13" fill="#9370db">Ende: Fr 22.10. abends</text>
+  <text x="248" y="284" font-size="13" fill="#9370db">SEZ = Arbeitstag vor dem</text>
+  <text x="248" y="301" font-size="13" fill="#9370db">kleinsten SAZ (05.10./24.09.)</text>
+  <rect x="12" y="380" width="215" height="28" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+  <rect x="12" y="408" width="215" height="56" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="119" y="399" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">Termine (FAZ, SAZ)</text>
+  <text x="119" y="431" font-size="13" text-anchor="middle" fill="#333333">Beginn des Arbeitstags,</text>
+  <text x="119" y="451" font-size="13" text-anchor="middle" fill="#333333">also morgens</text>
+  <rect x="239" y="380" width="215" height="28" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+  <rect x="239" y="408" width="215" height="56" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="346" y="399" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">Termine (FEZ, SEZ)</text>
+  <text x="346" y="431" font-size="13" text-anchor="middle" fill="#333333">Ende des Arbeitstags,</text>
+  <text x="346" y="451" font-size="13" text-anchor="middle" fill="#333333">also abends</text>
+  <rect x="466" y="380" width="215" height="28" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <rect x="466" y="408" width="215" height="56" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="573" y="399" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">Zeitspannen (D, FP, GP)</text>
+  <text x="573" y="431" font-size="13" text-anchor="middle" fill="#333333">bleiben Zahlen in</text>
+  <text x="573" y="451" font-size="13" text-anchor="middle" fill="#333333">Arbeitstagen</text>
+  <rect x="693" y="380" width="215" height="28" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+  <rect x="693" y="408" width="215" height="56" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+  <text x="800" y="399" font-size="14" text-anchor="middle" fill="#333333" font-weight="bold">Kalender</text>
+  <text x="800" y="431" font-size="13" text-anchor="middle" fill="#333333">Wochenenden und Feiertage</text>
+  <text x="800" y="451" font-size="13" text-anchor="middle" fill="#333333">überspringen</text>
+  <text x="12" y="488" font-size="12" fill="#9370db">Gearbeitet wird montags bis freitags. Jahr 2027 im Knoten weggelassen.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="500" viewBox="0 0 820 500" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Reihenfolge der Rechte bei Mängeln: zuerst Nacherfüllung, nach erfolgloser Frist Rücktritt oder Minderung</title>
+<defs><marker id="p" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="11" refX="12" refY="5.5" orient="auto"><path d="M0 0L13 5.5L0 11Z" fill="#9e9e9e"/></marker></defs>
+<rect x="310" y="8" width="200" height="36" rx="18" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="410" y="31" font-size="14" fill="#333333" font-weight="bold">Sache hat einen Mangel</text>
+<path d="M410 44V68" fill="none" stroke="#9e9e9e" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#p)"/>
+<rect x="190" y="69" width="440" height="92" rx="8" fill="#ffe082" stroke="#9370db" stroke-width="2"/>
+<text x="410.0" y="103.1" font-size="16" fill="#333333" font-weight="bold">1. Nacherfüllung (immer zuerst)</text>
+<text x="410.0" y="121.6" font-size="13" fill="#333333">Nachbesserung (Reparatur) oder Ersatzlieferung</text>
+<text x="410.0" y="139.2" font-size="13" fill="#333333">Kauf: Käufer wählt, Werkvertrag: Unternehmer wählt</text>
+<path d="M410 161V189" fill="none" stroke="#9e9e9e" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#p)"/>
+<rect x="270" y="190" width="280" height="42" rx="20" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="410" y="216" font-size="14" fill="#333333" font-weight="bold">Angemessene Frist erfolglos?</text>
+<path d="M550 211H628" fill="none" stroke="#9e9e9e" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#p)"/>
+<text x="588" y="203" font-size="13" fill="#9370db" font-weight="bold">nein</text>
+<rect x="630" y="185" width="180" height="52" rx="8" fill="#a5d6a7" stroke="#9370db" stroke-width="2"/>
+<text x="720.0" y="207.2" font-size="14" fill="#333333" font-weight="bold">Mangel behoben</text>
+<text x="720.0" y="225.1" font-size="13" fill="#333333">Vertrag bleibt bestehen</text>
+<path d="M410 232V258" fill="none" stroke="#9e9e9e" stroke-width="2.2"/>
+<text x="420" y="250" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">ja</text>
+<path d="M410 258H135V286" fill="none" stroke="#9e9e9e" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#p)"/>
+<path d="M410 258V286" fill="none" stroke="#9e9e9e" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#p)"/>
+<path d="M410 258H685V286" fill="none" stroke="#9e9e9e" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#p)"/>
+<rect x="10" y="288" width="250" height="88" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="135.0" y="320.1" font-size="16" fill="#333333" font-weight="bold">2. Rücktritt</text>
+<text x="135.0" y="338.6" font-size="13" fill="#333333">Ware zurück, Geld zurück</text>
+<text x="135.0" y="356.2" font-size="13" fill="#333333">nur bei erheblichem Mangel</text>
+<rect x="285" y="288" width="250" height="88" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2"/>
+<text x="410.0" y="320.1" font-size="16" fill="#333333" font-weight="bold">3. Minderung</text>
+<text x="410.0" y="338.6" font-size="13" fill="#333333">Preis wird herabgesetzt</text>
+<text x="410.0" y="356.2" font-size="13" fill="#333333">auch bei unerheblichem Mangel</text>
+<rect x="560" y="288" width="250" height="88" rx="8" fill="#90caf9" stroke="#9370db" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="685.0" y="320.1" font-size="16" fill="#333333" font-weight="bold">Selbstvornahme</text>
+<text x="685.0" y="338.6" font-size="13" fill="#333333">selbst beheben, Kostenersatz</text>
+<text x="685.0" y="356.2" font-size="13" fill="#333333">nur beim Werkvertrag</text>
+<path d="M135 376V388H410V376" fill="none" stroke="#9e9e9e" stroke-width="1.8"/>
+<text x="272.5" y="407" font-size="13" fill="#9370db" font-weight="bold">schließen sich gegenseitig aus</text>
+<text x="410" y="437" font-size="22" fill="#9370db" font-weight="bold">+</text>
+<rect x="10" y="446" width="800" height="46" rx="8" fill="#ececff" stroke="#9370db" stroke-width="2"/>
+<text x="410.0" y="474.0" font-size="14" fill="#333333" font-weight="bold">4. Schadensersatz: zusätzlich möglich bei Verschulden</text>
+</svg>

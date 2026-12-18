@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="586" viewBox="0 0 820 586" font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Aufbau eines Geschäftsbriefs nach DIN 5008, Form A und Form B im Vergleich</title>
+<defs><marker id="e" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#9e9e9e"/></marker><marker id="s" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M10 0L0 4L10 8Z" fill="#9e9e9e"/></marker></defs>
+<text x="201" y="24" font-size="16" fill="#9370db" font-weight="bold">Form A: <tspan font-weight="normal">niedriger Briefkopf</tspan></text>
+<rect x="12" y="40" width="378" height="535" rx="3" fill="none" stroke="#9370db" stroke-width="2"/>
+<rect x="26" y="50" width="350" height="34" rx="4" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="36" y="71.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">1</tspan>  Briefkopf</text>
+<rect x="57" y="98" width="153" height="72" rx="4" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="67" y="130.0" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">2</tspan>  Anschriftfeld</text>
+<text x="67" y="148.0" font-size="12" fill="#333333" text-anchor="start">Zusätze und Anschrift</text>
+<rect x="57" y="180" width="315" height="22" rx="4" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="67" y="195.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">3</tspan>  Bezugszeichen, Datum</text>
+<rect x="57" y="214" width="315" height="21" rx="4" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="67" y="229.0" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">4</tspan>  Betreff</text>
+<text x="368" y="250" font-size="12" fill="#9370db" text-anchor="end">2 Leerzeilen</text>
+<rect x="57" y="257" width="315" height="20" rx="4" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="67" y="271.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">5</tspan>  Anrede</text>
+<rect x="57" y="287" width="315" height="66" rx="4" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="67" y="316.0" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">6</tspan>  Text</text>
+<text x="67" y="334.0" font-size="12" fill="#333333" text-anchor="start">Absätze durch Leerzeile getrennt</text>
+<rect x="57" y="363" width="315" height="20" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+<text x="67" y="377.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">7</tspan>  Grußformel</text>
+<rect x="57" y="393" width="315" height="48" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+<text x="67" y="413.0" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">8</tspan>  Firmenname und Unterschrift</text>
+<text x="67" y="431.0" font-size="12" fill="#333333" text-anchor="start">3 Leerzeilen Platz für die Unterschrift</text>
+<rect x="57" y="451" width="315" height="20" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+<text x="67" y="465.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">9</tspan>  Anlagen</text>
+<rect x="26" y="528" width="350" height="36" rx="4" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="36" y="550.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">10</tspan>  Geschäftsangaben (Fußzeile)</text>
+<path d="M210 98H274" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M262 42V97" stroke="#9370db" stroke-width="1.8"/>
+<path d="M257 41H267" stroke="#9370db" stroke-width="1.8"/>
+<text x="272" y="114" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">32 mm ab</text>
+<text x="272" y="131" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">Blattkante</text>
+<text x="619" y="24" font-size="16" fill="#9370db" font-weight="bold">Form B: <tspan font-weight="normal">hoher Briefkopf</tspan></text>
+<rect x="430" y="40" width="378" height="535" rx="3" fill="none" stroke="#9370db" stroke-width="2"/>
+<rect x="444" y="50" width="350" height="66" rx="4" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="454" y="87.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">1</tspan>  Briefkopf</text>
+<rect x="475" y="130" width="153" height="72" rx="4" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="485" y="162.0" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">2</tspan>  Anschriftfeld</text>
+<text x="485" y="180.0" font-size="12" fill="#333333" text-anchor="start">Zusätze und Anschrift</text>
+<rect x="475" y="212" width="315" height="22" rx="4" fill="#ffe082" stroke="#9370db" stroke-width="1.5"/>
+<text x="485" y="227.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">3</tspan>  Bezugszeichen, Datum</text>
+<rect x="475" y="246" width="315" height="21" rx="4" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="485" y="261.0" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">4</tspan>  Betreff</text>
+<text x="786" y="282" font-size="12" fill="#9370db" text-anchor="end">2 Leerzeilen</text>
+<rect x="475" y="289" width="315" height="20" rx="4" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="485" y="303.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">5</tspan>  Anrede</text>
+<rect x="475" y="319" width="315" height="66" rx="4" fill="#ececff" stroke="#9370db" stroke-width="1.5"/>
+<text x="485" y="348.0" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">6</tspan>  Text</text>
+<text x="485" y="366.0" font-size="12" fill="#333333" text-anchor="start">Absätze durch Leerzeile getrennt</text>
+<rect x="475" y="395" width="315" height="20" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+<text x="485" y="409.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">7</tspan>  Grußformel</text>
+<rect x="475" y="425" width="315" height="48" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+<text x="485" y="445.0" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">8</tspan>  Firmenname und Unterschrift</text>
+<text x="485" y="463.0" font-size="12" fill="#333333" text-anchor="start">3 Leerzeilen Platz für die Unterschrift</text>
+<rect x="475" y="483" width="315" height="20" rx="4" fill="#a5d6a7" stroke="#9370db" stroke-width="1.5"/>
+<text x="485" y="497.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">9</tspan>  Anlagen</text>
+<rect x="444" y="528" width="350" height="36" rx="4" fill="#90caf9" stroke="#9370db" stroke-width="1.5"/>
+<text x="454" y="550.5" font-size="13" fill="#333333" text-anchor="start" xml:space="preserve"><tspan font-weight="bold">10</tspan>  Geschäftsangaben (Fußzeile)</text>
+<path d="M628 130H692" stroke="#9e9e9e" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M680 42V129" stroke="#9370db" stroke-width="1.8"/>
+<path d="M675 41H685" stroke="#9370db" stroke-width="1.8"/>
+<text x="690" y="146" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">50 mm ab</text>
+<text x="690" y="163" font-size="13" fill="#9370db" font-weight="bold" text-anchor="start">Blattkante</text>
+</svg>

@@ -8,6 +8,10 @@
 - Make key terms bold. Put English additions in parentheses, italic: `**Begriff** _(term)_`.
 - Put comparisons and pros/cons in tables.
 - Notes: `> **Merke:** …` (key fact), `> **Faustregel:** …` (rule of thumb), `> **Achtung:** …` (typical mistake or trap).
+- In `Prüfungsvorbereitung/Abschlussprüfung Teil 1/`, put a GitHub alert line directly above the note: `> [!IMPORTANT]` for Merke, `> [!CAUTION]` for Achtung, `> [!TIP]` for Faustregel and Tipp, `> [!NOTE]` for Zusammenhang and Hinweis. Nothing else on that line.
+  - The signal word stands alone, then one sentence per line, each line except the last ending in `<br>`: `> **Merke:**<br>`. Also inside `<details>` and for grey quotes with a signal word (`> **Fiktives Beispiel:**<br>`, `Praxis`, `Aufgabe`).
+  - Chains with 3+ steps that don't fit on one short line: one step per line, starting with `→`. Break long enumerations (`**Zutritt** = …, **Zugang** = …`) the same way.
+  - No alert inside `<details>` (GitHub shows `[!TIP]` as text there) and none for the grey quotes.
 - Statistics: use real data with source, period and retrieval date, or label them as fictional.
 - Never invent sources or results. If fetching or validation isn't possible, tell the user.
 

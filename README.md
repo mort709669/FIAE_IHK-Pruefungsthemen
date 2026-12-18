@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <b>7</b> Themengebiete · <b>33</b> Unterthemen · <b>128</b> Hefteinträge · <b>942</b> Anki-Karten
+  <b>7</b> Themengebiete · <b>33</b> Unterthemen · <b>128</b> Hefteinträge · <b>946</b> Anki-Karten
 </p>
 
 <br>
@@ -43,12 +43,12 @@
 <p class="kacheln spalten">
 <kbd><a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/1.%20Planung-Durchf%C3%BChrung/1.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_1.svg" width="368" alt="1. Planung und Durchführung: 14 Einträge, 79 Karten, wichtig: 1.1"></a><br>
 <a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/2.%20Kundenberatung/2.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_2.svg" width="368" alt="2. Kundenberatung: 15 Einträge, 72 Karten"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_3.svg" width="368" alt="3. IT-Systeme: 28 Einträge, 242 Karten, wichtig: 3.1, 3.3, 3.4"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/3.%20IT-Systeme/3.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_3.svg" width="368" alt="3. IT-Systeme: 28 Einträge, 244 Karten, wichtig: 3.1, 3.3, 3.4"></a><br>
 <a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/4.%20IT-L%C3%B6sungen/4.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_4.svg" width="368" alt="4. IT-Lösungen: 27 Einträge, 224 Karten, wichtig: 4.1, 4.7, 4.8"></a></kbd>
 <kbd><a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/5.%20Qualit%C3%A4t-Dokumentation/5.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_5.svg" width="368" alt="5. Qualität und Dokumentation: 5 Einträge, 23 Karten"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/6.%20IT-Sicherheit/6.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_6.svg" width="368" alt="6. IT-Sicherheit: 21 Einträge, 187 Karten, wichtig: 6.1, 6.4"></a><br>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/6.%20IT-Sicherheit/6.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_6.svg" width="368" alt="6. IT-Sicherheit: 21 Einträge, 189 Karten, wichtig: 6.1, 6.4"></a><br>
 <a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/7.%20Auftragsabschluss/7.0__%C3%9Cbersicht__.md"><img src="assets/menue/thema_7.svg" width="368" alt="7. Auftragsabschluss: 18 Einträge, 115 Karten, wichtig: 7.1"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md"><img src="assets/menue/thema_alle.svg" width="368" alt="Alle Themen: 128 Einträge, 942 Karten"></a></kbd>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md"><img src="assets/menue/thema_alle.svg" width="368" alt="Alle Themen: 128 Einträge, 946 Karten"></a></kbd>
 </p>
 
 <details>

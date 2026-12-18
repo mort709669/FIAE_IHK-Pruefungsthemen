@@ -9,6 +9,7 @@
 | Entry | `X.Y.Z Titel.md` |
 | Nested entry | `X.Y.Z Titel/X.Y.Z.N Titel.md` |
 | Complete overview | `__Komplettübersicht__.md` + `_0-img/` in the AP1 root folder |
+| Keyword index | `__Stichwortverzeichnis__.md` in the AP1 root folder |
 | Images | `_X.Y-img/` in the subtopic folder, also for nested entries (`../_X.Y-img/…`); `_X.0-img/` in the topic folder |
 
 Never use `#` in folder or file names: the GitHub app shows no images in such folders.
@@ -96,14 +97,14 @@ When you add a new entry, also add it to:
 2. `AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md`, section "Themengebiete auf einen Blick", as a list item under its bold subtopic. Keep this section short: one collapsed `<details>` per topic, short names, links only on entries and summaries. Each topic row is an SVG card, `_0-img/menue_N.svg`, so the menu looks the same without CSS and on phones. Update the number of entries and the `wichtig:` label only in the `alt` text, then run `python _0-img/menue_erstellen.py`; it reads the `alt` texts and writes all cards (they switch between light and dark and adapt to the width themselves). Keep `<a name="menue-N">` around the image in `<summary>`: without it GitHub turns the image into a link and a click no longer opens the row. Keep the content as a `>` quote. `assets/markdown-menu.css`, loaded by the `<link>` line above the menu, only adds extras such as "Alles aufklappen"; nothing may depend on it. Don't use `<style>` blocks (GitHub shows their content as text).
 3. both summaries, see below.
 4. the complete overview `__Komplettübersicht__.md`: both diagrams in `_0-img/`, and the tables if a phase, subtopic or cross-chapter thread changes. Do the same when you rename or delete an entry.
+5. the keyword index `__Stichwortverzeichnis__.md`: one line per keyword, alphabetical under its letter (ä = a, ignore hyphens), the keyword itself linked to the `##` or `###` section that explains it, then only the entry number (short lines for phones, no table): `- [**RAID**](…#raid) _(meaning)_ · 3.3.1 · auch [6.4.8](…)`. Link the most detailed entry on the keyword, the others after `auch`. Add synonyms as their own line (`Balkenplan`) and the meaning of abbreviations in italics. Also update it when you rename, move or delete a section.
 
 ## Summary Files
 
 **Whenever you add, change, rename or delete an entry, update its summaries in the same task:** `X.Y.0__Zusammenfassung__.md` and `X.0__Zusammenfassung__.md`. Skip this only if the change doesn't affect the summarized content (for example typos or sources). Use an existing summary as the model.
 
-- **Subtopic summary:** path line, nav links, table of contents, `## Auf einen Blick` (intro, diagram, `> **Zusammenhang:** …`), then one `## X.Y.Z Titel` per entry: 1–3 sentences of definition, the most important table(s) under a bold heading, `**Das Wichtigste:**` with the points from `Prüfungswissen`, and `➡️ [Zum Hefteintrag](…)`.
-- **Topic summary:** same head and `## Auf einen Blick`, then one `## X.Y Titel` per subtopic: one bullet per entry, `> **Zusammenhang:** …` and a link to the subtopic summary.
-- Put `<br>` after every table that is followed by a bold heading.
+- **Subtopic summary:** path line, nav links, table of contents, `## Auf einen Blick` (intro, diagram, a `Zusammenhang` note), then one `## X.Y.Z Titel` per entry: 1–3 sentences of definition, the most important table(s) under a bold heading, `**Das Wichtigste:**` with the points from `Prüfungswissen`, and `➡️ [Zum Hefteintrag](…)`.
+- **Topic summary:** same head and `## Auf einen Blick`, then one `## X.Y Titel` per subtopic: one bullet per entry, a `Zusammenhang` note and a link to the subtopic summary.
 - Only summarize what the entries say. No source markers; the last line is `_Die Quellen stehen in den verlinkten Hefteinträgen._`
 - Diagram `zusammenhaenge.svg` in `_X.Y-img/` or `_X.0-img/`: always for topics, for subtopics only if there is a real flow or structure. Update it when entries or their relations change.
 
@@ -129,13 +130,26 @@ When you add a new entry, also add it to:
 
 ## `<br>`
 
-Goal: tables stand out from the surrounding content at first glance. Put `<br>` on its own line with blank lines around it (except directly under `---`).
+Goal: every new part of an entry is visibly separated from the one before, and what belongs together stays together. Put `<br>` on its own line with blank lines around it (except directly under `---`).
 
-- **Tables, before:** put `<br>` between a table and running text, a list of 2+ items, a code block, a diagram or another table.
-- **Tables, before, optional:** leave it out if only a heading or one short line (about 100 characters, for example `Eingabe: „…“` or `**Formen:**`) stands directly above. A blank line is enough.
-- **Tables, after:** the same rule applies to the content that follows. A source or caption line directly below the table belongs to it; put the `<br>` after that line.
-- **Same pattern:** treat tables in a series of similar sections the same way.
-- **Also use it:** before every `##`; after a diagram, code block or image when more content follows in the same section; after a paragraph or list of 4+ lines when a diagram or new thought follows.
-- **Don't use it:** inside lists or paragraphs, twice in a row, or between a short intro and its list.
+**Put `<br>` before:**
 
-Don't reformat existing entries only because of this rule; apply it when you edit a section.
+- every `##`, and every `###` or `####` that doesn't directly follow another heading.
+- a bold label line that introduces a list, table, diagram or code block (`**Aufgaben des ISB:**`), unless it directly follows a heading.
+- a table, diagram or code block that follows a list. If an intro line ending in `:` stands in between, put the `<br>` before that line.
+- a table that follows running text longer than about 100 characters.
+- a bold paragraph (`**Beispiele:** …`) that follows a list of 4+ items.
+
+**Put `<br>` after** (if more content follows in the same section):
+
+- a table, diagram or code block. A source or caption line directly below belongs to it; put the `<br>` after that line.
+- a note (`> **Merke:** …`).
+
+**Don't use it:**
+
+- directly after a heading.
+- between a label or short intro and its content, between a task (`> **Fiktives Beispiel:** …`) and its solution, or between a query and its result table.
+- before a note or a `➡️` link that closes a list or paragraph.
+- inside lists or paragraphs (exception: line breaks in notes, see `markdown.md`), or twice in a row.
+
+Treat a series of similar sections the same way. The overview files and the topic menu keep their own layout.

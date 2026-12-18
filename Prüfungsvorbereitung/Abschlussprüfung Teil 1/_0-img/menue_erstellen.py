@@ -12,7 +12,8 @@ from pathlib import Path
 
 HIER = Path(__file__).resolve().parent
 UEBERSICHT = HIER.parent / "AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md"
-SYMBOLE = {"1": "📅", "2": "💬", "3": "💻", "4": "🛠️", "5": "✅", "6": "🔒", "7": "🤝", "komplettuebersicht": "🗺️"}
+SYMBOLE = {"1": "📅", "2": "💬", "3": "💻", "4": "🛠️", "5": "✅", "6": "🔒", "7": "🤝", "komplettuebersicht": "🗺️",
+           "stichwortverzeichnis": "🔎"}
 # Je Farbe: (dunkel, hell)
 ZEILE = dict(flaeche=("#1b1b21", "#f7f7fa"), rand=("#38383f", "#d5d5de"), text=("#d6d6de", "#3a3a44"),
              leise=("#9a9aa6", "#6b6b76"), akzent=("#b7a3ea", "#6f4fc0"))
@@ -28,7 +29,7 @@ def svg_datei(titel, groesse, stil, inhalt):
 
 
 def knopf(name, alt):
-    """Komplettübersicht: hebt sich durch die violette Fläche von den Themenzeilen ab."""
+    """Komplettübersicht und Stichwortverzeichnis: heben sich durch die violette Fläche von den Themenzeilen ab."""
     f = KNOPF
     stil = f"@media (prefers-color-scheme: light){{.flaeche{{fill:{f['flaeche'][1]};stroke:{f['rand'][1]}}}.text{{fill:{f['text'][1]}}}}}"
     return svg_datei(alt, 'width="360" height="34" viewBox="0 0 360 34"', stil,
@@ -69,7 +70,7 @@ def main():
         sys.exit(f"{len(bilder)} statt {len(SYMBOLE)} Menükarten in der Themenübersicht gefunden.")
     for name, alt in bilder:
         ziel = HIER / f"menue_{name}.svg"
-        svg = knopf(name, alt) if name == "komplettuebersicht" else zeile(name, alt)
+        svg = knopf(name, alt) if name in ("komplettuebersicht", "stichwortverzeichnis") else zeile(name, alt)
         ziel.write_text(svg, encoding="utf-8", newline="\n")
         print(ziel.name)
 

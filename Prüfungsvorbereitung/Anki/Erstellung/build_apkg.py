@@ -53,7 +53,7 @@ import genanki
 
 from diagrams_v2 import render
 
-VERSION = "1.2.2"
+VERSION = "1.3.0"
 
 HERE = Path(__file__).parent
 TEMPLATE = HERE / "template"

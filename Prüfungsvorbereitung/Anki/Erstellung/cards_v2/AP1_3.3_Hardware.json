@@ -94,7 +94,7 @@
    "tags": [
     "Quelle::3.3.1"
    ],
-   "Question": "Was unterscheidet RAID 0, 1, 5 und 6?",
+   "Question": "Was unterscheidet RAID 0, 1, 5, 6 und 10?",
    "Warning": "<b>Achtung:</b> RAID ersetzt <b>kein Backup</b>: Gelöschte oder verschlüsselte Daten sind auf allen Platten weg.",
    "Back": "[[svg:raid]]Mehr: [[wiki:RAID]]"
   },
@@ -127,6 +127,32 @@
    "Example": "[[f:(6 − 2) × 8 TB = <b>32 TB</b>]]",
    "Back": "RAID 6 verträgt den Ausfall von <b>zwei</b> Platten, deshalb fehlt die Kapazität von zwei. Mehr: [[wiki:RAID]]",
    "Tipp": "[[f:(Anzahl der Platten − 2) × Größe]]"
+  },
+  {
+   "id": "v2-3-3-raid-kleinste-platte",
+   "nr": 943,
+   "type": "eingabe",
+   "tags": [
+    "Quelle::3.3.1",
+    "Rechnen",
+    "Prüfungsfalle"
+   ],
+   "Question": "RAID 5 aus vier Platten mit 3 TB, 4 TB, 4 TB und 6 TB. Wie viele TB sind nutzbar?",
+   "Note": "Nur die Zahl eingeben",
+   "Answer": "9",
+   "Example": "kleinste Platte: 3 TB<br>[[f:(4 − 1) × 3 TB = <b>9 TB</b>]]",
+   "Back": "Bei verschieden großen Platten zählt die <b>kleinste</b>. Der Rest der größeren Platten bleibt ungenutzt. Mehr: [[wiki:RAID]]",
+   "Tipp": "Welche Platte begrenzt den Verbund? Dann: [[f:(Anzahl der Platten − 1) × Größe]]"
+  },
+  {
+   "id": "v2-3-3-raid-rebuild",
+   "nr": 944,
+   "type": "basic",
+   "tags": [
+    "Quelle::3.3.1"
+   ],
+   "Question": "Im RAID wird eine defekte Platte getauscht. Was ist ein Rebuild, und warum ist RAID 6 dabei sicherer als RAID 5?",
+   "Back": "<b>Rebuild:</b> Der Verbund stellt die Daten auf der neuen Platte wieder her. Das <b>belastet</b> die Platten stark.<ul><li><b>RAID 5:</b> währenddessen <b>kein Schutz</b> vor einem weiteren Ausfall</li><li><b>RAID 6:</b> verkraftet noch eine <b>zweite</b> defekte Platte</li></ul><b>Hot-Spare-Platte:</b> Reserveplatte, die automatisch einspringt.<br>Mehr: [[wiki:RAID]]"
   },
   {
    "id": "v2-3-3-nas",

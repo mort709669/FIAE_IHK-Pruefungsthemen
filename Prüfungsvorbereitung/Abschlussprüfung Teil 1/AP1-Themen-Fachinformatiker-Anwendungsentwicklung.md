@@ -34,7 +34,7 @@ Thema anklicken, um die Hefteinträge zu sehen.
 <div class="ap1-menu">
 <div class="leiste">
 
-<a href="__Komplett%C3%BCbersicht__.md"><img src="_0-img/menue_komplettuebersicht.svg" width="360" alt="Komplettübersicht: Wie hängt alles zusammen?"></a> <input type="checkbox" id="alle-auf" hidden><label for="alle-auf"></label>
+<a href="__Komplett%C3%BCbersicht__.md"><img src="_0-img/menue_komplettuebersicht.svg" width="360" alt="Komplettübersicht: Wie hängt alles zusammen?"></a> <a href="__Stichwortverzeichnis__.md"><img src="_0-img/menue_stichwortverzeichnis.svg" width="360" alt="Stichwortverzeichnis: Begriffe von A bis Z"></a> <input type="checkbox" id="alle-auf" hidden><label for="alle-auf"></label>
 
 </div>
 

@@ -81,6 +81,16 @@
    "Tipp": "[[f:(Sollzeit − Ausfallzeit) : Sollzeit × 100]]"
   },
   {
+   "id": "v2-6-1-hochverfuegbarkeit",
+   "nr": 945,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.1"
+   ],
+   "Question": "Was bedeutet Hochverfügbarkeit? Ab welcher Verfügbarkeit spricht man davon?",
+   "Back": "Das System läuft auch beim <b>Ausfall einer Komponente</b> weiter <i>(high availability)</i>.<div class=\"result\">ab 99,9 %</div>Mehr: [[wiki:Hochverfügbarkeit]]"
+  },
+  {
    "id": "v2-6-1-datenschutz-datensicherheit",
    "nr": 576,
    "type": "basic",
@@ -186,6 +196,19 @@
    ],
    "Question": "Darf der IT-Leiter gleichzeitig Datenschutzbeauftragter sein?",
    "Back": "<div class=\"result\">Nein, Interessenkonflikt</div>Er müsste sich <b>selbst kontrollieren</b>. Der DSB darf andere Aufgaben haben, aber nur ohne Interessenkonflikt. Er ist <b>weisungsfrei</b>.<br>Ein <b>externer</b> DSB ist möglich. Mehr: [[link:https://dsgvo-gesetz.de/art-38-dsgvo/|Art. 38 DSGVO]]"
+  },
+  {
+   "id": "v2-6-1-isb-dsb-personalunion",
+   "nr": 946,
+   "type": "basic",
+   "tags": [
+    "Quelle::6.1.3",
+    "Quelle::6.3.2",
+    "RichtigFalsch",
+    "Prüfungsfalle"
+   ],
+   "Question": "Richtig oder falsch? „Eine Person darf nie zugleich ISB und DSB sein.“",
+   "Back": "<div class=\"falsch\">✘ FALSCH</div>Laut BSI ist das <b>möglich, aber nicht unkritisch</b>. Voraussetzungen:<ul><li>kein <b>Interessenkonflikt</b></li><li>Schnittstellen klar <b>definiert und dokumentiert</b></li><li>direkter <b>Berichtsweg</b> zur Leitung</li><li>genug <b>Zeit</b> für beide Rollen</li></ul>Mehr: [[link:https://dsgvo-gesetz.de/art-38-dsgvo/|Art. 38 DSGVO]], [[wiki:Informationssicherheitsbeauftragter|ISB]]"
   },
   {
    "id": "v2-6-1-dsb-aufgaben",

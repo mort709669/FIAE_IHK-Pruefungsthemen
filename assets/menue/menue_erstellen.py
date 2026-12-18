@@ -25,7 +25,8 @@ README = HIER.parent.parent / "README.md"
 BLAU, GRUEN, ORANGE, LILA, VIOLETT = "#2f9bff", "#2fd08a", "#ff9a1f", "#c06bff", "#9370db"
 # Dateiname: (Symbol, Farbe des Balkens)
 KARTEN = {
-    "start_thema": ("📖", BLAU), "start_zusammenhaenge": ("🗺️", GRUEN), "start_karten": ("🃏", ORANGE),
+    "start_thema": ("📖", BLAU), "start_zusammenhaenge": ("🗺️", GRUEN), "start_stichworte": ("🔎", VIOLETT),
+    "start_karten": ("🃏", ORANGE),
     "start_neu": ("🆕", LILA), "start_uebungen": ("🧮", BLAU), "start_anki": ("💡", ORANGE),
     "anki_pc": ("💻", ORANGE), "anki_iphone": ("📱", ORANGE), "anki_play": ("📱", ORANGE), "anki_fdroid": ("📱", ORANGE),
     "anki_import": ("📥", ORANGE),

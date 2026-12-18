@@ -23,9 +23,10 @@
 <p class="kacheln">
 <a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md"><img src="assets/menue/start_thema.svg" width="374" alt="Themenübersicht: Übersicht zu allen Hefteinträgen"></a>
 <a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/__Komplett%C3%BCbersicht__.md"><img src="assets/menue/start_zusammenhaenge.svg" width="374" alt="Zusammenhänge: Komplettübersicht aller Unterthemen"></a><br>
-<a href="#-übungen-mit-lösung"><img src="assets/menue/start_uebungen.svg" width="374" alt="Übungen mit Lösung: Aufgaben zum Selbstrechnen"></a>
-<a href="#-anki-karten"><img src="assets/menue/start_anki.svg" width="374" alt="Neu bei Anki?: Was das ist und wie es geht"></a><br>
-<a href="Pr%C3%BCfungsvorbereitung/Anki/Import"><img src="assets/menue/start_karten.svg" width="374" alt="Anki Karteikarten: .apkg Importdatei für Anki"></a>
+<a href="Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/__Stichwortverzeichnis__.md"><img src="assets/menue/start_stichworte.svg" width="374" alt="Stichwortverzeichnis: Begriffe von A bis Z"></a>
+<a href="#-übungen-mit-lösung"><img src="assets/menue/start_uebungen.svg" width="374" alt="Übungen mit Lösung: Aufgaben zum Selbstrechnen"></a><br>
+<a href="#-anki-karten"><img src="assets/menue/start_anki.svg" width="374" alt="Neu bei Anki?: Was das ist und wie es geht"></a>
+<a href="Pr%C3%BCfungsvorbereitung/Anki/Import"><img src="assets/menue/start_karten.svg" width="374" alt="Anki Karteikarten: .apkg Importdatei für Anki"></a><br>
 <a href="CHANGELOG.md"><img src="assets/menue/start_neu.svg" width="374" alt="Neuerungen: Changelog mit allen Versionen"></a>
 </p>
 
@@ -212,7 +213,40 @@ Lernst du auf mehreren Geräten, gleicht ein kostenloses Konto bei [AnkiWeb](htt
 
 Decks und Kartendesign legt Anki selbst an.
 
-> **Achtung:** Hast du schon eine ältere Version der Karten, stelle beim Import **Notiztypen zusammenführen** an und **Notizinhalt aktualisieren** sowie **Notiztypen aktualisieren** auf **Immer**. Sonst bleiben die alten Karten unverändert. Dein Lernfortschritt bleibt erhalten.
+<br>
+
+### Neue Version importieren
+
+Hast du die Karten schon in Anki, importiere die neue Datei einfach darüber. Dein Lernfortschritt bleibt erhalten.
+
+> **Achtung:** Lösche die alten Karten vorher nicht. Sonst ist auch dein Lernfortschritt weg.
+
+Stelle beim Import ein:
+
+| Einstellung | Wert |
+|---|---|
+| **Notiztypen zusammenführen** | an |
+| **Notizinhalt aktualisieren** | Immer |
+| **Notiztypen aktualisieren** | Immer |
+
+Sonst können alte Karten unverändert bleiben.
+
+Das passiert mit deinen Karten:
+
+| Karte | Beim Import | Lernfortschritt |
+|---|---|---|
+| **unverändert** | bleibt, wird nicht doppelt angelegt | bleibt |
+| **geändert** | Inhalt wird aktualisiert | bleibt |
+| **neu** | kommt dazu | beginnt bei null |
+| **entfällt in der neuen Version** | bleibt in Anki, bei Bedarf selbst löschen | bleibt |
+
+- **Eigene Änderungen:** Texte und Tags, die du in Anki an diesen Karten geändert hast, werden überschrieben.
+- **Sicherung:** Exportiere vorher am PC deine Sammlung mit **Datei → Exportieren** als `.colpkg`-Datei.
+- **Mehrere Geräte:** Synchronisiere zuerst, importiere dann auf nur einem Gerät und synchronisiere danach erneut. Verlangt Anki eine vollständige Synchronisierung, wähle auf diesem Gerät **Hochladen** und auf den anderen **Herunterladen**.
+
+Was sich geändert hat, steht im [Changelog](CHANGELOG.md).
+
+<br>
 
 <details>
 <summary><a name="klappe-bauen"><img src="assets/menue/klappe_bauen.svg" width="92%" height="44" align="middle" alt="Importdatei selbst erzeugen"></a></summary>
@@ -242,6 +276,7 @@ Das Skript liest alle Karten aus `cards_v2/` und schreibt die Importdatei nach `
 - 📂 [**Abschlussprüfung Teil 1**](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201): Hefteinträge
   - 📄 [Themenübersicht](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/AP1-Themen-Fachinformatiker-Anwendungsentwicklung.md) (Startseite)
   - 📄 [Komplettübersicht](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/__Komplett%C3%BCbersicht__.md)
+  - 📄 [Stichwortverzeichnis](Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/__Stichwortverzeichnis__.md)
   - 📂 Ordner 1 bis 7: ein Ordner je Themengebiet
 - 📂 [**Anki**](Pr%C3%BCfungsvorbereitung/Anki): Karteikarten
   - 📂 [Import](Pr%C3%BCfungsvorbereitung/Anki/Import): fertige Importdatei

@@ -18,7 +18,7 @@
 
 Die Themen sind nicht nach Kapitelnummer sortiert, sondern nach dem Ablauf eines **Kundenauftrags**: von der ersten Anfrage bis zum laufenden Betrieb. So siehst du, **wann** ein Thema gebraucht wird. Die unteren drei Zeilen gelten in **jeder Phase**.
 
-![Alle 33 Unterthemen der AP1 entlang der sechs Phasen eines Kundenauftrags, darunter Technik, IT-Sicherheit, Qualität und Organisation als Grundlage](_0-img/komplettuebersicht_kompakt.svg)
+[![Alle 33 Unterthemen der AP1 entlang der sechs Phasen eines Kundenauftrags, darunter Technik, IT-Sicherheit, Qualität und Organisation als Grundlage](_0-img/komplettuebersicht_kompakt.svg)](https://raw.githubusercontent.com/mort709669/FIAE_IHK-Pruefungsthemen/main/Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/_0-img/komplettuebersicht_kompakt.svg)
 
 _Eigene Darstellung. Die Farben zeigen die Relevanz laut Themenübersicht._
 
@@ -79,7 +79,7 @@ _Eigene Übersicht_
 
 Dieselbe Ordnung wie oben, diesmal mit allen 127 Hefteinträgen. Zum Vergrößern die [Grafik einzeln öffnen](_0-img/komplettuebersicht_detail.svg).
 
-![Alle Hefteinträge der AP1, geordnet nach den sechs Phasen eines Kundenauftrags und den Grundlagen für alle Phasen](_0-img/komplettuebersicht_detail.svg)
+[![Alle Hefteinträge der AP1, geordnet nach den sechs Phasen eines Kundenauftrags und den Grundlagen für alle Phasen](_0-img/komplettuebersicht_detail.svg)](https://raw.githubusercontent.com/mort709669/FIAE_IHK-Pruefungsthemen/main/Pr%C3%BCfungsvorbereitung/Abschlusspr%C3%BCfung%20Teil%201/_0-img/komplettuebersicht_detail.svg)
 
 _Eigene Darstellung_
 

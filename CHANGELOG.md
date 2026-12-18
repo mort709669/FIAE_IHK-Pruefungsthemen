@@ -4,7 +4,7 @@ Alle Änderungen an den **Hefteinträgen** ([`Abschlussprüfung Teil 1`](Pr%C3%B
 
 | Aktueller Stand | Version | Datum |
 |---|:---:|:---:|
-| 📖 **Gesamt** (Hefteinträge und Karten) | **v1.3.0** | 17.12.2026 |
+| 📖 **Gesamt** (Hefteinträge und Karten) | **v1.3.1** | 18.12.2026 |
 | 🃏 **Anki-Karten** | **v1.2.2** | 17.12.2026 |
 
 <details>
@@ -24,6 +24,20 @@ Eine Version besteht aus drei Stellen: `vGROSS.MITTEL.KLEIN`. Wird eine Stelle e
 - Die **Anki-Version** steigt nur, wenn sich die Karten ändern. Sie steht im Namen der Importdatei. Ist sie neuer als deine, lohnt sich ein neuer Import.
 
 </details>
+
+<br>
+
+---
+
+<br>
+
+## v1.3.1
+
+_18.12.2026_
+
+### 📖 Hefteinträge
+
+- **Diagramme groß öffnen:** Ein Tipp auf ein Diagramm öffnet es im Browser. Dort lässt es sich vergrößern und bleibt scharf, auch in der GitHub-App.
 
 <br>
 

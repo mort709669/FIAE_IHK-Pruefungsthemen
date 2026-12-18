@@ -123,7 +123,7 @@ When you add a new entry, also add it to:
 
 ## Links
 
-- Use relative paths, URL-encoded: space `%20`, `Ü` `%C3%9C`, `ä` `%C3%A4`, `ö` `%C3%B6`, `ü` `%C3%BC`, `ß` `%C3%9F`, `,` `%2C`, `&` `%26`.
+- Use relative paths (except the full-size link of a diagram, see `markdown.md`), URL-encoded: space `%20`, `Ü` `%C3%9C`, `ä` `%C3%A4`, `ö` `%C3%B6`, `ü` `%C3%BC`, `ß` `%C3%9F`, `,` `%2C`, `&` `%26`.
 - Anchors: lowercase, spaces → `-`, no punctuation, umlauts stay. Example: `## Vor- und Nachteile` → `#vor--und-nachteile`.
 - After changes, check that all links and anchors resolve.
 
